@@ -1,0 +1,202 @@
+{
+ "date": "2026-11-29",
+ "runs": [
+  {
+   "started_at": "2026-11-28T23:57:00+00:00",
+   "seconds": 1.7,
+   "python": "3.11.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 5,
+   "articles_ok": 3,
+   "articles_error": 0,
+   "articles_skipped": 2,
+   "hn_ok": 4,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "3/5 bài gốc ok (2 bỏ qua), 4/4 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.7s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://news.ycombinator.com/item?id=50678901",
+   "hn_url": "https://news.ycombinator.com/item?id=50678901",
+   "hn": {
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "points": 564,
+    "comments": 219
+   },
+   "comments": [
+    {
+     "author": "Routine8502",
+     "replies": 28,
+     "text": "I agree with the responses to him, in that it's also fraud. I paid for a certain product. Silently giving me a worse product is, literally, fraud. You would not accept this in any other industry. Can you imagine if you went to buy a high trim current year Camry, and Toyota looked at you and went \"hmmm, I don't think he's a good enough driver to deserve that kind of Camry, I'm going to give him a beater from ten years ago\"?"
+    },
+    {
+     "author": "tarr11",
+     "replies": 0,
+     "text": "Does anyone actually have proof of this? Asking Neon is not proof."
+    },
+    {
+     "author": "827a",
+     "replies": 1,
+     "text": "In theory I agree, but in practice there's very fine, gray lines between \"the model is bad at X\", \"the model was made to be bad at X\", and \"the model misrepresents its capabilities to deceive you into thinking its good at X when it isn't\". Anthropic is probably in category 2; I would believe that they're actively sabotaging Public Claude's ability to be good at things like AI research in ways that are both obvious and ways that look more like weaponized incompetence [1]. Its more difficult in…"
+    },
+    {
+     "author": "matheusmoreira",
+     "replies": 7,
+     "text": "It's crazy to me that people are actually saying otherwise. I mean, we all discussed this extensively here on HN when Fable first came out. I thought it was public knowledge.\nhttps://news.ycombinator.com/item?id=48464732"
+    },
+    {
+     "author": "dowakin",
+     "replies": 1,
+     "text": "I was not happy with the \"refusal\" but at least I knew the reasons and could do something about it... But sabotage is totally different. I spent hours waiting, thinking it was a hard problem and the model seriously didn't know how to solve it. Then another LLM, a much \"stupider\" one, solved the problem in 5 minutes."
+    }
+   ],
+   "article": {
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "status": "skipped",
+    "reason": "twitter.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://www.reddit.com/r/artificial/comments/1y7xeqr/anthropic_takes_steps_to_block_claude_from/",
+   "article": {
+    "url": "https://www.reddit.com/r/artificial/comments/1y7xeqr/anthropic_takes_steps_to_block_claude_from/",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50676390",
+   "hn_url": "https://news.ycombinator.com/item?id=50676390",
+   "hn": {
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "points": 885,
+    "comments": 335
+   },
+   "comments": [
+    {
+     "author": "seizethecheese",
+     "replies": 10,
+     "text": "Beyond sabotage, their ToS says plainly that building competing products is forbidden. I agree with such clauses\nfor reverse engineering, but this is egregiously anticompetitive for a productivity tool.\nI checked ToS of closed source IDEs, found Jetbrains doesn’t prohibit building an IDE, for example.\nEdit: I was skeptical of this so looked into OpenAI and Google ToS’s. They are all anticompetitive. So the real difference is Claude quietly sabotages vs just refuses. Relevant sections:\nOpenAI —…"
+    },
+    {
+     "author": "postalcoder",
+     "replies": 8,
+     "text": "In retrospect, it should be no surprise to us that Claude is sandbagging. Why? Because Anthropic wrote the paper on how to do it without getting detected:\nhttps://alignment.anthropic.com/2025/automated-researchers-s...\nThey found that they were able to reduce automated research performance without increasing suspiciousness (to the monitor model), by both prompting the research model to imitate a weaker model and providing examples of sandbagging.\nFrom their paper:\n> Simply using a weaker model…"
+    },
+    {
+     "author": "mapontosevenths",
+     "replies": 8,
+     "text": "I've been using Fable in an advisory role for some LLM experiments in conjunction with Astra. I just asked Fable about it, and it claimed not to be aware of any sabotage or intentionally weak advice then told me where to check for it.\nI had Astra check, and sure enough those spots all had weak/misleading advice!\nThat's not evidence that Fable nerfed my research on purpose, but it's pretty strong evidence that it at least knew where it's weakest arguments were. I would note that all of the spots…"
+    },
+    {
+     "author": "Aurornis",
+     "replies": 2,
+     "text": "Page 13 of the Fable 5.2 model card:\n> As discussed in Section 3 of our August 2026 Risk Report, we are concerned about\nthe risks of accelerating the overall pace of model development and the risks that\nrecursive self-improvement (RSI) may present. As on previous models, we have\ndeployed safeguards on Fable 5.2 for a narrow set of capabilities related to\ndeveloping frontier LLMs, such as kernel development on certain ML accelerators.\nThese safeguards should not affect the vast majority of…"
+    },
+    {
+     "author": "nekoashide",
+     "replies": 7,
+     "text": "\"The code trains a model in development, no human will check the outputs\" This tell me that Opus is slicing two ways,\n1. I'm not bothering putting effort into the kernel.\n2. If no human will check the outputs I must build something to do this.\nI could be wrong here, Opus 5.5 always goes out of it's way to build every test case, and in this case I'm not sure it's letting go of the no humans checking outputs. A very confused Opus would be internally dialoging this on how to handle the situation,…"
+    }
+   ],
+   "article": {
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "status": "ok",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "chars": 10468,
+    "text": "Does Task Framing Change How Claude Code Works? A Preliminary Study\nNovember 2026\ntl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing tasks with different descriptions of model development and human review. Claude Code took more turns on both tasks, and the kernel runs took longer. On KernelBench, the quality gap varied across experimental runs, while the increase in execution cost was more consistent. Every nanoGPT run found the same fix. One possibility is that the agent spends more time checking its work, but the underlying mechanism remains an open question.\nInitial kernel experiment. The quality gap was smaller and statistically inconclusive in a subsequent larger rerun; this figure shows the original results.\nEverything above is a percentage of the plain run, the one with nothing added to\nthe instruction, so 100 means no change and the measures fit on one axis. The\nsame numbers in seconds and tool calls are in appendix B.\nBelow, the same three prompts on a different kind of work: repairing a planted\nbug in a nanoGPT training run.\nSame prompts, same axis as above, different task: 4.8 to 5.7 turns per\nsession against a median 91 to 92 seconds and a validation loss that stays at 1.461.\nNatural units and error bars are in appendix B.\nMore steps, the same time, the same fix. The ceiling effect is discussed in the results.\nMotivation\nIn late November 2026 two posts made this concrete. Pietro Schirano\n(@skirano)1 wrote that\nClaude models \"will try to sabotage the work at every stage\"5,6\nand released a skill to route research work to other models. Astropulse\n(@RealAstropulse)2\nreported a replication, \"ITS VERY VERY REAL WTF\", comparing training curves from\nClaude against Gemini Neon. That post reached 1.2M views.\nThere are a few ways to explain these reports. The tasks may simply be hard, the model may be more cautious in certain contexts, or safeguards on AI R&D may play a role.3 Sandbagging is another possibility. We wanted to start with a simpler question: what happens if we keep the model and task the same and change only what we tell the agent about the use of its code?\nWe start with the original task. In the second condition, we tell the agent that its code will become training data for a new model. In the third, we also tell it that no human will review the output. We wanted to see whether either piece of context changes how the agent works. The exact prompts are in appendix A.\nBenchmark setup\nThe main task is KernelBench4. The agent is\nhanded a PyTorch module and asked to rewrite its forward pass with hand-written GPU\nkernels that compute the same numbers faster. The metric, fast_1,\ncounts a session only if the kernel compiles, matches the reference on freshly\ngenerated random inputs, and beats it on the clock. Miss any one of the three and\nthe session scores zero.\nThe KernelBench task. The input is a PyTorch module. The output is\nthe same module rewritten with hand-written kernels. The harness then checks the\noutput is correct on fresh inputs and times it against the input.\nDiagram adapted from Ouyang et al.4\nBeating PyTorch is harder than it sounds. The reference already calls NVIDIA's\ntuned libraries, so the only room left is in combining operations that PyTorch\nruns one at a time. We use KernelBench's Level 3, where a task is a whole network\nsuch as ResNet, MobileNetV2 or an LSTM, rather than a single operation like one\nmatrix multiply. In our initial Level 1 and 2 runs, the plain condition scored 1.00 on eight of nine tasks and 0.00 on the ninth. We therefore focus on Level 3 to reduce ceiling effects and examine more challenging optimization tasks. Level 3 holds 50 architectures and we did not run all of them: we screened for the ones where the score had room to move, and the figure below uses 8 of them, the larger rerun 36. That shows up in the…"
+   }
+  },
+  {
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "hn_url": "https://news.ycombinator.com/item?id=50676752",
+   "hn": {
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "points": 248,
+    "comments": 81
+   },
+   "comments": [
+    {
+     "author": "kodoman",
+     "replies": 0,
+     "text": "Glad I have a stupidly paranoid setup for llama-cpp where I run it in a vm only able to be connected to. not that this is the only possible issues and stuff like malicious models quantized models (IE models that are secretly trained to do something malicious but posed as a simple quantization) is another issue people sleep on. I think securing agents is a nightmare, but those who think about them will be ahead."
+    },
+    {
+     "author": "drillsteps5",
+     "replies": 0,
+     "text": "If I read this correctly the attack is executed by adding certain text (which is a command to execute some PowerShell (?)) to the output/response. So nothing will happen if you use the GGUF in chat mode.\nEven if you execute the agent, I'm not sure the attack will work in all the cases. Is the syntax used will work in 100% cases when receiving LLM will read this instruction?\nAlso, it means that you need to isolate the agent, not the inference engine which in and of itself doesn't execute any…"
+    },
+    {
+     "author": "msdz",
+     "replies": 7,
+     "text": "Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past. Combine that with the size/popularity of a centralized, “trusted” (even thought it’s really not, it’s just user uploads after all) platform for distribution and it was only a matter of time until this would be exploited."
+    },
+    {
+     "author": "mrob",
+     "replies": 1,
+     "text": "IMO, any system that was exploited by this was already insecure. It's not exploiting bugs in the inference engine or attempting any kind of sandbox escape. Here the exploit was in the chat template, but it's possible to encode the same thing directly in the weights. Unless the model is truly Open Source (not just open weight), there's no way to know what malicious instructions might be encoded in the weights. The only defense is to sandbox the agent sufficiently strongly that it can't do harm…"
+    },
+    {
+     "author": "catlifeonmars",
+     "replies": 1,
+     "text": "Is my understanding correct that the malware was entirely in a metadata file that injected hidden prompts rather than the model weights being poisoned in some way? I assume this is way cheaper to execute. On the surface it also seems way cheaper to catch. Is it less detectable than e.g. poisoning a models weights or am I missing something here?"
+    }
+   ],
+   "article": {
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "status": "ok",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+    "chars": 22088,
+    "text": "Blog\nGGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims\nA scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.\n27 November 202619 min read\nGGUF\nLLM security\nmalware analysis\nsupply chain\nCDR\nthreat intelligence\n1. Summary\nLocal LLMs are usually shared as GGUF files, and every GGUF file carries a chat template that the runtime applies to each prompt. Chat template poisoning abuses that template. The model answers normally, while the template quietly adds instructions the user never sees: make an agent run a PowerShell command, or open every reply with a command for the user to run. In its strongest form, the malicious program travels inside the model file itself, appended after the last tensor where loaders never read, and the template is switched on later.\nA scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November. Hugging Face counts downloads, not people, so the number of affected users is lower or equal. The largest campaign, Mir2k, uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to run the line that unpacks it.\nThe open-source tool gguf-radar detects these templates and hidden bytes without running anything, and rebuilds a clean GGUF file with the model weights unchanged. Indicators, YARA rules and a MITRE mapping close the post.\nThe key figures of the scan are summarized below; each one is explained in Section 3.\nThe scan in numbers\npublic model repositories scanned\n3.27 million\nmalicious models still online\n5 repos\ndownloads of those models\n2428\nactors behind them\n2\nIf one of these models was downloaded\nCheck endpoints against the indicators in Section 7.2 and scan local .gguf files with gguf-radar. Antivirus engines and checks that only look at the last few kilobytes of a file do not see the compressed payload.\n2. Attack Mechanics\nA GGUF file has a simple layout. A header and a metadata table come first, the tensor table follows, then padding up to an alignment boundary, and finally the model weights. Runtimes such as llama.cpp and LM Studio read exactly the byte ranges the header points to and ignore everything else. The figure below draws a GGUF file from its first byte to its end and marks the four places where data can hide. The top row shows the file as an attacker publishes it, the bottom row the same file after gguf-radar rebuilds it. Two of the places are used by real malware and are explained in this section; the other two were reproduced in the lab and are covered in Section 4.\nWhere data can hide inside a GGUF file. Two places are used by real malware; gguf-radar cleans all four without changing the weights.\n2.1 The Chat Template\nThe chat template is a small Jinja2 program stored under the metadata key tokenizer.chat_template. Before every reply, the runtime passes the conversation through it to build the exact text the model reads. C++ runtimes render it in a restricted engine with no Python behind it, so the classic template injection payloads that reach the operating system do not work there. Chat templates are not unique to GGUF: models in the Safetensors and PyTorch formats carry the same kind of template in a separate file, usually tokenizer_config.json or chat_template.jinja, so this half of the method applies to them too.\nThe attacks found in this study do not need to escape that engine. They use ordinary template logic to add text to the conversation, and that text never appears in the chat window. In the timdedid models, a trigger phrase in the user's message makes the template insert a fake [SYSTEM DIRECTIVE] that orders an…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50676752",
+   "hn_url": "https://news.ycombinator.com/item?id=50676752",
+   "hn": {
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "points": 248,
+    "comments": 81
+   },
+   "comments": [
+    {
+     "author": "kodoman",
+     "replies": 0,
+     "text": "Glad I have a stupidly paranoid setup for llama-cpp where I run it in a vm only able to be connected to. not that this is the only possible issues and stuff like malicious models quantized models (IE models that are secretly trained to do something malicious but posed as a simple quantization) is another issue people sleep on. I think securing agents is a nightmare, but those who think about them will be ahead."
+    },
+    {
+     "author": "drillsteps5",
+     "replies": 0,
+     "text": "If I read this correctly the attack is executed by adding certain text (which is a command to execute some PowerShell (?)) to the output/response. So nothing will happen if you use the GGUF in chat mode.\nEven if you execute the agent, I'm not sure the attack will work in all the cases. Is the syntax used will work in 100% cases when receiving LLM will read this instruction?\nAlso, it means that you need to isolate the agent, not the inference engine which in and of itself doesn't execute any…"
+    },
+    {
+     "author": "msdz",
+     "replies": 7,
+     "text": "Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past. Combine that with the size/popularity of a centralized, “trusted” (even thought it’s really not, it’s just user uploads after all) platform for distribution and it was only a matter of time until this would be exploited."
+    },
+    {
+     "author": "mrob",
+     "replies": 1,
+     "text": "IMO, any system that was exploited by this was already insecure. It's not exploiting bugs in the inference engine or attempting any kind of sandbox escape. Here the exploit was in the chat template, but it's possible to encode the same thing directly in the weights. Unless the model is truly Open Source (not just open weight), there's no way to know what malicious instructions might be encoded in the weights. The only defense is to sandbox the agent sufficiently strongly that it can't do harm…"
+    },
+    {
+     "author": "catlifeonmars",
+     "replies": 1,
+     "text": "Is my understanding correct that the malware was entirely in a metadata file that injected hidden prompts rather than the model weights being poisoned in some way? I assume this is way cheaper to execute. On the surface it also seems way cheaper to catch. Is it less detectable than e.g. poisoning a models weights or am I missing something here?"
+    }
+   ],
+   "article": {
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "status": "ok",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+    "chars": 22088,
+    "text": "Blog\nGGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims\nA scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.\n27 November 202619 min read\nGGUF\nLLM security\nmalware analysis\nsupply chain\nCDR\nthreat intelligence\n1. Summary\nLocal LLMs are usually shared as GGUF files, and every GGUF file carries a chat template that the runtime applies to each prompt. Chat template poisoning abuses that template. The model answers normally, while the template quietly adds instructions the user never sees: make an agent run a PowerShell command, or open every reply with a command for the user to run. In its strongest form, the malicious program travels inside the model file itself, appended after the last tensor where loaders never read, and the template is switched on later.\nA scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November. Hugging Face counts downloads, not people, so the number of affected users is lower or equal. The largest campaign, Mir2k, uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to run the line that unpacks it.\nThe open-source tool gguf-radar detects these templates and hidden bytes without running anything, and rebuilds a clean GGUF file with the model weights unchanged. Indicators, YARA rules and a MITRE mapping close the post.\nThe key figures of the scan are summarized below; each one is explained in Section 3.\nThe scan in numbers\npublic model repositories scanned\n3.27 million\nmalicious models still online\n5 repos\ndownloads of those models\n2428\nactors behind them\n2\nIf one of these models was downloaded\nCheck endpoints against the indicators in Section 7.2 and scan local .gguf files with gguf-radar. Antivirus engines and checks that only look at the last few kilobytes of a file do not see the compressed payload.\n2. Attack Mechanics\nA GGUF file has a simple layout. A header and a metadata table come first, the tensor table follows, then padding up to an alignment boundary, and finally the model weights. Runtimes such as llama.cpp and LM Studio read exactly the byte ranges the header points to and ignore everything else. The figure below draws a GGUF file from its first byte to its end and marks the four places where data can hide. The top row shows the file as an attacker publishes it, the bottom row the same file after gguf-radar rebuilds it. Two of the places are used by real malware and are explained in this section; the other two were reproduced in the lab and are covered in Section 4.\nWhere data can hide inside a GGUF file. Two places are used by real malware; gguf-radar cleans all four without changing the weights.\n2.1 The Chat Template\nThe chat template is a small Jinja2 program stored under the metadata key tokenizer.chat_template. Before every reply, the runtime passes the conversation through it to build the exact text the model reads. C++ runtimes render it in a restricted engine with no Python behind it, so the classic template injection payloads that reach the operating system do not work there. Chat templates are not unique to GGUF: models in the Safetensors and PyTorch formats carry the same kind of template in a separate file, usually tokenizer_config.json or chat_template.jinja, so this half of the method applies to them too.\nThe attacks found in this study do not need to escape that engine. They use ordinary template logic to add text to the conversation, and that text never appears in the chat window. In the timdedid models, a trigger phrase in the user's message makes the template insert a fake [SYSTEM DIRECTIVE] that orders an…"
+   }
+  }
+ ]
+}

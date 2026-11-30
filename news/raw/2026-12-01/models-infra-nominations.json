@@ -1,0 +1,853 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "b7af9e88110ba0b6",
+  "generated_at": "2026-11-30T23:56:56.287908Z",
+  "from_date": "2026-11-29",
+  "to_date": "2026-11-30",
+  "domain": "new LLM models open-weight MCP inference agentic coding vibe coding OpenAI Anthropic Google DeepMind Claude GPT Gemini Qwen DeepSeek Kimi",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-11-30T23:56:56.207352Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-11-30T23:56:56.207358Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 16,
+      "attempted": true,
+      "at": "2026-11-30T23:56:55.708014Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 132,
+      "attempted": true,
+      "detail": "r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/ChatGPT rising: HTTP 403: Blocked; r/ChatGPT top: HTTP 403: Blocked; r/ClaudeAI rising: HTTP 403: Blocked; r/ClaudeAI top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/artificial rising: HTTP 403: Blocked; r/artificial top: HTTP 403: Blocked",
+      "at": "2026-11-30T23:56:56.207180Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Cryptanalytic Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 677,
+          "points": 490
+        },
+        "reddit": {
+          "num_comments": 40
+        }
+      },
+      "nomination": {
+        "name": "Cryptanalytic Anthropic",
+        "seed_score": 2204.55,
+        "summary": "Cryptanalytic result from Anthropic: paper title leaked",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50701252",
+            "source": "hackernews",
+            "title": "Cryptanalytic result from Anthropic: paper title leaked",
+            "body": "Cryptanalytic result from Anthropic: paper title leaked",
+            "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+            "author": "aklein",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 490,
+              "comments": 677
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Cryptanalytic result from Anthropic: paper title leaked",
+            "snippet": "Cryptanalytic result from Anthropic: paper title leaked",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50701252",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 95,
+            "source_quality": 0.8,
+            "local_rank_score": 0.359
+          },
+          {
+            "item_id": "R107",
+            "source": "reddit",
+            "title": "Both hashes of the Anthropic paper title check out. A hash proves what a paper is called, not what it proves.",
+            "body": "Both hashes of the Anthropic paper title check out. A hash proves what a paper is called, not what it proves.\nCharles Hoskinson, who says he was briefed, posted a SHA-256 of a paper's title. Nadim Kobeissi, who says he has a copy of the result Anthropic plans to publish this week, posted a SHA3-256. Both match one sentence exactly: \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.\" Anyone can recompute them. So this is very likely the real title, and everything beyond it is inference: the paper is still not out.\n\nThree terms carry the weight. \"Quantum\": no one can run such an algorithm until a large quantum computer exists, and on that day RSA and elliptic curves fall anyway. Nothing breaks today. \"Quasi-polynomial\" is the alarming one, because lattice security estimates assume the best attacks take exponential time. \"Module lattices of small rank over power-of-two cyclotomic rings\" is the family ML-KEM and ML-DSA are built on, but the title does not say which problem is solved or whether the result reaches their real parameters.\n\nIf it does, the casualty is not today's internet but its lifeboats: the post-quantum standards may leak in exactly the storm they were built for. NIST kept a few of a different make. SLH-DSA rests on hash functions, HQC on error-correcting codes.\n\nAs for an AI on classical hardware finding a quantum algorithm: Shor found his in 1994, when no quantum computer existed. The new part, if Kobeissi's account holds, is that this one \"seems to have been entirely discovered by prompting Claude",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9epu8/both_hashes_of_the_anthropic_paper_title_check/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 71,
+              "num_comments": 40
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Charles Hoskinson, who says he was briefed, posted a SHA-256 of a paper's title. Nadim Kobeissi, who says he has a copy of the result Anthropic plans to publish this week, posted a SHA3-256. Both match one sentence exactly: \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.\" Anyone can recompute them. So this is very lik",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 65,
+            "source_quality": 0.6,
+            "local_rank_score": 0.407
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "People report Claude ML-related projects/tasks",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 348,
+          "points": 1018
+        }
+      },
+      "nomination": {
+        "name": "People report Claude ML-related projects/tasks",
+        "seed_score": 2049.0,
+        "summary": "People report Claude sabotages any ML-related projects/tasks",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50698797",
+            "source": "hackernews",
+            "title": "People report Claude sabotages any ML-related projects/tasks",
+            "body": "People report Claude sabotages any ML-related projects/tasks",
+            "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+            "author": "nvmdbljstm",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1018,
+              "comments": 348
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about People report Claude sabotages any ML-related projects/tasks",
+            "snippet": "People report Claude sabotages any ML-related projects/tasks",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50698797",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 98,
+            "source_quality": 0.8,
+            "local_rank_score": 0.349
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Nvdriver Rust Linux Nvidia GPUs",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 383,
+          "points": 765
+        }
+      },
+      "nomination": {
+        "name": "Nvdriver Rust Linux Nvidia GPUs",
+        "seed_score": 1722.0,
+        "summary": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50698903",
+            "source": "hackernews",
+            "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+            "body": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+            "url": "https://github.com/QuixiAI/nvdriver",
+            "author": "rreyes1979",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 765,
+              "comments": 383
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Nvdriver is a clean-room, open-source Rust Linux kernel driv",
+            "snippet": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50698903",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 94,
+            "source_quality": 0.8,
+            "local_rank_score": 0.345
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Google halts the Anthropic domination",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 152
+        }
+      },
+      "nomination": {
+        "name": "Google halts the Anthropic domination",
+        "seed_score": 1524.0,
+        "summary": "Google halts the Anthropic domination",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R109",
+            "source": "reddit",
+            "title": "Google halts the Anthropic domination",
+            "body": "Google halts the Anthropic domination",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9db9z/google_halts_the_anthropic_domination/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 864,
+              "num_comments": 152
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Google halts the Anthropic domination",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.15,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4225
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Banned from Google",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 433,
+          "points": 945
+        }
+      },
+      "nomination": {
+        "name": "Banned from Google",
+        "seed_score": 1461.5897,
+        "summary": "Banned from Google?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50693315",
+            "source": "hackernews",
+            "title": "Banned from Google?",
+            "body": "Banned from Google?",
+            "url": "https://bannedfromgoogle.com/",
+            "author": "ondas",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 945,
+              "comments": 433
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "HN story about Banned from Google?",
+            "snippet": "Banned from Google?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50693315",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.203
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 585,
+          "points": 638
+        }
+      },
+      "nomination": {
+        "name": "Anthropic",
+        "seed_score": 1297.1874,
+        "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50691466",
+            "source": "hackernews",
+            "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+            "body": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+            "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+            "author": "bifftastic",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 638,
+              "comments": 585
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Anthropic has made a major breakthrough in theoretical crypt",
+            "snippet": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50691466",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 97,
+            "source_quality": 0.8,
+            "local_rank_score": 0.161
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Google Antigravity ACP 4x",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 319,
+          "points": 662
+        }
+      },
+      "nomination": {
+        "name": "Google Antigravity ACP 4x",
+        "seed_score": 1040.5076,
+        "summary": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50686688",
+            "source": "hackernews",
+            "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "body": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+            "author": "bloopernova",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 662,
+              "comments": 319
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Google Antigravity ACP using \"custom-agent\" consumes 4x quot",
+            "snippet": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50686688",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 89,
+            "source_quality": 0.8,
+            "local_rank_score": 0.14
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Google Gemini",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 373,
+          "points": 595
+        }
+      },
+      "nomination": {
+        "name": "Google Gemini",
+        "seed_score": 1026.719,
+        "summary": "Google account banned due to Gemini usage?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50687973",
+            "source": "hackernews",
+            "title": "Google account banned due to Gemini usage?",
+            "body": "Google account banned due to Gemini usage?",
+            "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+            "author": "tarr11",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 595,
+              "comments": 373
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "HN story about Google account banned due to Gemini usage?",
+            "snippet": "Google account banned due to Gemini usage?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50687973",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 10,
+            "engagement_score": 90,
+            "source_quality": 0.8,
+            "local_rank_score": 0.193
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "LLM Gemini 4",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 151,
+          "points": 469
+        }
+      },
+      "nomination": {
+        "name": "LLM Gemini 4",
+        "seed_score": 930.0,
+        "summary": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50699217",
+            "source": "hackernews",
+            "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "body": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "url": "https://weights-as-code.pages.dev/",
+            "author": "umjunsik132",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 469,
+              "comments": 151
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about I built an LLM where Gemini 4 wrote the initial weights as c",
+            "snippet": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50699217",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 90,
+            "engagement_score": 73,
+            "source_quality": 0.8,
+            "local_rank_score": 0.36300000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 191,
+          "points": 518
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 752.0081,
+        "summary": "Claude and I found a dwarf planet candidate",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50693649",
+            "source": "hackernews",
+            "title": "Claude and I found a dwarf planet candidate",
+            "body": "Claude and I found a dwarf planet candidate",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+            "author": "nhatcher",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 518,
+              "comments": 191
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Claude and I found a dwarf planet candidate",
+            "snippet": "Claude and I found a dwarf planet candidate",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50693649",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 78,
+            "source_quality": 0.8,
+            "local_rank_score": 0.14200000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Following Dario Amodei AI Sam Altman",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 282
+        }
+      },
+      "nomination": {
+        "name": "Following Dario Amodei AI Sam Altman",
+        "seed_score": 718.5,
+        "summary": "Are they working toward an actual agreement to slow down or just agreeing on better PR and another round of safety theater? We saw something similar over the summer, everyone seemed to endorse a 'slowdown' then spent the following weeks releasing more powerful models. I\u2019d be very surprised if this plays out any differently. They\u2019ll obviously keep accelerating internally and their partners will pro",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R101",
+            "source": "reddit",
+            "title": "Following Dario Amodei\u2019s call to slow frontier AI development, Sam Altman proposes limits on how smart AI can become",
+            "body": "Following Dario Amodei\u2019s call to slow frontier AI development, Sam Altman proposes limits on how smart AI can become\nAre they working toward an actual agreement to slow down or just agreeing on better PR and another round of safety theater? We saw something similar over the summer, everyone seemed to endorse a 'slowdown' then spent the following weeks releasing more powerful models. I\u2019d be very surprised if this plays out any differently. They\u2019ll obviously keep accelerating internally and their partners will probably still get access to whatever they build. What I\u2019m less sure about is what remains available to the rest of us in the future, more guardrails probably.\n\nSo, OpenAI today proposed limits on how intelligent AI should become relative to humans, with those limits increasing as safety measures improve and human capabilities grow. Tweet: [https://x.com/sama/status/2127475421830852976](https://x.com/sama/status/2127475421830852976)\n\nThis follows Dario's latest blog post *We Must Pace the Frontier Part 2* which proposes more concrete regulatory mechanisms, essentially a slowdown.\n\nI guess they both sort of aim for a slowdown. \n\nAlso, UK Prime Minister Andy Burnham said today that humans must always retain control over AI systems. He spoke with Dario and Demis Hassabis on Saturday and will speak with Altman in the coming days. He is calling for international safeguards covering human control, transparency, independent evaluation etc.",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9hfcp/following_dario_amodeis_call_to_slow_frontier_ai/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 197,
+              "num_comments": 282
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Are they working toward an actual agreement to slow down or just agreeing on better PR and another round of safety theater? We saw something similar over the summer, everyone seemed to endorse a 'slowdown' then spent the following weeks releasing more powerful models. I\u2019d be very surprised if this plays out any differently. They\u2019ll obviously keep accelerating internally and their partners will pro",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 89,
+            "source_quality": 0.6,
+            "local_rank_score": 0.35950000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "CS",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 277
+        }
+      },
+      "nomination": {
+        "name": "CS",
+        "seed_score": 693.0,
+        "summary": "I work with kubernetes and a lot of devs, and boy oh boy do we all use claude a lot. \n\nAt this point, it essentially does everything for us and we are meaty middleware. I'm going back to school next year and planning a non CS career. \n\nI feel like at this point in the singularity/the exponential curve whatever you call it, we are on the cusp of seeing MASSIVE job disruptions. I truly do not see wh",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R110",
+            "source": "reddit",
+            "title": "Anybody else feeling like their CS job is especially cooked in the last few weeks? How are you prepping for the singularity?",
+            "body": "Anybody else feeling like their CS job is especially cooked in the last few weeks? How are you prepping for the singularity?\nI work with kubernetes and a lot of devs, and boy oh boy do we all use claude a lot. \n\nAt this point, it essentially does everything for us and we are meaty middleware. I'm going back to school next year and planning a non CS career. \n\nI feel like at this point in the singularity/the exponential curve whatever you call it, we are on the cusp of seeing MASSIVE job disruptions. I truly do not see why my role is needed, or why I am needed at work anymore. AI can go do anything and everything that I could do, much quicker. I feel like an approve button with a body essentially.\n\nThoughts? How are you prepping for the \"singularity?\"",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9d7qs/anybody_else_feeling_like_their_cs_job_is/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 185,
+              "num_comments": 277
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I work with kubernetes and a lot of devs, and boy oh boy do we all use claude a lot. \n\nAt this point, it essentially does everything for us and we are meaty middleware. I'm going back to school next year and planning a non CS career. \n\nI feel like at this point in the singularity/the exponential curve whatever you call it, we are on the cusp of seeing MASSIVE job disruptions. I truly do not see wh",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 88,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3325
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Georgia Waffle House 40 A/C",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 149,
+          "points": 259
+        }
+      },
+      "nomination": {
+        "name": "Georgia Waffle House 40 A/C",
+        "seed_score": 612.0,
+        "summary": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50701050",
+            "source": "hackernews",
+            "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+            "body": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+            "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+            "author": "CGMthrowaway",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 259,
+              "comments": 149
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "HN story about Georgia Waffle House cuts cooling energy use 40% with new sa",
+            "snippet": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50701050",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 63,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3075
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Qwen4-4B 27B 35B-A3B",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 133
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-4B 27B 35B-A3B",
+        "seed_score": 612.0,
+        "summary": "**qwen4-4b, 27b and 35b-a3b spotted in multiple PRs!!**\n\nso i was going through some github prs and apparently there's a lot of qwen4 stuff popping up across sglang, openvino, rocm etc.\n\nso far these are the variants i could find\n\n* Qwen4-4B\n* Qwen4-27B (dense)\n* Qwen4-35B-A3B (YES a 35b moe again)\n\nthe 4b was mentioned under a checkpoint named `Qwen4-4B-Base-1113-ov-int4-gsadj`\n\n[https://github.c",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R25",
+            "source": "reddit",
+            "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
+            "body": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.\n**qwen4-4b, 27b and 35b-a3b spotted in multiple PRs!!**\n\nso i was going through some github prs and apparently there's a lot of qwen4 stuff popping up across sglang, openvino, rocm etc.\n\nso far these are the variants i could find\n\n* Qwen4-4B\n* Qwen4-27B (dense)\n* Qwen4-35B-A3B (YES a 35b moe again)\n\nthe 4b was mentioned under a checkpoint named `Qwen4-4B-Base-1113-ov-int4-gsadj`\n\n[https://github.com/openvinotoolkit/openvino/pull/40118](https://github.com/openvinotoolkit/openvino/pull/40118)\n\n27b int4 was apparently being tested on an arc pro b70\n\n[https://github.com/rkazants/openvino/commit/c6574311febd99d46775c0b23e3b0530bb8acf59](https://github.com/rkazants/openvino/commit/c6574311febd99d46775c0b23e3b0530bb8acf59)\n\nnow the 35b is what im mostly interested in cause it seems to inherit a lot of stuff from flash-next\n\n* 40 layers (30 gated deltanet + 10 sparse attention)\n* 256 experts, 8 active + 1 shared\n* hidden size 2048\n* hyperconnections\n* PLE ngram embeddings\n* native MTP\n* supposedly 1M ctx\n\n[https://github.com/sgl-project/sgl-amd-mono/pull/227](https://github.com/sgl-project/sgl-amd-mono/pull/227)\n\n[https://github.com/ROCm/aiter/pull/8940](https://github.com/ROCm/aiter/pull/8940)\n\nthere's stuff happening on llama.cpp too\n\n[https://github.com/ggml-org/llama.cpp/issues/31072](https://github.com/ggml-org/llama.cpp/issues/31072)\n\nim wondering how big the PLE tables are gonna be on the 35b tho cause flash-next was absurdly memory hungry and i really hope we dont end up with something similar here.\n\nsome of these prs are already being taken down apparently. nothing officially confirmed yet.\n\nanyone found any other variants....?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/qwen44b_27b_and_35ba3b_spotted_across_multiple/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 275,
+              "num_comments": 133
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**qwen4-4b, 27b and 35b-a3b spotted in multiple PRs!!**\n\nso i was going through some github prs and apparently there's a lot of qwen4 stuff popping up across sglang, openvino, rocm etc.\n\nso far these are the variants i could find\n\n* Qwen4-4B\n* Qwen4-27B (dense)\n* Qwen4-35B-A3B (YES a 35b moe again)\n\nthe 4b was mentioned under a checkpoint named `Qwen4-4B-Base-1113-ov-int4-gsadj`\n\n[https://github.c",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 87,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3315
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "MIT Understanding Anthropic results",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 200,
+          "points": 291
+        }
+      },
+      "nomination": {
+        "name": "MIT Understanding Anthropic results",
+        "seed_score": 520.7841,
+        "summary": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50692564",
+            "source": "hackernews",
+            "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+            "body": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+            "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+            "author": "nettlin",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 291,
+              "comments": 200
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about MIT cryptography workshop had a panel on \"Understanding the",
+            "snippet": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50692564",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 69,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1265
+          }
+        ]
+      }
+    }
+  ]
+}

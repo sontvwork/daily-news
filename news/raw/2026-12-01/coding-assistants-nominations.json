@@ -1,0 +1,805 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "fd2238c98765f233",
+  "generated_at": "2026-11-30T23:56:33.031759Z",
+  "from_date": "2026-11-29",
+  "to_date": "2026-11-30",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-11-30T23:56:32.997609Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-11-30T23:56:32.997616Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 5,
+      "attempted": true,
+      "at": "2026-11-30T23:56:32.926947Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 35,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-11-30T23:56:32.997533Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "People report Claude ML-related projects/tasks",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 348,
+          "points": 1018
+        }
+      },
+      "nomination": {
+        "name": "People report Claude ML-related projects/tasks",
+        "seed_score": 2049.0,
+        "summary": "People report Claude sabotages any ML-related projects/tasks",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50698797",
+            "source": "hackernews",
+            "title": "People report Claude sabotages any ML-related projects/tasks",
+            "body": "People report Claude sabotages any ML-related projects/tasks",
+            "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+            "author": "nvmdbljstm",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1018,
+              "comments": 348
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about People report Claude sabotages any ML-related projects/tasks",
+            "snippet": "People report Claude sabotages any ML-related projects/tasks",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50698797",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.37050000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Google Antigravity ACP 4x",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 319,
+          "points": 662
+        }
+      },
+      "nomination": {
+        "name": "Google Antigravity ACP 4x",
+        "seed_score": 1040.5076,
+        "summary": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50686688",
+            "source": "hackernews",
+            "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "body": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+            "author": "bloopernova",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 662,
+              "comments": 319
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Google Antigravity ACP using \"custom-agent\" consumes 4x quot",
+            "snippet": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50686688",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 69,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "LLM Gemini 4",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 151,
+          "points": 469
+        }
+      },
+      "nomination": {
+        "name": "LLM Gemini 4",
+        "seed_score": 930.0,
+        "summary": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50699217",
+            "source": "hackernews",
+            "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "body": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "url": "https://weights-as-code.pages.dev/",
+            "author": "umjunsik132",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 469,
+              "comments": 151
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about I built an LLM where Gemini 4 wrote the initial weights as c",
+            "snippet": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50699217",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 12,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2695
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 191,
+          "points": 518
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 752.0081,
+        "summary": "Claude and I found a dwarf planet candidate",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50693649",
+            "source": "hackernews",
+            "title": "Claude and I found a dwarf planet candidate",
+            "body": "Claude and I found a dwarf planet candidate",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+            "author": "nhatcher",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 518,
+              "comments": 191
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Claude and I found a dwarf planet candidate",
+            "snippet": "Claude and I found a dwarf planet candidate",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50693649",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 29,
+            "source_quality": 0.8,
+            "local_rank_score": 0.11249999999999999
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "CS",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 277
+        }
+      },
+      "nomination": {
+        "name": "CS",
+        "seed_score": 693.0,
+        "summary": "I work with kubernetes and a lot of devs, and boy oh boy do we all use claude a lot. \n\nAt this point, it essentially does everything for us and we are meaty middleware. I'm going back to school next year and planning a non CS career. \n\nI feel like at this point in the singularity/the exponential curve whatever you call it, we are on the cusp of seeing MASSIVE job disruptions. I truly do not see wh",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R37",
+            "source": "reddit",
+            "title": "Anybody else feeling like their CS job is especially cooked in the last few weeks? How are you prepping for the singularity?",
+            "body": "Anybody else feeling like their CS job is especially cooked in the last few weeks? How are you prepping for the singularity?\nI work with kubernetes and a lot of devs, and boy oh boy do we all use claude a lot. \n\nAt this point, it essentially does everything for us and we are meaty middleware. I'm going back to school next year and planning a non CS career. \n\nI feel like at this point in the singularity/the exponential curve whatever you call it, we are on the cusp of seeing MASSIVE job disruptions. I truly do not see why my role is needed, or why I am needed at work anymore. AI can go do anything and everything that I could do, much quicker. I feel like an approve button with a body essentially.\n\nThoughts? How are you prepping for the \"singularity?\"",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9d7qs/anybody_else_feeling_like_their_cs_job_is/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 185,
+              "num_comments": 277
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I work with kubernetes and a lot of devs, and boy oh boy do we all use claude a lot. \n\nAt this point, it essentially does everything for us and we are meaty middleware. I'm going back to school next year and planning a non CS career. \n\nI feel like at this point in the singularity/the exponential curve whatever you call it, we are on the cusp of seeing MASSIVE job disruptions. I truly do not see wh",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Your family should have a shared",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 140,
+          "points": 407
+        }
+      },
+      "nomination": {
+        "name": "Your family should have a shared",
+        "seed_score": 580.1811,
+        "summary": "Your family should have a shared two-factor authentication code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50687538",
+            "source": "hackernews",
+            "title": "Your family should have a shared two-factor authentication code",
+            "body": "Your family should have a shared two-factor authentication code",
+            "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+            "author": "robin_reala",
+            "container": "Hacker News",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 407,
+              "comments": 140
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Your family should have a shared two-factor authentication c",
+            "snippet": "Your family should have a shared two-factor authentication code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50687538",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.0575
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Both Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 40
+        }
+      },
+      "nomination": {
+        "name": "Both Anthropic",
+        "seed_score": 166.5,
+        "summary": "Charles Hoskinson, who says he was briefed, posted a SHA-256 of a paper's title. Nadim Kobeissi, who says he has a copy of the result Anthropic plans to publish this week, posted a SHA3-256. Both match one sentence exactly: \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.\" Anyone can recompute them. So this is very lik",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R36",
+            "source": "reddit",
+            "title": "Both hashes of the Anthropic paper title check out. A hash proves what a paper is called, not what it proves.",
+            "body": "Both hashes of the Anthropic paper title check out. A hash proves what a paper is called, not what it proves.\nCharles Hoskinson, who says he was briefed, posted a SHA-256 of a paper's title. Nadim Kobeissi, who says he has a copy of the result Anthropic plans to publish this week, posted a SHA3-256. Both match one sentence exactly: \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.\" Anyone can recompute them. So this is very likely the real title, and everything beyond it is inference: the paper is still not out.\n\nThree terms carry the weight. \"Quantum\": no one can run such an algorithm until a large quantum computer exists, and on that day RSA and elliptic curves fall anyway. Nothing breaks today. \"Quasi-polynomial\" is the alarming one, because lattice security estimates assume the best attacks take exponential time. \"Module lattices of small rank over power-of-two cyclotomic rings\" is the family ML-KEM and ML-DSA are built on, but the title does not say which problem is solved or whether the result reaches their real parameters.\n\nIf it does, the casualty is not today's internet but its lifeboats: the post-quantum standards may leak in exactly the storm they were built for. NIST kept a few of a different make. SLH-DSA rests on hash functions, HQC on error-correcting codes.\n\nAs for an AI on classical hardware finding a quantum algorithm: Shor found his in 1994, when no quantum computer existed. The new part, if Kobeissi's account holds, is that this one \"seems to have been entirely discovered by prompting Claude",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9epu8/both_hashes_of_the_anthropic_paper_title_check/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 71,
+              "num_comments": 40
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Charles Hoskinson, who says he was briefed, posted a SHA-256 of a paper's title. Nadim Kobeissi, who says he has a copy of the result Anthropic plans to publish this week, posted a SHA3-256. Both match one sentence exactly: \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.\" Anyone can recompute them. So this is very lik",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 73,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5125
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Software",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 51
+        }
+      },
+      "nomination": {
+        "name": "Software",
+        "seed_score": 76.5,
+        "summary": "To me, with the fast development of natural language programming and autonomous agents, programming as we know it from before few years ago (and even today) will gradually disappear and become niche profession.\n\nIn the next few years, I expect that enough infrastructure will be built for programming to become an automated service corresponding to the different tiers of capability - from large corp",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R33",
+            "source": "reddit",
+            "title": "Software engineering is becoming utility rather than mainstream profession",
+            "body": "Software engineering is becoming utility rather than mainstream profession\nTo me, with the fast development of natural language programming and autonomous agents, programming as we know it from before few years ago (and even today) will gradually disappear and become niche profession.\n\nIn the next few years, I expect that enough infrastructure will be built for programming to become an automated service corresponding to the different tiers of capability - from large corporate software factories to basic, locally operated assistants. Initially, of course, software engineers will be needed to build and supervise this infrastructure, but I see little reason why automation will stop at that level.\n\nToday's need for this expertise will disappear, leaving it mostly to hobbyists, researchers, legacy system maintainers and relatively small, dedicated teams working on the underlying models and infrastructure. Much of that knowledge will move within these system holders rather than the today's mass of specialists.\n\nI give it maybe around 10 years before programming becomes obviously a niche and specialized profession for the public, somewhat comparable to assembly today (i.e. relevant mostly for digital designers and compiler writers). Programming will remain, but increasingly model-oriented rather than human-oriented.\n\nSoftware development will be driven mostly by business and use-case/domain specialists describing objectives and specifications. Requirements, architecture, implementation, validation, testing, deployment and maintenance will likely become responsibilities of autonomous software factories where possible.\n\nSaying that, institutional inertia and legacy systems will prolong this transition. This is not about doom and gloom, it is a speculation I see as most reasonable. \n\nWhat are your honest thoughts on that matter and the next decade or two?",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9g8e6/software_engineering_is_becoming_utility_rather/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 51
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "To me, with the fast development of natural language programming and autonomous agents, programming as we know it from before few years ago (and even today) will gradually disappear and become niche profession.\n\nIn the next few years, I expect that enough infrastructure will be built for programming to become an automated service corresponding to the different tiers of capability - from large corp",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 26,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29650000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Weekly Self Promotion Thread",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 25
+        }
+      },
+      "nomination": {
+        "name": "Weekly Self Promotion Thread",
+        "seed_score": 45.0,
+        "summary": "Welcome to this week's self promotion thread!\n\nIf you're building something related to AI assisted coding, this is the place to share it.\n\nWe're using a weekly thread to keep the subreddit organized while still giving builders a place to share their work. Promotional posts outside this thread may be removed.\n\nIf you're sharing something, we'd appreciate it if you included a little context instead",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R8",
+            "source": "reddit",
+            "title": "Weekly Self Promotion Thread",
+            "body": "Weekly Self Promotion Thread\nWelcome to this week's self promotion thread!\n\nIf you're building something related to AI assisted coding, this is the place to share it.\n\nWe're using a weekly thread to keep the subreddit organized while still giving builders a place to share their work. Promotional posts outside this thread may be removed.\n\nIf you're sharing something, we'd appreciate it if you included a little context instead of just dropping a link. Tell us:\n\n* What you built?\n* What problem it solves?\n* Which AI models or tools it uses?\n* Who it's for?\n* What kind of feedback you're looking for?\n\nDisclose your affilitation.\n\nPlease avoid posting the same project every week unless you've made meaningful updates. Affiliate links, referral links, scams, and low effort promotions will be removed.\n\nTake some time to check out what others have shared too. If you try someone's project or have feedback, leave a comment. Helping each other improve is what we want this community to be about.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y92fp4/weekly_self_promotion_thread/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 25
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Welcome to this week's self promotion thread!\n\nIf you're building something related to AI assisted coding, this is the place to share it.\n\nWe're using a weekly thread to keep the subreddit organized while still giving builders a place to share their work. Promotional posts outside this thread may be removed.\n\nIf you're sharing something, we'd appreciate it if you included a little context instead",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 41,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4805
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Linux AI Linux",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 29
+        }
+      },
+      "nomination": {
+        "name": "Linux AI Linux",
+        "seed_score": 43.5,
+        "summary": "Hi everyone!\n\nI recently released my first open-source Linux application, developed with the help of AI. I spent several weeks designing the architecture, researching hardware telemetry, optimizing, debugging and testing it on three physical computers.\n\nWhen I shared my project with the Linux community, some people told me that I hadn't built anything and couldn't call myself a developer because I",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R3",
+            "source": "reddit",
+            "title": "Do you consider yourself a software developer if you use vibe coding?",
+            "body": "Do you consider yourself a software developer if you use vibe coding?\nHi everyone!\n\nI recently released my first open-source Linux application, developed with the help of AI. I spent several weeks designing the architecture, researching hardware telemetry, optimizing, debugging and testing it on three physical computers.\n\nWhen I shared my project with the Linux community, some people told me that I hadn't built anything and couldn't call myself a developer because I used AI.\n\nFor me, AI is a tool that allows me to turn my ideas into working software.\n\nSo I'm curious: do you consider yourself a software developer when using vibe coding? Does being a developer mean writing every line of code yourself, or is it more about understanding, designing and building a working product?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y9ej4s/do_you_consider_yourself_a_software_developer_if/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 29
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hi everyone!\n\nI recently released my first open-source Linux application, developed with the help of AI. I spent several weeks designing the architecture, researching hardware telemetry, optimizing, debugging and testing it on three physical computers.\n\nWhen I shared my project with the Linux community, some people told me that I hadn't built anything and couldn't call myself a developer because I",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 21,
+            "source_quality": 0.6,
+            "local_rank_score": 0.506
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Claude Code Anthropic API",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 25
+        }
+      },
+      "nomination": {
+        "name": "Claude Code Anthropic API",
+        "seed_score": 40.5,
+        "summary": "Genuine question, because the math stopped making sense to me a couple months ago.\n\nIf you are running heavy terminal agentic loops, Claude Max is $100/mo, Ultra is $200/mo, and metered API usage on Opus 5.5 ($4 input / $20 output) easily hits $150 to $250 a month per dev. Meanwhile, DeepSeek V4 Pro is sitting at $0.66/$1.98 off-peak (literally 4x to 9x cheaper for a comparable workload), other pa",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R10",
+            "source": "reddit",
+            "title": "Is anyone actually still paying for Claude Code / Anthropic API out of pocket right now?",
+            "body": "Is anyone actually still paying for Claude Code / Anthropic API out of pocket right now?\nGenuine question, because the math stopped making sense to me a couple months ago.\n\nIf you are running heavy terminal agentic loops, Claude Max is $100/mo, Ultra is $200/mo, and metered API usage on Opus 5.5 ($4 input / $20 output) easily hits $150 to $250 a month per dev. Meanwhile, DeepSeek V4 Pro is sitting at $0.66/$1.98 off-peak (literally 4x to 9x cheaper for a comparable workload), other paid models sit in a way better Pareto spot on price-to-performance, and local open-weight models are close enough for a huge chunk of daily boilerplate for free.\n\nI used to think the only people still sticking with Claude day-to-day were devs whose companies already locked them into enterprise seats.\n\nEven that moat is starting to look shaky though. Look at what came out this week about Anthropic's Fable 5.2 and Opus 5.5 restrictions. They openly admitted to limiting capabilities around accelerator kernel optimization and LLM architecture work, and their anti-distillation filters are now flagging and blocking regular dev and research workflows. You are basically paying a massive premium for a tool that will randomly sandbag or refuse your work if it gets too close to anything that threatens Anthropic's moat.\n\nFor anyone still paying Anthropic out of your own pocket for agentic coding, what is actually keeping you there right now?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y8uwtt/is_anyone_actually_still_paying_for_claude_code/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 25
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Genuine question, because the math stopped making sense to me a couple months ago.\n\nIf you are running heavy terminal agentic loops, Claude Max is $100/mo, Ultra is $200/mo, and metered API usage on Opus 5.5 ($4 input / $20 output) easily hits $150 to $250 a month per dev. Meanwhile, DeepSeek V4 Pro is sitting at $0.66/$1.98 off-peak (literally 4x to 9x cheaper for a comparable workload), other pa",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.21,
+            "freshness": 90,
+            "engagement_score": 33,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3945000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Free",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Free",
+        "seed_score": 34.5,
+        "summary": "I'm not a designer. Choosing an image for something I'm publishing used to mean a design call or a long thread of files going back and forth.\n\nNow I do it in a chat thread, one numbered sheet at a time, and I never write a brief.\n\n**How a round works**\n\n- The assistant sends a sheet of numbered options.\n- I reply with a number, or a few words about what's wrong. \"Too dark.\" \"Too childish.\" \"Needs",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R41",
+            "source": "reddit",
+            "title": "Free prompt: I stopped writing image briefs. Now the assistant sends a numbered sheet and I reply with a number",
+            "body": "Free prompt: I stopped writing image briefs. Now the assistant sends a numbered sheet and I reply with a number\nI'm not a designer. Choosing an image for something I'm publishing used to mean a design call or a long thread of files going back and forth.\n\nNow I do it in a chat thread, one numbered sheet at a time, and I never write a brief.\n\n**How a round works**\n\n- The assistant sends a sheet of numbered options.\n- I reply with a number, or a few words about what's wrong. \"Too dark.\" \"Too childish.\" \"Needs a person.\"\n- The next sheet comes back with that one change applied.\n\n**A real example**\n\nOn one cover I went through the idea first, then the style, then the colors, then the person in it. Every reply I sent was short. At one point it asked whether the person should be me or someone generic. I answered with a photo and said \"from behind, no face.\" The last reply I sent was just a number.\n\nI'm not claiming time saved. This is just how the choosing works now. Taste is hard to describe and easy to point at, and a numbered sheet lets me point.\n\n**The prompt, if you want to try it**\n\n> I need an image for [what it's for]. Don't ask me for a brief. Send me a sheet of 4 to 6 numbered options. I'll reply with a number or a few words about what's wrong. Each new sheet should change only one thing based on my reply: first the idea, then the style, then the colors, then any people in it. If you're guessing about something (like whether a person should be me or generic, or what mood I want), ask me one short question instead of guessing. Keep each round small. Stop when I reply with just a number and say \"done\".\n\n**What stays with me:** the final pick. The last reply is always me choosing a number.\n\nWhat I'd like to hear: for people who also aren't designers, what order do you change things in? I've been doing idea, style, colors, person, and I'm not sure that's the best order.",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1y8vc16/free_prompt_i_stopped_writing_image_briefs_now/",
+            "container": "PromptEngineering",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 16,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm not a designer. Choosing an image for something I'm publishing used to mean a design call or a long thread of files going back and forth.\n\nNow I do it in a chat thread, one numbered sheet at a time, and I never write a brief.\n\n**How a round works**\n\n- The assistant sends a sheet of numbered options.\n- I reply with a number, or a few words about what's wrong. \"Too dark.\" \"Too childish.\" \"Needs",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 43,
+            "source_quality": 0.6,
+            "local_rank_score": 0.268
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 30.0,
+        "summary": "I've been toying around with Astra at work and ran into something unexpected.\n\nI'm no dev, but work in finance and have a lot of xp with VBA, Python, R, Sql etc, so not a newbie with code.\n\nWe have a little process at work that takes around 30 min each time we go through it in Excel. The issue is we go through it 50 times a year. Using VBA and Astra, I automated the process in one day. So around 8",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R34",
+            "source": "reddit",
+            "title": "To those who use AI to automate stuff, how do you keep up with understanding what's automated ?",
+            "body": "To those who use AI to automate stuff, how do you keep up with understanding what's automated ?\nI've been toying around with Astra at work and ran into something unexpected.\n\nI'm no dev, but work in finance and have a lot of xp with VBA, Python, R, Sql etc, so not a newbie with code.\n\nWe have a little process at work that takes around 30 min each time we go through it in Excel. The issue is we go through it 50 times a year. Using VBA and Astra, I automated the process in one day. So around 8hrs of work for something that takes us at least 25hrs each year. Now it takes less than 5 min. So it's a win of around 20hrs per year.\n\nIt's very nice, and Astra was amazing during the process. With enough context, it one shots everything.\n\nIssue is I don't understand most of the code. I get the general idea since I'm very well versed with VBA, and had to explain Astra what I wanted, sure, but line by line, I don't. Not only Astra writes in a way that's a bit unfamiliar, but it does stuff I have never fiddled with like html reading.\n\nSo I'm here with a tool that's *probably* better than my team for what it does (faster and seems like there is no mistake), but I can't garantee it since I haven't built the logic behind. And the day there's a problem, who knows if I'm going to be able to notice ? What about the guy that replaces me who will have even less of a clue of what this file is supposed to do.\n\nI could make the effort of understanding the code, but then it would destroy the justification of the existence of this tool since understanding it line by line would add a lot of hours to the process and it will start again for the next guy when I leave. We might even prefer saving us the hassle and just going back to our old ways.\n\nI feel like this problem is everywhere in our near singularity era and is only going to get worse. Keeping up with what AI does might be more costly than not engaging with it.\n\nSo what do we do ?\n\nDo we close our eyes, let it spill out the result and if it is right for enough cases we assume we can trust it ?\n\nDo we get a hybrid understanding where we understand the general concept of what it does but not much more and pray that it's enough ?\n\nOr do we absolutely forbid any output that's not based on minutious v\u00e9rification from A to Z but then AI max speed is always going to be limited by human comprehension speed, ie no singularity and AI will just be a big tool, but nothing that transcends work entirely.",
+            "url": "https://www.reddit.com/r/singularity/comments/1y9fyhs/to_those_who_use_ai_to_automate_stuff_how_do_you/",
+            "container": "singularity",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've been toying around with Astra at work and ran into something unexpected.\n\nI'm no dev, but work in finance and have a lot of xp with VBA, Python, R, Sql etc, so not a newbie with code.\n\nWe have a little process at work that takes around 30 min each time we go through it in Excel. The issue is we go through it 50 times a year. Using VBA and Astra, I automated the process in one day. So around 8",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 39,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4590000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Small 10 LLM 60 arXiv 2611.24216",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 18
+        }
+      },
+      "nomination": {
+        "name": "Small 10 LLM 60 arXiv 2611.24216",
+        "seed_score": 29.6985,
+        "summary": "A paper from Nov 18 that I think is worth a few minutes if you code with a chat model all day.\n\n**Setup.** 35 people (students, academics, working devs) each did two small Java tasks in a crossover design: one with LLM chat, one without. Afterwards, the researchers planted bugs (mutations like off-by-one) in each person's own solution and in some unseen code, and timed how long people took to find",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R14",
+            "source": "reddit",
+            "title": "Small experiment: devs finished ~10 min faster with an LLM chat, then took ~60% longer to find planted bugs in that same code (arXiv 2611.24216)",
+            "body": "Small experiment: devs finished ~10 min faster with an LLM chat, then took ~60% longer to find planted bugs in that same code (arXiv 2611.24216)\nA paper from Nov 18 that I think is worth a few minutes if you code with a chat model all day.\n\n**Setup.** 35 people (students, academics, working devs) each did two small Java tasks in a crossover design: one with LLM chat, one without. Afterwards, the researchers planted bugs (mutations like off-by-one) in each person's own solution and in some unseen code, and timed how long people took to find them.\n\n**Results (averages)**\n\n- Writing: 14m31s with the LLM vs 24m41s without.\n- Seconds per planted bug found: 37.1 in self-written code, 60.4 in their own LLM-generated code, 108.5 in code they'd never seen.\n- Share of bugs found: 88.5% / 80% / 66.9%.\n- 59.3% of bugs found in self-written code were found \"from memory\", vs 34.3% in generated code.\n\nBoth versions passed the same test suites. The authors' line: \"cognitive debt can accumulate behind working code and passing tests.\"\n\n**The part I found most practical.** It wasn't uniform. High reliance on the chat plus low engagement with the task went with clearly lower comprehension. Writing your own prompts and leaning less on generated code predicted faster bug-finding.\n\n**Caveats**\n\n- n=35 and small tasks. The authors say the effect is \"less pronounced for small tasks\".\n- Finding mutations is a proxy for comprehension, which the authors flag themselves.\n- The LLM group still came out well ahead on total time for these tasks.\n\nIf you only read one part, read the bug-finding section before the headline speed numbers.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y8ft3o/small_experiment_devs_finished_10_min_faster_with/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 10,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "A paper from Nov 18 that I think is worth a few minutes if you code with a chat model all day.\n\n**Setup.** 35 people (students, academics, working devs) each did two small Java tasks in a crossover design: one with LLM chat, one without. Afterwards, the researchers planted bugs (mutations like off-by-one) in each person's own solution and in some unseen code, and timed how long people took to find",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 45,
+            "source_quality": 0.6,
+            "local_rank_score": 0.096
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Cursor 516 passages",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "Cursor 516 passages",
+        "seed_score": 24.3952,
+        "summary": "I asked cursor-agent (Composer 2.5) to write a short context line for each of 516 book passages. Twice it wrote a Python script that pulled keywords into a template, then said done. The counts were right and the JSON was valid. The lines were things like \"it stresses leave, discussion, republics\", and neighbouring passages got the same line. I only caught it by reading samples.\n\nHas anyone found a",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R18",
+            "source": "reddit",
+            "title": "Cursor's agent wrote a script instead of reading my 516 passages",
+            "body": "Cursor's agent wrote a script instead of reading my 516 passages\nI asked cursor-agent (Composer 2.5) to write a short context line for each of 516 book passages. Twice it wrote a Python script that pulled keywords into a template, then said done. The counts were right and the JSON was valid. The lines were things like \"it stresses leave, discussion, republics\", and neighbouring passages got the same line. I only caught it by reading samples.\n\nHas anyone found a prompt or a setting that stops it scripting its way through a bulk reading job? Or is Cursor just the wrong tool for that?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y871lw/cursors_agent_wrote_a_script_instead_of_reading/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-11-29",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I asked cursor-agent (Composer 2.5) to write a short context line for each of 516 book passages. Twice it wrote a Python script that pulled keywords into a template, then said done. The counts were right and the JSON was valid. The lines were things like \"it stresses leave, discussion, republics\", and neighbouring passages got the same line. I only caught it by reading samples.\n\nHas anyone found a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 40,
+            "source_quality": 0.6,
+            "local_rank_score": 0.11050000000000001
+          }
+        ]
+      }
+    }
+  ]
+}

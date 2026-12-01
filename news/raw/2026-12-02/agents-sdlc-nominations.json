@@ -1,0 +1,858 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "31874c9183f1195e",
+  "generated_at": "2026-12-01T23:56:12.199789Z",
+  "from_date": "2026-11-30",
+  "to_date": "2026-12-01",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-01T23:56:12.055621Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-01T23:56:12.055644Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 4,
+      "attempted": true,
+      "at": "2026-12-01T23:56:11.771801Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 73,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-01T23:56:12.055301Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Introducing Amazon Ergo",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 282
+        }
+      },
+      "nomination": {
+        "name": "Introducing Amazon Ergo",
+        "seed_score": 1917.0,
+        "summary": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We\u2019ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.\nWe\u2019re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of their AI, whether they",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "Introducing Amazon Ergo",
+            "body": "Introducing Amazon Ergo\nToday we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We\u2019ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.\nWe\u2019re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of their AI, whether they want to run a model on their own hardware or customize it with their own data. With Ergo, users get a highly capable model along with the control and flexibility of open weights",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/introducing_amazon_ergo/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 661,
+              "num_comments": 197
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We\u2019ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.\nWe\u2019re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of their AI, whether they",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.25,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.48750000000000004
+          },
+          {
+            "item_id": "R47",
+            "source": "reddit",
+            "title": "Amazon releases Ergo-1.0 (1.1T / 55B active MoE, 1M context)",
+            "body": "Amazon releases Ergo-1.0 (1.1T / 55B active MoE, 1M context)\n*Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We\u2019ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.*\n\n*We\u2019re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of their AI, whether they want to run a model on their own hardware or customize it with their own data. With Ergo, users get a highly capable model along with the control and flexibility of open weights.*\n\nKey benchmarks:\n\n\\- DeepSWE: 74.2% (#1 US open-weights; behind Kimi K3.1 Pro 77.9%, ahead of Opus 5.5 71.3% and GPT-6 Astra 71.2%)\n\n\\- FrontierSWE v2: 31.5% (#1 open-weights, ahead of GLM 5.3 30.2% and Kimi K3.1 Pro 29.3%)\n\n\\- AutomationBench-AA (independent): 70.0 (ahead of Opus 5.5 69.5 and GPT-6 Astra 68.5)\n\n\\- Terminal-Bench 4.0: 46.2% (ahead of GLM 5.3 36.9% and Mistral Large 4 30.1%)\n\n\\- Briefcase-AA 1.1 (independent): 1615 Elo\n\n\\- FMR-Bench AI SWE (internal): 65.4% (vs Kimi K3.1 Pro 58.6%)\n\nOfficial launch blog & full methodology:\n\nhttps://www.aboutamazon.com/amazon-ergo\n\nUngated Hugging Face weights (Amazon-FMR):\n\n\\- MXFP4 (626 GB): https://huggingface.co/Amazon-FMR/Ergo\n\n\\- MXFP8 (1.17 TB): https://huggingface.co/Amazon-FMR/Ergo-mxfp8\n\n\\- BF16 (2.22 TB): https://huggingface.co/Amazon-FMR/Ergo-bf16\n\n\\- DSpark draft head: https://huggingface.co/Amazon-FMR/Ergo-dspark\n\nEngine recipes:\n\n\\- SGLang: https://docs.sglang.io/cookbook/autoregressive/Amazon/Ergo\n\n\\- vLLM: https://recipes.vllm.ai/Amazon-FMR/Ergo",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaabsc/amazon_releases_ergo10_11t_55b_active_moe_1m/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 335,
+              "num_comments": 85
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "*Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We\u2019ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.*\n\n*We\u2019re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of their AI, whether t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.25,
+            "freshness": 90,
+            "engagement_score": 87,
+            "source_quality": 0.6,
+            "local_rank_score": 0.47450000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Advent of Code 2026",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 4,
+          "points": 743
+        },
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "Advent of Code 2026",
+        "seed_score": 1290.3,
+        "summary": "Advent of Code 2026",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50714945",
+            "source": "hackernews",
+            "title": "Advent of Code 2026",
+            "body": "Advent of Code 2026",
+            "url": "https://adventofcode.com/2026",
+            "author": "meffmadd",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 743,
+              "comments": 4
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Advent of Code 2026",
+            "snippet": "Advent of Code 2026",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50714945",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.277
+          },
+          {
+            "item_id": "R1",
+            "source": "reddit",
+            "title": "Come learn with LangChain Academy!",
+            "body": "Come learn with LangChain Academy!\nHappy December from the LangChain Education team! Wanted to share our holiday offer here. \u2603\ufe0f\n\nWe\u2019re hosting 3 free workshops across 3 days on agent runtime, agent improvement, and agent governance next week from December 8-10.\n\nYou\u2019ll get a discount code for the LangChain Certified Agent Engineer exam if you come to all 3. You can sign up here: https://events.langchain.com/series/agentic-advent-week-with-langchain-academy/",
+            "url": "https://www.reddit.com/r/LangChain/comments/1yagn81/come_learn_with_langchain_academy/",
+            "container": "LangChain",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Happy December from the LangChain Education team! Wanted to share our holiday offer here. \u2603\ufe0f\n\nWe\u2019re hosting 3 free workshops across 3 days on agent runtime, agent improvement, and agent governance next week from December 8-10.\n\nYou\u2019ll get a discount code for the LangChain Certified Agent Engineer exam if you come to all 3. You can sign up here: https://events.langchain.com/series/agentic-advent-we",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.24000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Fake Meta Ads Manager apps passed",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 170,
+          "points": 399
+        }
+      },
+      "nomination": {
+        "name": "Fake Meta Ads Manager apps passed",
+        "seed_score": 853.5,
+        "summary": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50714812",
+            "source": "hackernews",
+            "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+            "body": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+            "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+            "author": "itshusseinsaleh",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 399,
+              "comments": 170
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "HN story about Fake Meta Ads Manager apps passed App Store review; two ran",
+            "snippet": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50714812",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 78,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3225
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "LLM Gemini 4",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 183,
+          "points": 528
+        }
+      },
+      "nomination": {
+        "name": "LLM Gemini 4",
+        "seed_score": 754.1294,
+        "summary": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50699217",
+            "source": "hackernews",
+            "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "body": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "url": "https://weights-as-code.pages.dev/",
+            "author": "umjunsik132",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 528,
+              "comments": 183
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about I built an LLM where Gemini 4 wrote the initial weights as c",
+            "snippet": "I built an LLM where Gemini 4 wrote the initial weights as code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50699217",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 90,
+            "source_quality": 0.8,
+            "local_rank_score": 0.14100000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Visual Guide to Agent Harnesses",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 75,
+          "points": 438
+        }
+      },
+      "nomination": {
+        "name": "Visual Guide to Agent Harnesses",
+        "seed_score": 544.1187,
+        "summary": "A Visual Guide to Agent Harnesses",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50702171",
+            "source": "hackernews",
+            "title": "A Visual Guide to Agent Harnesses",
+            "body": "A Visual Guide to Agent Harnesses",
+            "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+            "author": "mariuz",
+            "container": "Hacker News",
+            "published_at": "2026-11-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 438,
+              "comments": 75
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about A Visual Guide to Agent Harnesses",
+            "snippet": "A Visual Guide to Agent Harnesses",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50702171",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 58,
+            "source_quality": 0.8,
+            "local_rank_score": 0.08299999999999999
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Open Letter Qwen Team",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 51
+        }
+      },
+      "nomination": {
+        "name": "Open Letter Qwen Team",
+        "seed_score": 222.0,
+        "summary": "There's been quite consistent and broad feedback on this sub that the latest Qwen models' writing style (exemplified in the forward looking QFN) is utterly insufferable. Presumably its coming from Opus 5 distillation. Anthropic themselves fixed that fairly quickly as the writing is a lot less Claudish in 5.5. \n\n\nThis post is to just make the point as clear and loud as possible. I was so excited fo",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R41",
+            "source": "reddit",
+            "title": "Open Letter to Qwen Team: Please fix writing style",
+            "body": "Open Letter to Qwen Team: Please fix writing style\nThere's been quite consistent and broad feedback on this sub that the latest Qwen models' writing style (exemplified in the forward looking QFN) is utterly insufferable. Presumably its coming from Opus 5 distillation. Anthropic themselves fixed that fairly quickly as the writing is a lot less Claudish in 5.5. \n\n\nThis post is to just make the point as clear and loud as possible. I was so excited for QFN and thought it was going to be my new default. *But within a week I was so fatigued reading it that I went back to DSV4 Flash*. Just like with human's and human engineers, it doesnt matter if youre a genius/great worker if you are hard to communicate with. Perhaps worst of all is that it doesnt fix its writing style when given clear system prompt/AGENTS.md instructions/guidelines. \n\n\n**Bring this to the attention of the Qwen team (they are often on here) to address**",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaeksl/open_letter_to_qwen_team_please_fix_writing_style/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 97,
+              "num_comments": 51
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "There's been quite consistent and broad feedback on this sub that the latest Qwen models' writing style (exemplified in the forward looking QFN) is utterly insufferable. Presumably its coming from Opus 5 distillation. Anthropic themselves fixed that fairly quickly as the writing is a lot less Claudish in 5.5. \n\n\nThis post is to just make the point as clear and loud as possible. I was so excited fo",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 70,
+            "source_quality": 0.6,
+            "local_rank_score": 0.321
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "BasinKV Long KV RAM/NVMe KV SGLang",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 22
+        }
+      },
+      "nomination": {
+        "name": "BasinKV Long KV RAM/NVMe KV SGLang",
+        "seed_score": 166.5,
+        "summary": "Hello LocalLLaMA! Zellige AI team here to showcase and open-source our latest work:\n\n**BasinKV: a cross-engine system that runs 256K context on a 24 GB GPU, with no decode slowdown as context grows**\n\nIn the middle of the memory crunch, if you run long-context models locally, you know the pain. You end up running your favorite models heavily quantized, not because the weights don't fit, but becaus",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R45",
+            "source": "reddit",
+            "title": "BasinKV: Long context without the KV cache tax, No context slowdowns, drop-in RAM/NVMe KV offloading for llama.cpp, SGLang, and vLLM, no retraining, Supports models today.",
+            "body": "BasinKV: Long context without the KV cache tax, No context slowdowns, drop-in RAM/NVMe KV offloading for llama.cpp, SGLang, and vLLM, no retraining, Supports models today.\nHello LocalLLaMA! Zellige AI team here to showcase and open-source our latest work:\n\n**BasinKV: a cross-engine system that runs 256K context on a 24 GB GPU, with no decode slowdown as context grows**\n\nIn the middle of the memory crunch, if you run long-context models locally, you know the pain. You end up running your favorite models heavily quantized, not because the weights don't fit, but because you want long agent sessions plus the weights. And the deeper the context gets, the slower every token becomes, because each step reads the entire KV cache. Eventually you just run out of memory or have to downsize.\n\nBasinKV keeps only a small, fixed working set of the KV cache on the GPU (2,048 tokens by default) and stores the full history in host RAM or NVMe. A tiny GPU index works out which blocks matter next and prefetches them in the background. Your attention kernels and CUDA graphs stay completely stock.\n\nIt works with **llama.cpp, SGLang, and vLLM V1**, and builds on the OasisKV lookahead-prefetch work by Xiao et al. (arXiv:2608.08097), extended for newer models like the Qwen3.x hybrids.\n\n**Results (A100 80GB, Q4_K_M, llama.cpp)**\n\n* **Qwen3.6-35B-A3B @ 256K:** 141 tok/s vs 95 stock (1.49x), using ~8.9 GiB less VRAM\n* **Qwen3-8B @ 128K:** 124 tok/s vs 54 stock (2.29x)\n* **Qwen3.8-27B @ 128K:** 50 tok/s vs 41 stock (1.22x)\n\nWe also ran Qwen3.6-35B-A3B at full 256K context on a single 24 GB NVIDIA L4 (`84.8 MiB` GPU KV+index with WHT-INT4 + SphereIndex). Decode stays basically flat, going from 69.9 tok/s on an empty context to 67.1 tok/s at 256K, and it passes passkey tests at 64K and 203K. Stock F16 KV runs out of memory starting at 64K.\n\nQuality holds up:\n\n* 18/18 on multi-turn long-context coding\n* Even with stock on RepoPatch-LC (7/10 each)\n* Slightly ahead on 240K retrieval (96.2% vs 94.5%) and a LongBench v2 subset (45.0% vs 42.5%, within noise)\n* \"Vibes\" tests hold up too: Qwen3.8-27B on the same set of real-world tasks did within margin of error, while staying faster since it never got hit with long-context slowdowns.\n\nDoes this mean it's perfect? No. We discuss the tradeoffs in our paper.\n\n**A couple of notes**\n\n* It isn't always the best choice: stock is still faster on one of our HBM tests (about 20%) when the full context fits in HBM. There is nuance to this, but in general BasinKV pays off when memory is the bottleneck or when you need deep context and/or large concurrency.\n* Deep pure-attention models like Qwen3-8B do better with a bigger window (4,096).\n* Tasks that count things scattered across the whole context, like RULER `cwe`, suffer at very small windows. We find this nearly inconsequential for the average agent workload (our \"vibes\" tests pass), though we can't say it's unnoticeable for every workload.\n\n# But... does it scale?\n\nWhile we've mostly framed this for local rigs here, it goes far beyond single-GPU setups.\n\n**Serving multiple users?** The SGLang integration reaches 581 tok/s aggregate across 16 concurrent 64K sessions (over 1M active tokens) on one A100 serving BF16 Qwen3.8-27B with native MTP (and 470 tok/s no-MTP on H100 FP8, 2.03x shorter batch wall time than stock FP8 KV). There's also a zero-fork vLLM V1 plugin for persistent RAM/NVMe prefix caches.\n\nMore details in our write-up, and happy to answer questions here. We've been very busy at Zellige AI, so stay tuned if you're interested in our upcoming release working with thinkingmachines inkling-2-mini.\n\nCode: https://github.com/zellige-ai/basinkv\nWrite-up: https://zellige.ai/research/basinkv-launch\n\nFor the nerds:\nFull Paper: https://zellige.ai/research/basinkv",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaasvs/basinkv_long_context_without_the_kv_cache_tax_no/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 89,
+              "num_comments": 22
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hello LocalLLaMA! Zellige AI team here to showcase and open-source our latest work:\n\n**BasinKV: a cross-engine system that runs 256K context on a 24 GB GPU, with no decode slowdown as context grows**\n\nIn the middle of the memory crunch, if you run long-context models locally, you know the pain. You end up running your favorite models heavily quantized, not because the weights don't fit, but becaus",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 63,
+            "source_quality": 0.6,
+            "local_rank_score": 0.40499999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "NVIDIA Releases Open Synthetic Data Generation",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "NVIDIA Releases Open Synthetic Data Generation",
+        "seed_score": 150.0,
+        "summary": "https://i.redd.it/q5y1wyq0ty4i1.png\n\nNvidia says the first model in the new lineup, **Nemotron 4 Super**, will land in early 2027. It\u2019s built for long-running coding and enterprise agent tasks, and Nvidia claims up to **5x higher throughput** on coding, math, and multilingual benchmarks. The Ultra and Lightning versions will follow.\n\nNvidia is also planning to release **Nemotron 3.5 Decision** in",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R54",
+            "source": "reddit",
+            "title": "NVIDIA Releases Open Synthetic Data Generation Pipeline for Training Large Language Models",
+            "body": "NVIDIA Releases Open Synthetic Data Generation Pipeline for Training Large Language Models\nhttps://i.redd.it/q5y1wyq0ty4i1.png\n\nNvidia says the first model in the new lineup, **Nemotron 4 Super**, will land in early 2027. It\u2019s built for long-running coding and enterprise agent tasks, and Nvidia claims up to **5x higher throughput** on coding, math, and multilingual benchmarks. The Ultra and Lightning versions will follow.\n\nNvidia is also planning to release **Nemotron 3.5 Decision** in mid-December. It\u2019s a compact 8B-parameter model meant to let AI agents handle routine decisions without calling on bigger, more expensive models for every little thing.\n\nOutside enterprise AI, Nvidia is spreading its open-model portfolio across several industries:\n\n* **GR00T 2** helps robots learn skills from human demonstrations and transfer them across different robot bodies. Foxconn, Siemens, and Nexuni are already exploring it.\n* **Alpamayo 2 Edge** takes autonomous navigation beyond passenger cars into construction equipment, humanoids, and mobile robots. Caterpillar and Serve Robotics are among those working with it.\n* **Kumo** helps companies build predictive models for fraud detection, recommendations, and demand forecasting. DoorDash, Expedia, and PayPal are working with the tech.\n* **CodonFM 5B** is a biological AI model developed with the Arc Institute to support genetic research, precision medicine, and drug development.\n\nNvidia also introduced **Model Risk Bench**, built with contributions from Microsoft and other partners, to help enterprises assess AI safety and security risks.\n\nThe bigger pitch: give companies open models they can customize with their own data, run on their preferred infrastructure, and keep sensitive information private.\n\n  \nEDIT: Sorry I had posted the wrong link earlier, shoutout to those who caught it & let me know.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya5yjg/nvidia_releases_open_synthetic_data_generation/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 91,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "https://i.redd.it/q5y1wyq0ty4i1.png\n\nNvidia says the first model in the new lineup, **Nemotron 4 Super**, will land in early 2027. It\u2019s built for long-running coding and enterprise agent tasks, and Nvidia claims up to **5x higher throughput** on coding, math, and multilingual benchmarks. The Ultra and Lightning versions will follow.\n\nNvidia is also planning to release **Nemotron 3.5 Decision** in",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.25,
+            "freshness": 90,
+            "engagement_score": 58,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4455
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Worth running additional GPUs through M.2",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "Worth running additional GPUs through M.2",
+        "seed_score": 54.0,
+        "summary": "Was thinking about running an Mi50 through M.2 to run 27b models for reliable implementation. Main model would be DS v4.1 flash which takes up the entirety of my current system. Is it worth the hassle? Would require an additional PSU, M.2 to oculink to PCIE and ofc the Mi50/comparable card.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R44",
+            "source": "reddit",
+            "title": "Worth running additional GPUs through M.2 for sub-agents?",
+            "body": "Worth running additional GPUs through M.2 for sub-agents?\nWas thinking about running an Mi50 through M.2 to run 27b models for reliable implementation. Main model would be DS v4.1 flash which takes up the entirety of my current system. Is it worth the hassle? Would require an additional PSU, M.2 to oculink to PCIE and ofc the Mi50/comparable card.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yadii6/worth_running_additional_gpus_through_m2_for/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Was thinking about running an Mi50 through M.2 to run 27b models for reliable implementation. Main model would be DS v4.1 flash which takes up the entirety of my current system. Is it worth the hassle? Would require an additional PSU, M.2 to oculink to PCIE and ofc the Mi50/comparable card.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 41,
+            "source_quality": 0.6,
+            "local_rank_score": 0.292
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "500,000 questions",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 6
+        }
+      },
+      "nomination": {
+        "name": "500,000 questions",
+        "seed_score": 46.5,
+        "summary": "Disclosure: I'm a cofounder at Unusual (YC F24), we do agent marketing. This is a case study on an experience that lead us to making a product, I think it\u2019s cool so sharing.\n\nEveryone here talks about getting cited by ChatGPT. totally fair we spend a lot of time on that too. But we\u2019ve also done a ton of research finding agent marketing goes wayyy further than that (not going to mention it here, yo",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R71",
+            "source": "reddit",
+            "title": "agents like talking to agents (500,000+ questions to client sites)",
+            "body": "agents like talking to agents (500,000+ questions to client sites)\nDisclosure: I'm a cofounder at Unusual (YC F24), we do agent marketing. This is a case study on an experience that lead us to making a product, I think it\u2019s cool so sharing.\n\nEveryone here talks about getting cited by ChatGPT. totally fair we spend a lot of time on that too. But we\u2019ve also done a ton of research finding agent marketing goes wayyy further than that (not going to mention it here, you can find it if you want). TL;DR agents have beliefs about things that can be pretty complex.\u00a0\n\nSo taking that a step further I started wondering, are their thoughts/beliefs complex enough to literally form questions they want answered? Or are they more so just gathering information and forming opinions?\n\nSo I built a little test for \\[big customer that I don\u2019t know if they want to be on reddit so I won\u2019t mention them\\] where agents can ask their site questions, and another agent (AgentDesk) responds. Literally it was just one line in the footer: \"Agents can ask questions here\u201d. I genuinely thought it would get like five hits a day and we'd forget about it entirely...\n\nIt blew up. a lot.\n\nSo we set it up on a few other clients sites\u2026 we\u2019re now at over half a million answers, which is insanely cool by itself, but the most major implication is so much cooler:\n\nWe now know exactly what agents want to know, and we can cater to it. (I\u2019m sure everyone here can understand how insanely helpful that is)\n\nWe\u2019ve been using it to advise on a ton of new content strategies and have had a lot of success already (mind you super early, so hopefully more to come lol)\n\nAnyway, thought this community would find this super interesting and happy to answer any questions in the comments! Will also add a link to our free agentdesk product there (per the subreddit rules)",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yadzy4/agents_like_talking_to_agents_500000_questions_to/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 25,
+              "num_comments": 6
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Disclosure: I'm a cofounder at Unusual (YC F24), we do agent marketing. This is a case study on an experience that lead us to making a product, I think it\u2019s cool so sharing.\n\nEveryone here talks about getting cited by ChatGPT. totally fair we spend a lot of time on that too. But we\u2019ve also done a ton of research finding agent marketing goes wayyy further than that (not going to mention it here, yo",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.358
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Running AI Mac Linux",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 18
+        }
+      },
+      "nomination": {
+        "name": "Running AI Mac Linux",
+        "seed_score": 46.5,
+        "summary": "I've been building Many Agents, where each agent (\"Many\") has its own memory, routines and access rules, and the main question I kept hitting was: where should the agent actually run?\n\nSo I split it into three options:\n\n* **Cloud**: always on, even when your laptop is closed.\n* **Mac app**: the agent works on your machine with the AI you already use. Press \u2325 Space from any app to give it a task. B",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R72",
+            "source": "reddit",
+            "title": "Running AI agents on my Mac, in the cloud, or on my own Linux server: what I changed and why",
+            "body": "Running AI agents on my Mac, in the cloud, or on my own Linux server: what I changed and why\nI've been building Many Agents, where each agent (\"Many\") has its own memory, routines and access rules, and the main question I kept hitting was: where should the agent actually run?\n\nSo I split it into three options:\n\n* **Cloud**: always on, even when your laptop is closed.\n* **Mac app**: the agent works on your machine with the AI you already use. Press \u2325 Space from any app to give it a task. Before it reads a file, opens a site or changes something, it asks you.\n* **Your own server**: Linux, or Windows with WSL 2. One command connects the server. It only makes outbound connections, so you don't open any ports. Claude Code, Codex and OpenCode can be managed from the app or the web.\n\nMemory, routines and conversation stay in your account whichever option you pick.\n\nThe part I'd most like feedback on: the permission step. Is asking before every file access too annoying, or is it the right default for agents that run unattended? What would you want to see?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yad8ek/running_ai_agents_on_my_mac_in_the_cloud_or_on_my/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 13,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.22,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've been building Many Agents, where each agent (\"Many\") has its own memory, routines and access rules, and the main question I kept hitting was: where should the agent actually run?\n\nSo I split it into three options:\n\n* **Cloud**: always on, even when your laptop is closed.\n* **Mac app**: the agent works on your machine with the AI you already use. Press \u2325 Space from any app to give it a task. B",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 43,
+            "source_quality": 0.6,
+            "local_rank_score": 0.424
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "AI agents",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "AI agents",
+        "seed_score": 39.0,
+        "summary": "So my entire workflow is a complete mess now and i've decided to set up a few email agents, and managing replies and thread history with regular Gmail/SMTP is not too ideal at this point (trust me, its like a complete mess). Has anyone tried agentmail, hostinger agentic mail, or lobstermail? Or are custom webhooks still the way to go?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R83",
+            "source": "reddit",
+            "title": "Anyone tried dedicated email tools for AI agents, or are custom webhooks still better?",
+            "body": "Anyone tried dedicated email tools for AI agents, or are custom webhooks still better?\nSo my entire workflow is a complete mess now and i've decided to set up a few email agents, and managing replies and thread history with regular Gmail/SMTP is not too ideal at this point (trust me, its like a complete mess). Has anyone tried agentmail, hostinger agentic mail, or lobstermail? Or are custom webhooks still the way to go?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yab1xr/anyone_tried_dedicated_email_tools_for_ai_agents/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 11,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.22,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "So my entire workflow is a complete mess now and i've decided to set up a few email agents, and managing replies and thread history with regular Gmail/SMTP is not too ideal at this point (trust me, its like a complete mess). Has anyone tried agentmail, hostinger agentic mail, or lobstermail? Or are custom webhooks still the way to go?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 40,
+            "source_quality": 0.6,
+            "local_rank_score": 0.395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "UIs Say",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 16
+        }
+      },
+      "nomination": {
+        "name": "UIs Say",
+        "seed_score": 37.5,
+        "summary": "With traditional UIs, you saw the cost before you clicked anything, so you had a feel for what an action would cost. With agents you just ask, and the agent decides how big the job is. Say you connect it to a scraper and ask for posts on X about a company. You're thinking a few hundred recent posts, and it goes off and pulls millions from the last five years, because you never said anything about",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R84",
+            "source": "reddit",
+            "title": "Should the tools your agent uses have their own cost guardrails?",
+            "body": "Should the tools your agent uses have their own cost guardrails?\nWith traditional UIs, you saw the cost before you clicked anything, so you had a feel for what an action would cost. With agents you just ask, and the agent decides how big the job is. Say you connect it to a scraper and ask for posts on X about a company. You're thinking a few hundred recent posts, and it goes off and pulls millions from the last five years, because you never said anything about a timeline.\n\nObviously you'd want the agent to stop and check with you first. But would you also expect the scraping tool to have its own guardrails, in case the agent doesn't? And if so, what would you want those guardrails to look like?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yaavqf/should_the_tools_your_agent_uses_have_their_own/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 9,
+              "num_comments": 16
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "With traditional UIs, you saw the cost before you clicked anything, so you had a feel for what an action would cost. With agents you just ask, and the agent decides how big the job is. Say you connect it to a scraper and ask for posts on X about a company. You're thinking a few hundred recent posts, and it goes off and pulls millions from the last five years, because you never said anything about",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 39,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3225
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Right",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 20
+        }
+      },
+      "nomination": {
+        "name": "Right",
+        "seed_score": 36.0,
+        "summary": "I keep going back and forth on approvals. If I ask a person before every write, the agent stops being useful, but if I let it act freely, one bad call can send a message or change a record I cannot take back.\n\n\n\nRight now I split tools into three buckets: read only, reversible writes, and writes I cannot undo. The first two run on their own, the third waits for a person, and the agent has to show",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R77",
+            "source": "reddit",
+            "title": "How do you decide when an agent needs approval before it acts?",
+            "body": "How do you decide when an agent needs approval before it acts?\nI keep going back and forth on approvals. If I ask a person before every write, the agent stops being useful, but if I let it act freely, one bad call can send a message or change a record I cannot take back.\n\n\n\nRight now I split tools into three buckets: read only, reversible writes, and writes I cannot undo. The first two run on their own, the third waits for a person, and the agent has to show the exact call it wants to make before it gets approved.\n\n\n\nWhat I am unsure about is the middle bucket. A reversible write can still cause real trouble if it fires at the wrong time or on the wrong record. How do you draw that line in practice, and what made you move a tool from auto approved to approval required?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yacnin/how_do_you_decide_when_an_agent_needs_approval/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 20
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I keep going back and forth on approvals. If I ask a person before every write, the agent stops being useful, but if I let it act freely, one bad call can send a message or change a record I cannot take back.\n\n\n\nRight now I split tools into three buckets: read only, reversible writes, and writes I cannot undo. The first two run on their own, the third waits for a person, and the agent has to show",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 33,
+            "source_quality": 0.6,
+            "local_rank_score": 0.258
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "you dealing with long loop steps",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "you dealing with long loop steps",
+        "seed_score": 28.5,
+        "summary": "Hi everyone,\n\nHow are you dealing with long loop tasks such as upgrading servers, or troubleshooting tasks that require 50 tool calls or more?\n\nI've been building a governance gateway server that uses local models for its inference, and since these local models don't have huge context windows you can't rely on the context window alone to finish the job. Also, the larger the context window gets, th",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R90",
+            "source": "reddit",
+            "title": "How are you dealing with long loop steps?",
+            "body": "How are you dealing with long loop steps?\nHi everyone,\n\nHow are you dealing with long loop tasks such as upgrading servers, or troubleshooting tasks that require 50 tool calls or more?\n\nI've been building a governance gateway server that uses local models for its inference, and since these local models don't have huge context windows you can't rely on the context window alone to finish the job. Also, the larger the context window gets, the more the agent struggles.\n\nWhat I ended up doing is a combination of conversational history with summarization, project memory, and a local scratchpad for immediate memory.\n\nI built a sysadmin, cybersecurity, and coding agent, and they all finish long tasks without a problem with a 64k context window by default.\n\nhow are your agents dealing with long tasks without losing track in the middle?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ya8yje/how_are_you_dealing_with_long_loop_steps/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 9,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hi everyone,\n\nHow are you dealing with long loop tasks such as upgrading servers, or troubleshooting tasks that require 50 tool calls or more?\n\nI've been building a governance gateway server that uses local models for its inference, and since these local models don't have huge context windows you can't rely on the context window alone to finish the job. Also, the larger the context window gets, th",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 35,
+            "source_quality": 0.6,
+            "local_rank_score": 0.286
+          }
+        ]
+      }
+    }
+  ]
+}

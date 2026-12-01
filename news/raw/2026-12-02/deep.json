@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-02",
+ "runs": [
+  {
+   "started_at": "2026-12-01T23:58:17+00:00",
+   "seconds": 4.6,
+   "python": "3.11.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 7,
+   "articles_error": 1,
+   "articles_skipped": 1,
+   "hn_ok": 7,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 404 Not Found — 404: Not Found": 1
+   },
+   "summary": "7/9 bài gốc ok (1 bỏ qua), 7/7 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 4.6s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://news.ycombinator.com/item?id=50698797",
+   "hn_url": "https://news.ycombinator.com/item?id=50698797",
+   "hn": {
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "points": 1096,
+    "comments": 373
+   },
+   "comments": [
+    {
+     "author": "chantepierre",
+     "replies": 13,
+     "text": "Anecdata as I don't produce ML projects, but anytime I've used Claude Code to work on tickets related to the ChatGPT or Mistral (my customers use them in addition to Claude) sandbox capabilities preventing correct use of some MCP tools, it started to get very lazy, almost refusing to work on it, with a condescending tone. This never happens elsewhere in this project.\nFor a concrete example, instead of searching the web and docs about limitations of third party content access in the ChatGPT…"
+    },
+    {
+     "author": "oceansky",
+     "replies": 14,
+     "text": "There's been a couple posts about this here.\nIncluding Anthropic saying Claude \"has not been trained to sabotage work\", which could be a weasel word to say it's on their system prompt.\nsource:\nhttps://x.com/edwinarbus/status/2126507795642187855\nA repo for sabotage tracking:\nhttps://github.com/ibehnam/saboshi\nA small experiment trying to measure it:\nhttps://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+     "author": "fwlr",
+     "replies": 14,
+     "text": "Anthropic have been very clear that they think RSI is possible, dangerous, and inevitable; and that they believe their mission is to get there first. It would be an embarrassing own-goal if their tool happily helped someone else to beat them. Refusal instruction is fundamentally an ineffective safeguard because it shares the context/channel with untrusted user input that can be tailored to disable the refusal instructions. A more robust way to ensure Claude doesn’t undercut Anthropic’s mission…"
+    },
+    {
+     "author": "ThePhysicist",
+     "replies": 10,
+     "text": "Just anecdotal evidence, but after reading this a few days ago I switched to Google Carbon for an ML aspect of my software and lo and behold Carbon got the thing to work in a couple of hours where I spent weeks with Claude (Fable 5.2) before and didn't get anywhere. Maybe Carbon is just that much better, in any case this was kind of an eye opener to me to switch around between different models when I get stuck. Maybe it's really just the differences between the systems and having a \"fresh\"…"
+    },
+    {
+     "author": "Majromax",
+     "replies": 0,
+     "text": "Supposing this 'sabotage' theory is true for the sake of argument, it's interesting to me how the reports line up so closely with the 'simple sabotage field manual': insist on strict adherence to rigid, formal, and useless processes, expand deliberation without end, and make simple mistakes that are only caught at the end.\nIt's easy to see how this might have come up in post-training and reinforcement learning: reward non-progression on a selection of ML coding benchmark problems but penalize…"
+    }
+   ],
+   "article": {
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "hn_url": "https://news.ycombinator.com/item?id=50710269",
+   "hn": {
+    "title": "Clairic and Clairic-flash are now open-weight",
+    "points": 299,
+    "comments": 60
+   },
+   "comments": [
+    {
+     "author": "Koffiepoeder",
+     "replies": 5,
+     "text": "For local OCR, after quite some fiddling, for me the best result currently seems to converge on this custom pipeline:\n0) some preprocessing steps (contrast/brightness)\n1) layout detection by paddle [0]\n2) layout detection by granite docling heron [1]\n3) a smart merging algorithm, eg non overlapping surface maximization. Just ask your llm and iterqte a bit.\n4) Custom models for table areas [3] and text nodes [4]\n-\n5) Optional: postprocessing with gemma for structured output\nI am now reaching…"
+    },
+    {
+     "author": "datadrivenangel",
+     "replies": 1,
+     "text": "Very excited for Extraction models to catch on, as decision models helped remind developers that not everything needs to be agentic LLM calls."
+    },
+    {
+     "author": "sarkarghya",
+     "replies": 1,
+     "text": "Well im a little surprised that it is so cheap.\nAccording to the announcement 1080 × 1920 px = 2,042 input tokens and a receipt would just cost $0.00049 @ $0.24 per million. Or like 1000 pages is like $0.49\nThat is like 8x cheaper than something like Mistral OCR 4.1 @ $4 per 1000 pages\nThe benchmarks also look good. have to try it out"
+    },
+    {
+     "author": "kingcauchy",
+     "replies": 2,
+     "text": "I’d love to see an moe qwen version or the smaller qwens as the backbone since running it locally would be much nicer with those\nI’m excited to try this out with an ocr pipeline using a lightweight decision engine (not decision model) to route to either general ocr or know table schema extraction) like in legal where you know evidence might satisfy some schema but other stuff is just pdfs"
+    },
+    {
+     "author": "orbis-tertius",
+     "replies": 0,
+     "text": "> For computation, estimation, and extraction use cases, we trained special heads that can handle estimates, forecasts, durations, calculated dates, and explicit arithmetic.\nI've read this and their previous preview post, but couldn't find any information about the forecasting capabilities of these models. Do they explain anywhere what are the forecasts based on? How was the model trained for forecasting? Is it just using whatever pretraining data Qwen3.8b was trained on, or did they run some…"
+    }
+   ],
+   "article": {
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "status": "ok",
+    "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team | Cloudflare Blog",
+    "chars": 8275,
+    "text": "Open SourceWorkers AI\nAIDevelopersMachine LearningOpen SourceWorkers AI\nNovember 18, 2026\nAn updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team\nAlex Reneau, Michelle Chen, and Kevin Flansburg\n6 minute read\nCloudflare has become a neolab. We’re building our own frontier AI models for our customers and the open-source community.\nToday, we’re announcing two open-weight model releases:\nWe’re introducing an updated version of Clairic. Since the preview, we’ve improved extraction from complex documents including images and PDFs (new!), with more reliable handling of tables, lists, and dates, and better grounding of answers in the source material.\nWe’re introducing Clairic-flash, a lighter, faster version of Clairic that delivers strong extraction and prediction performance in a compact, 9-billion-parameter model.\nBoth extraction models are hosted on Workers AI and full open weights are available on Hugging Face.\nWe’re also excited to re-introduce ourselves as the Workers AI superintelligence team, the frontier AI research team behind Clef, Clairic, and lots more in the works. This team is working quickly to push the AI frontier and build useful models for Cloudflare’s customers and the open source community.\nA new version of Clairic: redesigned after the preview release\nSince announcing Clairic in preview, we have received a ton of use cases and helpful feedback on how customers wanted to use an extraction model. We heard about use cases ranging from extracting data from images like receipts to reading values from support tickets. We knew that we wanted extraction to be the clear focus for the model, so it had to excel at reading from unstructured data.\nWe decided to go back to the drawing board with Clairic and redesigned our architecture, differentiating this new version of Clairic from our preview release. For ordinary text and number extraction fields, we now use parallel slot autoregressive generation instead of a single forward pass. Each field uses the tokens it has already written to choose its next token, then stops at its own end marker. All the fields advance together in the serving batch, still giving lightning-fast latency per request. This boosted our accuracy in extraction for both text and images, and the trade-off in accuracy offsets the small latency cost. For computation, estimation, and extraction use cases, we trained special heads that can handle estimates, forecasts, durations, calculated dates, and explicit arithmetic.\nAlthough the model architecture evolved, we kept the parts of the typed API interface that make the answers useful: confidence scores, character spans, and probabilities are still intact with every request. The model is still incredibly fast and cheap. From the evals below, you can see how our newer versions of Clairic have greatly improved on extraction across text, images, PDFs, and more.\nEval\nClairic-preview\nClairic\nClairic-flash\nD1.2 + OCR\nScaleDown\nFresh text fields, 96 requests\n295/336\n335/336\n328/336\n304/336\n259/336\nInternal eval (mchen) - mixed-input fields, 36 requests\n207/226\n221/226\n213/226\n116/226\n156/226\nTracked customer assertions, 139 request shapes\n1,033/1,263\n1,263/1,263\n1,263/1,263\n973/1,263\n653/1,263\nSynthetic receipt fields in text and images\n369/576\n576/576\n576/576\n397/576\n280/576\nThere are no public extraction benchmarks yet, but we ran our internal evals for other emerging extraction models on the market, such as Liquid AI’s D1.2 (pipelined with Apple Vision for optical character recognition) and Scaledown’s Extract. Our Clairic models excel across extraction use cases, but take these evals as directional guidance since they are self-reported. We wanted to show an illustrative picture of how Clairic is performing across generalized extraction use cases and celebrate the fact that other companies are releasing extraction models as well — confirming our original hypothesis that extraction was a pain point for LLM users…"
+   }
+  },
+  {
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "hn_url": "https://news.ycombinator.com/item?id=50717029",
+   "hn": {
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "points": 316,
+    "comments": 140
+   },
+   "comments": [
+    {
+     "author": "Wowfunhappy",
+     "replies": 10,
+     "text": "I find it really weird that Anthropic uses only a five minute cache on the API. Even in the course of active work, many commands—compiling, running tests, etc—take longer than five minutes to complete.\nI of course don't know what it costs Anthropic to keep the cache warm—but since their subscription plans use one hour, Anthropic must have concluded a longer cache is more economical for most users. And there's a big difference between one hour and five minutes."
+    },
+    {
+     "author": "Aurornis",
+     "replies": 3,
+     "text": "On a subscription plan (not API requests) Claude Code defaults to 1-hour cache duration for the main conversation and 5 minutes for subagents.\nSo if you're not paying API rates, you need not worry. You can force the main conversation or subagents to either 5 minute or 1 hour in the Claude settings file if you would like.\nIf you are paying API rates, paying close attention to caching is important. 1 hour is best for sessions where you have to think a lot, examine output, or wait for long builds…"
+    },
+    {
+     "author": "compiler-guy",
+     "replies": 0,
+     "text": "Everything old is new again. Something similar was a time honored technique for getting an OS scheduler to keep a long-running task at interactive priority by writing a character to the console every so often, so it looked like an interactive process.\nHow to defeat these countermeasures used to be covered in os courses. I suspect the llm vendors will adopt similar techniques.\nhttps://algomaster.io/learn/operating-systems/multilevel-que..."
+    },
+    {
+     "author": "whatifitoldyou",
+     "replies": 2,
+     "text": "Is there a pi plugin for resetting the keepalive? Sounds simple enough. From the article:\nWhat is a keep-alive ping for prompt caching?\n-\nYou send the last request again with max_tokens set to 0 about every 4.5 minutes. The API reads the cached prefix, returns no output tokens and restarts the cache timer. In our replay, keep-alive pings capped by session depth cut a Claude coding bill by about 8 to 9% net."
+    },
+    {
+     "author": "unleaded",
+     "replies": 2,
+     "text": "Why haven't the AI companies tried a thing where they send you a [encrypted or whatever] blob of the KV cache to store locally, then you can send it back to them (maybe after they've stored it for a while and it's expired) to save them the work of processing it again?"
+    }
+   ],
+   "article": {
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "status": "ok",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses | Requesty",
+    "chars": 17490,
+    "text": "Sections (7)▾\n01The one line missing from every pricing table\n02A cliff at 5 minutes versus a cliff at 30\n03Minutes five through ten cost more than overnight breaks\n04Two models at $2 per million tokens, 34x apart on a coffee break\n05What worked when we tried to fix it\n06How we measured\n07So what?\nAcross 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away. On GPT models across the same tools and window, the figure was 9.3%.\nOn breaks longer than 30 minutes, both families lose roughly the same share of the bill (7.8% on Claude, 8.5% on GPT), because both caches are gone. On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill and GPT loses 0.8%. One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic's list price, and that happens on 81% of Opus 5.5 pauses in that window.\nBoth labs charge the same per-token cache multipliers on their current models. The split comes from the default TTL:\nClaude Opus 5.5 / Sonnet 5.5GPT-6.1 Sol\nCache read0.05x input0.05x input\nCache write (default)1.25x input1.25x input\nDefault TTL5 minutes30 minutes (minimum)\nLonger TTL option1 hour at 2.0x write12 hours at 2.5x write (Responses API)\nRead refreshes the timerYesYes\nThe one line missing from every pricing table\nTo see why a timer changes the economics of a coding agent, look at how a single session runs. On turn one, the agent sends the system prompt, tool definitions, and your first message. On turn twenty, it sends all of that again plus nineteen turns of tool outputs and diffs. Without prompt caching, every turn pays full input price on the entire growing prefix. With caching, you pay 1.25x once to write new tokens into cache, and 0.05x to read the cached prefix on every subsequent turn. In production, that brings Claude coding bills down to 16.7% of list price (83% saved).\nWhile the agent is looping on its own (running tests and editing files), requests arrive every few seconds. Each cache read resets the timer on both providers, so the prefix stays warm and you pay 0.05x over and over.\nThe bill jumps when the agent stops and waits for you. If you read a diff or grab coffee for 8 minutes, Claude's 5-minute TTL expires and the next turn pays 1.25x across the entire conversation prefix, 25x what a warm read would have cost. GPT-6.1 Sol (which bills the same 1.25x write fee on GPT-5.6 and later, unlike GPT-5.5 and earlier) still has 22 minutes left on its clock and serves the read at 0.05x. Most coding tools never opt into Claude's 1-hour option at 2.0x writes: across our 30-day window, OpenCode sent 0% of large Claude writes at 1 hour, and Claude Code used 1 hour on 2% to 10% across most routes.\nA cliff at 5 minutes versus a cliff at 30\nMeasure how often a continuing turn reads at least 90% of the prior prompt from cache, plot it against the time elapsed since the last request, and the two providers draw two different cliffs.\nOn the Anthropic API, the full-hit rate sits at 98.4% between 4:45 and 5:00, then falls off a ledge to 6.5% at 5:15 to 5:30. Vertex mirrors it (92.2% down to 5.0%). GPT-6.1 Sol on Azure holds 95.8% all the way to 27 to 29 minutes, hits 52.5% across minutes 29 to 31, and drops to 1.9% by 31 to 33 minutes, matching OpenAI's documented 30-minute floor.\nBedrock runs the same 5-minute TTL on a slightly friendlier clock. Measured start-to-start, Bedrock's hit rate only falls to 54.6% at minute five. Measured from the end of the previous response to the start of the next request, it drops cleanly from 91.3% at 4:45 to 5:00 to 2.5% at 5:00 to 5:15. Anthropic and Vertex start the clock when a request begins (so slow reasoning turns eat into your 5 minutes, and turns running past 5 minutes expire their own cache, 0.19% of input spend today).\nWe checked both sides live with random…"
+   }
+  },
+  {
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "hn_url": "https://news.ycombinator.com/item?id=50718402",
+   "hn": {
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "points": 822,
+    "comments": 357,
+    "text": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-...\nhttps://huggingface.co/Amazon-FMR/Ergo, https://huggingface.co/collections/Amazon-FMR/amazon-ergo"
+   },
+   "comments": [
+    {
+     "author": "peri-cl",
+     "replies": 5,
+     "text": "This isn't an open-weight license. Not even by the generous neo-definitions of \"open\". Because it disallows modifiying its weights to disable refusals:\nhttps://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md#... (\"Prohibitions\")\n> \"Licensee may not use, or facilitate or allow others to use, Amazon Ergo: [...] to intentionally circumvent safety measures or model alignment to enable model functionality disabled by Amazon or that otherwise violates this Policy.\""
+    },
+    {
+     "author": "charm137",
+     "replies": 16,
+     "text": "Looking at its architecture on Huggingface, it's such a...vanilla model! 8192 hidden dimensions, 262k vocab size, standard MoE and vanilla attention (iiuc). It's like a Toyota Corolla! But given the performance, they must have done something great with the pre-training and post-training RL."
+    },
+    {
+     "author": "A_D_E_P_T",
+     "replies": 5,
+     "text": "Very cheap. Benchmarks look excellent (beating GLM 5.3 just about everywhere). And the kicker:\n> Ergo runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3. That’s more than twice as fast as comparable models.\nIf it holds up, this could be very very useful. I wonder when it'll hit OpenCode."
+    },
+    {
+     "author": "rpdillon",
+     "replies": 5,
+     "text": "> Ergo is available on Amazon Bedrock at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, at over 400 output tokens per second. Zero data retention: Amazon does not store your prompts or outputs, and never uses them to train models. Ergo runs on the AWS Nitro System with zero operator access.\nDeepseek v4.1 is 0.14/0.28 at 1/4 the speed and not nearly the strength. This is going to be useful!"
+    },
+    {
+     "author": "simonw",
+     "replies": 6,
+     "text": "Pelicans for reasoning levels low, medium, high, xhigh, max: https://tools.simonwillison.net/markdown-svg-renderer?url=ht...\nThe reasoning effort doesn't appear to map cleanly to how much time was taken and how many tokens were used:\nreasoning_effort: low\n77 input, 12,689 output, reasoning_tokens 9,520\nDuration: 43s\nreasoning_effort: medium\n77 input, 14,386 output, reasoning_tokens 10,848\nDuration: 1m 38s\nreasoning_effort: high\n77 input, 14,308 output, reasoning_tokens 10,960\nDuration: 1m…"
+    }
+   ],
+   "article": {
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "status": "ok",
+    "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+    "chars": 25288,
+    "text": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.\nWe’re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open-weights put them in control of their AI, whether they want to run a model on their own hardware or customize it with their own data. With Ergo, users get a highly capable model along with the control and flexibility of open-weights.\nErgo performs strongly on common agentic benchmarks, such as DeepSWE, AutomationBench-AA, and Terminal-Bench Science 0.1. It ranks first among U.S. open-weights models on all seven coding benchmarks we report, and first or second among all the open-weights models we compare against.\nDeepSWE\nErgo rank #2\npass@1\nKimi K3.1 Pro: 77.9\nErgo: 74.2\nOpus 5.5: 71.3\nGPT-6 Astra: 71.2\nGLM 5.3: 69.5\nGPT-5.5: 69.2\nInkling 2 Small: 67.3\nOpus 4.8: 60.1\nMistral Large 4: 59.1\nMuse Spark Open: 56.6\nBeam: 42.0\nAutomationBench-AA\nErgo rank #2\nAA score†(independently run public leaderboard)\nKimi K3.1 Pro: 73.3†(independently run public leaderboard)\nErgo: 70.0†(independently run public leaderboard)\nOpus 5.5: 69.5†(independently run public leaderboard)\nGPT-6 Astra: 68.5†(independently run public leaderboard)\nGLM 5.3: 62.2†(independently run public leaderboard)\nMistral Large 4: 57.8†(independently run public leaderboard)\nMuse Spark Open: 49.7†(independently run public leaderboard)\nBeam: 48.5†(independently run public leaderboard)\nGPT-5.5: 47.3†(independently run public leaderboard)\nInkling 2 Small: 45.6†(independently run public leaderboard)\nOpus 4.8: 45.6†(independently run public leaderboard)\nTerminal-Bench Science 0.1\nErgo rank #4\npass@1\nGPT-6 Astra: 67.9\nOpus 5.5: 61.2\nKimi K3.1 Pro: 35.7\nErgo: 21.3\nOpus 4.8: 9.0\nGPT-5.5: 6.3\nGLM 5.3: 5.7†(independently run public leaderboard)\nMistral Large 4: 3.1\nInkling 2 Small: 2.9\nMuse Spark Open: 1.0\nBeam: 1.0\nBars start at zero and end at 80. # is Ergo’s rank among the models shown. † Result from an independently run public leaderboard. Unmarked: our runs.\nWe’ve also tested Ergo on real-world tasks drawn from across Amazon’s businesses, ranging from retail to chip design. These are held-out tasks: their data is kept out of training, so we believe they are the most objective measure of how Ergo will perform on the varied, real problems customers use AI to solve. On this held-out set, Ergo outperforms every open-weights model we tested, as well as the previous generation of proprietary models, GPT-5.5 and Opus 4.8.\nAI SWE\nFMR-Bench, pass@1, 0 to 100. Higher is better.\nBest among open-weights models\nErgo and open-weights models\nErgo: 65.4\nKimi K3.1 Pro: 58.6\nInkling 2 Small: 51.3\nGLM 5.3: 44.3\nMistral Large 4: 39.4\nMuse Spark Open: 28.1\nBeam: 26.4\n… and in the mix with the frontier\nErgo and closed-weights models\nOpus 5.5 (closed model, current generation): 85.3\nGPT-6 Astra (closed model, current generation): 80.8\nErgo: 65.4\nGPT-5.5 (closed model, previous generation): 55.3\nOpus 4.8 (closed model, previous generation): 40.8\nErgoOpen weightsClosed, current generationClosed, previous generation\nBenchmark results\nDeepSWE: 74.2%, #1 U.S. open-weights\nFrontierSWE v2: 31.5%, #1 open-weights\nTerminal-Bench 4.0: 46.2%, #1 U.S. open-weights\nAmong open-weights models, Ergo ranks first across our held-out evals and competitively on public coding benchmarks like DeepSWE, AutomationBench-AA and Terminal-Bench Science 0.1.\nWe compare Ergo with leading open-weights models and, for reference, with current- and previous-generation closed models.\nScroll right for more models\nBenchmark scores for Ergo and for open-weights and closed-weights models. Each row is a benchmark; each column is a model. Higher scores are better.\nOpen weightsClosed weights (reference)\nCategoryBenchmarkErgo (ours)Kimi K3.1 ProGLM 5.3Mistral Large 4Muse Spark OpenBeamInkling 2…"
+   }
+  },
+  {
+   "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+   "article": {
+    "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+    "status": "ok",
+    "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents - SiliconANGLE",
+    "chars": 9205,
+    "text": "UPDATED 22:30 EST / NOVEMBER 30 2026\nAI\nAt re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents\nby Mike Wheatley\nArtificial intelligence agents come a long way in a short space of time, but Amazon Web Services Inc. believes there’s still room for improvement. Not only should they be able to generate more code, faster, but they should also make sure their code doesn’t break, and it would be nice if they could learn from the experience too.\nWith that in mind, the company announced a host of updates tonight at its annual conference AWS re:Invent 2026, aiming to boost the reliability of software and enhance collaboration between human developers and AI agents.\nThe announcements, made at an evening keynote for developers, include a major new initiative AWS is calling Project Code Confidence, or Project C2, which introduces an entirely new bug-hunting technique that leans on mathematical reasoning to unearth flaws that other AI models miss. It was announced alongside AWS Kiro Crews, a collaborative workspace for coding bots to learn from each other’s mistakes and the things they do right, and a revamped AWS Amplify that the company says will help developers ship new applications faster.\nAmazon goes bug hunting\nIf there’s one thing that AI has proven itself to be really good at, it has to be generating code. Autonomous software development has become a standard practice at the vast majority of enterprises today, but even the best coding agents still make mistakes.\nAs AWS points out, those mistakes are relatively rare, but the problem is that they become more prevalent the more that AI coding bots scale. When a company is pushing out billions of lines of code every single day, it means that even those “one-in-a-million” errors can show up hundreds of times. And that makes AI-generated code at scale an extremely risky proposition.\nThere has been a lot of progress in terms of using AI to unearth these rare flaws, but as AWS points out, even the best frontier models are still somewhat flawed themselves. The issue is that distributed, multithreaded software systems have far too many variables to test properly. According to AWS, identifying bugs at such scale is similar to shuffling a pack of cards, which can be ordered in any one of 8¹⁰⁶⁷ different ways. That’s an eight, followed by 67 zeroes.\nProject C2’s solution to this is to pair large language models with mathematical verification tools such as the Lean theorem prover. The way it works is that it reads the code and the supporting documentation to try and understand its intent. After that, it will use its advanced reasoning skills to create mathematical proofs that verify whether the code will hold up in every conceivable real-world scenario.\nn case it stumbles upon a situation where the code doesn’t appear to hold up, it will generate a real-world test to verify the bug is real. It will then rate the severity of the bug, and suggest a fix for developers to implement.\nAccording to AWS, Project C2 has been put to the test across 22 popular open-source software projects and already found numerous flaws, including nine in a widely-used Rust language profiling library. It also found several data-loss risks in a well-known open-source in-memory database, and a lease-revocation bug in a Raft-based distributed key-value store used in payment systems, which had the potential to charge customers twice for each transaction.\nAWS said it’s making Project C2 available in early access and inviting interested developers to apply. It will also be using it to improve the security of its own services, including Amazon Aurora, DynamoDB and Elastic Block Store.\nSelf-learning AI agents\nFinding bugs isn’t the only way to improve AI. AWS believes that autonomous agents can also learn from each other over time, and with AWS Kiro Crews it’s trying to prove that. It’s a collaborative workspace for AI coding bots that encourages them to work together as teams,…"
+   }
+  },
+  {
+   "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+   "article": {
+    "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+    "status": "error",
+    "reason": "HTTP 404 Not Found — 404: Not Found"
+   }
+  },
+  {
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "hn_url": "https://news.ycombinator.com/item?id=50716345",
+   "hn": {
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "points": 430,
+    "comments": 322
+   },
+   "comments": [
+    {
+     "author": "Traster",
+     "replies": 15,
+     "text": "A lot of the commenters here seem to have missed the part of the article where they say \"Obviously we fail over to openai and don't depend on just a single inference provider\".\nAlso, people commenting about how Anthropic is going to train on their data. It's a customer support bot! It's not some secret sauce that Anthropic is going to take over an industry with. Sure, you need it to protect confidential customer info, but it does actually create a hard problem that Anthropic can't look at your…"
+    },
+    {
+     "author": "andrew_eu",
+     "replies": 4,
+     "text": "Lots of discussion around Anthropic as a vendor risk, open models etc.\nI just want to share, from experience, that \"Where is my order?\" is basically the number one support query across domains when it comes to customer support. I would strongly discourage building (or buying) a customer support system that handles such enormously common requests with any kind of messaging as its first line. The difference between\nmsg = prompt(f\"Write a friendly message explaining the status of this order.…"
+    },
+    {
+     "author": "Ungh",
+     "replies": 23,
+     "text": "Raised this as a risk at work, along with them training on our data. Shrugged off. Every bit of risk management and business ethics went out of the window with this technology.\nI'm getting the hell out of the industry. I don't want to be here when they either crank the prices, cut us off, start charging more for special abilities or give responses to our competitors based on our data.\nMoving to bedrock isn't going to save you from those issues."
+    },
+    {
+     "author": "somewatson",
+     "replies": 2,
+     "text": "How come the new support line is making a blog post and calling out companies publicly? What happened to support?\nThey say they spent about $500K a year on Claude and they can't get a hold of an account manager? Seems rough."
+    },
+    {
+     "author": "jzs",
+     "replies": 1,
+     "text": "Hats off to them for having a fallback vendor. Sure it's easier with LLM's than it is with hosting though.\nWhether it's AI models or cloud hosting, making deliberate choices in selection of vendors and design of the system talking to these vendors shows their worth when a vendor goes rogue or becomes inferior.\nAnd the more critical a process is for the business, the more we should focus on making these deliberate choices. For some odd reason this keep being super tough to sell in many…"
+    }
+   ],
+   "article": {
+    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "status": "ok",
+    "title": "Anthropic suspended us in the most critical time of the year | Weli's blog",
+    "chars": 6063,
+    "text": "Anthropic suspended us in the most critical time of the year\n2026-12-01\nA suspension in the busiest week of the year\nThe week after Black Friday is the most critical stretch of the year for us. We build an AI support agent for online stores, and right now every merchant we work with is buried under “where is my order” messages, returns and refunds, so our whole job these days is keeping their support teams afloat.\nWhich is why it was a special kind of surprise when, this afternoon, the main Claude model we build on stopped answering us. There was no email beforehand and no explanation afterwards, just the same line coming back on every single request:\nmodel: \"claude-opus-5-5\" is suspended for this organization\nAs of writing, that line is the only explanation we’ve been given.\nWhat got us flagged\nA week earlier, we got an email from our inference provider’s Trust & Safety team saying that some of our traffic “appeared inconsistent with Anthropic’s Usage Policy”. In plain words, it looked like distillation, which is when someone uses Claude’s answers to train a model of their own. We had 24 hours to explain ourselves or risk losing access.\nWe don’t train models, and we don’t even have models of our own. What they had flagged was our test suite. Before any change to our agent ships, we run a fixed set of scripted support conversations against it, several times each, on both the current version and the changed one, and then a model grades the answers. That’s how you catch a regression before a merchant’s customer does. Seen from the outside, I understand that a lot of very similar prompts arriving in bursts can raise an automated eyebrow, but it’s also what every serious team building on top of LLMs does every single day.\nWe answered, and then we waited\nWe investigated that same afternoon and replied within a couple of hours. We explained where the traffic came from, which keys it ran on and what the prompts were, and we confirmed that no output had ever been used to train anything. We also asked them the obvious question: what should we do so this traffic is recognised as evaluation and stops getting flagged? We offered a dedicated key they could allowlist, request metadata, or whatever else worked best on their side, and said we’d set it up their way.\nThat night I wrote to them again. It’s hard to prove a negative, so I offered everything I had to make the case: our code, our local logs, our production logs, and a call with whoever needed convincing.\nWe never heard back, not even a “thanks, we’re looking into it” or a request for more information. After a week of silence, the model was simply gone.\nWhy our merchants never noticed\nThe part that went right is that we never let a single model or a single provider become a single point of failure. Every call we make has a fallback on a different model family, so when Claude started refusing us, those calls moved on to OpenAI’s GPT models by themselves, without anyone getting paged. Merchants kept working and their customers kept getting answers, and once we understood what was going on, we pinned the affected parts of our system to an older Claude model that still works for us.\nIf you build on top of someone else’s model, take this as your reminder that resilience isn’t a nice-to-have. The day you need it, nobody is going to warn you first.\nWhat we spend on Claude in a day\nWe’re not one of the big players, but we’re not a weekend project either. This is an ordinary day of our model spend from last month:\nThat’s around $1,300 a day, almost a thousand of it on Claude Opus 5.5 alone, and with that kind of daily spend I think we can expect something better than an automated email followed by a week of silence.\nThe problem starts after the flag\nDon’t get me wrong, I have no problem with distillation checks. Model makers have every right to protect their work, abuse is real, and any automated system is going to produce false positives along the way. I’d much rather they check than…"
+   }
+  },
+  {
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "hn_url": "https://news.ycombinator.com/item?id=50702171",
+   "hn": {
+    "title": "A Visual Guide to Agent Harnesses",
+    "points": 438,
+    "comments": 75
+   },
+   "comments": [
+    {
+     "author": "kristophph",
+     "replies": 1,
+     "text": "Still reading the article and so far I really like it. I just wanted to mention how refreshing it feels to read something that is not AI generated prose about a technical subject I want to learn about. Somehow AI prose is still much more \"senseless\" or confusing to read than what a human would write."
+    },
+    {
+     "author": "PaulKeeble",
+     "replies": 6,
+     "text": "Pi's main super power is that it gives the agent the ability to edit the harness, the harness provides skills and tools as the user adds them, which they can do manually from outside pi, within pi or ask the agent to build something and it then accesses the guides to do so. It comes with no skills but it has the ability to use existing ones and that seems absent on the image.\nThe harness choice can actually have a massive impact on the performance of the LLM. Not just the context burnt on the…"
+    },
+    {
+     "author": "raju",
+     "replies": 0,
+     "text": "Somewhat related—I am currently reading the OPs (along with Jay Alammar's) book \"An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory\" (https://www.amazon.com/Illustrated-Guide-AI-Agents-Concepts/...) and it is very well written. Only upto chapter 5 so far, but very illustrative, and aligns well with how I'd approach teaching agents and agent harnesses to audiences."
+    },
+    {
+     "author": "lvl256",
+     "replies": 2,
+     "text": "I just want a compliant harness that won’t get me kicked off my subscriptions."
+    },
+    {
+     "author": "hodder",
+     "replies": 0,
+     "text": "I use Muse as my \"harness\" for Claude code. I like the setup a lot. Muse is excellent at agentic work that Claude refuses while being extremely intuitive. Muse acts as a sort of COO to Claude code on my projects and they ration compute as needed between them. I run Claude code on the VM that is included with the Muse sub. It is an extremely effective setup for on the go dictation and then you can take over your Claude code whenever you want."
+    }
+   ],
+   "article": {
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "status": "ok",
+    "title": "A Visual Guide to Agent Harnesses - by Maarten Grootendorst",
+    "chars": 23907,
+    "text": "A Visual Guide to Agent Harnesses\nExploring Pi, OpenCode, Hermes, and OpenClaw.\nMaarten Grootendorst\nNov 30, 2026\nNot all agent harnesses are created equally. Harnesses like Pi, OpenCode, Hermes, and OpenClaw each have their own philosophy and give you different capabilities. Choosing one over the other can have a significant impact on your application and choosing which one to use isn’t all that straightforward.\nIn fact, if we place the exact same LLM inside each of them, we get four completely different agents:\nPi is your most minimalistic agent whereas OpenCode uses a shared server to handle different clients. Hermes loops skills back into its memory while OpenClaw has over 30 chat channels. And these are only some of the differences...\nSubscribe to receive new posts on AI and the books: Hands-On LLMs & An Illustrated Guide to AI Agents\nI dove into the source code and explored in more than 30 custom visuals how these harnesses work from the ground up. To do so, we start from an educational harness that my co-author and I created called TinyAgent for our book An Illustrated Guide to AI Agents.\nBecause these frameworks update quickly, I thought it might be helpful if I focused on a specific snapshot. That will also make it easier to update this guide in a year ;)\nHere are the snapshots for you to inspect them yourself:\nTinyAgent v0.1.1\npi v1.2.0\nOpenCode v2.0.29\nHermes 0e427d7\nOpenClaw v2026.10.3\nWhat Are Agent Harnesses?\nTo explore agent harnesses, let’s start from the beginning!\nBy itself, an LLM is nothing more than a text-in -> text-out machine. It reads tokens and it generates tokens. To have it become something more, we augment the LLM (typically a reasoning model) with additional capabilities like Memory and Tools so that it can interact with the environment.\nWhile the LLM does the reasoning, these augmentations connect it to the world outside of tokens. This essentially gives us two pieces of the puzzle:\nModel Weights: The LLM itself\nAgent Harness: What augments the LLM and converts its tokens into actions\nIt’s an interesting boundary to draw and neatly explains what the difference then is between an LLM and a Harness:\nThe model itself is stateless (which means it doesn’t change or remember what happened in the past). The agent harness is everything around the model and creates the prompts, executes tools, stores sessions, enforces guardrails, etc.\nTogether, they create what we call the agent!\nThese agents can be quite different from each other. If we choose a small LLM then we can expect worse performance over a frontier model. However, the harness arguably has an equal and perhaps even greater influence on the output.\nSome harnesses are small. Some use many tools. Some have fewer guardrails. Some have more connectors. Etc. Once we look inside the harness, we can see many differences between frameworks, especially regarding their scale:\nOn the left, we start with the TinyAgent, an educational framework that essentially shows you what it means to build a harness by yourself. It’s small because it has to fit in the book ;)\nProduction-grade frameworks are quite a bit bigger to handle things like guardrails, states over multiple sessions, more complex memory systems, etc. Pi and OpenCode have a decently sized codebase whereas especially OpenClaw is quite hefty. Note that I differentiate here between the core app and whatever plugins/extensions a framework might have. I’m not sure it’s fair to count those, but it gives you an idea of how much plugins can add to a framework.\nAlthough they are all coding agents, Hermes and OpenClaw focus more on the “personal assistant” use case rather than the other two frameworks. That’s not an easy thing to do which makes their codebases a bit bigger:\nAs such, all four harnesses share a “Coding“ core that can read/edit/execute code. Hermes and OpenClaw have an additional “Personal Assistant“ layer that allows for chat connectors (like Slack), personal memory, scheduled wake-ups,…"
+   }
+  },
+  {
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "hn_url": "https://news.ycombinator.com/item?id=50712416",
+   "hn": {
+    "title": "Hetzner Inference API",
+    "points": 529,
+    "comments": 174
+   },
+   "comments": [
+    {
+     "author": "michaelanckaert",
+     "replies": 9,
+     "text": "This is really great for European companies who want a reliable, EU only interference partner. Hetzner has built great credibility with their customers over the years.\nI've been using OpenRouter for quite some time but the fact that plenty of providers used by OR are of less than clean reputation makes this a no brainer for me.\nLet's hope they start adding more models (Deepseek and Kimi come to mind) in the coming months!"
+    },
+    {
+     "author": "phillc73",
+     "replies": 4,
+     "text": "While this is interesting, for example Kolibri 1 being offered, it's not actually all that cheap and the obvious Deepseek-4.1 Flash 1017 doesn't appear to be an option.\nCompare the Hetzner prices with another European inference provider like Entrim, who is cheaper and does offer 1017. Plus, they're from Slovenia. Cheering the little guy.\n[1] https://entrim.ai/pricing/"
+    },
+    {
+     "author": "ddtaylor",
+     "replies": 1,
+     "text": "This is neat because I am using Hetzner now due to US availability and pricing being so poor. It seems like a nice option to have the ability to use the same billing and stuff.\nI'm enjoying this simplified interface. I like that they kept it simple with how they describe the embedding support and compatibility. Their support for caching seems simple.\nI have been enjoying OpenRouter since they launched, but the company grew fast and then got acquired by Stripe with some growing pains that I…"
+    },
+    {
+     "author": "michaelbuckbee",
+     "replies": 0,
+     "text": "I like how they list out the cached and non-cached prices as well. Its my understanding that a lot of the OpenRouter based \"cheap\" inference providers kill the caching to keep costs low on paper, but this jacks up the actual runtime costs."
+    },
+    {
+     "author": "rmoriz",
+     "replies": 1,
+     "text": "They are one of the very few providers offering the Kolibri 1 model without upfront costs/usage commitments. Kolibri 1 a regional model released by https://aleph-alpha.com/kolibri/"
+    }
+   ],
+   "article": {
+    "url": "https://www.hetzner.com/ai/inference-api/",
+    "status": "ok",
+    "title": "AI Inference API hosted in the EU",
+    "chars": 8859,
+    "text": "Hetzner Inference API\nOpenAI-compatible\nAI inference\nKeep full control with the Hetzner Inference API. Use the latest open-weight models at transparent prices with zero data retention.\nGet started with AI inference\nRead the docs\nFour reasons to choose Hetzner\nEfficient models\nOpen weight\nFair prices\nTo the price calculator\nFor developers\nOpenAI-compatible\nReady to go\nWith our tutorials\nAI inference on your terms\nYou decide what your AI project will look like and how much it will cost. Choose the right plan and pay only for what you actually use—with no subscription fees or hidden costs. Your data stays in the EU and is neither stored nor shared.\nZero data retention\nWe do not store chat histories or generated output. None of this is used for training purposes.\nHosted in Europe\nWithout exception, the models run in our own data centers: GDPR-compliant and ISO 27001-certified.\nCost control\nYou can see how much your usage costs at any time, and you can set your own upper limit using usage limits.\nPrompt caching\nHere's where you can save money: For recurring prompts, we charge a much lower rate for your input tokens.\nOpen-weight models\nWhether you're looking for an all-rounder or a specialized model, you'll find the right fit here. Openly available, no lock-in.\nReady to go\nCreate an API token in the Hetzner Console, select a model, and get started right away.\nModel\nWe count everything you send to the model (prompts, attachments, chat history) as input tokens and bill you per million tokens.\nThe model’s responses are calculated as output tokens. The price is calculated per million output tokens.\nActions\nGLM 5.3 Flash\nChat, code, vision\n€ 0.1000, excl. VAT\n/mio. tokens\n€ 0.0250, excl. VAT\n/mio. tokens cached\n€ 0.4000, excl. VAT\n/mio. tokens\nCreate API-token: GLM 5.3 Flash\nGLM 5.3\nChat, code\n€ 0.6300, excl. VAT\n/mio. tokens\n€ 0.1580, excl. VAT\n/mio. tokens cached\n€ 2.5200, excl. VAT\n/mio. tokens\nCreate API-token: GLM 5.3\nKolibri 1\nChat, code\n€ 0.0700, excl. VAT\n/mio. tokens\n€ 0.0180, excl. VAT\n/mio. tokens cached\n€ 0.2800, excl. VAT\n/mio. tokens\nCreate API-token: Kolibri 1\nBGE M3\nEmbedding\n€ 0.0100, excl. VAT\n/mio. tokens\nfree\nCreate API-token: BGE M3\n100% renewable grid electricity\nWaterless cooling\nHosted in Europe\nGLM 5.3 Flash\nAs of 11-2026\nTasks\nChat, code, vision\nDeveloper: zai-org\nParameters\n320B\nContext window\n1,048,576 tokens\nInput\nText, Image\nOutput\nText\nAPI compatible\nOpenAI\nOur interface is compatible with the OpenAI API. That way, you can easily move projects that use the OpenAI format without rewriting your code from scratch.\nAnthropic\nOur interface is compatible with the Anthropic API. That way, you can easily move projects that use the Anthropic format without rewriting your code from scratch.\nPrice optimization\n€ 0.0250, excl. VAT\n/mio. tokens\nCached input\nPrice\nInput\n€ 0.1000, excl. VAT\n/mio. tokens\nOutput\n€ 0.4000, excl. VAT\n/mio. tokens\nCreate API-token: GLM 5.3 Flash\nGLM 5.3\nAs of 11-2026\nTasks\nChat, code\nDeveloper: zai-org\nParameters\n753B\nContext window\n1,048,576 tokens\nInput\nText\nOutput\nText\nAPI compatible\nOpenAI\nOur interface is compatible with the OpenAI API. That way, you can easily move projects that use the OpenAI format without rewriting your code from scratch.\nAnthropic\nOur interface is compatible with the Anthropic API. That way, you can easily move projects that use the Anthropic format without rewriting your code from scratch.\nPrice optimization\n€ 0.1580, excl. VAT\n/mio. tokens\nCached input\nPrice\nInput\n€ 0.6300, excl. VAT\n/mio. tokens\nOutput\n€ 2.5200, excl. VAT\n/mio. tokens\nCreate API-token: GLM 5.3\nKolibri 1\nAs of 11-2026\nTasks\nChat, code\nDeveloper: Aleph-Alpha\nParameters\n78B\nContext window\n262,144 tokens\nInput\nText\nOutput\nText\nAPI compatible\nOpenAI\nOur interface is compatible with the OpenAI API. That way, you can easily move projects that use the OpenAI format without rewriting your code from scratch.\nAnthropic\nOur interface is compatible with the Anthropic API. That way, you can easily move…"
+   }
+  }
+ ]
+}

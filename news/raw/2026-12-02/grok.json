@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-02",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-02.json",
+ "fetched_at": "2026-12-01T23:55:54+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:33:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 8,
+  "ok": 8,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Amazon launches Ergo open-weights model for agentic coding",
+   "category": "model_infra",
+   "event_time": "2026-12-01T12:00:00Z",
+   "primary_url": "https://www.aboutamazon.com/amazon-ergo",
+   "facts": [
+    "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work.",
+    "We’re also excited to be releasing Ergo as a fully open-weights model.",
+    "Ergo ranks first among U.S. open-weights models on all seven coding benchmarks we report."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/rowancheung/status/2127892142786015439",
+     "official": false,
+     "author": "@rowancheung",
+     "check": "ok",
+     "created_at": "2026-12-01T22:26:35Z",
+     "text": "A ton of AI announcements from Meta, Google, OpenAI, Anthropic, and Nvidia in the past 48 hours.\n\nHere's everything going on in AI right now:\n\n1. Meta opened orders for the $299 Muse Charm, a palm-sized gadget that runs its Muse agent without a phone. OpenAI's Jony Ive device isn't due until 2027, so Meta gets a clear run at the holidays... I've also got early access to one and will share my candid thoughts soon!\n\n2. Jensen Huang told leaders of 2 House committees \"I do not believe that I ever provided sensitive or confidential information\" to suspected Chinese spy Alice Huang, in a closed-door interview today. Semafor also reported that Nvidia is considering \"expanding or replacing\" members of its board.\n\n3. Google DeepMind released CellGemma, a free AI model that predicts what a drug will do to a human cell before anyone runs an experiment. Its picks already helped an immune therapy kill cancer cells that had previously resisted it. Same playbook as AlphaFold -- simulate on a computer first, then save the lab work for the best options. Really exciting to see this one released for free.\n\n4. Sam Altman and Greg Brockman published an essay yesterday calling for industry-wide caps on how far superintelligence can surpass humans. The biggest hurdle is still getting the rest of the industry (China included) on board. ChatGPT launched 4 years ago to the day of this essay!\n\n5. Dario Amodei also published part 2 of \"We Must Pace the Frontier\" yesterday, revealing Anthropic has delayed pretraining of its next model until at least January. Not everyone is buying it though, with David Sacks saying Dario's proposed AI law is written so broadly it would also hit small startups. Notably -- OpenAI and Anthropic both pushed to slow things down on the same day.\n\n6. Anthropic published 4 papers yesterday on findings from an internal Claude model, including a weak spot in the new encryption built to survive future quantum computers. Outside cryptographers called the computing power…",
+     "likes": 260,
+     "retweets": 28,
+     "replies": 55,
+     "views": 37639
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Cursor becomes Grok Build with rewritten Agents Window",
+   "category": "feature_update",
+   "event_time": "2026-11-30T18:30:20Z",
+   "primary_url": "https://grok.com/news/cursor-is-now-grok-build",
+   "facts": [
+    "Today, we’re bringing SpaceXSI’s and Cursor’s AI coding products together under one name: Grok Build.",
+    "The new Agents Window loads faster, uses less memory, and is 3x more responsive.",
+    "Starting December 7, use @Build in place of @Cursor."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/build/status/2127470300136964424",
+     "official": true,
+     "author": "@build",
+     "check": "ok",
+     "created_at": "2026-11-30T18:30:20Z",
+     "text": "Today, Cursor becomes Grok Build.\n\nWe also rewrote it from scratch. It’s 3-10x faster and uses less memory.",
+     "likes": 36531,
+     "retweets": 3390,
+     "replies": 2596,
+     "views": 8877815
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Claude Code 2.1.334 released with model search and security fixes",
+   "category": "feature_update",
+   "event_time": "2026-12-01T22:30:03Z",
+   "primary_url": null,
+   "facts": [
+    "/model shows a search box for lists over 25 that matches model names and IDs, speeding model selection",
+    "GitHub remote sessions block project reads until classifier verdict, preventing unreviewed access",
+    "Failed requests with thinking off are retried without the flag, preventing failures but may let models think"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeCodeLog/status/2127893013254844850",
+     "official": false,
+     "author": "@ClaudeCodeLog",
+     "check": "ok",
+     "created_at": "2026-12-01T22:30:03Z",
+     "text": "Claude Code 2.1.334 has been released.\n\n30 flag changes, 283 CLI changes\n\nHighlights:\n• /model shows a search box for lists over 25 that matches model names and IDs, speeding model selection\n• GitHub remote sessions block project reads until classifier verdict, preventing unreviewed access\n• Failed requests with thinking off are retried without the flag, preventing failures but may let models think\n\nComplete details in thread ↓",
+     "likes": 45,
+     "retweets": 2,
+     "replies": 5,
+     "views": 6933
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "GitHub Copilot CLI v1.0.118 adds concise transcripts and spawn controls",
+   "category": "feature_update",
+   "event_time": "2026-12-01T12:34:00Z",
+   "primary_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+   "facts": [
+    "Show a concise transcript by default: each run of tool calls folds into one row. Ctrl+O steps through collapsed, grouped and detailed views",
+    "Set COPILOT_ALLOW_PROCESS_SPAWN=0 before starting Copilot CLI to prevent its runtime from launching child processes, including shell commands and Git."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/GHCopilotLog/status/2127745825639907759",
+     "official": false,
+     "author": "@GHCopilotLog",
+     "check": "ok",
+     "created_at": "2026-12-01T12:45:11Z",
+     "text": "🚀✨ Copilot CLI v1.0.118 released!\n\n96 features & enhancements in this release\n\nTop features:\n• Show concise transcript by default, folding tool call runs into one row with Ctrl+O to toggle views 📜\n• Add SDK session option to exclude session-owned extensions while keeping other extension sources\n• Support natural-language schedules for /after, /every, and /loop commands with Auto mode set initially ⏰\n• Selecting Default in /agent restores administrator-managed model after custom agent use\n• Preserve project error.log and rotated logs when pointing --log-dir to project log directory\n• Preserve line endings on unchanged lines when Copilot edits mixed LF and CRLF files\n• Keep shell output and timeline entries visible when ! commands emit terminal control sequences\n• CLI footer clears Autopilot limited badge switching from Manual Approval to Assisted Permissions\n• CLI subcommands honor saved proxy settings for plugin install, marketplace browsing, skill add, and update checks\n• MCP sign-in flows continue properly after /new or /clear even if browser tabs remain open\n\nEnhancements:\n• Load correct plugins immediately on plugin settings changes during activation\n• Keep selected custom agent active on agent list refresh despite duplicate display names\n• Keep typed text in prompt box during Copilot Free account setup after setup completion\n• Keep failed tool logs in copilot -p from overwriting text or altering shell prompt appearance\n• Show separate-line warnings on resume for missing directories, invalid URL rules, or launch flags, and clear spinner\n• Turning off IDE auto-connect in /ide takes effect immediately despite IDE reconnects or workspace opens\n• Completed Copilot Fusion turns no longer end with stale 'Compacting conversation history...' notices\n• When editing repo settings with Ctrl+E, list top-level settings unsaved and keep a copy of edits\n• Prevent false MCP server startup errors after folder trust prompts post /cd command\n• The /settings unset command…",
+     "likes": 9,
+     "retweets": 0,
+     "replies": 1,
+     "views": 930
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Source analysis of 11 coding agents shows preference for simple loops over frameworks",
+   "category": "trend",
+   "event_time": "2026-12-01T14:19:58Z",
+   "primary_url": null,
+   "facts": [
+    "not one imports langchain, langgraph, autogen or any agent framework",
+    "none retrieve code with vector embeddings",
+    "SKILL.md skills are now used more than MCP (9/11 vs 8/11)"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/_vmlops/status/2127769680689676558",
+     "official": false,
+     "author": "@_vmlops",
+     "check": "ok",
+     "created_at": "2026-12-01T14:19:58Z",
+     "text": "RESEARCHERS READ THE SOURCE CODE OF 11 CODING AGENTS AND FOUND SOMETHING WILD 🤯\n\nclaude code, codex cli, gemini cli, mistral vibe, openhands, aider, opencode + more\n\nacross ~4 million lines of code:\n\n▫️ not one imports langchain, langgraph, autogen or any agent framework\n▫️ gemini cli doesn't even use google's own\n▫️ none retrieve code with vector embeddings\n▫️ they all run on hand-rolled loops + ripgrep, tree-sitter, glob and markdown context files\n▫️ SKILL.md skills are now used more than MCP (9/11 vs 8/11)\n▫️ codex copied claude code's hook vocabulary word for word\n\nthe best agents are built on simple loops, not frameworks\n\nstill building on langchain..? 🤔",
+     "likes": 16,
+     "retweets": 1,
+     "replies": 15,
+     "views": 1311
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "AWS announces Project C2 for mathematical bug hunting in agentic coding",
+   "category": "tool_launch",
+   "event_time": "2026-11-30T22:30:00Z",
+   "primary_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+   "facts": [
+    "AWS announced Project Code Confidence, or Project C2, which introduces an entirely new bug-hunting technique that leans on mathematical reasoning to unearth flaws that other AI models miss.",
+    "Project C2 has been put to the test across 22 popular open-source software projects and already found numerous flaws, including nine in a widely-used Rust language profiling library.",
+    "It was announced alongside AWS Kiro Crews, a collaborative workspace for coding bots."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/rowancheung/status/2127892142786015439",
+     "official": false,
+     "author": "@rowancheung",
+     "check": "ok",
+     "created_at": "2026-12-01T22:26:35Z",
+     "text": "A ton of AI announcements from Meta, Google, OpenAI, Anthropic, and Nvidia in the past 48 hours.\n\nHere's everything going on in AI right now:\n\n1. Meta opened orders for the $299 Muse Charm, a palm-sized gadget that runs its Muse agent without a phone. OpenAI's Jony Ive device isn't due until 2027, so Meta gets a clear run at the holidays... I've also got early access to one and will share my candid thoughts soon!\n\n2. Jensen Huang told leaders of 2 House committees \"I do not believe that I ever provided sensitive or confidential information\" to suspected Chinese spy Alice Huang, in a closed-door interview today. Semafor also reported that Nvidia is considering \"expanding or replacing\" members of its board.\n\n3. Google DeepMind released CellGemma, a free AI model that predicts what a drug will do to a human cell before anyone runs an experiment. Its picks already helped an immune therapy kill cancer cells that had previously resisted it. Same playbook as AlphaFold -- simulate on a computer first, then save the lab work for the best options. Really exciting to see this one released for free.\n\n4. Sam Altman and Greg Brockman published an essay yesterday calling for industry-wide caps on how far superintelligence can surpass humans. The biggest hurdle is still getting the rest of the industry (China included) on board. ChatGPT launched 4 years ago to the day of this essay!\n\n5. Dario Amodei also published part 2 of \"We Must Pace the Frontier\" yesterday, revealing Anthropic has delayed pretraining of its next model until at least January. Not everyone is buying it though, with David Sacks saying Dario's proposed AI law is written so broadly it would also hit small startups. Notably -- OpenAI and Anthropic both pushed to slow things down on the same day.\n\n6. Anthropic published 4 papers yesterday on findings from an internal Claude model, including a weak spot in the new encryption built to survive future quantum computers. Outside cryptographers called the computing power…",
+     "likes": 260,
+     "retweets": 28,
+     "replies": 55,
+     "views": 37639
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Grok Build CLI receives updates to v1.0.99 with new features and fixes",
+   "category": "feature_update",
+   "event_time": "2026-12-01T21:35:07Z",
+   "primary_url": null,
+   "facts": [
+    "Workflow can now be named in `--tools` and `--disallowed-tools` in Grok Build 2.0.",
+    "Long messages waiting for a subagent now appear in full in the queue.",
+    "The Grok Build 2.0 installer creates a `cursor-agent` command when that name is free."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/GrokInsider/status/2127879187453051041",
+     "official": false,
+     "author": "@GrokInsider",
+     "check": "ok",
+     "created_at": "2026-12-01T21:35:07Z",
+     "text": "Grok Build CLI just got an update with v1.0.99! 🚀\n\nChangelog v1.0.99\n\nFeatures:\n• Workflow can now be named in `--tools` and `--disallowed-tools` in Grok Build 2.0.\n• Long messages waiting for a subagent now appear in full in the queue.\n• `grok about` now shows version, account and system details in text or JSON.\n• `grok generate-rule` now helps create project or user rule files interactively.\n• --api-key and --auth-token flags now work the same as their environment-variable counterparts.\n• `--resume=-N` now resumes the Nth most recent session in the current directory.\n• The Grok Build 2.0 installer creates a `cursor-agent` command when that name is free.\n• The Grok Build 2.0 Windows installer now includes Git.\n\nPerformance:\n• Image attachment checks are now faster for messages with multiple images.\n• Cloud sends (`&`, `grok cloud send`) now upload far less data by asking the server what it already has.\n\nBug Fixes:\n• MCP server sign-in now works with servers that only support client metadata documents.\n• Changing the [auth] command in config now correctly runs the new command instead of reusing an old token.\n• Tool lists from flags and headers now combine the same way with `-p` as without it.\n• Retry prompts no longer leave stray messages in the scrollback when the session is reconnecting.\n• Prompts with attachments now replay their blocks in the original order after a session reload.\n• Startup errors from the background service now give clearer messages when the log tail has no readable lines.\n• A reconnect no longer leaves a \"Subscription upgraded... Retrying\" line when the message was not sent.\n• `grok cloud send` and `&` now explain when this session uses a custom model endpoint and cannot start a cloud session.\n• Opening a session while following the latest output now selects the last reply.\n• Fixed error messages when the Node.js binary for Grok's background service lacks execute permissions.\n• Messages you type while a `&` send is starting now go to the…",
+     "likes": 17,
+     "retweets": 0,
+     "replies": 0,
+     "views": 1050,
+     "quote": {
+      "author": "@GrokInsider",
+      "text": "Grok Build CLI just got an update with v1.0.98! 🚀\n\nChangelog v1.0.98\n\nFeatures:\n• grok plugin marketplace list --format json now works and includes gitUrl, gitRef and scope.\n• Repeated flags are now accepted; switches turn on, single-value flags keep the last value, and tool lists join.\n\nPerformance:\n• Headless mode now starts faster by listing MCP servers without waiting for connections.\n\nBug Fixes:\n• MCP sign-in URLs are now easier to copy when running over SSH or inside tmux.\n•…"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Developers discuss tiers of coding agents from local to cloud",
+   "category": "discussion",
+   "event_time": "2026-12-01T00:01:00Z",
+   "primary_url": null,
+   "facts": [
+    "i put 33 agents and apps on this chart, how well they run with a model on your own gpu on one axis and how much they get done on the other",
+    "local first: hermes, pi, opencode",
+    "cloud only: claude code, cursor"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/sudoingX/status/2127553513592856811",
+     "official": false,
+     "author": "@sudoingX",
+     "check": "ok",
+     "created_at": "2026-12-01T00:01:00Z",
+     "text": "tiers of coding agents that ship real work, from local to cloud\n\ni put 33 agents and apps on this chart, how well they run with a model on your own gpu on one axis and how much they get done on the other\n\n> local first: hermes, pi, opencode\n> local with setup: cline, roo code\n> near the line: deepseek harness\n> cloud first: kimi code, grok build\n> cloud only: claude code, cursor\n\nthe chat apps sit at the bottom as toys for coding, local or cloud\n\nwhere does yours land anon",
+     "likes": 46,
+     "retweets": 5,
+     "replies": 26,
+     "views": 5727
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

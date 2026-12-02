@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-03",
+ "runs": [
+  {
+   "started_at": "2026-12-02T23:58:18+00:00",
+   "seconds": 3.2,
+   "python": "3.11.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 8,
+   "articles_ok": 8,
+   "articles_error": 0,
+   "articles_skipped": 0,
+   "hn_ok": 4,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "8/8 bài gốc ok (0 bỏ qua), 4/4 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 3.2s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "article": {
+    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+    "status": "ok",
+    "title": "Run Claude on premises via AWS AI Factories | Claude by Anthropic",
+    "chars": 4628,
+    "text": "Run Claude on premises via AWS AI Factories\nAccess Claude’s family of models in your own data center, on infrastructure built and operated by AWS.\nCategoryProduct updates\nProductClaude Platform\nDateDecember 2, 2026\nReading time3 min\nShare\nClaude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.\nBuilt for regulated and sovereign workloads\nCustomers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.\nClaude via AWS AI Factories removes these barriers, so you can:\nAccess Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs.\nKeep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available.\nLet AWS handle the infrastructure: AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use.\n“At Akbank, we see significant potential for Claude running on AWS in our data centers to create value across our business by helping our teams resolve customer requests faster and better manage risk. Like other banks in Türkiye, Akbank operates under strict local regulations on where its systems and data must reside. We see AWS AI Factories as an important opportunity to build the sovereign infrastructure we need in Türkiye to help shape the future of AI-powered banking in our region.”\nGökhan Gökçay, Executive Vice President\n“Law firms in Brazil face strict professional confidentiality obligations and data protection rules, so many need sensitive client data to stay within their own data centers. At Forlex, we build AI for the legal sector, where our customers’ most confidential information has to stay under strict control. AWS’s expertise in deploying and operating AI Factories makes it a natural next step in our partnership, letting us scale with confidence and bring frontier AI like Claude to high-stakes legal work without compromising data sovereignty.”\nDaniel Bichuetti, Co-CEO & CTO\nGet started\nClaude via AWS AI Factories is available in approved geographies. Contact your Anthropic account team about using Claude via AWS AI Factories for workloads where regulatory, security, or data sovereignty rules require data to stay in your data center.\n*Amazon is an investor in Anthropic.\nRelated articles\nExplore more product news and best practices for teams building with Claude.\nArticleDec 2, 2026\nClaude Managed Agents for Amazon Bedrock is now available in public preview\nBuild and deploy agents with Claude under the AWS governance controls you already use on Bedrock.\nClaude Managed…"
+   }
+  },
+  {
+   "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+   "article": {
+    "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+    "status": "ok",
+    "title": "Varlock is joining Cloudflare | Cloudflare Blog",
+    "chars": 5124,
+    "text": "Security\nAcquisitionsCloudflare WorkersDeveloper PlatformSecurity\nDecember 2, 2026\nVarlock is joining Cloudflare\nTheo Ephraim and Brendan Irvine-Broque\n4 minute read\nCan you keep a secret? Varlock, the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone.\nSecrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration. Coding agents turned this fragile chore into an immediate security risk. Together, we are investing in an open standard for environment configuration and bringing Varlock’s first-principles approach to Cloudflare Secrets Store and the rest of Cloudflare's Developer Platform.\nWhy environment variables needed a schema\nTo figure out which environment variables an application needs, you usually piece together clues from a stale .env.example file, a README, custom validation code, and comments scattered across the repository. Sensitive API keys sit in plaintext .env files on developer laptops, move over chat messages, and end up copied into multiple dashboards. Rotating a key becomes a chore teams put off until something leaks.\nVarlock replaces .env.example with a .env.schema file that you commit to Git. It uses JSDoc-style decorator comments (such as # @required) to declare types and rules, and a new function syntax to securely load secrets from external vaults or encrypted local files:\n# @plugin(@varlock/1password-plugin)\n# ---\n# @type=url\nAPI_URL=https://api.example.com\n# @required @sensitive @type=string(startsWith=sk_)\n# @docs(https://docs.stripe.com/keys)\nSTRIPE_SECRET_KEY=op(\"op://prod/stripe/secret-key\")\nThis new schema layer adds a ton of value: validation, type safety, secure declarative loading, and most importantly — a single source of truth. It adds many additional security guardrails, and gives your agents a safe way to interact with your environment variables without leaking values. All of this is great for humans (especially teams) and their agents.\nWhat this means for Varlock\nVarlock isn't going anywhere. With the recent acquisitions of Astro and VoidZero (the team behind Vite, Oxc, and more), Cloudflare has a proven track record of supporting open source dev tools for the common good and staying neutral. Varlock will remain open source (MIT license) and is committed to being a flexible open toolkit, with first-party plugins for the most popular secret vaults and frameworks.\nMuch of the Varlock roadmap will not change. Better agentic workflows, deeper language support outside of JavaScript, better native encryption utilities, and SOPS-style team vaults without any external backend are all in the works.\nBut the effort that would have gone into a hosted Varlock solution (which was obviously going to be built on Cloudflare!) will now be redirected into Cloudflare Secrets Store and improving config and secret handling across Cloudflare's platform. We have big plans in store, and can't wait to get them shipped.\nWe also want .env.schema and the @env-spec syntax to outgrow Varlock itself. We want to push this as an open standard to be integrated into a wide range of technologies. This will require help from outside Cloudflare, so if you are interested, please get in touch!\nSecrets in the age of AI\nWhile these problems are not new, the rise of agents and AI-powered development has amplified them to the point they cannot be ignored. We are dealing with more code and more secrets than ever before. Using AI introduces whole new classes of exploits, like prompt injection, while also accelerating the pace of traditional vulnerabilities and supply chain attacks. At the same time, a new wave of builders using AI tools is encountering API keys for the first time.\nThis means that secrets management, identity, and access all need to be rethought entirely for this new agentic…"
+   }
+  },
+  {
+   "url": "https://engineering.moab.com/posts/subminute-ci/",
+   "hn_url": "https://news.ycombinator.com/item?id=50732761",
+   "hn": {
+    "title": "Subminute CI",
+    "points": 124,
+    "comments": 46
+   },
+   "comments": [
+    {
+     "author": "brennerm",
+     "replies": 2,
+     "text": "Quick shameful plug because it fits the topic very well. I'm currently building pipescan, a tool to gather insight about your CI pipelines and visualize the data. The goal is to easily identify the jobs/step that yield the most potential for improvements.\nIt's currently in beta and only supports Github Actions, but I'm actively working on supporting other CI systems such as Gitlab CI, Jenkins, etc.\nHave a look at the demo and feel free to give a try with your repo.\nSite:…"
+    },
+    {
+     "author": "Kinrany",
+     "replies": 2,
+     "text": "I'm surprised they measure the median time. It would be a very bad CI setup if 60% of runs were taking one second and 40% were taking one hour."
+    },
+    {
+     "author": "bobjordan",
+     "replies": 0,
+     "text": "My main project now has a pytest suite with over ~75,000 tests. I had to shut off the github actions and just rely on using a local 10+yr old workstation with an Intel Xeon E5-2696 v4 with 22 cores and 44 threads for our testing. Paying for a VM with similar compute is priced nuts right now while this system can be built for hundreds of dollars. This local test rig is constantly utilized and well worth the one-time investment."
+    },
+    {
+     "author": "jwilliams",
+     "replies": 1,
+     "text": "One other approach I’ll throw in the mix too: Using git trailers to avoid repeated work.\nhttps://jonathannen.com/abusing-git-trailers/"
+    },
+    {
+     "author": "iveqy",
+     "replies": 2,
+     "text": "caching in a CI is terribly hard to do correct. Specially if you can't trust all code starting a CI run. It's really easy to end up with poisonous cache.\nApart from that managing hardware bugs is a pita. Your build manifest should be able to tell which hardware built what code, I bet most cache solutions can't share that information."
+    }
+   ],
+   "article": {
+    "url": "https://engineering.moab.com/posts/subminute-ci/",
+    "status": "ok",
+    "title": "Subminute CI - Moab Engineering Blog",
+    "chars": 5787,
+    "text": "Nov 27, 2026\nSubminute CI\nByMoab Engineering\nOver a weekend in August, we migrated our entire codebase to a monorepo and brought its median CI time to under 1 minute.\nWe've held it there, while significantly increasing our test count.\nMoab's product is an enterprise resource planning (ERP) system for equipment businesses. Our customers rely on it as their financial source of truth.\nIn the early days of Moab, fast CI was easy. With a small codebase using pytest and xdist on a GitHub Actions runner, CI can complete in under a minute. The hard part is keeping it fast while scaling. Moab now powers some very large businesses. Our codebase contains millions of lines of code, and the quantum of tests we had added to ensure correctness at scale considerably slowed down CI. In advance of publishing this post, we tried running our CI on GitHub Actions using our initial pytest and xdist setup. We'd like to tell you how long it took to complete, but the initial run timed out after 3 hours.\nFast CI shortens our iteration loop, especially for our agents. Most engineers are now juggling tens of project threads, and CI is the bottleneck on closing each one out. With fast CI, we can respond to customer requests, fix bugs, and generally ship the broad range of capabilities required for an ERP extremely quickly.\nApart from the obvious benefits, fast CI is meaningful as it's a sort of internal diagnostic test for technical understanding and team alignment. Lowering CI time requires understanding every layer of the stack. Any team can claim they do, but this exercise shows some hard proof. Keeping it low requires total team alignment, since any one engineer can degrade the objective by pushing aberrantly slow tests. We think CI time is one of the best proxies for engineering culture.\nOur stack is AWS, Terraform, Python, Flask, SQLAlchemy, Postgres, and React.js with TypeScript. We achieved subminute CI by collectively sweating every second of wasted time at every layer of the stack.\nInspired by Boris Cherny's claimed use of Fable to reduce CI time, we used LLMs to uncover many of these optimization opportunities.\nThe changes we made follow four themes: Parallelism, Caching, Hardware, and Elimination.\nParallelism\nMore than anything, this keeps our CI time flat as our test count rises.\nWe initialize our app, freeze it, and then fork it to match the number of available vCPUs in the runner pool.\nUnit tests are distributed across runners using execution time metrics from previous runs. Within each runner, the tests are distributed among processes using the Longest Processing Time heuristic. Tests without time metrics are deterministically spread out across runners using hash partitioning.\nWe also minimize interdependence between actions in the CI workflow. We run every check as a separate job. If jobs in the critical path don't have to be sequential, we make sure that they aren't.\nCaching\nWe attach a storage volume to test runners that persists data across executions. We use this scheme to save on both repeated computation and network requests.\nWe have a git mirror of our application code on the disk, avoiding a full GitHub checkout. Now each run only requires a shallow fetch from GitHub.\nDocker images live on the disk as well, avoiding a lot of build time. We have a job to bake new images as needed. We restart Docker with the entire Docker data root directory coming from the disk. We warm the disk by running reads on the Docker images and application source code, so subsequent reads hit loaded pages.\nA snapshot of the development database lives in Amazon S3. Pulling the snapshot avoids DDL operations to construct the schema and reduces time spent loading fixtures. Migrations are applied to this snapshot if the PR contains them.\nHardware\nWe use a vendor to access fast runners.\nThe time between a code push and the runner starting to execute can add a significant amount of CI time. Most of our jobs use 16 vCPU Ubuntu x64 runners and start within 8 to…"
+   }
+  },
+  {
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "article": {
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "status": "ok",
+    "title": "Bringing dots to more people in ChatGPT | OpenAI",
+    "chars": 10867,
+    "text": "December 2, 2026\nProduct\nBringing dots to more people in ChatGPT\nNow with ChatGPT Plus, you get a remarkably capable, proactive assistant.\nWe’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.\nDots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask.\nIn everyday life, your dot will:\nSave you money by catching an unexpected increase in your internet bill and look for a better deal.\nNotice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve.\nKeep an eye out for apartments across websites that match your budget and preferences.\nSpot a scheduling conflict at the volunteer event you’re organizing and help rearrange shifts.\nHelp you build a website and create a launch video to get your side hustle off the ground, then keep looking for leads as your business grows.\nAt work, that same proactive help means your dot can:\nFind a promising lead overnight and help you tailor your pitch, update your deck, edit a short demo, and identify a partner who could help you win the deal.\nFlag a bug that could disrupt your launch and help fix it before your announcement goes out.\nKeep your sales pipeline moving by tracking what you’ve promised each prospect, flagging deals that go quiet, and drafting follow-ups that pick up where you left off.\nYour dot spots what needs to be done and helps take care of it, so you can focus on what matters to you.\nWe’re also rolling out an updated mobile experience for all Plus, Pro, and Business users that makes it faster to get to your dot and the parts of ChatGPT you use the most. You can pin your favorite features to the tab bar, and click into the new More tab to discover more of what ChatGPT can do.\nWhat’s new in dots\nSince introducing dots in September⁠, we’ve expanded the family of models that power them and made them faster and more reliable. Your dot is better at following your instructions and remembering how you like to work. Your dot is also better at knowing when to follow through and when to check in. It’s less likely to ask for permission you’ve already given while still checking with you before taking important actions – so it acts on your terms.\nWe’ve also added new ways to see what your dot is working on, let it check out for you, and reach it throughout your day.\nSecurely log in and check out. Signing into websites on your dot’s cloud computer is now much smoother and more reliable. With your approval, your dot can fill in a login saved in your personal 1Password vault or ChatGPT’s Password Manager. It can also complete a purchase and check out for you with ChatGPT Wallet, which we built in partnership with American Express, Chase, Mastercard, and Visa. You review and approve every purchase, and Wallet keeps your actual card details private from both your dot and the business. Wallet is available to ChatGPT Plus and Pro users in the U.S.\nReach your dot in more places. Today, you can reach your dot in ChatGPT or Slack, call it in ChatGPT or through Apple CarPlay, or text it via iMessage or RCS if you’re an eligible Pro user. Soon, your dot will have its own email address. So you’ll be able to forward a quote in an email and get answers about how it compares to other options, or CC it on a scheduling thread to find a time that works for everyone. We’re also working on letting your dot help you in meetings, to take notes, answer your questions privately or proactively flag issues as the meeting happens, and get started on follow-ups while you’re still talking.\nSee what your dot is working on. Tap your dot’s profile in the ChatGPT app to…"
+   }
+  },
+  {
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "hn_url": "https://news.ycombinator.com/item?id=50710269",
+   "hn": {
+    "title": "Clairic and Clairic-flash are now open-weight",
+    "points": 319,
+    "comments": 62
+   },
+   "comments": [
+    {
+     "author": "Koffiepoeder",
+     "replies": 5,
+     "text": "For local OCR, after quite some fiddling, for me the best result currently seems to converge on this custom pipeline:\n0) some preprocessing steps (contrast/brightness)\n1) layout detection by paddle [0]\n2) layout detection by granite docling heron [1]\n3) a smart merging algorithm, eg non overlapping surface maximization. Just ask your llm and iterqte a bit.\n4) Custom models for table areas [3] and text nodes [4]\n-\n5) Optional: postprocessing with gemma for structured output\nI am now reaching…"
+    },
+    {
+     "author": "datadrivenangel",
+     "replies": 1,
+     "text": "Very excited for Extraction models to catch on, as decision models helped remind developers that not everything needs to be agentic LLM calls."
+    },
+    {
+     "author": "kingcauchy",
+     "replies": 2,
+     "text": "I’d love to see an moe qwen version or the smaller qwens as the backbone since running it locally would be much nicer with those\nI’m excited to try this out with an ocr pipeline using a lightweight decision engine (not decision model) to route to either general ocr or know table schema extraction) like in legal where you know evidence might satisfy some schema but other stuff is just pdfs"
+    },
+    {
+     "author": "ravipatip",
+     "replies": 0,
+     "text": "Really appreciate Cloudflare making these models open-weight. Great to see an Infra company actively contributing to a more open and accessible AI ecosystem."
+    },
+    {
+     "author": "sarkarghya",
+     "replies": 2,
+     "text": "Well im a little surprised that it is so cheap.\nAccording to the announcement 1080 × 1920 px = 2,042 input tokens and a receipt would just cost $0.00049 @ $0.24 per million. Or like 1000 pages is like $0.49\nThat is like 8x cheaper than something like Mistral OCR 4.1 @ $4 per 1000 pages\nThe benchmarks also look good. have to try it out"
+    }
+   ],
+   "article": {
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "status": "ok",
+    "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team | Cloudflare Blog",
+    "chars": 8275,
+    "text": "Open SourceWorkers AI\nAIDevelopersMachine LearningOpen SourceWorkers AI\nNovember 18, 2026\nAn updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team\nAlex Reneau, Michelle Chen, and Kevin Flansburg\n6 minute read\nCloudflare has become a neolab. We’re building our own frontier AI models for our customers and the open-source community.\nToday, we’re announcing two open-weight model releases:\nWe’re introducing an updated version of Clairic. Since the preview, we’ve improved extraction from complex documents including images and PDFs (new!), with more reliable handling of tables, lists, and dates, and better grounding of answers in the source material.\nWe’re introducing Clairic-flash, a lighter, faster version of Clairic that delivers strong extraction and prediction performance in a compact, 9-billion-parameter model.\nBoth extraction models are hosted on Workers AI and full open weights are available on Hugging Face.\nWe’re also excited to re-introduce ourselves as the Workers AI superintelligence team, the frontier AI research team behind Clef, Clairic, and lots more in the works. This team is working quickly to push the AI frontier and build useful models for Cloudflare’s customers and the open source community.\nA new version of Clairic: redesigned after the preview release\nSince announcing Clairic in preview, we have received a ton of use cases and helpful feedback on how customers wanted to use an extraction model. We heard about use cases ranging from extracting data from images like receipts to reading values from support tickets. We knew that we wanted extraction to be the clear focus for the model, so it had to excel at reading from unstructured data.\nWe decided to go back to the drawing board with Clairic and redesigned our architecture, differentiating this new version of Clairic from our preview release. For ordinary text and number extraction fields, we now use parallel slot autoregressive generation instead of a single forward pass. Each field uses the tokens it has already written to choose its next token, then stops at its own end marker. All the fields advance together in the serving batch, still giving lightning-fast latency per request. This boosted our accuracy in extraction for both text and images, and the trade-off in accuracy offsets the small latency cost. For computation, estimation, and extraction use cases, we trained special heads that can handle estimates, forecasts, durations, calculated dates, and explicit arithmetic.\nAlthough the model architecture evolved, we kept the parts of the typed API interface that make the answers useful: confidence scores, character spans, and probabilities are still intact with every request. The model is still incredibly fast and cheap. From the evals below, you can see how our newer versions of Clairic have greatly improved on extraction across text, images, PDFs, and more.\nEval\nClairic-preview\nClairic\nClairic-flash\nD1.2 + OCR\nScaleDown\nFresh text fields, 96 requests\n295/336\n335/336\n328/336\n304/336\n259/336\nInternal eval (mchen) - mixed-input fields, 36 requests\n207/226\n221/226\n213/226\n116/226\n156/226\nTracked customer assertions, 139 request shapes\n1,033/1,263\n1,263/1,263\n1,263/1,263\n973/1,263\n653/1,263\nSynthetic receipt fields in text and images\n369/576\n576/576\n576/576\n397/576\n280/576\nThere are no public extraction benchmarks yet, but we ran our internal evals for other emerging extraction models on the market, such as Liquid AI’s D1.2 (pipelined with Apple Vision for optical character recognition) and Scaledown’s Extract. Our Clairic models excel across extraction use cases, but take these evals as directional guidance since they are self-reported. We wanted to show an illustrative picture of how Clairic is performing across generalized extraction use cases and celebrate the fact that other companies are releasing extraction models as well — confirming our original hypothesis that extraction was a pain point for LLM users…"
+   }
+  },
+  {
+   "url": "https://code.claude.com/docs/en/changelog",
+   "article": {
+    "url": "https://code.claude.com/docs/en/changelog",
+    "status": "ok",
+    "title": "Claude Code changelog - Claude Code Docs",
+    "chars": 1161760,
+    "text": "Getting started\nClaude Code changelog\nRelease notes for Claude Code, including new features, improvements, and bug fixes by version.\nThis page is generated from the CHANGELOG.md on GitHub. Longer releases are grouped by type of change, with long lists of improvements and bug fixes collapsed.\nRun claude --version to check your installed version.\nDecember 1, 2026\nAdded\nAdded a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)\nWindows: Added /desktop and claude --desktop on Arm computers\nAdded an Auto-compact window row to /config to see and change the size that /autocompact sets\nSelf-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages\nAdded placement: \"full\" and Client autoFocus so a mod’s pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start\nAdded cacheWrite5m, cacheWrite1h and, for Haiku 5.5, longPrompt to modelPricing, and cache_write_5m, cache_write_1h, long_prompt to gateway pricing.overrides; old keys still work\nAdded folder-level REVIEW.md support to /code-review: local reviews also follow REVIEW.md files in folders above a committed change\nGateway: Added claude gateway --config <file> --check config to check a config file without starting, and a start now reports a bad managed policy before it connects to Postgres\n[VSCode] Added an “Open diff” link to edit and write permission cards in chats opened from the session list, except in the new look\n[VSCode] Added Remove, Edit and Send now for queued messages in the new look\n[VSCode] Added a Try again button under replies that failed on a server error, overload or lost connection, in the new look\n[VSCode] Added Quote and Side question for text selected in a reply, as buttons, in the right-click menu and in the Command Palette, in the new look\n[VSCode] Added a button in the new look that jumps back to the bottom of the conversation after scrolling up\n[VSCode] Added a count of changed lines in the chat header and a “Review Session Changes” command that open the files Claude edited in a session in one diff tab\n[VSCode] Added Mermaid diagrams in Claude’s replies in the new look, with Show source to read their text and a button that opens them in an editor tab\n[VSCode] Added a box at the start of each scheduled task round in the new look, with its time and prompt\n[VSCode] Added “Turn off new look…” to the command menu of the new look\n[VSCode] Added Ctrl+Shift+Enter (Cmd+Shift+Enter on macOS) for the “allow more” answer of a permission prompt where it asked for a click, and made its ignored-key notices reach VoiceOver sooner\n[VSCode] Added a row in the new look that shows when Claude is still writing a file, an edit or a command\n[VSCode] Added a dot on the Session history button and a “Needs input” label in the history, in the new look, for a session you switched away from that is waiting for you\n[Claude Code on the web] Added a Git providers setting, off by default, that lets Team and Enterprise Owners limit which GitHub organizations and personal accounts can be linked to their organization\n[Claude Code on the web] Added One-time and Custom to the frequency menu in the New scheduled task dialog, so a cloud Claude Code task can run once or on a cron schedule\n[Claude Code on the web] Added a confirmation before Rewind in a cloud session, where there’s no Undo, with a “Don’t show again” option\n[Claude Code on the web] Added the environment and machine names and IDs to /status in your sessions on self-hosted environments, with a copy button for each ID\n[Claude Code on the web] Added a confirmation before regenerating or deleting a scheduled task’s API token\n[Claude Code on the web] Added a warning in a self-hosted environment’s admin details when some runners are too old for a model; it names the model and the minimum Claude Code version\n[Claude Tag]…"
+   }
+  },
+  {
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "hn_url": "https://news.ycombinator.com/item?id=50733215",
+   "hn": {
+    "title": "AI adoption is an org design problem",
+    "points": 104,
+    "comments": 79
+   },
+   "comments": [
+    {
+     "author": "_pdp_",
+     "replies": 2,
+     "text": "I genuinely think some people won't want to work this way, and others will find it hard. Even if you put the ethics of AI aside, directing agents is a job it won't suit everyone.\nManaging 50 or more agents at once can be overwhelming. Even if the agents do all the work, someone still has to give them direction and intent. That's a small fraction of the total work, but at scale it can still be more than most people deal with today.\nI used to think the idea of netrunners in cyberpunk was…"
+    },
+    {
+     "author": "gridspy",
+     "replies": 1,
+     "text": "Perhaps the engineers resisting AI adaptation have a good point, beyond protecting their own jobs?\nI believe translating requirements into specs and doing code review is no faster or easier than just coding myself.\nJust because Agents make terrible products quickly does not mean they make good products faster. Especially when Engineers only use AI to help (review, research), but not to replace engineers."
+    },
+    {
+     "author": "shermantanktop",
+     "replies": 4,
+     "text": "> The simplified origin story of AWS, the first public cloud, is that it grew out of Amazon’s own internal infrastructure struggles supporting the rapidly growing and high-agency product teams, eventually releasing services like S3 and EC2 to the public.\nThat story has been thoroughly debunked."
+    },
+    {
+     "author": "doitLP",
+     "replies": 3,
+     "text": "Yes I think we’re all seeing this.\nRight now the only thing keeping me in my current position is organizational and process inertia. Big reorgs are coming, unless we want a smaller more agile competitor without all the cruft catches up and surpasses us. The problem is we can hardly start to figure out best practices before the next model release comes out and moves the goalposts again."
+    },
+    {
+     "author": "mikece",
+     "replies": 3,
+     "text": "The case against mandates is convincing but has squat to do with AI per se; it leaves open what leadership should do when it believes something valuable is going undiscovered. The pilot-and-share approach is reasonable: seed a few early-adopter teams, protect their time to experiment, and reward outcomes over usage. But what do you do with \"employees haven't found the benefit yet\" or those who say \"we tried it and it doesn't help\" -- do you merely encourage them some more? Cramming it down…"
+    }
+   ],
+   "article": {
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "status": "ok",
+    "title": "AI Adoption is an Org Design Problem - by Kevin Mannix",
+    "chars": 15621,
+    "text": "AI Adoption is an Org Design Problem\nFamiliar strategies can make rollouts smoother, even when the technology is unprecedented\nKevin Mannix\nNov 03, 2026\nLast week, Proton, the company best known for security- and privacy-focused products such as Proton Mail, got into a bit of hot water both internally and externally. Through some reporting by 404 Media, it was revealed that the CEO was parachuting into the front lines to call out some AI skepticism, specifically about an employee’s suggestion to continue manually testing some manual security processes instead of using AI to do so. It did not help that his language was quite brusque (“that’s bullshit and loser thinking” was the headline quote).\nWhether you think that’s wrong or not (language aside) is beside the point. That this is reportable news - an internal quarrel within a niche company - indicates just how much hunger there is for any story centered around AI, and specifically ones about how it goes wrong. Proton has become the latest flashpoint in the heated conversation around AI and its use in the workplace. There is understandably a lot of skepticism, and a certain schadenfreude felt by the general public when things go wrong.\nAI Adoption Halting Problems\nLike many companies, Proton is trying to figure out how to successfully adopt AI. AI has the possibility of being an existential threat in some shape or form for most companies, particularly software companies, and has thus sparked something of an arms race to equip and deploy it internally in order to race ahead of real or imagined competitors.\nThere seem to be many more horror stories than success stories”: in addition to Proton there’s been Meta’s tokenmaxxing leaderboard reversal and very recently Goldman Sachs banning AI coding tools, even as they lead Anthropic’s IPO. The strange irony of AI seems to be that its power is obvious but it can’t be domesticated to fit into existing company structures. Companies seem to start and stop, first yanked into the future unlocked by these tools but eventually pulled back into the status quo by inertia.\nEven though implementations of AI seem to commonly go awry, it’s clear that AI as a workplace tool is here to stay in some shape or form. The toothpaste is out of the tube, and we won’t be able to go back to a non-AI world, even if adoption is unevenly distributed. Further, if AI development were to suddenly cease today, the tools in their current state would still have dramatic ramifications for how individuals and organizations operate. The technology is here to stay, and for companies to survive it’s critical to get this right.\nForced Compliance\nNearly all of these stories seem to revolve around a top-down directive to use AI, whether through the carrot of public celebration of token consumption, the stick of being bullied by senior management, or some other means of coercion. When these approaches fail, the takeaway for some is that AI is overhyped or not a good fit for the workplace; instead the focus should be on the cudgel approach of management forcing immediate changes to how work gets done. These mandates would likely fail even if AI was swapped out for any other new technology.\nThe “compliance” approach that we commonly see generates a default reaction of resistance. While I do think the existential fears of AI precede any benefits and make that resistance sharper, the subject is less of the point than the message. Software companies put a premium on agency and self-sufficiency for individual employees, creating org structures that foster a culture of empowerment - to varying degrees of truth in practice - around an individual’s ability to perform work as best they see fit. Top-level mandates feel foreign in this environment, coming across as autocratic and orthogonal to the existing structure based around individual agency.\nThe Meta variation actually appeared to succeed; it’s just that the incentives were wrong. Maybe only obvious in retrospect, but AI applied…"
+   }
+  },
+  {
+   "url": "https://github.com/finiteloop/truss",
+   "hn_url": "https://news.ycombinator.com/item?id=50733838",
+   "hn": {
+    "title": "Truss: A programming language optimized for agent-written software",
+    "points": 91,
+    "comments": 65
+   },
+   "comments": [
+    {
+     "author": "thesecretsquad",
+     "replies": 7,
+     "text": "I'm not half as smart as most of the people on HN and I don't know much about formal verification, so maybe this is a dumb question....\nMy understanding of this is: You write a \"contract\" that defines the specification for some functionality, including inputs, outputs, preconditions, post-conditions, etc. and the contract can be formally verified by some proof checker that says it's logically consistent. Then you build the implementation and the implementation can be proven to abide by the…"
+    },
+    {
+     "author": "grahamlee",
+     "replies": 7,
+     "text": "Difficulty: no existing model is trained on Truss. They have been trained on examples of design by contract in other languages (Ada, Eiffel, Java etc) and would do a better job with those and with contract-enforcement rules. Or even with grammar-constrained output and those languages.\nSource: I also tried writing an agent-optimized language (for concision and adaptability, not correctness), then I measured."
+    },
+    {
+     "author": "alexanderabakah",
+     "replies": 1,
+     "text": "Great idea, but I believe AI you can't make an ML model efficient just through prompts. You must train the model with the language and vast samples of code written in that language. Even with python which is ubiquitous, something models struggle with optimization or smart algorithms it hasn't seen during training.\nI guess the best way will be to improve on existing languages by adding the contracts and verification methods on top of them."
+    },
+    {
+     "author": "sureglymop",
+     "replies": 1,
+     "text": "Maybe I am finally getting old but I remember `truss` as a sort of `strace` alternative."
+    },
+    {
+     "author": "mehmetkose",
+     "replies": 0,
+     "text": "what if we could rewrite friendfeed with truss?"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/finiteloop/truss",
+    "status": "ok",
+    "title": "",
+    "chars": 9228,
+    "text": "Truss\n# Truss\n## Overview\nTruss is a programming language optimized for agent-written software. Truss aims to make software more reliable, secure, and performant by embracing the unique strengths of AI agents.\nTraditional programming languages were designed for the ergonomics of human authors, effectively optimizing for the convenience of writing code. Truss, in contrast, assumes code is no longer written by hand, but instead written by AI agents. This fundamental assumption changes most of the design considerations for Truss relative to traditional programming languages:\n| Traditional programming language | Truss |\n| --- | --- |\n| Optimize for human editing | Optimize for human verification |\n| Optimize for convenience | Optimize for correctness |\n| Minimize human authoring time | Spend tokens at authoring time to improve enduring correctness and performance |\nRather than optimizing for authoring convenience, Truss requires quite a bit of reasoning at authoring time to verify a program's correctness and performance. That tradeoff is sensible for agent-written software because it is not a burden to the software engineer and the one-time token spend can produce software with enduring robustness.\nPopular programming languages like Rust are a small step in this direction, providing compile-time memory safety — making Rust code a bit harder to write for humans, but a fantastic language target for AI. Truss takes this idea a few steps further, formally verifying behaviors well beyond memory management.\nI ([Bret Taylor](https://backchannel.org/)) think we will probably rewrite most software written before AI because that software is imperfect, insecure, and slow. I would like to have software that is provably correct, verifiably secure, and incredibly fast, and I would like to be able to use agents to produce software of unparalleled scale and complexity that has those qualities.\nTruss is just a prototype, but I was hoping to start a conversation about the platforms we need to design to achieve that vision.\n## How Truss Works\nThe atomic unit of a Truss **package** is a contract. A **contract** specifies data structures and functions along with their formally verified behaviors, including what they return, what memory they can access, and what state they can change.\n**Providers** implement contracts. For example, a `Map` contract could have multiple providers, a `HashMap` and a `SortedMap`. Each provider must _provably_ satisfy all the claims in the contract, and each provider provides evidence of their conformance in the form of a **proof** alongside the implementation source code.\n```text\nlibrary/collections/map/\nmap.truss # The Map contract\npackage.truss # Map dependencies\ninline/\ninline_map.truss # InlineMap implementation of Map\npackage.truss # InlineMap dependencies\npackage.proof # Evidence that InlineMap satisfies Map\nsorted/\nsorted_map.truss # SortedMap implementation of Map\npackage.truss # SortedMap dependencies\npackage.proof # Evidence that SortedMap satisfies Map\n```\nWhen your program uses `Map`, the Truss compiler will generate a proof of its correctness by relying on the claims in the `Map` contract without having to independently verify each provider.\nWhen you bind `Map` to a provider like `InlineMap`, Truss uses the supplied evidence in `package.proof` to independently verify its conformance, a simple validation process that can be an order of magnitude faster than constructing the proof itself.\nThis approach enables formal verification to scale with large code bases, pushing the majority of the work of formal verification to package authors; when you publish a package, you spend as many tokens generating proofs as you do writing the code, and the programs depending on your package don’t need to recreate your efforts.\nTruss brings verification all the way to code generation. A provider proves that it implements the contract. The compiler proves that its translation preserves the body’s observable behavior. A…"
+   }
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-03",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-03.json",
+ "fetched_at": "2026-12-02T23:55:41+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T05:32:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 9,
+  "posts": 9,
+  "ok": 9,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Amazon launches Ergo 1.1T open-weights coding model",
+   "category": "model_infra",
+   "event_time": "2026-12-01T18:12:00Z",
+   "primary_url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "facts": [
+    "Amazon Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters per token.",
+    "It is available on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens, with open weights on Hugging Face.",
+    "Ergo is designed for software engineering and agentic workflows and ranks first among U.S. open weight models on multiple coding benchmarks."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/JeffBezos/status/2127828099622695164",
+     "official": false,
+     "author": "@JeffBezos",
+     "check": "ok",
+     "created_at": "2026-12-01T18:12:06Z",
+     "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
+     "likes": 162499,
+     "retweets": 13697,
+     "replies": 6015,
+     "views": 27604201
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Claude Code 2.1.334 adds auto-compact near 400K and REVIEW.md support",
+   "category": "feature_update",
+   "event_time": "2026-12-01T00:00:00Z",
+   "primary_url": "https://code.claude.com/docs/en/changelog",
+   "facts": [
+    "Claude Code 2.1.334 changed auto-compact’s per-model auto setting to near 400K on most current 1M models, including -p and SDK runs (rolling out).",
+    "It added a search box to /model when the list has more than 25 models.",
+    "Local /code-review now follows REVIEW.md files in folders above a committed change."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/pillespilles/status/2128255894173720680",
+     "official": false,
+     "author": "@pillespilles",
+     "check": "ok",
+     "created_at": "2026-12-02T22:32:00Z",
+     "text": "Claude Code 2.1.334 now auto-compacts near 400K on most 1M-context models, -p and SDK runs included (still rolling out).\n\nIf your headless jobs assumed they'd get the full window, check /autocompact.\n\nMy rule: anything the agent needs after a compact lives in a file, not in the chat.",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 15
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "OpenAI brings Dots proactive agents to ChatGPT Plus worldwide",
+   "category": "feature_update",
+   "event_time": "2026-12-02T14:39:00Z",
+   "primary_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "facts": [
+    "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide, including the EEA, UK, and Switzerland.",
+    "Dots are proactive personal assistants that can take on ongoing responsibilities.",
+    "Codex tasks a dot starts count toward plan usage."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAI/status/2128136924430991456",
+     "official": true,
+     "author": "@OpenAI",
+     "check": "ok",
+     "created_at": "2026-12-02T14:39:16Z",
+     "text": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+     "likes": 13521,
+     "retweets": 1136,
+     "replies": 1009,
+     "views": 1953236
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "AWS brings Claude on-premises via AI Factories",
+   "category": "model_infra",
+   "event_time": "2026-12-02T00:00:00Z",
+   "primary_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "facts": [
+    "Claude via AWS AI Factories allows enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.",
+    "Inference runs entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.",
+    "Customers can access Claude Opus, Sonnet, and Haiku models through Amazon Bedrock."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/angjiang/status/2128173572669784240",
+     "official": true,
+     "author": "@angjiang",
+     "check": "ok",
+     "created_at": "2026-12-02T17:04:53Z",
+     "text": "Bring Claude on-prem! For the first time, organizations that need their data to stay on-prem for their most ambitious workloads can now run Claude in their own data center via AWS AI Factories.\n\nhttps://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+     "likes": 192,
+     "retweets": 26,
+     "replies": 8,
+     "views": 20876
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Cloudflare acquires Varlock for agent-safe secrets management",
+   "category": "funding",
+   "event_time": "2026-12-02T14:15:00Z",
+   "primary_url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+   "facts": [
+    "Varlock, the open-source toolkit for managing environment variables and secrets, is joining Cloudflare.",
+    "Varlock will remain open source (MIT license) and vendor-neutral.",
+    "Coding agents turned plaintext .env handling into an immediate security risk; Varlock gives agents a way to interact with environment variables without leaking values."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Cloudflare/status/2128130840349606019",
+     "official": true,
+     "author": "@Cloudflare",
+     "check": "ok",
+     "created_at": "2026-12-02T14:15:05Z",
+     "text": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows. https://cfl.re/4g6cz9I",
+     "likes": 720,
+     "retweets": 76,
+     "replies": 36,
+     "views": 70816
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Zapier lets AI agents in Claude, ChatGPT and Cursor build Zaps",
+   "category": "feature_update",
+   "event_time": "2026-12-02T22:16:00Z",
+   "primary_url": null,
+   "facts": [
+    "Zapier launched an update that lets AI agents in Claude, ChatGPT, and Cursor build and deploy Zaps right from the chat.",
+    "Users connect Zapier to their AI tool and describe a workflow; the agent builds the Zap and deploys it.",
+    "The Zap runs on Zapier's platform after the chat is closed."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/testingcatalog/status/2128252100975231273",
+     "official": false,
+     "author": "@testingcatalog",
+     "check": "ok",
+     "created_at": "2026-12-02T22:16:56Z",
+     "text": "Zapier has launched an update that lets AI agents in Claude, ChatGPT, and Cursor build and deploy Zaps right from the chat.\n\n> Users connect Zapier to their AI tool and describe a workflow in a prompt. The agent then builds the Zap and deploys it to Zapier.\n\n> The Zap runs on Zapier's platform, so it keeps working on its triggers and schedules after the chat tab is closed.\n\n> Zaps can connect more than 9,000 apps to your automated workflows, and most of those have been built during the pre-AI era.\n\nIt remains a service that I use personally every day for various automations. Not having a need to open the UI to make a configuration change is a huge advantage. It looks like I will need a bot to manage my Zapier automations now.\n\nNeeds testing 👀 https://x.com/zapier/status/2127830721934889095/video/1",
+     "likes": 29,
+     "retweets": 0,
+     "replies": 18,
+     "views": 4345
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Codex Cloud tasks gain browser and desktop control",
+   "category": "feature_update",
+   "event_time": "2026-12-02T11:00:00Z",
+   "primary_url": null,
+   "facts": [
+    "The latest Codex Cloud update lets its tasks use a browser and desktop to build, test features and reproduce bugs.",
+    "Tasks keep running on an OpenAI virtual machine after the user closes their laptop."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/AlmustyLabs/status/2128081750278435209",
+     "official": false,
+     "author": "@AlmustyLabs",
+     "check": "ok",
+     "created_at": "2026-12-02T11:00:01Z",
+     "text": "AI agents are moving beyond chat.\n\nThe latest Codex Cloud update lets its tasks use a browser and desktop to build, test features and reproduce bugs.\n\nThat changes the workflow:\n\nInstead of only asking AI to write code, you can give it a task, let it work inside an environment, inspect what it did and take over when needed.\n\nThe bigger shift isn’t AI generating text.\n\nIt’s AI interacting with software to complete work.\n\nWe’re moving in that direction fast.",
+     "likes": 17,
+     "retweets": 2,
+     "replies": 11,
+     "views": 486
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Antigravity App v2.36.0-v2.37.0 releases",
+   "category": "feature_update",
+   "event_time": "2026-12-02T21:36:00Z",
+   "primary_url": null,
+   "facts": [
+    "Latest Antigravity App v2.36.0 - v2.37.0 releases announced."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/erintwalsh_/status/2128241990420590907",
+     "official": true,
+     "author": "@erintwalsh_",
+     "check": "ok",
+     "created_at": "2026-12-02T21:36:45Z",
+     "text": "Check out the latest Antigravity App v2.36.0 - v2.37.0 releases! https://x.com/i/article/2128240951059439616",
+     "likes": 249,
+     "retweets": 9,
+     "replies": 19,
+     "views": 20751
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 9,
+   "title": "Hermes Desktop v0.23.6 adds Inbox and /loop",
+   "category": "feature_update",
+   "event_time": "2026-12-02T21:30:00Z",
+   "primary_url": null,
+   "facts": [
+    "Hermes v0.23.6 is out on stable with scheduled-job results landing in a new Inbox in Desktop and Web.",
+    "/loop --forever re-runs a prompt on a timer in the same chat with no run cap."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/HermesWatcher/status/2128240311898116197",
+     "official": false,
+     "author": "@HermesWatcher",
+     "check": "ok",
+     "created_at": "2026-12-02T21:30:05Z",
+     "text": "HERMES DESKTOP JUST GOT A NEW FACE.\n\nHermes v0.23.6 is out on stable. The old HERMES AGENT lettering on a fresh chat is gone, and a brand-blue wing sits in its place, with a subtle lean toward your cursor.\n\nHere's what else changes for you:\n\n▸ Scheduled-job results land in a new Inbox in Desktop and Web. Keep the conversation going right there\n▸ /loop --forever re-runs a prompt on a timer in the same chat, with no run cap\n▸ /mute silences Hermes in a chat app until you unmute, or for a set time like 30m, 2h or 1d. No replies, no tokens\n▸ /usage shows whether your prompt cache is live or cold, plus time left\n▸ A heads-up in your home chat before your Nous Portal sign-in expires\n▸ Feishu/Lark, QQ Bot, DingTalk and Weixin move to plugins. Already using one? It installs itself\n\n586 PRs since v0.23.5. Full notes land with v0.24.0.\n\nLive now on the CLI (hermes update), the Microsoft Store app, Docker and Hermes Cloud. Desktop from the .exe or .dmg gets it with its next release.\n\nWant the full Desktop redesign? It's not in v0.23.6. It's on the main branch right now: Settings → About → Version & updates, set Update channel to \"Every commit\".\n\nThe wing is stable's first taste of where Desktop is headed. 🔥",
+     "likes": 78,
+     "retweets": 5,
+     "replies": 8,
+     "views": 4748
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

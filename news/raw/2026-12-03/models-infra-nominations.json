@@ -1,0 +1,933 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "237e6beba282c125",
+  "generated_at": "2026-12-02T23:56:18.078026Z",
+  "from_date": "2026-12-01",
+  "to_date": "2026-12-02",
+  "domain": "new LLM models open-weight MCP inference agentic coding vibe coding OpenAI Anthropic Google DeepMind Claude GPT Gemini Qwen DeepSeek Kimi",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-02T23:56:18.021408Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-02T23:56:18.021414Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 10,
+      "attempted": true,
+      "at": "2026-12-02T23:56:17.853068Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 99,
+      "attempted": true,
+      "detail": "r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/ChatGPT rising: HTTP 403: Blocked; r/ChatGPT top: HTTP 403: Blocked; r/ClaudeAI rising: HTTP 403: Blocked; r/ClaudeAI top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/artificial rising: HTTP 403: Blocked; r/artificial top: HTTP 403: Blocked",
+      "at": "2026-12-02T23:56:18.021280Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Amazon Ergo",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 688,
+          "points": 1773
+        },
+        "reddit": {
+          "num_comments": 44
+        }
+      },
+      "nomination": {
+        "name": "Amazon Ergo",
+        "seed_score": 3236.4274,
+        "summary": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50718402",
+            "source": "hackernews",
+            "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+            "body": "Amazon Ergo: A fast, cost-effective open-weights model",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "author": "mtw14",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1773,
+              "comments": 688
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Amazon Ergo: A fast, cost-effective open-weights model",
+            "snippet": "Amazon Ergo: A fast, cost-effective open-weights model",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50718402",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1575
+          },
+          {
+            "item_id": "R97",
+            "source": "reddit",
+            "title": "Amazon dropping Ergo just proves people on here still misunderstand open weights and why I continue to say nobody has won AI yet",
+            "body": "Amazon dropping Ergo just proves people on here still misunderstand open weights and why I continue to say nobody has won AI yet\nNobody normal is going to spin up a terabyte of GPU memory and hire engineers to babysit a serving stack just because the weights are free, you are just going to call it on Bedrock for 3 dollars a million tokens.\n\nCompanies spent the last fifteen years getting rid of on premise servers because maintaining hardware sucks, they are not going back to server closets now for some AI democracy dream.\n\nPeople on this sub always split into two camps whenever a model drops, either cheering for open weights like everyone will run them on a home PC, or treating frontier labs like football teams every Tuesday. Honestly the only reason we even obsess over Claude vs Gemini vs Ergo right now is because we are in a massive crisis at the application layer. Almost nobody has built indispensable software on top of these models yet. Normal people do not sit around debating Nvidia wafer specs or database internals once real products exist on top of them, we only stare at the engine right now because nobody has built the car.\n\nAnother tweet I saw today argued only giants like Google, Apple, Amazon, and Meta survive this while Anthropic and OpenAI get bought out or crushed. Even when people say frontier labs have enterprise trust, look how fast traffic swings the day Meta drops Muse or Google drops Neon, or how companies like AT&T already started ditching frontier labs for open models. Millions of people jump ship overnight because an empty chat box has zero switching cost, having huge traffic is very different from owning real distribution.\n\nIf you look at tech since the 1970s with Unix, Linux, Android, or Postgres, open foundations never killed closed source companies. Open source just made the base plumbing cheap enough so new closed source companies could build on top and handle the messy real world gap where humans actually work, because distribution lives in human habits and friction, not raw code (like Cursor building Composer on top of an open weight base instead of burning 10 billion dollars training from zero). As a software developer myself, I do not buy the idea that Google and Apple just take everything. Sure they keep a chunk of users because of the distribution they already sit on, yet cheap open weight baselines combined with this empty application layer means there is a whole new abstraction layer of software waiting to be built. That missing layer is what builders should actually be obsessing over instead of which model drops tomorrow, especially since real application profit is the only money that will ever trickle down to pay for all this compute anyway.",
+            "url": "https://www.reddit.com/r/artificial/comments/1yarjgx/amazon_dropping_ergo_just_proves_people_on_here/",
+            "container": "artificial",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 91,
+              "num_comments": 44
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Nobody normal is going to spin up a terabyte of GPU memory and hire engineers to babysit a serving stack just because the weights are free, you are just going to call it on Bedrock for 3 dollars a million tokens.\n\nCompanies spent the last fifteen years getting rid of on premise servers because maintaining hardware sucks, they are not going back to server closets now for some AI democracy dream.\n\nP",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.37,
+            "freshness": 90,
+            "engagement_score": 75,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5405
+          },
+          {
+            "item_id": "R76",
+            "source": "reddit",
+            "title": "Amazon made ergo, Opus 4.8 at Home, within your local machine.",
+            "body": "Amazon made ergo, Opus 4.8 at Home, within your local machine.\nErgo is the kind of models that can perhaps kill OpenAI and really hurt Anthropic.\n\nCompanies don't want to send their trade secrets to AI labs, and many US government contractors can't use Chinese models.\n\nA powerful, cheap American open-weight model they can run on their own infrastructure opens so many doors.\n\nAmazon doesn't even need to make money from the model itself since it will make so much money from the compute of \"self hosting\" it on their infrastructure.",
+            "url": "https://www.reddit.com/r/singularity/comments/1yay4xi/amazon_made_ergo_opus_48_at_home_within_your/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Ergo is the kind of models that can perhaps kill OpenAI and really hurt Anthropic.\n\nCompanies don't want to send their trade secrets to AI labs, and many US government contractors can't use Chinese models.\n\nA powerful, cheap American open-weight model they can run on their own infrastructure opens so many doors.\n\nAmazon doesn't even need to make money from the model itself since it will make so mu",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.19,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.35050000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Anthropic OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 255,
+          "points": 429
+        },
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "Anthropic OpenAI",
+        "seed_score": 1207.5,
+        "summary": "Anthropic and OpenAI should release their secret internal models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50735572",
+            "source": "hackernews",
+            "title": "Anthropic and OpenAI should release their secret internal models",
+            "body": "Anthropic and OpenAI should release their secret internal models",
+            "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+            "author": "jekude",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 429,
+              "comments": 255
+            },
+            "relevance_hint": 0.16,
+            "why_relevant": "HN story about Anthropic and OpenAI should release their secret internal mo",
+            "snippet": "Anthropic and OpenAI should release their secret internal models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50735572",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.16,
+            "freshness": 90,
+            "engagement_score": 65,
+            "source_quality": 0.8,
+            "local_rank_score": 0.394
+          },
+          {
+            "item_id": "R61",
+            "source": "reddit",
+            "title": "Mr. Amodei, tear down this wall",
+            "body": "Mr. Amodei, tear down this wall\n**Anthropic & OpenAI should release their secret internal models**",
+            "url": "https://www.reddit.com/r/singularity/comments/1ybaipi/mr_amodei_tear_down_this_wall/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 11,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**Anthropic & OpenAI should release their secret internal models**",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.13,
+            "freshness": 90,
+            "engagement_score": 36,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3455
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "CellGemma Model",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 111,
+          "points": 559
+        }
+      },
+      "nomination": {
+        "name": "CellGemma Model",
+        "seed_score": 1005.0,
+        "summary": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50726701",
+            "source": "hackernews",
+            "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+            "body": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+            "url": "https://deepmind.google/models/gemma/cellgemma/",
+            "author": "estebandalelr",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 559,
+              "comments": 111
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "HN story about CellGemma \u2013 Model built to help accelerate discovery of new",
+            "snippet": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50726701",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 59,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3035
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Code-driven AI illustrations",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 196,
+          "points": 443
+        }
+      },
+      "nomination": {
+        "name": "Code-driven AI illustrations",
+        "seed_score": 958.5,
+        "summary": "Code-driven AI illustrations are more useful than images from image models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50724017",
+            "source": "hackernews",
+            "title": "Code-driven AI illustrations are more useful than images from image models",
+            "body": "Code-driven AI illustrations are more useful than images from image models",
+            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+            "author": "gmays",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 443,
+              "comments": 196
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Code-driven AI illustrations are more useful than images fro",
+            "snippet": "Code-driven AI illustrations are more useful than images from image models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50724017",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 63,
+            "source_quality": 0.8,
+            "local_rank_score": 0.314
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 364,
+          "points": 497
+        }
+      },
+      "nomination": {
+        "name": "Anthropic",
+        "seed_score": 913.2284,
+        "summary": "Anthropic suspended us in the busiest week of the year",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50716345",
+            "source": "hackernews",
+            "title": "Anthropic suspended us in the busiest week of the year",
+            "body": "Anthropic suspended us in the busiest week of the year",
+            "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+            "author": "weli",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 497,
+              "comments": 364
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Anthropic suspended us in the busiest week of the year",
+            "snippet": "Anthropic suspended us in the busiest week of the year",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50716345",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 72,
+            "source_quality": 0.8,
+            "local_rank_score": 0.136
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Hetzner Inference API",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 190,
+          "points": 557
+        }
+      },
+      "nomination": {
+        "name": "Hetzner Inference API",
+        "seed_score": 792.3131,
+        "summary": "Hetzner Inference API",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50712416",
+            "source": "hackernews",
+            "title": "Hetzner Inference API",
+            "body": "Hetzner Inference API",
+            "url": "https://www.hetzner.com/ai/inference-api/",
+            "author": "PaoloBarbolini",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 557,
+              "comments": 190
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Hetzner Inference API",
+            "snippet": "Hetzner Inference API",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50712416",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 66,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1495
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Western Microsoft AI CEO tells Axios",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 320
+        }
+      },
+      "nomination": {
+        "name": "Western Microsoft AI CEO tells Axios",
+        "seed_score": 783.0,
+        "summary": "Microsoft AI CEO [Mustafa Suleyman](https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show) foresees a world in which ordinary people wield the technological powers of nation-states \u2014 and enjoy a level of prosperity unimaginable to most of humanity.  \n\"The average person is going to be living as a Western millionaire in a decade,\" he predicted in an exclusive interview on \"T",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R66",
+            "source": "reddit",
+            "title": "\"The average person is going to be living as a Western millionaire in a decade,\" Microsoft AI CEO tells Axios.",
+            "body": "\"The average person is going to be living as a Western millionaire in a decade,\" Microsoft AI CEO tells Axios.\nMicrosoft AI CEO [Mustafa Suleyman](https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show) foresees a world in which ordinary people wield the technological powers of nation-states \u2014 and enjoy a level of prosperity unimaginable to most of humanity.  \n\"The average person is going to be living as a Western millionaire in a decade,\" he predicted in an exclusive interview on \"The Axios Show.\"  \nWhy it matters: Suleyman shares the [deepening anxiety](https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks) in Silicon Valley and beyond over the threat of [AI slipping beyond human control](https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay). But he remains convinced that superintelligence, safely harnessed, could alleviate human suffering on a profound scale.\n\n\"We have to just keep picking the fruits from the tree that really help humanity and leave the other things where the risk is too great,\" he told Axios' Ina Fried.  \nThe big picture: Sixteen years after co-founding DeepMind in London, Suleyman sees vanishingly few technological impediments to realizing the vision that has animated his career.  \nThe industry, he said, can already identify where the computing power for a thousandfold increase in AI training will come from. The models themselves are increasingly capable of generating the data, writing the code and designing the tests that fuel their own improvement.\n\n\"There's no technical limitations that are going to add sufficient friction to slow down progress in the industry in the next year or two,\" he said.",
+            "url": "https://www.reddit.com/r/singularity/comments/1yb6qex/the_average_person_is_going_to_be_living_as_a/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 202,
+              "num_comments": 320
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Microsoft AI CEO [Mustafa Suleyman](https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show) foresees a world in which ordinary people wield the technological powers of nation-states \u2014 and enjoy a level of prosperity unimaginable to most of humanity.  \n\"The average person is going to be living as a Western millionaire in a decade,\" he predicted in an exclusive interview on \"T",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.44199999999999995
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Claude 5-minute GPT 30-minute",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 202,
+          "points": 454
+        }
+      },
+      "nomination": {
+        "name": "Claude 5-minute GPT 30-minute",
+        "seed_score": 695.7931,
+        "summary": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50717029",
+            "source": "hackernews",
+            "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+            "body": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+            "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+            "author": "danvdb",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 454,
+              "comments": 202
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about Claude 5-minute prompt cache vs GPT 30-minute cache: the cos",
+            "snippet": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50717029",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 63,
+            "source_quality": 0.8,
+            "local_rank_score": 0.153
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "OpenMono The open-source mono font",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 107,
+          "points": 350
+        }
+      },
+      "nomination": {
+        "name": "OpenMono The open-source mono font",
+        "seed_score": 685.5,
+        "summary": "OpenMono: The open-source mono font",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50724381",
+            "source": "hackernews",
+            "title": "OpenMono: The open-source mono font",
+            "body": "OpenMono: The open-source mono font",
+            "url": "https://openmono.com/",
+            "author": "hn-aarvin",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 350,
+              "comments": 107
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about OpenMono: The open-source mono font",
+            "snippet": "OpenMono: The open-source mono font",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50724381",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 51,
+            "source_quality": 0.8,
+            "local_rank_score": 0.315
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "\u200bHe wanted Tesla 1994 Jeep Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 52
+        }
+      },
+      "nomination": {
+        "name": "\u200bHe wanted Tesla 1994 Jeep Claude",
+        "seed_score": 583.5,
+        "summary": "\u200bHe wanted Tesla features in his 1994 Jeep, so he had Claude tell him which wires to cut for a week\u2014now ChatGPT starts the engine, checks his gas, rolls down the windows, and puts it into a custom eco mode",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R77",
+            "source": "reddit",
+            "title": "\u200bHe wanted Tesla features in his 1994 Jeep, so he had Claude tell him which wires to cut for a week\u2014now ChatGPT starts the engine, checks his gas, rolls down the windows, and puts it into a custom eco mode",
+            "body": "\u200bHe wanted Tesla features in his 1994 Jeep, so he had Claude tell him which wires to cut for a week\u2014now ChatGPT starts the engine, checks his gas, rolls down the windows, and puts it into a custom eco mode",
+            "url": "https://www.reddit.com/r/singularity/comments/1yax62h/he_wanted_tesla_features_in_his_1994_jeep_so_he/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 337,
+              "num_comments": 52
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "\u200bHe wanted Tesla features in his 1994 Jeep, so he had Claude tell him which wires to cut for a week\u2014now ChatGPT starts the engine, checks his gas, rolls down the windows, and puts it into a custom eco mode",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 91,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3355
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "2027",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 93
+        }
+      },
+      "nomination": {
+        "name": "2027",
+        "seed_score": 541.5,
+        "summary": "Classic chart but wild to see in real time with math and coding, can't help but feel like 2027 is about to show us what's on the other side of the Einstein line",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R65",
+            "source": "reddit",
+            "title": "2027 is going to be The Year",
+            "body": "2027 is going to be The Year\nClassic chart but wild to see in real time with math and coding, can't help but feel like 2027 is about to show us what's on the other side of the Einstein line",
+            "url": "https://www.reddit.com/r/singularity/comments/1yb78p4/2027_is_going_to_be_the_year/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 268,
+              "num_comments": 93
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Classic chart but wild to see in real time with math and coding, can't help but feel like 2027 is about to show us what's on the other side of the Einstein line",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 93,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3375
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Neon takes it personally w Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 51
+        }
+      },
+      "nomination": {
+        "name": "Neon takes it personally w Claude",
+        "seed_score": 508.5,
+        "summary": "Neon takes it personally w Claude",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R59",
+            "source": "reddit",
+            "title": "Neon takes it personally w Claude",
+            "body": "Neon takes it personally w Claude",
+            "url": "https://www.reddit.com/r/singularity/comments/1ybaxuw/neon_takes_it_personally_w_claude/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 288,
+              "num_comments": 51
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Neon takes it personally w Claude",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 89,
+            "source_quality": 0.6,
+            "local_rank_score": 0.35950000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Clairic and Clairic-flash are now open-weight",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 62,
+          "points": 319
+        },
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "Clairic and Clairic-flash are now open-weight",
+        "seed_score": 466.4532,
+        "summary": "Clairic and Clairic-flash are now open-weight",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50710269",
+            "source": "hackernews",
+            "title": "Clairic and Clairic-flash are now open-weight",
+            "body": "Clairic and Clairic-flash are now open-weight",
+            "url": "https://blog.cloudflare.com/open-clairic/",
+            "author": "reddmachine",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 319,
+              "comments": 62
+            },
+            "relevance_hint": 0.13,
+            "why_relevant": "HN story about Clairic and Clairic-flash are now open-weight",
+            "snippet": "Clairic and Clairic-flash are now open-weight",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50710269",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.13,
+            "freshness": 10,
+            "engagement_score": 43,
+            "source_quality": 0.8,
+            "local_rank_score": 0.15250000000000002
+          },
+          {
+            "item_id": "R57",
+            "source": "reddit",
+            "title": "Bezos liked this tweet after releasing his open weight model yesterday",
+            "body": "Bezos liked this tweet after releasing his open weight model yesterday",
+            "url": "https://www.reddit.com/r/singularity/comments/1ybenby/bezos_liked_this_tweet_after_releasing_his_open/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Bezos liked this tweet after releasing his open weight model yesterday",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2855
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Anthropic CEO Dario Amodei AI ANT",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 20
+        }
+      },
+      "nomination": {
+        "name": "Anthropic CEO Dario Amodei AI ANT",
+        "seed_score": 411.0,
+        "summary": "Anthropic CEO Dario Amodei says \"we need to slow the pace of AI\". $ANT adds over $250,000,000,000 in past 24 hours",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R79",
+            "source": "reddit",
+            "title": "Anthropic CEO Dario Amodei says \"we need to slow the pace of AI\". $ANT adds over $250,000,000,000 in past 24 hours",
+            "body": "Anthropic CEO Dario Amodei says \"we need to slow the pace of AI\". $ANT adds over $250,000,000,000 in past 24 hours",
+            "url": "https://www.reddit.com/r/singularity/comments/1yatlvx/anthropic_ceo_dario_amodei_says_we_need_to_slow/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 254,
+              "num_comments": 20
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Anthropic CEO Dario Amodei says \"we need to slow the pace of AI\". $ANT adds over $250,000,000,000 in past 24 hours",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 81,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3255
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Gemini 4 Gemini 4 Live 3\u00d7",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 20
+        }
+      },
+      "nomination": {
+        "name": "Gemini 4 Gemini 4 Live 3\u00d7",
+        "seed_score": 342.0,
+        "summary": "* 0.39 seconds\u00a0to first audio, over\u00a03\u00d7 faster\u00a0than Gemini 3.8 Live\n* 79.6% on Tau Voice v2, up from\u00a065.1%\n* 70+ languages\u00a0supported for live translation\n* Under 2 seconds\u00a0for translation to begin, down from over\u00a03 seconds\n* 2,000+ preset voices\u00a0available to developers\n* December 10:\u00a0launch of intelligent eyewear powered by both models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R67",
+            "source": "reddit",
+            "title": "New Gemini 4 models are here: Gemini 4 Live (over 3\u00d7 faster responses than 3.8 Live) and Gemini 4 Live Translate (70+ languages), with smart glasses powered by both models launching December 10",
+            "body": "New Gemini 4 models are here: Gemini 4 Live (over 3\u00d7 faster responses than 3.8 Live) and Gemini 4 Live Translate (70+ languages), with smart glasses powered by both models launching December 10\n* 0.39 seconds\u00a0to first audio, over\u00a03\u00d7 faster\u00a0than Gemini 3.8 Live\n* 79.6% on Tau Voice v2, up from\u00a065.1%\n* 70+ languages\u00a0supported for live translation\n* Under 2 seconds\u00a0for translation to begin, down from over\u00a03 seconds\n* 2,000+ preset voices\u00a0available to developers\n* December 10:\u00a0launch of intelligent eyewear powered by both models",
+            "url": "https://www.reddit.com/r/singularity/comments/1yb5iic/new_gemini_4_models_are_here_gemini_4_live_over_3/",
+            "container": "singularity",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 208,
+              "num_comments": 20
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "* 0.39 seconds\u00a0to first audio, over\u00a03\u00d7 faster\u00a0than Gemini 3.8 Live\n* 79.6% on Tau Voice v2, up from\u00a065.1%\n* 70+ languages\u00a0supported for live translation\n* Under 2 seconds\u00a0for translation to begin, down from over\u00a03 seconds\n* 2,000+ preset voices\u00a0available to developers\n* December 10:\u00a0launch of intelligent eyewear powered by both models",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 78,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3615
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "1863f53fb5089ec8",
+  "generated_at": "2026-12-02T23:55:59.923572Z",
+  "from_date": "2026-12-01",
+  "to_date": "2026-12-02",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-02T23:55:59.922731Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-02T23:55:59.922738Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-02T23:55:59.921195Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 4,
+      "attempted": true,
+      "at": "2026-12-02T23:55:59.922682Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Nvidia SpaceX",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 756,
+          "points": 261
+        }
+      },
+      "nomination": {
+        "name": "Nvidia SpaceX",
+        "seed_score": 1525.5,
+        "summary": "Nvidia partners with SpaceX to launch datacenters into space",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50730556",
+            "source": "hackernews",
+            "title": "Nvidia partners with SpaceX to launch datacenters into space",
+            "body": "Nvidia partners with SpaceX to launch datacenters into space",
+            "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+            "author": "jonbaer",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 261,
+              "comments": 756
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Nvidia partners with SpaceX to launch datacenters into space",
+            "snippet": "Nvidia partners with SpaceX to launch datacenters into space",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50730556",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 98,
+            "source_quality": 0.8,
+            "local_rank_score": 0.362
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Anthropic OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 255,
+          "points": 429
+        }
+      },
+      "nomination": {
+        "name": "Anthropic OpenAI",
+        "seed_score": 1026.0,
+        "summary": "Anthropic and OpenAI should release their secret internal models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50735572",
+            "source": "hackernews",
+            "title": "Anthropic and OpenAI should release their secret internal models",
+            "body": "Anthropic and OpenAI should release their secret internal models",
+            "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+            "author": "jekude",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 429,
+              "comments": 255
+            },
+            "relevance_hint": 0.11,
+            "why_relevant": "HN story about Anthropic and OpenAI should release their secret internal mo",
+            "snippet": "Anthropic and OpenAI should release their secret internal models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50735572",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.11,
+            "freshness": 90,
+            "engagement_score": 86,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3825
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 364,
+          "points": 497
+        }
+      },
+      "nomination": {
+        "name": "Anthropic",
+        "seed_score": 913.2284,
+        "summary": "Anthropic suspended us in the busiest week of the year",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50716345",
+            "source": "hackernews",
+            "title": "Anthropic suspended us in the busiest week of the year",
+            "body": "Anthropic suspended us in the busiest week of the year",
+            "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+            "author": "weli",
+            "container": "Hacker News",
+            "published_at": "2026-12-01",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 497,
+              "comments": 364
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Anthropic suspended us in the busiest week of the year",
+            "snippet": "Anthropic suspended us in the busiest week of the year",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50716345",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.164
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Meta Announces IRL App",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 63,
+          "points": 82
+        }
+      },
+      "nomination": {
+        "name": "Meta Announces IRL App",
+        "seed_score": 217.5,
+        "summary": "Meta Announces IRL App",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50732953",
+            "source": "hackernews",
+            "title": "Meta Announces IRL App",
+            "body": "Meta Announces IRL App",
+            "url": "https://irl.meta.com/",
+            "author": "brianhama",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 82,
+              "comments": 63
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Meta Announces IRL App",
+            "snippet": "Meta Announces IRL App",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50732953",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.277
+          }
+        ]
+      }
+    }
+  ]
+}

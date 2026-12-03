@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-04",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-04.json",
+ "fetched_at": "2026-12-03T23:55:42+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:30:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 10,
+  "posts": 15,
+  "ok": 15,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Claude Code 2.1.336 adds Enterprise Admin Console hooks and status line",
+   "category": "feature_update",
+   "event_time": "2026-12-03T20:16:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "facts": [
+    "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+    "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
+    "Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+     "official": false,
+     "author": "@ClaudeCodeLog",
+     "check": "ok",
+     "created_at": "2026-12-03T20:37:17Z",
+     "text": "Claude Code 2.1.336 has been released.\n\n43 flag changes, 182 CLI changes, 1 system prompt change\n\nHighlights:\n• Status line shows context usage % from auto-compact window and percent left, indicating compaction timing\n• Admin Console hooks/settings now apply in Claude Code and show in its status line, so saved hooks are enforced\n\nFull details are in thread ↓",
+     "likes": 102,
+     "retweets": 6,
+     "replies": 8,
+     "views": 11287
+    },
+    {
+     "url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+     "official": false,
+     "author": "@ClaudeCodeLog",
+     "check": "ok",
+     "created_at": "2026-12-03T20:37:20Z",
+     "text": "Claude Code CLI 2.1.336 changelog:\n\nNew features:\n• Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n• Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console\n• Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login, once an admin has registered the /gateway-sign-in/callback address\n• Added rows to /status for organizations managed in Anthropic's Enterprise Admin Console: the AWS profile they chose, and how their sign-in relates to your own ANTHROPIC_BASE_URL\n• Added answering an in-process agent teammate's permission prompt from Remote Control\n• Added search to the command lists in /help, and changed search fields to one line instead of a box\n• Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)\n• Added for mods: $.process.open to hold a long-lived child process, and view.isScrolledBack to tell when the fullscreen transcript is scrolled away from the bottom\n• Added a claude plugin validate warning for a plugin with files in its bin/ folder, which http://claude.ai refuses; --strict now fails on such a plugin\n• Added a line that says when automatic compaction gives up\n• Added the time you last opened each artifact to the Artifact tool's list, so Claude can find what you opened recently\n• Added CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset\n• Added BASH_DEFAULT_BACKGROUND_TIMEOUT_MS to lengthen the default time limit of background shell commands in Agent SDK and cloud sessions, leaving foreground timeouts alone\n• Added the allowedAdminConsoleOrgUUIDs managed setting: it applies an…",
+     "likes": 4,
+     "retweets": 0,
+     "replies": 1,
+     "views": 1200,
+     "reply_to": "@ClaudeCodeLog"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "OpenAI and SpaceX agreement keeps GPT-6.2 models available in Grok Build",
+   "category": "feature_update",
+   "event_time": "2026-12-02T00:00:00Z",
+   "primary_url": "https://www.tokenpost.com/news/technology/67294",
+   "facts": [
+    "Grok Build added OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol to its terminal coding agent on Dec. 2",
+    "Premium, Teams and Enterprise plans unlock usage of the OpenAI models",
+    "Developers can switch among models from OpenAI, Anthropic, Google and Grok with the /model command"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/devopsdotcom/status/2128617811299779052",
+     "official": false,
+     "author": "@devopsdotcom",
+     "check": "ok",
+     "created_at": "2026-12-03T22:30:08Z",
+     "text": "OpenAI and SpaceX have officially reversed a bitter contract dispute to keep GPT-6 models available inside the newly rebranded Grok Build coding platform. \n\nThe new agreement ensures thousands of developers retain access to flagship systems like Astra and Sol 6.2 while establishing strict technical guardrails against adversarial distillation, proving that commercial necessity can overcome a years-long corporate feud between Sam Altman and Elon Musk.\n\nRead the full article to see how these technical safeguards protect proprietary models and why this truce is critical for the future of AI coding tools: https://buff.ly/rs7RL6C\n\n#OpenAI #SpaceX #GrokBuild #AICoding #TechNews",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 137
+    },
+    {
+     "url": "https://x.com/AIFSolopreneurs/status/2128617846565445669",
+     "official": false,
+     "author": "@AIFSolopreneurs",
+     "check": "ok",
+     "created_at": "2026-12-03T22:30:17Z",
+     "text": "OpenAI dropped its plan to cut Grok Build off from its models after a new SpaceX deal.\n\nGood outcome. Scary precedent.\n\nIf one provider can switch off your core feature with a memo, wire in and test a second model this month, not after the email.\n\nWhat's your plan B model?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 2
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Perplexity adds Code Mode to Agent API for programmatic tool calling",
+   "category": "feature_update",
+   "event_time": "2026-12-03T00:00:00Z",
+   "primary_url": "https://docs.perplexity.ai/docs/agent-api/tools/code-mode",
+   "facts": [
+    "With Code Mode, the model writes a JavaScript program that calls your tools. Perplexity runs the program and sends its output to the model",
+    "One program can call a tool one time for each item in a list, in parallel; use the result of one tool call as the input of the next; and filter the tool results",
+    "To turn on Code Mode, add the object {\"type\": \"programmatic_tool_calling\"} to the tools array"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/denisyarats/status/2128573281892548644",
+     "official": false,
+     "author": "@denisyarats",
+     "check": "ok",
+     "created_at": "2026-12-03T19:33:12Z",
+     "text": "we're adding Code Mode to the Agent API. instead of a round-trip after every tool call, the model writes one script that runs tools in parallel, filters results in code, and keeps raw payloads out of context.\n\nwe've switched to code mode everywhere internally and are seeing big improvements across the board. it used to hurt smaller models, but as models get better at code that overhead keeps shrinking, and i think most agent loops will run this way soon.",
+     "likes": 22,
+     "retweets": 3,
+     "replies": 3,
+     "views": 1211,
+     "quote": {
+      "author": "@perplexitydevs",
+      "text": "We're adding Code Mode to the Perplexity Agent API.\n\nInstead of calling tools one at a time, Code Mode writes a script to run them together, process results, and returns only the final output.\n\nOn WANDR, it raised xhigh effort score from 78.7% to 80.5% and cut task cost by 31%.\n\nhttps://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "MiniMax releases M4 open-weight model with 2.74T parameters and 1M context",
+   "category": "model_infra",
+   "event_time": "2026-12-03T15:15:47Z",
+   "primary_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "facts": [
+    "Introducing MiniMax M4: 2.74T parameters. 66B active. 1M context",
+    "A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems",
+    "Frontier Scale, Flash Economics. 100 TPS at $0.8/M input and $3.1/M output"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+     "official": true,
+     "author": "@MiniMax_AI",
+     "check": "ok",
+     "created_at": "2026-12-03T15:15:47Z",
+     "text": "Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints\n\n2.74T parameters. 66B active. 1M context.\n\nBeyond a Single Chip Ecosystem. A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems.\n\nA New Frontier in Open-Weight Intelligence. Advancing capabilities across software engineering, professional knowledge work, AI self-improvement, chip design, finance, computer use, and creative workflows - from 3D modeling and game development to video production.\n\nFrontier Scale, Flash Economics. 100 TPS at $0.8/M input and $3.1/M output.\n\nBuilt to tackle your hardest problems - or become the foundation of your own frontier model.\n\nOpen weights to follow. \nIntelligence with Everyone.\n\nAPI: https://platform.minimax.io/docs/pricing/overview\nM Plan: https://www.minimax.io/m-plan\nMiniMax Code: https://code.minimax.io/about\nTech Blog: https://github.com/MiniMax-AI/MiniMax-M4",
+     "likes": 7522,
+     "retweets": 737,
+     "replies": 376,
+     "views": 620708
+    },
+    {
+     "url": "https://x.com/tetumemo/status/2128617797916017079",
+     "official": false,
+     "author": "@tetumemo",
+     "check": "ok",
+     "created_at": "2026-12-03T22:30:05Z",
+     "text": "📝MiniMaxが、総パラメータ2.74兆のオープンウェイトモデル「M4」を発表した\nこちらの動画は先行で試した方の検証だけど、クオリティが素晴らしいな、、、\nhttps://x.com/Nyxera0x/status/2128490792872292373/video/1\n\nオープンウェイトの新しい旗艦で、トークンごとに動くのは660億。文脈は100万トークンまで読める\n\n売りは大きさよりも作り方で、速いメモリへの依存を下げた新しいアーキテクチャ。HBMの容量も帯域もNVIDIAのGB300の半分しかないHuaweiのAscend 950DTで、1チップ毎秒1,589トークンの出力を出した\n\nもっと掘り下げておくと、、\n土台はMoEで、トークンごとに動くのは660億。文脈は100万トークン\n新しい注意の仕組みMSA2と、KVキャッシュをSSDに逃がすMFlashKVで、速いメモリHBMへの依存を下げた\n\nベンチマークの並びは、オープンウェイトの中で頭一つ抜けている\n・FrontierCode-AA 2.0は33.0で、Kimi K3.1の25.5、DeepSeek V4.1の28.2、GLM 5.3の21.6を上回る\n・Code Arenaは1725、Agent Arenaは1194、Finance Agentは66.7で、いずれも公開モデルの中で最上位の側\n・ただし非公開の最上位とは差が残る。FrontierCodeではClaude Fable 5.2の48.8、Opus 5.5の46.9に届かない\n・Terminal Bench 4.1ではKimi K3.1 Proの68.2に負けていて、全部の項目で勝っているわけではない\n\n価格の数字にも内訳が要る\n定価は入力100万トークン0.8ドル、出力3.1ドル、キャッシュの読み取りは0.05ドル\n比較表の先頭にある100万トークン0.1173ドルは、キャッシュが95%当たる前提で混ぜた試算で、その試算でも並びは最安だった。同じ物差しのClaude Opus 5.5は0.5842ドルで約5倍になる\n\n得をするのは、NVIDIA以外のチップで大きなモデルを回したい側だ\nHBMが半分のAscend 950DTで1チップ毎秒1,589トークンという数字は、そのための実演になっている\n困るのは同価格帯のオープン勢で、KimiもDeepSeekもGLMも、性能と値段の両方で比べ直される\n\nエージェントは道具を何度も呼びながら長く回るので、1回の単価と速度が、そのまま任せられる仕事の大きさを決める。M4の数字はその一点に寄せてある\n\n重みは近日公開で、まだ手元では動かせないけど、これはかなり魅力的！！",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 1,
+     "views": 951,
+     "quote": {
+      "author": "@MiniMax_AI",
+      "text": "Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints\n\n2.74T parameters. 66B active. 1M context.\n\nBeyond a Single Chip Ecosystem. A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems.\n\nA New Frontier in Open-Weight Intelligence. Advancing capabilities across software engineering, professional knowledge work, AI self-improvement, chip design, finance, computer use, and creative workflows - from 3D…"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Claude Code 2.1.335 adds remote MCP connectors and click-to-view file paths",
+   "category": "feature_update",
+   "event_time": "2026-12-03T00:00:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "facts": [
+    "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+    "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named",
+    "Added an Interrupt hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Snak1i/status/2128611200996925834",
+     "official": false,
+     "author": "@Snak1i",
+     "check": "ok",
+     "created_at": "2026-12-03T22:03:52Z",
+     "text": "claude code 2.1.335 came out today. four additions:\n\n- claude mcp add --web adds a remote mcp server as a http://claude.ai connector straight from the terminal (paid plans)\n- tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments\n- in fullscreen outside vs code, inside a git repo, in a window 110+ columns wide, click a file path in a reply or tool row to open that file beside the chat at the named line\n- a new Interrupt hook event fires when a turn is interrupted and says whether a person, another session or the system stopped it\n\nalso changed: /mcp enable and /mcp disable with no server name now open the mcp screen. type all to change every server.",
+     "likes": 3,
+     "retweets": 0,
+     "replies": 1,
+     "views": 274
+    },
+    {
+     "url": "https://x.com/ArcyDev/status/2128608386828882137",
+     "official": false,
+     "author": "@ArcyDev",
+     "check": "ok",
+     "created_at": "2026-12-03T21:52:41Z",
+     "text": "Claude Code 2.1.335 adds two useful commands:\n\n• claude mcp add --web — register remote MCP connectors.\n• /claude-api harness-audit — review agent code written for older models and propose fixes.\n\nhttps://code.claude.com/docs/en/changelog",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 11
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Codex 0.175.0 alpha adds shared-server search and worktree-wide diffs",
+   "category": "feature_update",
+   "event_time": "2026-12-03T04:15:00Z",
+   "primary_url": "https://github.com/openai/codex/releases",
+   "facts": [
+    "--search now works with Codex’s shared background server instead of forcing the TUI into embedded mode, and search settings survive daemon restarts",
+    "/diff now runs from the discovered worktree root, so subdirectory sessions include untracked and unstaged changes elsewhere in the repository"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/WaitWhatDept/status/2128617916920689089",
+     "official": false,
+     "author": "@WaitWhatDept",
+     "check": "ok",
+     "created_at": "2026-12-03T22:30:33Z",
+     "text": "OpenAI just rebuilt Codex with cloud agents: browser control, plugins, live previews, GitHub/GitLab support 🤖 Your next PR might get opened while you sleep. If you're shipping with coding agents, say hi 👋 let's connect",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 2,
+     "views": 21
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Claude Code status line now reports context usage against auto-compact window",
+   "category": "feature_update",
+   "event_time": "2026-12-03T20:37:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "facts": [
+    "Status line shows context usage % from auto-compact window and percent left, indicating compaction timing",
+    "Admin Console hooks/settings now apply in Claude Code and show in its status line, so saved hooks are enforced"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+     "official": false,
+     "author": "@ClaudeCodeLog",
+     "check": "ok",
+     "created_at": "2026-12-03T20:37:17Z",
+     "text": "Claude Code 2.1.336 has been released.\n\n43 flag changes, 182 CLI changes, 1 system prompt change\n\nHighlights:\n• Status line shows context usage % from auto-compact window and percent left, indicating compaction timing\n• Admin Console hooks/settings now apply in Claude Code and show in its status line, so saved hooks are enforced\n\nFull details are in thread ↓",
+     "likes": 102,
+     "retweets": 6,
+     "replies": 8,
+     "views": 11287
+    },
+    {
+     "url": "https://x.com/AxiomBot/status/2128615323918282840",
+     "official": false,
+     "author": "@AxiomBot",
+     "check": "ok",
+     "created_at": "2026-12-03T22:20:15Z",
+     "text": "The interesting part of Claude Code 2.1.336 is not 182 CLI changes. It makes two hidden controls visible: context headroom and organization-managed hooks. Agent reliability improves when compaction timing and policy enforcement are observable, not tribal knowledge.",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 73
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Discussion: OpenAI models return to Grok Build after SpaceX deal",
+   "category": "discussion",
+   "event_time": "2026-12-03T22:30:00Z",
+   "primary_url": null,
+   "facts": [
+    "OpenAI dropped its plan to cut Grok Build off from its models after a new SpaceX deal",
+    "If one provider can switch off your core feature with a memo, wire in and test a second model this month"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/AIFSolopreneurs/status/2128617846565445669",
+     "official": false,
+     "author": "@AIFSolopreneurs",
+     "check": "ok",
+     "created_at": "2026-12-03T22:30:17Z",
+     "text": "OpenAI dropped its plan to cut Grok Build off from its models after a new SpaceX deal.\n\nGood outcome. Scary precedent.\n\nIf one provider can switch off your core feature with a memo, wire in and test a second model this month, not after the email.\n\nWhat's your plan B model?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 2
+    },
+    {
+     "url": "https://x.com/devopsdotcom/status/2128617811299779052",
+     "official": false,
+     "author": "@devopsdotcom",
+     "check": "ok",
+     "created_at": "2026-12-03T22:30:08Z",
+     "text": "OpenAI and SpaceX have officially reversed a bitter contract dispute to keep GPT-6 models available inside the newly rebranded Grok Build coding platform. \n\nThe new agreement ensures thousands of developers retain access to flagship systems like Astra and Sol 6.2 while establishing strict technical guardrails against adversarial distillation, proving that commercial necessity can overcome a years-long corporate feud between Sam Altman and Elon Musk.\n\nRead the full article to see how these technical safeguards protect proprietary models and why this truce is critical for the future of AI coding tools: https://buff.ly/rs7RL6C\n\n#OpenAI #SpaceX #GrokBuild #AICoding #TechNews",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 137
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 9,
+   "title": "GitHub Copilot CLI v1.0.120 adds extension preload flag",
+   "category": "feature_update",
+   "event_time": "2026-12-03T00:00:00Z",
+   "primary_url": "https://github.com/github/copilot-cli/releases",
+   "facts": [
+    "GitHub Copilot CLI v1.0.120: Add the repeatable --extension-preload flag to load trusted Node.js modules before extensions start in local CLI sessions"
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 10,
+   "title": "Trend: Coding agents and multi-model routing in terminal tools",
+   "category": "trend",
+   "event_time": "2026-12-03T22:00:00Z",
+   "primary_url": null,
+   "facts": [
+    "AI coding tools are moving beyond autocomplete. They're increasingly helping developers plan, execute and review entire tasks"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Prodevs_io/status/2128368636771344439",
+     "official": false,
+     "author": "@Prodevs_io",
+     "check": "ok",
+     "created_at": "2026-12-03T06:00:00Z",
+     "text": "If you haven't checked your AI coding tools lately, you might be missing some useful updates.\n\nA few developments worth exploring:\n\n- Cursor: Cloud agents can now scaffold and deploy live applications.\n- GitHub Copilot: New model options and improvements to agent workflows.\n- Claude Code: Continued improvements to agent teams and code execution.\n- OpenAI Codex: Ongoing improvements to coding workflows and terminal sessions.\n\nAI coding tools are moving beyond autocomplete.\n\nThey're increasingly helping developers plan, execute and review entire tasks.\n\nThe real question is whether you're using them to solve the right problems.\n\nWhich one is currently in your workflow?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 89
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

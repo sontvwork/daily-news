@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "ec4bf77bd9177dee",
+  "generated_at": "2026-12-03T23:56:05.133336Z",
+  "from_date": "2026-12-02",
+  "to_date": "2026-12-03",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-03T23:56:05.132525Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-03T23:56:05.132531Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-03T23:56:05.132374Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-03T23:56:05.132460Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Nvidia SpaceX",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 1627,
+          "points": 556
+        }
+      },
+      "nomination": {
+        "name": "Nvidia SpaceX",
+        "seed_score": 2315.4212,
+        "summary": "Nvidia partners with SpaceX to launch datacenters into space",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50730556",
+            "source": "hackernews",
+            "title": "Nvidia partners with SpaceX to launch datacenters into space",
+            "body": "Nvidia partners with SpaceX to launch datacenters into space",
+            "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+            "author": "jonbaer",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 556,
+              "comments": 1627
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Nvidia partners with SpaceX to launch datacenters into space",
+            "snippet": "Nvidia partners with SpaceX to launch datacenters into space",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50730556",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.164
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Anthropic OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 554,
+          "points": 851
+        }
+      },
+      "nomination": {
+        "name": "Anthropic OpenAI",
+        "seed_score": 1490.2275,
+        "summary": "Anthropic and OpenAI should release their secret internal models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50735572",
+            "source": "hackernews",
+            "title": "Anthropic and OpenAI should release their secret internal models",
+            "body": "Anthropic and OpenAI should release their secret internal models",
+            "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+            "author": "jekude",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 851,
+              "comments": 554
+            },
+            "relevance_hint": 0.11,
+            "why_relevant": "HN story about Anthropic and OpenAI should release their secret internal mo",
+            "snippet": "Anthropic and OpenAI should release their secret internal models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50735572",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.11,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.0965
+          }
+        ]
+      }
+    }
+  ]
+}

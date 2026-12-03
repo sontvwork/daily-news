@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-04",
+ "runs": [
+  {
+   "started_at": "2026-12-03T23:58:33+00:00",
+   "seconds": 3.6,
+   "python": "3.11.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 11,
+   "articles_ok": 11,
+   "articles_error": 0,
+   "articles_skipped": 0,
+   "hn_ok": 7,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "11/11 bài gốc ok (0 bỏ qua), 7/7 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 3.6s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://news.ycombinator.com/item?id=50747624",
+   "hn_url": "https://news.ycombinator.com/item?id=50747624",
+   "hn": {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "points": 379,
+    "comments": 138
+   },
+   "comments": [
+    {
+     "author": "throwa356262",
+     "replies": 1,
+     "text": "Interesting quote from the blog post:\nM4 makes full use of domestic chips, including Huawei's 950DT and T-Head's Zhenwu M890 SuperNode.\nAt an output speed of 100 TPS, M4 deployed on Huawei's 950DT delivers 3× the throughput of Kimi K3.1 deployed on NVIDIA's most advanced GB300 [...], even though the 950DT has only 50% of the GB300's HBM capacity and 13% of its compute.\nhttps://www.minimax.io/blog/m4"
+    },
+    {
+     "author": "jiraiyasarutobi",
+     "replies": 6,
+     "text": "That is insane. They managed to get insane cost efficiency for serving on Huawei chips. Even more so than GB300. Maybe Jensen's fears were warranted."
+    },
+    {
+     "author": "ianlevesque",
+     "replies": 4,
+     "text": "Purely anecdata, but M2 and M3 were heavily overfit to benchmarks, and did not hold up in real world use for me. I'm not biased toward proprietary models, but Kimi K2.7 and K3/3.1 were far more what I expected in terms of coding ability. Hopefully M4 is better but proceed with caution."
+    },
+    {
+     "author": "simonw",
+     "replies": 12,
+     "text": "Pelicans for low, medium, high, xhigh, max: https://tools.simonwillison.net/markdown-svg-renderer?url=ht...\nThey're all pretty good to be honest. High used more reasoning tokens than xhigh but the rest used tokens as expected.\nI tested this through OpenRouter, which apparently defaults to Max if you don't specify a reasoning level."
+    },
+    {
+     "author": "jaen",
+     "replies": 0,
+     "text": "The technical report is epic in terms of breadth and level of detail, even for open models - also goes more into reinforcement learning (where the juice is squeezed these days).\nfor comparison, the Deepseek v4.1 report: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/..."
+    }
+   ],
+   "article": {
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "status": "ok",
+    "title": "",
+    "chars": 1726,
+    "text": "MiniMax-M4\n## Release Status\nWe will release the weights soon.\n## Introducing MiniMax M4.\n[MiniMax-M4 Technical Report (PDF)](docs/MiniMax_M4_Technical_Report.pdf)\nWe present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with\n2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To con-\ntinue scaling model intelligence, we maximize compute efficiency through deep model–system co-\ndesign while expanding our usable compute capacity across a broader range of accelerators. Through\nhardware-aware model design, we push training and inference workloads to the hardware power wall,\nachieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we\nintroduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be\noffloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a\nscale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale\nout across multiple clusters, collaborating with domain experts to train specialized models in paral-\nlel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher\non-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open-\nweight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At\nthe same time, it delivers high inference efficiency—on the Ascend 950DT accelerator, M4 achieves\nhigher throughput and lower latency than many smaller open-weight models running on GB300.\n## Contact Us\nFor model inquiries, email [model@minimax.io](mailto:model@minimax.io)."
+   }
+  },
+  {
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "hn_url": "https://news.ycombinator.com/item?id=50747624",
+   "hn": {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "points": 379,
+    "comments": 138
+   },
+   "comments": [
+    {
+     "author": "throwa356262",
+     "replies": 1,
+     "text": "Interesting quote from the blog post:\nM4 makes full use of domestic chips, including Huawei's 950DT and T-Head's Zhenwu M890 SuperNode.\nAt an output speed of 100 TPS, M4 deployed on Huawei's 950DT delivers 3× the throughput of Kimi K3.1 deployed on NVIDIA's most advanced GB300 [...], even though the 950DT has only 50% of the GB300's HBM capacity and 13% of its compute.\nhttps://www.minimax.io/blog/m4"
+    },
+    {
+     "author": "jiraiyasarutobi",
+     "replies": 6,
+     "text": "That is insane. They managed to get insane cost efficiency for serving on Huawei chips. Even more so than GB300. Maybe Jensen's fears were warranted."
+    },
+    {
+     "author": "ianlevesque",
+     "replies": 4,
+     "text": "Purely anecdata, but M2 and M3 were heavily overfit to benchmarks, and did not hold up in real world use for me. I'm not biased toward proprietary models, but Kimi K2.7 and K3/3.1 were far more what I expected in terms of coding ability. Hopefully M4 is better but proceed with caution."
+    },
+    {
+     "author": "simonw",
+     "replies": 12,
+     "text": "Pelicans for low, medium, high, xhigh, max: https://tools.simonwillison.net/markdown-svg-renderer?url=ht...\nThey're all pretty good to be honest. High used more reasoning tokens than xhigh but the rest used tokens as expected.\nI tested this through OpenRouter, which apparently defaults to Max if you don't specify a reasoning level."
+    },
+    {
+     "author": "jaen",
+     "replies": 0,
+     "text": "The technical report is epic in terms of breadth and level of detail, even for open models - also goes more into reinforcement learning (where the juice is squeezed these days).\nfor comparison, the Deepseek v4.1 report: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/..."
+    }
+   ],
+   "article": {
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "status": "ok",
+    "title": "",
+    "chars": 1726,
+    "text": "MiniMax-M4\n## Release Status\nWe will release the weights soon.\n## Introducing MiniMax M4.\n[MiniMax-M4 Technical Report (PDF)](docs/MiniMax_M4_Technical_Report.pdf)\nWe present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with\n2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To con-\ntinue scaling model intelligence, we maximize compute efficiency through deep model–system co-\ndesign while expanding our usable compute capacity across a broader range of accelerators. Through\nhardware-aware model design, we push training and inference workloads to the hardware power wall,\nachieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we\nintroduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be\noffloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a\nscale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale\nout across multiple clusters, collaborating with domain experts to train specialized models in paral-\nlel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher\non-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open-\nweight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At\nthe same time, it delivers high inference efficiency—on the Ascend 950DT accelerator, M4 achieves\nhigher throughput and lower latency than many smaller open-weight models running on GB300.\n## Contact Us\nFor model inquiries, email [model@minimax.io](mailto:model@minimax.io)."
+   }
+  },
+  {
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "hn_url": "https://news.ycombinator.com/item?id=50740535",
+   "hn": {
+    "title": "Agent harnesses need their eBPF",
+    "points": 282,
+    "comments": 82
+   },
+   "comments": [
+    {
+     "author": "nostrebored",
+     "replies": 8,
+     "text": "There is an entire domain of classical planning that people developing harnesses are rediscovering. We have had SMT constraints running in production for two years, and it is largely a useful endeavor.\nThe entire gist of this can be summed up by saying that configs should be strongly typed and enforced.\nThe fact that people run agents without these constraints or this level of auditability should be concerning! The harnesses that people use and solutions built for them are generally just a…"
+    },
+    {
+     "author": "simonw",
+     "replies": 2,
+     "text": "I wish eBPF had chosen a different name.\nBPF = Berkeley Packet Filter. But it's way more than a packet filter - it's a fundamental technology for hooking into the system calls and other events used by a software.\nI spent years assuming it was just a network firewall. I bet I'm not the only person who made that mistake."
+    },
+    {
+     "author": "mjg59",
+     "replies": 0,
+     "text": "This is not relevant to the material content of the article at all, but:\nThe acknowledgements section references \"The Author\", but the citations section and header list two authors. I know that I'm an outlier here coming from an academic background, but that's just an incredible number of red flags. An incredibly straightforward thing to get right is wrong."
+    },
+    {
+     "author": "agentdev001",
+     "replies": 2,
+     "text": "I don't understand why folks go with Claude Code for these things. You cannot read the source code- why do something 'researchy' on top of it?"
+    },
+    {
+     "author": "Dayshine",
+     "replies": 3,
+     "text": "Does anyone know of any projects, or even paid services, which support even really basic policies like this agent sandbox can access these package repos and these authenticated APIs? With https MITM, a way to get git in and out without exposing your actual git service, cost limits, reasonable UX for terminal, etc?"
+    }
+   ],
+   "article": {
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "status": "ok",
+    "title": "Agent Harnesses Need Their eBPF · InfraAI & LDOS Blog",
+    "chars": 55726,
+    "text": "← All posts\nAgent Harnesses Need Their eBPF\nWe introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.\nAuthors\nRon Yifeng Wang, Aditya Akella\nAffiliation\nThe University of Texas at Austin\nPublished\nDecember 1, 2026\nWhen to compact decides whether the build finishes\nOpus 5.5 building a Mastodon-style server under a 100K context budget, one run per setup\nVanilla Claude Code\next\ncompaction\nClaude Code ends a session when the context refills right after compaction three times in a row.\nTL;DR\nSynthesizing entire systems with coding agents [1, 2] is becoming remarkably cheap and feasible, but trusting and maintaining the resulting code is not. Agent harnesses themselves are complex systems in their own right, spanning sandboxing, permissions, tool integrations, and execution loops. Many of these components are tricky to get right and costly to audit and maintain.\nIncreasingly, there is interest in agent-driven, self-evolving harnesses [3, 4], where agents modify this very code. While mainstream coding agents such as Claude Code and Codex rely on fixed execution heuristics chosen by harness developers (e.g., preset compaction thresholds, generic summarization prompts, and fixed reasoning effort), agents have task-specific context and intelligence that could help them make better execution decisions at runtime. As agents take on increasingly complex, long-horizon tasks, including scientific discovery, how can we give them control over execution while ensuring they respect safety and operator-defined rules?\nRecent work such as Exo [11] draws inspiration from OS exokernels [19,20], which isolate low-level resources while letting each application write its own resource management policies. The assumption is that each application is responsible for the correctness and performance of its policies, and bad implementations hurt the application itself. In an agent harness, however, this analogy breaks down. Poorly written policies and buggy implementations hurt the human operator, not just the agent: they burn the operator’s budget, violate project constraints, and cause tasks the operator cares about to fail. We outline the specific problems with applying the exokernel model to agent harnesses (Lessons from Exo).\nIn this post, we share our work on ext, a safe, extensible, self-improving agent harness. We believe eBPF, rather than the exokernel, offers the right mental model for protection in extensible agent harnesses. Our key insight is that we can give agents sufficient flexibility and extensibility to improve their execution through an interface narrow enough to verify every policy. The harness owns the mechanisms and enforces invariants, while agents write policies through typed hooks in a restricted language. Before loading any policy or revision, an SMT verifier (Z3) proves that it satisfies the built-in and operator-specified rules for every valid hook input. ext works with existing harnesses such as Claude Code without requiring modifications to their source code (Design and Implementation).\nOur early evaluation shows strong improvements in both safety and performance:\nProvable safety at scale: ext incurs zero rule violations across over 550 runs (Safety Audit). On a 1.2M-token incident-log QA task, ext enforced a $0.30 budget in all six runs and answered every question in five, using two project rules to help the agent stay within budget. In comparison, prior self-improving agents (Exo) overspent in two of six runs when told the budget, and all seven spending guards they implemented failed correctness tests (Cost Budget).\nMitigating compaction thrashing: On a 200K-window incident audit where vanilla Sonnet 4.6 aborted both runs (0/204), ext scored 199/204 and 204/204. On long SWE-Marathon builds under a 100K budget, ext increased the share of tests passed by 12 percentage points at…"
+   }
+  },
+  {
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "hn_url": "https://news.ycombinator.com/item?id=50732864",
+   "hn": {
+    "title": "The end of freelance web development",
+    "points": 613,
+    "comments": 506
+   },
+   "comments": [
+    {
+     "author": "joks",
+     "replies": 40,
+     "text": "It's interesting, because I don't know how much AI really changes things here. Obviously the author's lived experience is that it's displacing their work, but I feel like most of this work was displaced years ago. For years now, it's been pretty easy for most people to just use a site builder or flexible WordPress template and get results they're happy with.\nFreelance web work, in my experience, has mostly been for totally non-technical clients who still don't want to touch that stuff, or…"
+    },
+    {
+     "author": "nathan_f77",
+     "replies": 0,
+     "text": "This is sad and scary. I'm a startup founder (working on DocSpring and some other products), and my backup plan was always to go back to freelance work. I used to do some work on Toptal and for some private clients while I was bootstrapping DocSpring. I have no idea what I would do if something happened to my business and I needed to find work again.\nI like to think that I have some pretty good skills when it comes to working with AI. I'm running a fleet of ~50 agents to work on six products in…"
+    },
+    {
+     "author": "Arainach",
+     "replies": 10,
+     "text": "If people were paying you just to write some TypeScript and CSS, then yeah, you're probably obsolete. If people are paying you to build and maintain something, I disagree.\nSo many people see a technology and say \"X is dead, who would pay for it\" without understanding that businesses and people pay for service.\nX exists but companies still pay lots of money for Y to get guaranteed support that they can reach out to when problems are there. The companies don't want to have to care about the…"
+    },
+    {
+     "author": "x3sphere",
+     "replies": 6,
+     "text": "This hasn't been my experience. Still getting a lot of requests to do freelance work here... it's possible things will dry up as AI advances, but so far no indication of it for me. Note I don't use any freelance platforms, these are just clients I've been working with for a long time.\nAI still screws up majorly on some things. It's a minor thing if you are experienced and know what to look for. If a client with little to no actual real world coding experience is using they may get by for…"
+    },
+    {
+     "author": "rootsudo",
+     "replies": 6,
+     "text": "If anything, I would say a good prompt engineer is the same as 2002 teenager slinging Dreamwaver/Frontpage websites. There is still money in the banana stand.\nI was there, I did that, it made me hate webdesign wtih a passion, but I also learned all the wrong ways of doing webdesign. Do you remember static images divided in photoshop mapped to clickable grids on a website viewable in 1024x768? Or \"Click here to Enter?\"\n\"The job now is managing coding agents. But anyone who has ever been in a…"
+    }
+   ],
+   "article": {
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "status": "ok",
+    "title": "AI and me - MarcArea",
+    "chars": 4186,
+    "text": "Trust me, this title sounds better with a French accent.\nThe end of freelance web development\nI've been freelancing for 17 years, but I think I'm about to shut down my web development business.\nFreelance web development has become a thing of the past in just a couple of months. There's no point in selling web development services anymore when a customer can get better results with just a couple of tokens at a fraction of the price.\nAs long as tokens remain this cheap, my business is no longer sustainable.\nThe job now is managing coding agents. But anyone who has ever been in a management position knows that this is actually micromanagement rather than management. You need to read absolutely everything LLMs produce to avoid mistakes.\nThe day managing coding agents stops being micromanagement and actually becomes management will be the day coding is solved.\nUntil then, knowing how to program is still an advantage when it comes to validating that what gets produced isn't bullshit.\nThis means that the development process nowadays sometimes feels like one endless code review.\nSo now, I need to pivot my career. That's a bit frightening.\nBut there are also crazy and exciting things I've been able to do with LLMs! A developer who was once limited to a specific set of tasks is now a one-man army.\nLearning Japanese\nI'm using LLMs to summarize, correct, polish, and enhance my writing.\nBut they're also incredibly useful for breaking down Japanese sentences and explaining grammatical nuances.\nI use them almost daily for this purpose, and I feel like this speeds up my learning process.\nAnd did I mention that they're excellent at translating?\nBuilding a Japanese-French dictionary\nI've used an LLM to build a Japanese-French dictionary for the macOS Dictionary app.\nIt takes the free Jibiki dictionary data and converts it into a native macOS .dictionary bundle.\nI didn't have to look at the structure of the Jibiki XML source files or Apple's rather specific dictionary infrastructure even once.\nI gave Claude Code an example of a built-in macOS dictionary along with the source files, and let it figure out the rest.\nI then iterated on bug fixes and edge cases, asking it to add unit tests along the way.\nIt took me a couple of days. But this would have taken me weeks of work without an LLM.\nBringing Le Petit Robert back to macOS\nI've used an LLM to bring the 2011 edition of the French dictionary Le Petit Robert back to my Mac.\nIts original application no longer works on modern versions of macOS, and there's no standalone version available anymore.\nThe original data was stored in binary formats. I used Claude Code to reverse-engineer the .DAT files from the original PowerPC/i386 application:\nbinary disassembly\nconversion into a native macOS .dictionary bundle\nstyling modelled after Apple's built-in French dictionary\nfixes based on screenshots (spacing, duplicates, missing entries, etc.)\nI also managed to get it to recover the audio pronunciations.\nIt took a couple of days to turn an obsolete application into a fully functional native macOS dictionary. Once again, without ever having to look at the structure of the source files.\nGenerating and translating Japanese subtitles\nI've used WhisperX and Demucs to generate Japanese subtitles from a video.\nDemucs reads the audio straight from the video and separates the voices from background music and sound effects.\nWhisperX then uses the whisper-large-v3 model and silero to transcribe the voices track and generate a properly timed .srt file.\nI then used Opus 5.5 to translate the subtitles into French. WhisperX misheard some words, but Opus was able to correct some of those transcription errors.\nIt also identified and removed lines that Whisper had hallucinated, and marked unintelligible dialogue rather than making up translations.\nSome manual corrections were still necessary, but the result was more than good enough.\nIt took me a couple of hours to put together a fairly complex audio-processing and…"
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "article": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "status": "ok",
+    "title": "",
+    "chars": 25703,
+    "text": "## 2.1.336\n- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console\n- Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` address\n- Added rows to `/status` for organizations managed in Anthropic's Enterprise Admin Console: the AWS profile they chose, and how their sign-in relates to your own `ANTHROPIC_BASE_URL`\n- Added answering an in-process agent teammate's permission prompt from Remote Control\n- Added search to the command lists in `/help`, and changed search fields to one line instead of a box\n- Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)\n- Added for mods: `$.process.open` to hold a long-lived child process, and `view.isScrolledBack` to tell when the fullscreen transcript is scrolled away from the bottom\n- Added a `claude plugin validate` warning for a plugin with files in its `bin/` folder, which claude.ai refuses; `--strict` now fails on such a plugin\n- Added a line that says when automatic compaction gives up\n- Added the time you last opened each artifact to the Artifact tool's list, so Claude can find what you opened recently\n- Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset\n- Added `BASH_DEFAULT_BACKGROUND_TIMEOUT_MS` to lengthen the default time limit of background shell commands in Agent SDK and cloud sessions, leaving foreground timeouts alone\n- Added the `allowedAdminConsoleOrgUUIDs` managed setting: it applies an Enterprise Admin Console organization's settings after sign-in and, unlike `forceLoginOrgUUID`, still allows API keys and tokens\n- Fixed a freeze when an edit or overwrite changed thousands of lines; very long diffs now show their line counts, and ctrl+o shows the whole diff\n- Fixed exiting a worktree session hanging on a blank prompt for up to 10 minutes when git was slow or stuck\n- Fixed subagents and `/clear` each waiting 30 seconds before their first request in folders where `git status` is very slow\n- Fixed a delay of up to 25 seconds before tools appear from HTTP MCP servers whose change-notification stream is never acknowledged (anthropics/claude-code#91414)\n- Fixed a background session repeating work after a restart: a turn you stopped with Esc, a prompt you took back with Esc, or a turn that ended on purpose, such as a `/goal` at its Stop-hook limit\n- Windows: Fixed a script and the programs it ran, such as a running `rm`, going on after a Bash command was stopped\n- Fixed Remote Control on a slow connection never receiving a large message, such as one with pictures, or anything sent after it\n- Fixed WebFetch reporting a domain as blocked when a proxy answered the domain safety check with its own page\n- Fixed a freeze of several seconds when Claude saved hundreds of artifact database documents to files\n- Fixed `/plugin` showing no error when a plugin's MCP servers file can't be loaded (for example, one saved with a byte-order mark) or one of its server entries is invalid\n- Fixed `claude plugin update` failing for GitHub plugins where SSH isn't set up: it now falls back to HTTPS (anthropics/claude-code#103638)\n- Fixed idle Remote Control sessions moving to the top of session lists as just used when Claude Code exited\n- Fixed a message stopped right after sending sometimes being lost from cloud and SDK sessions\n- Remote Control: Fixed `SessionStart` hook titles not showing on claude.ai and mobile for new `claude remote-control` sessions\n- Fixed errors, `/voice`, the notice by the…"
+   }
+  },
+  {
+   "url": "https://docs.perplexity.ai/docs/agent-api/tools/code-mode",
+   "article": {
+    "url": "https://docs.perplexity.ai/docs/agent-api/tools/code-mode",
+    "status": "ok",
+    "title": "Code Mode - Perplexity",
+    "chars": 17732,
+    "text": "Tools\nCode Mode\nLet the model write JavaScript programs that call your Agent API tools.\nOverview\nWith Code Mode, the model writes a JavaScript program that calls your tools. Perplexity runs the program and sends its output to the model. You do not write or run the program.\nOne program can do work that needs many direct tool calls:\nIt can call a tool one time for each item in a list, in parallel.\nIt can use the result of one tool call as the input of the next tool call.\nIt can filter the tool results and send only the necessary data to the model.\nWithout Code Mode, the model makes each tool call directly and reads each result.\nTurn On Code Mode\nMake these two changes to the tools array of a POST /v1/agent request:\nTo turn on Code Mode, add the object {\"type\": \"programmatic_tool_calling\"}.\nTo let programs call a tool, put programmatic in the allowed_callers array of that tool.\nThe current versions of the high, xhigh, and ultra effort levels turn on Code Mode. It is not necessary to add the programmatic_tool_calling object to a request that uses one of these versions. If you put a tool of one of these effort levels in the tools array of your request and do not set allowed_callers, the model can call that tool directly, and programs cannot call it.\nThe model needs two or more steps to read the output of one program and then write a new program. When you use model without an effort level, set max_steps. See Customize the loop.\nVersion 0.50.0 of the Perplexity Python library and version 0.45.0 of @perplexity-ai/perplexity_ai do not have types for Code Mode. The examples on this page send HTTP requests directly.\nimport os\nimport httpx\nresponse = httpx.post(\n\"https://api.perplexity.ai/v1/agent\",\nheaders={\"Authorization\": f\"Bearer {os.environ['PERPLEXITY_API_KEY']}\"},\njson={\n\"model\": \"openai/gpt-6.2-sol\",\n\"input\": \"Find the current stable release of Python, Node.js, Go, and Rust. Search for each one. Then give me a four-row table.\",\n\"tools\": [\n{\"type\": \"programmatic_tool_calling\"},\n{\"type\": \"web_search\", \"allowed_callers\": [\"programmatic\"]},\n],\n\"max_steps\": 5,\n},\ntimeout=300,\n)\nresponse.raise_for_status()\nfor item in response.json()[\"output\"]:\nif item[\"type\"] == \"program\":\nprint(item[\"code\"])\nelif item[\"type\"] == \"program_output\":\nprint(item[\"status\"])\nelif item[\"type\"] == \"message\":\nprint(item[\"content\"][0][\"text\"])\nconst response = await fetch(\"https://api.perplexity.ai/v1/agent\", {\nmethod: \"POST\",\nheaders: {\nAuthorization: `Bearer ${process.env.PERPLEXITY_API_KEY}`,\n\"Content-Type\": \"application/json\",\n},\nbody: JSON.stringify({\nmodel: \"openai/gpt-6.2-sol\",\ninput: \"Find the current stable release of Python, Node.js, Go, and Rust. Search for each one. Then give me a four-row table.\",\ntools: [\n{ type: \"programmatic_tool_calling\" },\n{ type: \"web_search\", allowed_callers: [\"programmatic\"] },\n],\nmax_steps: 5,\n}),\n});\nif (!response.ok) {\nthrow new Error(await response.text());\n}\nconst data = await response.json();\nfor (const item of data.output) {\nif (item.type === \"program\") {\nconsole.log(item.code);\n} else if (item.type === \"program_output\") {\nconsole.log(item.status);\n} else if (item.type === \"message\") {\nconsole.log(item.content[0].text);\n}\n}\ncurl https://api.perplexity.ai/v1/agent \\\n-H \"Authorization: Bearer $PERPLEXITY_API_KEY\" \\\n-H \"Content-Type: application/json\" \\\n-d '{\n\"model\": \"openai/gpt-6.2-sol\",\n\"input\": \"Find the current stable release of Python, Node.js, Go, and Rust. Search for each one. Then give me a four-row table.\",\n\"tools\": [\n{\"type\": \"programmatic_tool_calling\"},\n{\"type\": \"web_search\", \"allowed_callers\": [\"programmatic\"]}\n],\n\"max_steps\": 5\n}' | jq\nThe model wrote this program for the request. The program makes four searches in parallel and sends the results to the model:\nconst qs=[\n'Python latest stable release December 2 2026 python.org downloads',\n'Node.js latest Current stable release December 2 2026 nodejs.org download',\n'Go latest stable release December 2 2026 go.dev dl',\n'Rust latest stable release December 2…"
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "article": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+    "status": "ok",
+    "title": "",
+    "chars": 17099,
+    "text": "## 2.1.335\n- Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\n- Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row\n- Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named\n- Added support for cloud sessions loading the plugins and mods in a repository's `.claude/skills`; a hook that reaches out of its plugin's folder with `../` fails there and can block shell commands\n- Added a way to finish signing in to your organization's gateway through its identity provider from `/login`, over SSH or on Linux with no display\n- Linux: Added `/desktop` and `claude --desktop` on Linux desktops\n- Added `/claude-api harness-audit` to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff\n- Added support for mods calling `on()` inside their `session.start` hook, so hooks can be registered based on a fetch or MCP call\n- Added `source` and `via` to the `session.stop` mod event, saying who sent the Stop and how it arrived\n- Added `requiredByOrganization` to `claude plugin list --json` for plugins your organization requires\n- Added an `Interrupt` hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it\n- Added `/access` to view the verification programs your claude.ai account is in, such as the Cyber Verification Program\n- Windows: Added the `disableWindowsBashCommandSplit` managed setting: on Pro and Max, `true` keeps Bash commands in one argument for tools matching command lines; long ones may fail (v2.1.319 or later)\n- Fixed the model button in the Claude mobile apps keeping the old model after `/model` in a cloud session\n- Fixed self-hosted runners reporting a session as failed after the service had archived it or taken it from them; post-session hooks now usually get `completed` or `interrupted` there\n- Fixed `/schedule` not listing your organization's self-hosted environments, and creating a cloud environment where one of those could be used\n- Fixed charts misreading some cells: `(7` drawn as a negative number, `$1.2bn` without its multiple, `1e-400` and malformed durations as zero, and a first row lost from a table with no header\n- Fixed the result of a running command missing from the session transcript when `claude -p` is stopped with SIGTERM\n- Fixed TaskUpdate reporting a dependency as added when the other task does not exist\n- Fixed starting several worktree-isolated agents at once sometimes failing with \"failed to read commondir\"\n- Fixed `forceLoginOrgUUID` in managed settings refusing its own organization when the ID is written in capital letters\n- Fixed the Artifact tool blaming the owner's organization when Claude can't reach the stored data of an artifact shared from another organization\n- Fixed the Artifact tool dropping your edits to most pages' built-in styles or body tag on the next publish, after it restored the page's missing source file\n- Fixed code display: syntax highlighting breaking a line before `${` in some CSS template literals, and inline code losing its formatting or turning into a link after a `~` right before a backtick\n- Fixed \"nice(5) failed: operation not permitted\" printed for each background job of a zsh command in the macOS sandbox\n- Fixed a reply stopped at a permission prompt running again after a cloud, self-hosted runner or Remote Control session restarted\n- Fixed `claude stop` and `claude rm` sometimes exiting with no output and no effect right after the background service died\n- Fixed Claude in Chrome not connecting on Windows when the path to Claude Code contains non-ASCII characters\n-…"
+   }
+  },
+  {
+   "url": "https://www.tokenpost.com/news/technology/67294",
+   "article": {
+    "url": "https://www.tokenpost.com/news/technology/67294",
+    "status": "ok",
+    "title": "Grok Build Adds OpenAI GPT-6.2 Models to Terminal Coding Agent | TokenPost",
+    "chars": 1818,
+    "text": "1 min read\nAdd as a preferred source on Google\nGrok Build Adds OpenAI GPT-6.2 Models to Terminal Coding Agent\nDevelopers can switch among models from OpenAI, Anthropic, Google and Grok with the /model command. Premium, Teams and Enterprise plans unlock OpenAI model usage.\nBy Simon Yoon\nPublished Dec 2, 2026, 6:56 PM EST\nTwo metallic model cores meet a rugged command-line terminal / TokenPost.ai\nGrok Build added OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol to its terminal coding agent on Dec. 2, expanding the models developers can access from one command-line tool.\nThe xAI-backed platform lets users choose among models from OpenAI, Anthropic, Google and Grok by entering /model in the terminal. The update does not include specific pricing or performance benchmarks for OpenAI’s models within Grok Build.\nPremium, Teams and Enterprise plans unlock usage of the OpenAI models. Grok Build’s own models remain available, with Grok 4.7 serving as the platform’s flagship option.\nGrok Build is xAI’s Rust-based terminal coding agent. Developers can use it interactively or run it headlessly through scripts, with support for multiple subagents, hooks, approval workflows and background task management.\nThe platform emerged from the Cursor product line after SpaceX acquired Cursor and announced the Grok Build rebrand. Its terminal product competes with Anthropic’s Claude Code and OpenAI’s Codex, giving developers another tool with access to models from multiple companies.\nThe OpenAI integration adds GPT-6.2 Astra and GPT-6.2 Sol to the model choices available inside Grok Build. Developers will need to use the platform’s plan structure and model-selection command to access those options.\nSimon Yoon\nReporter\nSimon Yoon reports on blockchain technology for TokenPost. Send corrections or tips to info@tokenpost.com."
+   }
+  },
+  {
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "hn_url": "https://news.ycombinator.com/item?id=50735572",
+   "hn": {
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "points": 851,
+    "comments": 554
+   },
+   "comments": [
+    {
+     "author": "itkovian_",
+     "replies": 28,
+     "text": "“So you should really think of these companies as RSI companies that happen to be serving users on the way. And there will come a time when the benefits of serving users are no longer necessary to continue doing RSI.”\nIncredibly well phrased. Of all the risks about AI I think this is most underdiscussed - massive power asymmetry between model builders and the rest of society. The dynamics here have heavy heavy feedback loops- by the time it’s a clear problem it’s far too late to prevent."
+    },
+    {
+     "author": "modeless",
+     "replies": 7,
+     "text": "Though I probably wouldn't vote for strong regulation of this, I do strongly agree that public release of our most capable models is extremely important. We probably shouldn't be developing models that we don't believe could be released safely. The industry has failed at this repeatedly, withholding models that were not dangerous enough to warrant it, and generally overstating risks and harms constantly, to the point where it is actively detrimental to both progress and safety.\n\"Public release\"…"
+    },
+    {
+     "author": "rhdunn",
+     "replies": 3,
+     "text": "I'd rather that they release the details of the architecture, like what the companies releasing Open Weight models do, and what happened with the original \"Attention is All You Need\" paper from Google. That way others can learn from it and build on top of it.\nIt would also help when comparing/evaluating models."
+    },
+    {
+     "author": "lsunderman",
+     "replies": 0,
+     "text": "Strongly agree that this is a good idea, but it doesn't seem to go far enough. Dwarkesh argues that, along with the \"waiting periods\" that Dario Amodei recently advocated [1], requiring public deployment of a model before using it for research would be enough to prevent a winner-takes-all scenario, and to make AI labs more like utilities than all-powerful conglomerates.\nIs this really true? Reports of the gross margins of Anthropic's API platform are as high as 80-90%. So Anthropic buys its own…"
+    },
+    {
+     "author": "jacobgold",
+     "replies": 2,
+     "text": "Let's go all the way and force all commercialized models to be open weights.\nThis would drive down the market value of model weights by giving competitors and inference providers immediate access to them.\nNothing would do more to \"pace the frontier of AI\" while helping to distribute power, level the playing field, and avoid regulatory capture."
+    }
+   ],
+   "article": {
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "status": "ok",
+    "title": "Anthropic & OpenAI should release their secret internal models",
+    "chars": 25144,
+    "text": "Blog\nAnthropic & OpenAI should release their secret internal models\nMr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gap. Mr. Amodei, close this gap! Mr. Amodei, tear down this wall!\nDwarkesh Patel\nDec 02, 2026\nArticle voiceover\n0:00\n-24:41\nAudio playback is not supported on your browser. Please upgrade.\nYou can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.\nDario Amodei just released a new essay about pacing. In it, he suggested some legislation that could help us limit the speed at which recursive self-improvement goes. One of his ideas was to impose a waiting period, which could be 60 to 90 days initially but could get much longer later, during which an AI lab is not allowed to use a model it has just trained to help develop an even more capable one.\nI think this is a good idea, but I want to propose an amendment that would make it an even better one: the model has to be externally deployed to the public during this waiting period. No model can be used to build its successor until it has been publicly deployed to users for at least 90 days.\nI think a policy like this, if it were imposed on the entire AI industry, would be incredibly valuable in helping us iterate on alignment, in waking up the public and governments, in preventing some crazy concentration of power inside the leading AI company, and in reducing race dynamics.\nToo dangerous for the public, too dangerous for RSI\nBefore we get into the benefits of this policy and why I think it would have them, let me be clear about what I’m not saying. I’m not saying that a lab has to release every single model it develops as soon as it’s trained. Labs should take the time to make sure their models are honest and helpful, at least within the bounds of the law. And they should take the time to design the classifiers, monitors and safeguards that will prevent the models from helping users design bioweapons or cyberattacks.\nIt might even be sensible for the models these companies release to refuse to do frontier ML research. That way, our adversaries can’t use these models to run the next iteration of their RSI loop while American companies are still in this external-use-only waiting period. I’m just saying that, to use an example from earlier this year, you can’t use Mythos for internal AI R&D unless Fable has also been out for public use.\nNow, some people would argue that the best models inside these companies are already too powerful to ever release publicly, and that if they’re not yet, they will be within a few months. They worry that we can’t count on the model to refuse when some determined user who keeps trying different prompts to jailbreak it into helping build a bioweapon. And we can’t count on the monitors that are supposed to be reading the model’s thinking to catch it when it’s doing something dangerous.\nBut I would argue that if the alignment and monitoring you have on these models are this shaky, then it’s clearly way more dangerous to use them for recursive self-improvement. It’s like saying your pit bull is too dangerous to bring along to the park, so you’re leaving it home alone with your baby.\nRecursive self-improvement is by far the most dangerous thing our species will ever do, let alone the most dangerous thing these models will ever do. An AI company shouldn’t get to say, “We don’t trust that this model is controlled or aligned enough for you, the general public, to use it,” and then at the same time have that AI develop the next generation of AIs. The data center where you’re making the successor AI is by far the most dangerous place in the world to deploy these potentially untrustworthy and uncontrolled agent swarms.\nAnd the problems you have to solve to make a model safe enough for public use are a subset of the ones you have to solve anyway before trusting that model to build its successor. For example, if your monitors aren’t good enough to…"
+   }
+  },
+  {
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "hn_url": "https://news.ycombinator.com/item?id=50724017",
+   "hn": {
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "points": 461,
+    "comments": 201
+   },
+   "comments": [
+    {
+     "author": "jjcm",
+     "replies": 11,
+     "text": "Disclaimer: I left Figma to build a UI design tool based on image models. I'm so biased here it hurts, but I've also spent 10 hours a day for the last year in this domain.\nWhere Simon is correct is that yes, the end result is editable.\nWhere I'd argue that he's incorrect is whether the end result is good. Would you want that parrot on a tshirt?\nLLMs are fantastic at implementing, but if they don't have something to work towards that's verifiable, they tend to fall flat. This is true of both web…"
+    },
+    {
+     "author": "jillesvangurp",
+     "replies": 6,
+     "text": "I took some photos over the weekend that I made ChatGPT edit by taking control over Darktable. I watched it do a lot of sane edits, create masks, configure different filters, etc. It's not just randomly pushing buttons but you can see it reason about the composition and what it needs and you can guide it or have it criticize your own edits. Pretty impressive. People worry about AI generated photos. But AI can now drive photoshop directly, whether it has AI features or not.\nLikewise, I've been…"
+    },
+    {
+     "author": "simonw",
+     "replies": 8,
+     "text": "The key point I was trying to make here may risk being lost:\nI think it's fascinating that Anthropic chose not to provide a text-to-image model at all - despite OpenAI's success with ChatGPT Images and Gemini's success with Nano Banana - and it's not hurting them, because regular Claude is good enough at producing visual design assets from code of the kind that business customers need."
+    },
+    {
+     "author": "bambax",
+     "replies": 2,
+     "text": "> The end result is pretty solid\nI think the result looks exactly like an LLM image, the kind we now see on so many restaurants' menus.\nThat said, yes, many things can be expressed in code, and in particular, 3D designs. It's extremely satisfying to have an LLM produce Python code for Blender or FreeCAD and edit those, or have it include parameters that can be immediately tweaked even without a strong understanding of what the code actually does."
+    },
+    {
+     "author": "EdwardDiego",
+     "replies": 5,
+     "text": "I greatly like that Neon added the macrons to kākāpō that the original prompt lacked - the macron in Māori indicates the vowel is long and stressed. a = \"ah\",\n- kākā = parrot, pō = night, e.g., night parrot.\n- kaka = dress/clothing, po = nothing, it's not a word.\nFor another example of why macrons matter when trying to write Māori correctly (and I'm not casting aspersions on the author for not being familiar with Māori, many Kiwis struggle to get this right or don't even try)\n- papa = buttock\n-…"
+    }
+   ],
+   "article": {
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "status": "ok",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "chars": 6697,
+    "text": "Simon Willison’s Weblog\nNewsletter\nSponsored by: Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen. Try it for free\nCode-driven AI illustrations are more useful than images from dedicated image models\n28th November 2026\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\nPoster design with Gemini 4 Neon\nGemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:\nCreate an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design\nIt took some iteration, partly because AI Studio doesn’t render SVGs, so the models there can’t spot visual mistakes without assistance.\nMake the kakapo a bit more realistic, especially the face (image search for references)\nThen:\n[IMAGE] The text here doesn't fit the pill, fix it\nAnd:\n[IMAGE 2], [IMAGE 3] Also these\nHere’s the full transcript, exported from AI Studio as Markdown because I couldn’t find a way to share a session that didn’t require a Google login to view.\nThe end result is pretty solid:\nAI Studio ran Google searches to find those numbers—I’ve checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season.\nWhether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.\nIt’s not just SVG\nI have a well documented fondness for SVG generation, but it’s not the only game in town.\nA model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities—generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.\nOne of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets—3D models, textures, sprites, etc—entirely through writing code.\nBuilding them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.\nIn comparison to image models\nMost AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google’s Nano Banana and OpenAI’s ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.\nThey still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don’t get the same guaranteed consistency that you would have with a real font-based typography system.\nThey are also inherently flat. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can’t take control of an individual element or layer and directly manipulate it…"
+   }
+  },
+  {
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50748168",
+   "hn": {
+    "title": "How Far Behind Are Open-Weight Models?",
+    "points": 468,
+    "comments": 394
+   },
+   "comments": [
+    {
+     "author": "shermantanktop",
+     "replies": 37,
+     "text": "This \"race\" mindset seems deeply embedded in the human psyche and leads smart people to have engage in fairly stupid discussions about benchmark score comparisons.\nIn reality 2 year old models are perfectly adequate for certain tasks given the right guardrails. 1 year old models are better in that they are faster, more accurate, etc. If you are trying to solve a problem, you've got tools.\nTracking speed-to-AGI is interesting (to some) but distinct from practical uses.\nBut what everyone seems to…"
+    },
+    {
+     "author": "gpt5",
+     "replies": 11,
+     "text": "Claude Mythos was previewed on April 7. Fable 5 was the guard-railed version of it.\nThe top Chinese model on the chart is almost at the same level as Fable 5. So I would consider a more correct estimate to be 6-7 months behind.\nThere is another problem that isn’t discussed in the article which is that western AI labs have gone super exponential in performance since September (e.g. METR curve is no longer linear on a log scale chart). We don’t yet see that curve change on the Chinese models.…"
+    },
+    {
+     "author": "agnosticmantis",
+     "replies": 5,
+     "text": "It's amazing that open models keep up this closely despite the asymmetrical information dynamics working against openness (let alone the vast disparity in hardware resources).\nEveryone likes to talk about distillation, but rarely do people point out that closed labs have been disproportionately benefiting from (or stealing, in their own lingo) the innovations of open models. An early example is GRPO proposed in the Deepseek R1 paper that drastically reduced memory requirements and is a standard…"
+    },
+    {
+     "author": "syntaxing",
+     "replies": 5,
+     "text": "With Deepseek Flash 1017 on a US provider + cache hits, I get 100M tokens per dollar (not a typo). I spend like $7 a month when I use it non stop. I occasionally splurge on Kimi or GLM when I need heavy lifting. I haven’t paid for any frontier models in over 6 months."
+    },
+    {
+     "author": "leugim",
+     "replies": 19,
+     "text": "I have the feeling that with a cheap, open Opus 5.5 it'd be more than enough for the rest of my life."
+    }
+   ],
+   "article": {
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "status": "ok",
+    "title": "How Far Behind Are Open-Weight Models? | Sebastian Raschka, PhD",
+    "chars": 2295,
+    "text": "With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to back this up with some numbers.\nSo I plotted the open-weight lag from May 2024 to December 2026. The Artificial Analysis Intelligence Index is useful for comparing new releases, and the evaluations it uses change between versions. To compare models over time on a common scale, I used the Artificial Analysis Progress Index v1.\nHow to read this chart below? For each major pen-weight model release listed there, it takes the day its weights became public and then looked back to the first day a (publicly available) proprietary model matched or exceeded its score. The difference between those dates is the lag at release. To give a concrete example using Kimi K3.1 Pro, the day it was released it was on par with Claude Fable 5.1, which was released 64 days ago.\nSeveral flagship open-weight releases were roughly 2 to 6 months behind at launch. Llama 3.1 405B was 71 days behind, DeepSeek-R1 was 130 days behind, Kimi K3 was 95 days behind, and Amazon Ergo was 175 days behind.\nThe stepped line tracks the best publicly available proprietary score. Each dot marks the day an open-weight model's weights became public. Its horizontal line goes back to the first proprietary model to reach that score. Click the figure to enlarge it.\n64 days in the plot is the lag when Kimi’s weights became public on November 4.\n93 days in the table is the lag as of December 3, 29 days after the weights release.\nOn December 3, 2026, Claude Fable 5.2 led the proprietary frontier with a score of 368. How far back do we have to go to find the scores of the open-weight leaders?\nKimi K3.1 Pro led open-weight models overall with a score of 337, a level Claude Fable 5.1 had reached 93 days earlier (about 3 months). The gap was 64 days when Kimi’s weights came out on November 4.\nAmazon Ergo led US open-weight models with a score of 323, a level Claude Fable 5 had reached 177 days earlier (about 6 months). The gap was 175 days when Ergo’s weights came out on December 1.\nThat puts the Chinese and US open-weight leaders about 3 months apart by this measure. Labs may have reached these scores earlier with private models.\n(Source: I originally posted this on LinkedIn.)"
+   }
+  }
+ ]
+}

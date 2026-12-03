@@ -1,0 +1,958 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "8ce01cda9b4eb2aa",
+  "generated_at": "2026-12-03T23:56:20.646174Z",
+  "from_date": "2026-12-02",
+  "to_date": "2026-12-03",
+  "domain": "new LLM models open-weight MCP inference agentic coding vibe coding OpenAI Anthropic Google DeepMind Claude GPT Gemini Qwen DeepSeek Kimi",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-03T23:56:20.559207Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-03T23:56:20.559214Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 10,
+      "attempted": true,
+      "at": "2026-12-03T23:56:20.359579Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 87,
+      "attempted": true,
+      "detail": "r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/ChatGPT rising: HTTP 403: Blocked; r/ChatGPT top: HTTP 403: Blocked; r/ClaudeAI rising: HTTP 403: Blocked; r/ClaudeAI top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/artificial rising: HTTP 403: Blocked; r/artificial top: HTTP 403: Blocked",
+      "at": "2026-12-03T23:56:20.559077Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Prelude 9B open European model",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 182,
+          "points": 744
+        },
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "Prelude 9B open European model",
+        "seed_score": 1819.875,
+        "summary": "Prelude 9B open European model",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50749376",
+            "source": "hackernews",
+            "title": "Prelude 9B open European model",
+            "body": "Prelude 9B open European model",
+            "url": "https://openeurollm.eu/blog/prelude-announcement",
+            "author": "magru",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 744,
+              "comments": 182
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Prelude 9B open European model",
+            "snippet": "Prelude 9B open European model",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50749376",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 75,
+            "source_quality": 0.8,
+            "local_rank_score": 0.339
+          },
+          {
+            "item_id": "R25",
+            "source": "reddit",
+            "title": "Molmo3 - a allenai Collection",
+            "body": "Molmo3 - a allenai Collection\nMolmo3 is a family of fully open vision-language models from the Allen Institute for AI (Ai2), focused on spatial and 3D understanding and grounding. It brings geometric perception, 2D and 3D grounding, spatial reasoning, and embodied reasoning into one model, while keeping the general image, video, and multi-image abilities of [Molmo2](https://huggingface.co/collections/allenai/molmo2). Molmo3 is trained on publicly available third-party datasets and a set of new datasets we will release. Molmo3 also has a [4B variant](https://huggingface.co/allenai/Molmo3-4B). [Molmo3-8B](https://huggingface.co/allenai/Molmo3-8B) can:\n\n* **Estimate low-level 3D properties:** camera field of view, metric depth at a point, surface normals, and corresponding points across views\n* **Ground in 2D and 3D:** points, segmentation masks, points with depth or a surface normal, and 3D bounding boxes, all from free-form referring expressions\n* **Reason about space and actions:** affordance pointing, step-by-step instructions grounded in points and motion directions (DoPoints), trajectories, and spatial and embodied QA\n* **Understand images, videos and multiple images:** QA, captioning, counting, video pointing and tracking",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc05kt/molmo3_a_allenai_collection/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 40,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Molmo3 is a family of fully open vision-language models from the Allen Institute for AI (Ai2), focused on spatial and 3D understanding and grounding. It brings geometric perception, 2D and 3D grounding, spatial reasoning, and embodied reasoning into one model, while keeping the general image, video, and multi-image abilities of [Molmo2](https://huggingface.co/collections/allenai/molmo2). Molmo3 is",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 56,
+            "source_quality": 0.6,
+            "local_rank_score": 0.33949999999999997
+          },
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "Prelude 9B is an open source model from OpenEuroLLM",
+            "body": "Prelude 9B is an open source model from OpenEuroLLM\nThe 9B parameter model does not seem super performant at a glance, and the architecture, which \"closely follows the Qwen 3 architecture\" is not particularly exciting, but it does have a few things going for it.\n\n  \nFor one thing, it's a base model, which are in a kind of a short supply these days. It also supports a fairly wide selection of languages:\n\n>\\[T\\]he model covers a set of 35 languages, including some variants, with a strong European flavour: Albanian, Basque, Bosnian, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, Galician, German, Greek, Hungarian, Icelandic, Irish, Italian, Latvian, Lithuanian, Macedonian, Maltese, Norwegian, Polish, Portuguese, Romanian, Serbian, Slovak, Slovenian, Spanish, Swedish, Turkish and Ukrainian. \n\nMost importantly, though, the training data is available, and the training method is documented.\n\n  \nAs the name implies, OpenEuroLLM is [working on other models](https://huggingface.co/spaces/openeurollm/oellm_progress), with at least a 32B variant in the works.\n\n  \nThe model is not exactly brand new, and there are even GGUF files by mradermacher to try, but I did not find any mention it here? Did it fly under the radar or is my search-fu failing me?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc4asa/prelude_9b_is_an_open_source_model_from/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 34,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "The 9B parameter model does not seem super performant at a glance, and the architecture, which \"closely follows the Qwen 3 architecture\" is not particularly exciting, but it does have a few things going for it.\n\n  \nFor one thing, it's a base model, which are in a kind of a short supply these days. It also supports a fairly wide selection of languages:\n\n>\\[T\\]he model covers a set of 35 languages,",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 50,
+            "source_quality": 0.6,
+            "local_rank_score": 0.366
+          },
+          {
+            "item_id": "R17",
+            "source": "reddit",
+            "title": "MiniMax M4 (API only, weights not yet released but expected soon)",
+            "body": "MiniMax M4 (API only, weights not yet released but expected soon)\nWeights not yet released.  However, model is expected to be open and weights expected in the coming weeks - thus this complies with our bar to have discussions on models prior to weight availability. \n\n  \nTechnical Report: [https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax\\_M4\\_Technical\\_Report.pdf](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc2g8q/minimax_m4_api_only_weights_not_yet_released_but/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 24,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Weights not yet released.  However, model is expected to be open and weights expected in the coming weeks - thus this complies with our bar to have discussions on models prior to weight availability. \n\n  \nTechnical Report: [https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax\\_M4\\_Technical\\_Report.pdf](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.11,
+            "freshness": 90,
+            "engagement_score": 59,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3555
+          },
+          {
+            "item_id": "R75",
+            "source": "reddit",
+            "title": "Google's CellGemma screened 15,000 drugs on a computer, sent 5 to the bench \u2014 3 worked",
+            "body": "Google's CellGemma screened 15,000 drugs on a computer, sent 5 to the bench \u2014 3 worked\nGoogle DeepMind released CellGemma on Dec 1. It's a free, open-weights model (Apache 2.0) that predicts how a cell's gene activity shifts in response to a drug, a cytokine, or a CRISPR edit. Trained on 564M+ cell states, runs on one workstation GPU.\n\nThe first real test: researchers screened 15,000 drugs \u00d7 ~20,000 genes virtually, hunting for a drug that makes thyroid cancer cells visible to CAR T therapy. Five compounds went to the bench:\n\n- The model's #1 pick worked in all 3 cell lines \u2014 CAR T cells killed cancer they couldn't touch before\n- Two more worked in 1 of 3 lines\n- The #2 and #3 ranked picks did nothing at all\n\nHonest limits: it recovers 48.9% of the achievable signal (vs 32.7% for a population-average baseline) \u2014 better than everything before it, but half the biology is still missed. It's a preprint, cells in a dish only, research use only.\n\nThe shift isn't \"AI cures cancer.\" It's that the first 15,000 candidates now cost GPU hours instead of months, so the bench only tests the right five.\n\nFull write-up with sources: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ and the preprint at https://www.alphaxiv.org/abs/deepmind-media%3Agemma/cellgemma-report\n\nCurious what people here think: is a ranked shortlist the real breakthrough, or is 48.9% signal recovery still too low to trust?",
+            "url": "https://www.reddit.com/r/artificial/comments/1yc17d5/googles_cellgemma_screened_15000_drugs_on_a/",
+            "container": "artificial",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 16,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Google DeepMind released CellGemma on Dec 1. It's a free, open-weights model (Apache 2.0) that predicts how a cell's gene activity shifts in response to a drug, a cytokine, or a CRISPR edit. Trained on 564M+ cell states, runs on one workstation GPU.\n\nThe first real test: researchers screened 15,000 drugs \u00d7 ~20,000 genes virtually, hunting for a drug that makes thyroid cancer cells visible to CAR T",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.15,
+            "freshness": 90,
+            "engagement_score": 51,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3735
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Anthropic OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 554,
+          "points": 851
+        }
+      },
+      "nomination": {
+        "name": "Anthropic OpenAI",
+        "seed_score": 1490.2275,
+        "summary": "Anthropic and OpenAI should release their secret internal models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50735572",
+            "source": "hackernews",
+            "title": "Anthropic and OpenAI should release their secret internal models",
+            "body": "Anthropic and OpenAI should release their secret internal models",
+            "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+            "author": "jekude",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 851,
+              "comments": 554
+            },
+            "relevance_hint": 0.16,
+            "why_relevant": "HN story about Anthropic and OpenAI should release their secret internal mo",
+            "snippet": "Anthropic and OpenAI should release their secret internal models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50735572",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.16,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.229
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Far Behind Open-Weight Models",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 391,
+          "points": 466
+        }
+      },
+      "nomination": {
+        "name": "Far Behind Open-Weight Models",
+        "seed_score": 1285.5,
+        "summary": "How Far Behind Are Open-Weight Models?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50748168",
+            "source": "hackernews",
+            "title": "How Far Behind Are Open-Weight Models?",
+            "body": "How Far Behind Are Open-Weight Models?",
+            "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+            "author": "ModelForge",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 466,
+              "comments": 391
+            },
+            "relevance_hint": 0.2,
+            "why_relevant": "HN story about How Far Behind Are Open-Weight Models?",
+            "snippet": "How Far Behind Are Open-Weight Models?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50748168",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 79,
+            "source_quality": 0.8,
+            "local_rank_score": 0.434
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "MiniMax-M4 Mixture-of-Experts",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 138,
+          "points": 377
+        }
+      },
+      "nomination": {
+        "name": "MiniMax-M4 Mixture-of-Experts",
+        "seed_score": 772.5,
+        "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50747624",
+            "source": "hackernews",
+            "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+            "body": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+            "author": "cmrdporcupine",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 377,
+              "comments": 138
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about MiniMax-M4, an open-weight, natively multimodal Mixture-of-E",
+            "snippet": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50747624",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 90,
+            "engagement_score": 54,
+            "source_quality": 0.8,
+            "local_rank_score": 0.34400000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "CellGemma Model",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 114,
+          "points": 574
+        }
+      },
+      "nomination": {
+        "name": "CellGemma Model",
+        "seed_score": 729.7342,
+        "summary": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50726701",
+            "source": "hackernews",
+            "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+            "body": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+            "url": "https://deepmind.google/models/gemma/cellgemma/",
+            "author": "estebandalelr",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 574,
+              "comments": 114
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "HN story about CellGemma \u2013 Model built to help accelerate discovery of new",
+            "snippet": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50726701",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 10,
+            "engagement_score": 60,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1045
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Code-driven AI illustrations",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 201,
+          "points": 461
+        }
+      },
+      "nomination": {
+        "name": "Code-driven AI illustrations",
+        "seed_score": 702.157,
+        "summary": "Code-driven AI illustrations are more useful than images from image models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50724017",
+            "source": "hackernews",
+            "title": "Code-driven AI illustrations are more useful than images from image models",
+            "body": "Code-driven AI illustrations are more useful than images from image models",
+            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+            "author": "gmays",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 461,
+              "comments": 201
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Code-driven AI illustrations are more useful than images fro",
+            "snippet": "Code-driven AI illustrations are more useful than images from image models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50724017",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 66,
+            "source_quality": 0.8,
+            "local_rank_score": 0.117
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Transferring Human Thoughts into Qwen",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 105,
+          "points": 197
+        },
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "Transferring Human Thoughts into Qwen",
+        "seed_score": 534.75,
+        "summary": "Transferring Human Thoughts into Qwen",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50745210",
+            "source": "hackernews",
+            "title": "Transferring Human Thoughts into Qwen",
+            "body": "Transferring Human Thoughts into Qwen",
+            "url": "https://ruxytrace.com/research/thought-transfer/",
+            "author": "pioborgelt",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 197,
+              "comments": 105
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Transferring Human Thoughts into Qwen",
+            "snippet": "Transferring Human Thoughts into Qwen",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50745210",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 34,
+            "source_quality": 0.8,
+            "local_rank_score": 0.29800000000000004
+          },
+          {
+            "item_id": "R21",
+            "source": "reddit",
+            "title": "Transferring human thoughts into Qwen",
+            "body": "Transferring human thoughts into Qwen\nI usually move signals from one LLM to another, so I thought why not try a human brain?\n\nI put a recording of someone thinking directly into the middle of a frozen Qwen 2.5 7B. It wrote down \"I need my glasses.\" which the person never said out loud, only thought.\n\nThough it doesn't know what the person is thinking if asked directly, it guesses (25 of 100). But if it thinks out loud first and writes down the thought, it gets 62 of 100 about right (21 word for word).\n\nIt only works on a 50 word vocabulary, and it needs about 1000 invasive recordings of your brain before you try it, so no one will use it to read your brain.\n\nI'm 18 and not a neuroscientist, so I'd really love to hear some good feedback!\n\nCode: [https://github.com/pioborgelt/thought-transfer](https://github.com/pioborgelt/thought-transfer)\n\nWeights: [https://huggingface.co/Pioborgelt/thought-transfer](https://huggingface.co/Pioborgelt/thought-transfer)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc1rgm/transferring_human_thoughts_into_qwen/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I usually move signals from one LLM to another, so I thought why not try a human brain?\n\nI put a recording of someone thinking directly into the middle of a frozen Qwen 2.5 7B. It wrote down \"I need my glasses.\" which the person never said out loud, only thought.\n\nThough it doesn't know what the person is thinking if asked directly, it guesses (25 of 100). But if it thinks out loud first and write",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 14,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28450000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "OpenMono The open-source mono font",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 112,
+          "points": 365
+        }
+      },
+      "nomination": {
+        "name": "OpenMono The open-source mono font",
+        "seed_score": 505.9349,
+        "summary": "OpenMono: The open-source mono font",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50724381",
+            "source": "hackernews",
+            "title": "OpenMono: The open-source mono font",
+            "body": "OpenMono: The open-source mono font",
+            "url": "https://openmono.com/",
+            "author": "hn-aarvin",
+            "container": "Hacker News",
+            "published_at": "2026-12-02",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 365,
+              "comments": 112
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about OpenMono: The open-source mono font",
+            "snippet": "OpenMono: The open-source mono font",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50724381",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 50,
+            "source_quality": 0.8,
+            "local_rank_score": 0.114
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "macOS 27.3 Accessibility Permission Warning",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 72,
+          "points": 130
+        }
+      },
+      "nomination": {
+        "name": "macOS 27.3 Accessibility Permission Warning",
+        "seed_score": 303.0,
+        "summary": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50752861",
+            "source": "hackernews",
+            "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+            "body": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+            "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+            "author": "latexr",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 130,
+              "comments": 72
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "HN story about macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond",
+            "snippet": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50752861",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 17,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2615
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "MedGemma 2",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 34
+        }
+      },
+      "nomination": {
+        "name": "MedGemma 2",
+        "seed_score": 285.0,
+        "summary": "[https://huggingface.co/google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it)\n\n26 a4b and e4b versions, gated unfortunately.\n\nFrom model card:  \n\"\n\nMedGemma is a collection of Gemma variants that are trained for performance on medical text and image comprehension. Developers can use MedGemma to accelerate building healthcare-based AI applications.\n\n\n\nMedGemma 2 is an u",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R26",
+            "source": "reddit",
+            "title": "MedGemma 2",
+            "body": "MedGemma 2\n[https://huggingface.co/google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it)\n\n26 a4b and e4b versions, gated unfortunately.\n\nFrom model card:  \n\"\n\nMedGemma is a collection of Gemma variants that are trained for performance on medical text and image comprehension. Developers can use MedGemma to accelerate building healthcare-based AI applications.\n\n\n\nMedGemma 2 is an update to the MedGemma collection built on the Gemma 4 architecture, with no modifications to the Gemma 4 base architecture. Driven by developer and clinical research feedback, MedGemma 2 moves MedGemma from passive multimodal question answering to reasoning-capable models built for real-world clinical workflows across both server-scale and resource-constrained edge deployments. MedGemma 2 is released as two instruction-tuned checkpoints:\n\n\n\nMedGemma 2 4B (E4B): A compact multimodal model (effective 4B parameters) designed for edge, mobile, and local developer deployments, supporting a context window of up to 128K tokens.\n\nMedGemma 2 26B MoE (A4B): A 26B Mixture-of-Experts model (approximately 4B active parameters per token) designed for hospital on-premises servers and private cloud deployments, supporting a context window of up to 256K tokens.\n\nThe LLM component of MedGemma 2 is post-trained, starting from Gemma 4. Post-training uses a diverse set of de-identified and licensed medical data, including medical text, medical question-answer pairs, FHIR-based EHR data, 2D and 3D radiology images, histopathology images, ophthalmology images, dermatology images, medical documents, and (for the 4B model) medical audio. Unlike MedGemma 1 and 1.5 which used a MedSigLIP-derived vision encoder, MedGemma 2 uses the native Gemma 4 vision encoders, without additional medical pre-training of the vision encoder.\"",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc01wy/medgemma_2/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 156,
+              "num_comments": 34
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[https://huggingface.co/google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it)\n\n26 a4b and e4b versions, gated unfortunately.\n\nFrom model card:  \n\"\n\nMedGemma is a collection of Gemma variants that are trained for performance on medical text and image comprehension. Developers can use MedGemma to accelerate building healthcare-based AI applications.\n\n\n\nMedGemma 2 is an u",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.11,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.39649999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Unmodified 748B DeepSeek-v4.1-Flash RTX 4090",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 28,
+          "points": 129
+        }
+      },
+      "nomination": {
+        "name": "Unmodified 748B DeepSeek-v4.1-Flash RTX 4090",
+        "seed_score": 235.5,
+        "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50751970",
+            "source": "hackernews",
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "body": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "author": "bobbitybobob",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 129,
+              "comments": 28
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "snippet": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50751970",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2575
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Little Language Model",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 32
+        }
+      },
+      "nomination": {
+        "name": "Little Language Model",
+        "seed_score": 205.5,
+        "summary": "I used Fable 5.2 to train this model on a 4500 Blackwell for over 10 hours. It's targeted the vintage Pentium MMX processor or better. It's a 4-bit weight model, so it fits in 16 MB memory marginally. The video is recorded on a Pentium MMX 233 Mhz PC from 1998 running Slackware Linux 11.0.\n\nIt's almost impossible to train such a model in 1998, as you can find in the README, it would take **432 yea",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R31",
+            "source": "reddit",
+            "title": "Little Language Model for 1998 Pentium MMX PC",
+            "body": "Little Language Model for 1998 Pentium MMX PC\nI used Fable 5.2 to train this model on a 4500 Blackwell for over 10 hours. It's targeted the vintage Pentium MMX processor or better. It's a 4-bit weight model, so it fits in 16 MB memory marginally. The video is recorded on a Pentium MMX 233 Mhz PC from 1998 running Slackware Linux 11.0.\n\nIt's almost impossible to train such a model in 1998, as you can find in the README, it would take **432 years** on the same PC, or **14 days** on ASCI Red, the fastest supercomputer in the world at the time.\n\nIn the 1990s, the famous chatbot A.L.I.C.E. has 99,000 handcoded rules. It answers short small talks  as good as Little, but in my 2,625 questionnaire test, A.L.I.C.E only scored about 5% in general while Little scored over 80%. \n\n* The code: [https://github.com/cortexist/little](https://github.com/cortexist/little)\n* The model: [https://huggingface.co/cortexist/little](https://huggingface.co/cortexist/little)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yby6ch/little_language_model_for_1998_pentium_mmx_pc/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 105,
+              "num_comments": 32
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I used Fable 5.2 to train this model on a 4500 Blackwell for over 10 hours. It's targeted the vintage Pentium MMX processor or better. It's a 4-bit weight model, so it fits in 16 MB memory marginally. The video is recorded on a Pentium MMX 233 Mhz PC from 1998 running Slackware Linux 11.0.\n\nIt's almost impossible to train such a model in 1998, as you can find in the README, it would take **432 yea",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 93,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3375
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Bill Gates Warns Congress Rein OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 43
+        }
+      },
+      "nomination": {
+        "name": "Bill Gates Warns Congress Rein OpenAI",
+        "seed_score": 204.0,
+        "summary": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R69",
+            "source": "reddit",
+            "title": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk",
+            "body": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk",
+            "url": "https://www.reddit.com/r/artificial/comments/1yc51d5/bill_gates_warns_congress_to_rein_in_openai/",
+            "container": "artificial",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 93,
+              "num_comments": 43
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 90,
+            "engagement_score": 95,
+            "source_quality": 0.6,
+            "local_rank_score": 0.385
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Chinese beast MiniMax-M4 2.74T 66B 1M",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 41
+        }
+      },
+      "nomination": {
+        "name": "Chinese beast MiniMax-M4 2.74T 66B 1M",
+        "seed_score": 148.5,
+        "summary": "New Chinese beast MiniMax-M4 (2.74T total, 66B active, 1M context, open weights) working on native Chinese chips with amazing performance rivaling NVIDIA - The downfall of NVIDIA's monopoly abuse coming to end hopefully - end of artifical NVIDIA GPU scarcity as well - so the bubble may burst",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R19",
+            "source": "reddit",
+            "title": "New Chinese beast MiniMax-M4 (2.74T total, 66B active, 1M context, open weights) working on native Chinese chips with amazing performance rivaling NVIDIA - The downfall of NVIDIA's monopoly abuse coming to end hopefully - end of artifical NVIDIA GPU scarcity as well - so the bubble may burst",
+            "body": "New Chinese beast MiniMax-M4 (2.74T total, 66B active, 1M context, open weights) working on native Chinese chips with amazing performance rivaling NVIDIA - The downfall of NVIDIA's monopoly abuse coming to end hopefully - end of artifical NVIDIA GPU scarcity as well - so the bubble may burst",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc2bz7/new_chinese_beast_minimaxm4_274t_total_66b_active/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 58,
+              "num_comments": 41
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "New Chinese beast MiniMax-M4 (2.74T total, 66B active, 1M context, open weights) working on native Chinese chips with amazing performance rivaling NVIDIA - The downfall of NVIDIA's monopoly abuse coming to end hopefully - end of artifical NVIDIA GPU scarcity as well - so the bubble may burst",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 87,
+            "source_quality": 0.6,
+            "local_rank_score": 0.34450000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Claude Projects",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 33
+        }
+      },
+      "nomination": {
+        "name": "Claude Projects",
+        "seed_score": 139.5,
+        "summary": "**The new Claude Projects are a disaster for research work**\n\nI use Claude as a research tool. I prepare talks for academic conferences, check facts, write and rewrite texts. After the latest update to Projects I can barely work.\n\nWhat happened tonight, less than a week before a conference:\n\n* There is no \"New chat\" button inside a project anymore. Every task has to go through a \"coordinator\" that",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R65",
+            "source": "reddit",
+            "title": "The new Claude Projects are a disaster for research work",
+            "body": "The new Claude Projects are a disaster for research work\n**The new Claude Projects are a disaster for research work**\n\nI use Claude as a research tool. I prepare talks for academic conferences, check facts, write and rewrite texts. After the latest update to Projects I can barely work.\n\nWhat happened tonight, less than a week before a conference:\n\n* There is no \"New chat\" button inside a project anymore. Every task has to go through a \"coordinator\" that decides when to open a thread for me. I cannot simply open a new chat for my own task.\n* My talk ended up buried in a thread. To find it I had to scroll through the coordinator chat and click through links.\n* Downloading a document turned into a long fight. The coordinator told me to press a download icon that does not exist on my screen.\n* I asked for the second version of my talk and got the first one. Twice.\n* Without my permission, Claude uploaded my text to my Google Drive. I had to demand that it delete the file.\n* When I asked it to draft this very post, it put the topic of my talk into a public text without asking me. Another privacy failure.\n\nThe quality of the work has dropped too. I asked Claude to draft an academic talk. As before, I expected an analysis of the sources: academic literature, media, the state of the field. Instead it slipped me a couple of Wikipedia articles.\n\nThe old setup was simple: a project, my files, a list of chats I open myself. Now there is a middle layer between me and my work, and it gets in the way at every step.\n\nMaybe this is fun for teenagers chatting with Claude. For someone who uses it as a serious research instrument, the new Claude is a catastrophe. Give us back the option to work without the coordinator.",
+            "url": "https://www.reddit.com/r/ClaudeAI/comments/1yc4hg1/the_new_claude_projects_are_a_disaster_for/",
+            "container": "ClaudeAI",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 60,
+              "num_comments": 33
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**The new Claude Projects are a disaster for research work**\n\nI use Claude as a research tool. I prepare talks for academic conferences, check facts, write and rewrite texts. After the latest update to Projects I can barely work.\n\nWhat happened tonight, less than a week before a conference:\n\n* There is no \"New chat\" button inside a project anymore. Every task has to go through a \"coordinator\" that",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 86,
+            "source_quality": 0.6,
+            "local_rank_score": 0.402
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1095 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "1799c3c58e6a7976",
+  "generated_at": "2026-12-04T23:56:15.154058Z",
+  "from_date": "2026-12-03",
+  "to_date": "2026-12-04",
+  "domain": "new LLM models open-weight MCP inference agentic coding vibe coding OpenAI Anthropic Google DeepMind Claude GPT Gemini Qwen DeepSeek Kimi",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:56:15.065671Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:56:15.065679Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 79,
+      "attempted": true,
+      "detail": "r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/ChatGPT rising: HTTP 403: Blocked; r/ChatGPT top: HTTP 403: Blocked; r/ClaudeAI rising: HTTP 403: Blocked; r/ClaudeAI top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/artificial rising: HTTP 403: Blocked; r/artificial top: HTTP 403: Blocked",
+      "at": "2026-12-04T23:56:15.063151Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 15,
+      "attempted": true,
+      "at": "2026-12-04T23:56:15.065551Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Prelude 9B open European model",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 266,
+          "points": 962
+        },
+        "reddit": {
+          "num_comments": 111
+        }
+      },
+      "nomination": {
+        "name": "Prelude 9B open European model",
+        "seed_score": 2986.5393,
+        "summary": "Prelude 9B open European model",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50749376",
+            "source": "hackernews",
+            "title": "Prelude 9B open European model",
+            "body": "Prelude 9B open European model",
+            "url": "https://openeurollm.eu/blog/prelude-announcement",
+            "author": "magru",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 962,
+              "comments": 266
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Prelude 9B open European model",
+            "snippet": "Prelude 9B open European model",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50749376",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 92,
+            "source_quality": 0.8,
+            "local_rank_score": 0.15600000000000003
+          },
+          {
+            "item_id": "R42",
+            "source": "reddit",
+            "title": "An OpenAI model broke a 50-year barrier in computer science just to finish a different prompt, and they didn't even notice",
+            "body": "An OpenAI model broke a 50-year barrier in computer science just to finish a different prompt, and they didn't even notice\nLast week OpenAI dropped an AI-generated preprint \"The matrix multiplication exponent is nine fourths\". Now independent researchers (including Ryan Williams at MIT) have realized that on its way to solving matrix multiplication, the model might have proved something bigger as a side step.\n\nIt's the open problem in theoretical computer science: proving superlinear Boolean circuit lower bounds, specifically for the Element Distinctness problem, Williams called this area \"essentially a black hole for research since the early 70s\".\n\nproving lower bounds for general Boolean circuits (essentially the minimum number of basic logic gates needed to solve a problem) is one of the main roads toward eventually tackling P vs NP. Back in 1984, Norbert Blum proved a lower bound of 3n gates for an explicit problem. Over the next 40 years of human research, the entire field only managed to push that record from 3n to about 3.1n in 2022. Not even 4n. For half a century, nobody had ever broken past a simple linear bound (some constant times n) for any explicit problem in P or NP.\n\nBuried inside OpenAI's new paper is a proof that element distinctness (checking if every item in a list is unique, a problem inside P) requires general Boolean circuits of size proportional to n (log n)\\^a. If it holds up under full review, it is the first superlinear lower bound for general Boolean circuits for any problem in P or NP in history.",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycxopk/an_openai_model_broke_a_50year_barrier_in/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 441,
+              "num_comments": 61
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Last week OpenAI dropped an AI-generated preprint \"The matrix multiplication exponent is nine fourths\". Now independent researchers (including Ryan Williams at MIT) have realized that on its way to solving matrix multiplication, the model might have proved something bigger as a side step.\n\nIt's the open problem in theoretical computer science: proving superlinear Boolean circuit lower bounds, spec",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 83,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3665
+          },
+          {
+            "item_id": "R52",
+            "source": "reddit",
+            "title": "Mistral says its new model can predict a full car crash in seconds instead of 24 hours",
+            "body": "Mistral says its new model can predict a full car crash in seconds instead of 24 hours\nThe model is called Crash Dynamics, nicknamed \"Crashtral\". It's a 1.5B physics model trained on more than 40k crash simulations, and Mistral says it's accurate to the millimeter on crashes it never saw in training. It's meant to work alongside real crash tests, not replace them. It's in early preview now, and open weights are planned for January 2027. [Source](https://x.com/MistralAI/status/2128490064321679480)",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycjpmj/mistral_says_its_new_model_can_predict_a_full_car/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 301,
+              "num_comments": 48
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "The model is called Crash Dynamics, nicknamed \"Crashtral\". It's a 1.5B physics model trained on more than 40k crash simulations, and Mistral says it's accurate to the millimeter on crashes it never saw in training. It's meant to work alongside real crash tests, not replace them. It's in early preview now, and open weights are planned for January 2027. [Source](https://x.com/MistralAI/status/212849",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 78,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3355
+          },
+          {
+            "item_id": "R79",
+            "source": "reddit",
+            "title": "OpenEuroLLM releases Prelude 9B, a fully open 9B base model trained on ~10T tokens",
+            "body": "OpenEuroLLM releases Prelude 9B, a fully open 9B base model trained on ~10T tokens\nEurope's OpenEuroLLM consortium released Prelude 9B on Dec 3, its first official model - a dense 9B-parameter text-only base model.\n\nKey points:\n- Trained on roughly 10 trillion tokens across 35 languages, on 1,024 GPUs at CINECA's Leonardo supercomputer. Qwen3-style architecture (36 layers), context extended from 4K to 256K tokens.\n- Fully open under Apache 2.0: weights, pre-anneal and post-anneal checkpoints, intermediate checkpoints, training data, config and code, W&B training logs and eval results are all published.\n- It is a base model: no instruction tuning, no alignment or safety filtering, so it is aimed at researchers rather than direct production use. An instruct version is planned later.\n- On multilingual benchmarks (Belebele, Global MMLU, INCLUDE, xHellaSwag) the consortium says it ranks among the strongest open models it evaluated.\n\nSource: https://letsdatascience.com/news/openeurollm-releases-fully-open-prelude-9b-base-model-85366133\n\nWhat I find most interesting is the openness level: publishing intermediate checkpoints and training logs, not just final weights, is still rare. Do you think this kind of full-pipeline openness will pressure other open-weight labs to publish more of their training process, or does the 9B scale make it mostly a research artifact?",
+            "url": "https://www.reddit.com/r/artificial/comments/1ycbjuy/openeurollm_releases_prelude_9b_a_fully_open_9b/",
+            "container": "artificial",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 10,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Europe's OpenEuroLLM consortium released Prelude 9B on Dec 3, its first official model - a dense 9B-parameter text-only base model.\n\nKey points:\n- Trained on roughly 10 trillion tokens across 35 languages, on 1,024 GPUs at CINECA's Leonardo supercomputer. Qwen3-style architecture (36 layers), context extended from 4K to 256K tokens.\n- Fully open under Apache 2.0: weights, pre-anneal and post-annea",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.11,
+            "freshness": 90,
+            "engagement_score": 25,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3215
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "How far behind are open-weight models",
+      "heuristic_junk": true,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 622,
+          "points": 801
+        },
+        "reddit": {
+          "num_comments": 63
+        }
+      },
+      "nomination": {
+        "name": "How far behind are open-weight models",
+        "seed_score": 2270.4673,
+        "summary": "How far behind are open-weight models?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50748168",
+            "source": "hackernews",
+            "title": "How far behind are open-weight models?",
+            "body": "How far behind are open-weight models?",
+            "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+            "author": "ModelForge",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 801,
+              "comments": 622
+            },
+            "relevance_hint": 0.2,
+            "why_relevant": "HN story about How far behind are open-weight models?",
+            "snippet": "How far behind are open-weight models?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50748168",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.255
+          },
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "\u200bFujitsu claims a 10x LLM inference speedup (with no accuracy loss) by converting existing open-weight Transformer models into a new \"PHOTON\" architecture",
+            "body": "\u200bFujitsu claims a 10x LLM inference speedup (with no accuracy loss) by converting existing open-weight Transformer models into a new \"PHOTON\" architecture",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycmt16/fujitsu_claims_a_10x_llm_inference_speedup_with/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 216,
+              "num_comments": 47
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "\u200bFujitsu claims a 10x LLM inference speedup (with no accuracy loss) by converting existing open-weight Transformer models into a new \"PHOTON\" architecture",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 74,
+            "source_quality": 0.6,
+            "local_rank_score": 0.455
+          },
+          {
+            "item_id": "R23",
+            "source": "reddit",
+            "title": "The 2013 base PS4 now runs an entire 27B model on its own GPU, offline: Ternary Bonsai 2.5 27B at up to 17 tok/s",
+            "body": "The 2013 base PS4 now runs an entire 27B model on its own GPU, offline: Ternary Bonsai 2.5 27B at up to 17 tok/s\nThe base 2013 PS4 now runs Ternary Bonsai 2.5 27B, Prism ML's ternary version of Qwen3.8-27B, offline on its own GPU. It's the new model in Garlic LLM 1.22, my open-source homebrew app.\n\nThe whole model runs on the console:\n\n\\- All 64 layers and the full 248K-token vocabulary.\n\n\\- No extra quantization. Every weight is Prism's ternary value (-1, 0, +1) exactly as published; only the per-group scales are stored in 4-bit. On Global-MMLU the console's version scores within 0.2 points of the published model.\n\n\\- 32K context with a 4-bit KV cache. To fit it, 8 of the 16 full-attention layers look at the last 2,048 tokens.\n\n\\- Speculative decoding with the model's own MTP head (up to 2 drafts per pass): up to 17 tok/s.\n\n\\- Think mode with up to 4,096 tokens of reasoning.\n\n\n\nWhy a 27B when the 9B already runs at 41 tok/s? Reasoning. Both models got the same questions and the same grader, with Think on:\n\n\\- MATH-500, 100 problems: 91% (9B: 81%)\n\n\\- LiveCodeBench v6, 50 problems, public tests: 90% (9B: 74%)\n\n\\- Global-MMLU in 16 languages, without Think: 69% (9B: 68%)\n\n\n\nIt uses the same engine as the 9B. The PS4 has no compute API or ML library for homebrew, so Garlic drives the GPU directly: OpenCL C kernels for GCN, PM4 packets written by hand, and ternary matrix kernels for this model.\n\nFree and open source (GPLv3): github.com/leonardo-alegria/garlic-llm \u00b7 garlicllm.dev",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycwg7h/the_2013_base_ps4_now_runs_an_entire_27b_model_on/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 21,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "The base 2013 PS4 now runs Ternary Bonsai 2.5 27B, Prism ML's ternary version of Qwen3.8-27B, offline on its own GPU. It's the new model in Garlic LLM 1.22, my open-source homebrew app.\n\nThe whole model runs on the console:\n\n\\- All 64 layers and the full 248K-token vocabulary.\n\n\\- No extra quantization. Every weight is Prism's ternary value (-1, 0, +1) exactly as published; only the per-group scal",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 40,
+            "source_quality": 0.6,
+            "local_rank_score": 0.382
+          },
+          {
+            "item_id": "R45",
+            "source": "reddit",
+            "title": "FLUNG: Towards Training Your Language Flow Model from Scratch",
+            "body": "FLUNG: Towards Training Your Language Flow Model from Scratch\nFLUX + Language = FLUNG\n    An 8B language flow model, trained from scratch on ~1T open source tokens with a cross-entropy objective.\n    \u2192 Matches opensource discrete diffusion models of similar size on math, code, and instruction following\n    \u2192 2 tok/fwd at 64 steps, up to 6.5 with early stopping\n    \u2192 Up to 13\u00d7 fewer forward passes than the teacher\n    \u2192 Post-trains with RL (DPO & GRPO) like autoregressive and discrete language diffusion models",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycv1od/flung_towards_training_your_language_flow_model/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "FLUX + Language = FLUNG\n    An 8B language flow model, trained from scratch on ~1T open source tokens with a cross-entropy objective.\n    \u2192 Matches opensource discrete diffusion models of similar size on math, code, and instruction following\n    \u2192 2 tok/fwd at 64 steps, up to 6.5 with early stopping\n    \u2192 Up to 13\u00d7 fewer forward passes than the teacher\n    \u2192 Post-trains with RL (DPO & GRPO) li",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 17,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28750000000000003
+          },
+          {
+            "item_id": "R14",
+            "source": "reddit",
+            "title": "I benchmarked local coding agents up to 512K context on a Mac Studio M5 Ultra 512 GB: why 2x faster MTP decoding only saved 16% of session time (+ a 1-line OpenCode config fix)",
+            "body": "I benchmarked local coding agents up to 512K context on a Mac Studio M5 Ultra 512 GB: why 2x faster MTP decoding only saved 16% of session time (+ a 1-line OpenCode config fix)\nI ran three frontier local open-weight models inside real multi-turn terminal coding agents (**Pi 1.6.1**, **OpenCode 2.0.25**, and **DeepSeek Harness 0.2.2-rc.5**) on a **Mac Studio M5 Ultra 512 GB** (`oMLX 0.8.4` and `llama.cpp b12774`), working across eight multi-file Python & TypeScript tasks inside a network-isolated Linux sandbox - scaling from ~128K all the way up to exact **384K (393,216)** and **512K (524,288)** starting tokens with zero cached tokens at start.\n\nEvery clean solve had to exit cleanly and pass visible tests, held-out grading tests, and task-specific lint/type checks.\n\n| Model in Pi | 384K solves / median | 512K solves / median | 512K cold TTFT | 512K cached TTFT | 512K warm decode (MTP) |\n|---|---:|---:|---:|---:|---:|\n| **DeepSeek V4.1 Flash (`oMLX 0.8.4` + MTP)** | **8/8 \u00b7 6m 33s** | **8/8 \u00b7 8m 30s** | **5m 56s** | **7.5s** | **98.9 tok/s** |\n| **GLM 5.3 Flash (`llama.cpp b12774` + MTP)** | 7/8 \u00b7 16m 54s | 6/8 \u00b7 21m 51s | 19m 52s | 9.6s | 47.1 tok/s |\n| **Muse Spark Open 816B (`oMLX 0.8.4`, no MTP)** | 6/8 \u00b7 28m 14s | 7/8 \u00b7 39m 15s | 21m 27s | 21.0s | 12.3 tok/s |\n\n**Five engineering takeaways from 64 graded long-context Pi sessions + 15 controlled ladders:**\n\n1. **Doubling decode speed with Native MTP only saved 7-16% of real agent wall time:** At 512K, MTP roughly doubled warm decode on DeepSeek (`45.2 -> 98.9 tok/s`) and GLM (`23.0 -> 47.1 tok/s`). Yet total matched session wall time fell only **16.0%** (original) / **7.7%** (512K) on DeepSeek and **7.4%** / **2.4%** on GLM. Actual wall-minute breakdown explains why: reading context took **45%** of DeepSeek's wall time and **76%** of GLM's.\n2. **One-line OpenCode config fix saved 2-4 minutes per local task:** By default, OpenCode sent a background session-title request carrying the entire `100.5K-155.5K` initial prompt just to generate <=15 tokens (`280.4s` summed prefill across 4 DeepSeek tasks, `995.7s` across 4 GLM tasks). Setting `{\"agents\": {\"title\": {\"disabled\": true}}}` cut median wall time from `4.8m -> 3.0m` on DeepSeek (`7/8`, `3.1m` across all 8 tasks) and `9.1m -> 5.2m` on GLM. Matched 8-task DeepSeek comparison: **Pi `8/8` (`2.8m`)**, **tuned OpenCode `7/8` (`3.1m`)**, **DeepSeek Harness `7/8` (`3.8m`, zero tool errors)**.\n3. **Cold prefill hurts once; >99% prefix caching makes follow-ups fast:** Once warmed, 512K follow-ups dropped from 6-21 minutes to `7.5s-21.0s`. Prompts grew up to `582,983` tokens with **zero automatic compactions** across all 64 Pi runs and **100% Normal macOS memory pressure** (9,002 samples, zero swap growth).\n4. **Two subtle failure modes to watch:**\n   - **Manual compaction pause:** Triggering Pi compaction on GLM at `301,640` estimated tokens took **10m 6s** for the summary call plus **81s** for the uncached `39,067`-token continuation before recovering cache.\n   - **SSD prefix-cache chain eviction on Muse:** Each serialized 2,048-token boundary page carried `~496 MiB` of rotating-window state; a `64 GiB` SSD cache evicted the prefix chain at ~270K tokens (`473-504s` cold re-prefills). Raising the SSD cache to `128 GiB` (256K) and `192 GiB` (384K-512K) restored `98.4-99.3%` cache hits.\n5. **Repeatability, effort & parallel agents (original contexts, aggressive guard):** DeepSeek + Pi solved `8/8` across 3 seeds (`42/43/44`) and across Low (`2.1m`), High (`3.4m`), and Max (`4.6m`) effort. Two staggered agents solved `2/2` in `5m 9s`, while 3- and 4-agent groups each missed one task (`2/3`, `3/4`).\n\n**Open MIT codebase fixture, held-out grading suite, exact flags & 38 evidence files (CC BY 4.0):**\nhttps://github.com/l8w8/videos/tree/main/2026/003-m5-ultra-coding-agents-512k\n\n**Short engineering write-up:** https://l8w8.github.io/videos/local-coding-agents-512k-prefill-trap/\n**9-minute video walkthrough:** https://youtu.be/Mr9sj51ccoE",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycz2aj/i_benchmarked_local_coding_agents_up_to_512k/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 6
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I ran three frontier local open-weight models inside real multi-turn terminal coding agents (**Pi 1.6.1**, **OpenCode 2.0.25**, and **DeepSeek Harness 0.2.2-rc.5**) on a **Mac Studio M5 Ultra 512 GB** (`oMLX 0.8.4` and `llama.cpp b12774`), working across eight multi-file Python & TypeScript tasks inside a network-isolated Linux sandbox - scaling from ~128K all the way up to exact **384K (393,216)*",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.19,
+            "freshness": 90,
+            "engagement_score": 6,
+            "source_quality": 0.6,
+            "local_rank_score": 0.35450000000000004
+          },
+          {
+            "item_id": "R66",
+            "source": "reddit",
+            "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+            "body": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+            "url": "https://www.reddit.com/r/artificial/comments/1ycv62j/chinas_deepseek_sets_limits_on_opensource_models/",
+            "container": "artificial",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 7,
+            "source_quality": 0.6,
+            "local_rank_score": 0.31
+          },
+          {
+            "item_id": "R9",
+            "source": "reddit",
+            "title": "Open models (large ones...still too large) are getting closer",
+            "body": "Open models (large ones...still too large) are getting closer\nI remember when Dario used to say that Fable was too powerful, when they argued that such models should be restricted (and some still do). Fast forward a few months, and here we are, facing a market with limited RAM and a scarcity of graphics cards. In this sense, they are right: they have limited us.\n\nIf history repeats itself, as it has with video games ever since the original Unreal game from Epic, then in three or four years, these massive models will likely be able to run on consumer-grade hardware. But for now, the real achievement belongs to those who can manage to run these large LLMs on their own machines, a tiny fraction of the population.\n\nI\u2019m happy, yet impatient, as is everyone else, I suppose. Still, models like Opus 5.5 Medium, Fable, and Sonnet 5.5 have been reached in such a short amount of time.\n\nThat is something to celebrate. But what really slows down open source today is the price and scarcity of hardware.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd1y3x/open_models_large_onesstill_too_large_are_getting/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I remember when Dario used to say that Fable was too powerful, when they argued that such models should be restricted (and some still do). Fast forward a few months, and here we are, facing a market with limited RAM and a scarcity of graphics cards. In this sense, they are right: they have limited us.\n\nIf history repeats itself, as it has with video games ever since the original Unreal game from E",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2705
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "you guys not terrified depressed and",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 684
+        }
+      },
+      "nomination": {
+        "name": "you guys not terrified depressed and",
+        "seed_score": 1633.5,
+        "summary": "my software engineering career is gone soon, i want to find my person and start a family but dating costs money and i feel like i need to save every penny i can. i\u2019m also deeply worried about us creating a new apex species that could very easily end civilization \u2013 and if it does and continues growing in influence for millions of years could actually threaten the entire universe\n\nhow do you guys or",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R47",
+            "source": "reddit",
+            "title": "how are you guys not terrified, depressed, and deeply confused about what to do over the next few years?",
+            "body": "how are you guys not terrified, depressed, and deeply confused about what to do over the next few years?\nmy software engineering career is gone soon, i want to find my person and start a family but dating costs money and i feel like i need to save every penny i can. i\u2019m also deeply worried about us creating a new apex species that could very easily end civilization \u2013 and if it does and continues growing in influence for millions of years could actually threaten the entire universe\n\nhow do you guys orient yourself in this situation? i feel like my ADHD has gone haywire lately. Should i be trying to hustle endlessly to prepare when my career ends or just enjoy life as much as possible? is there a point tj spinning my wheels dating? \n\nidk what im looking for, im just really really scared of what comes next",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycshuk/how_are_you_guys_not_terrified_depressed_and/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 405,
+              "num_comments": 684
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "my software engineering career is gone soon, i want to find my person and start a family but dating costs money and i feel like i need to save every penny i can. i\u2019m also deeply worried about us creating a new apex species that could very easily end civilization \u2013 and if it does and continues growing in influence for millions of years could actually threaten the entire universe\n\nhow do you guys or",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.338
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Google",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 317,
+          "points": 552
+        }
+      },
+      "nomination": {
+        "name": "Google",
+        "seed_score": 1303.5,
+        "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50760520",
+            "source": "hackernews",
+            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "body": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+            "author": "sheep1165",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 552,
+              "comments": 317
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Google sent me to collections: GCP's 20-min AI alert fired 1",
+            "snippet": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50760520",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 87,
+            "source_quality": 0.8,
+            "local_rank_score": 0.338
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "OpenAI Struggling Raise Capital Air",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 319,
+          "points": 356
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Struggling Raise Capital Air",
+        "seed_score": 1012.5,
+        "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50756365",
+            "source": "hackernews",
+            "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "body": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+            "author": "ryan_j_naughton",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 356,
+              "comments": 319
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about OpenAI Is Struggling to Raise Capital: \"Air has come out of",
+            "snippet": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50756365",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 81,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3385
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "MiniMax-M4 Mixture-of-Experts",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 199,
+          "points": 563
+        }
+      },
+      "nomination": {
+        "name": "MiniMax-M4 Mixture-of-Experts",
+        "seed_score": 808.2231,
+        "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50747624",
+            "source": "hackernews",
+            "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+            "body": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+            "author": "cmrdporcupine",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 563,
+              "comments": 199
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about MiniMax-M4, an open-weight, natively multimodal Mixture-of-E",
+            "snippet": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50747624",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 82,
+            "source_quality": 0.8,
+            "local_rank_score": 0.172
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "OS Actor Model",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 142,
+          "points": 282
+        },
+        "reddit": {
+          "num_comments": 23
+        }
+      },
+      "nomination": {
+        "name": "OS Actor Model",
+        "seed_score": 795.225,
+        "summary": "An OS with no threads: The Actor Model",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50758542",
+            "source": "hackernews",
+            "title": "An OS with no threads: The Actor Model",
+            "body": "An OS with no threads: The Actor Model",
+            "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+            "author": "ingve",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 282,
+              "comments": 142
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about An OS with no threads: The Actor Model",
+            "snippet": "An OS with no threads: The Actor Model",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50758542",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 69,
+            "source_quality": 0.8,
+            "local_rank_score": 0.294
+          },
+          {
+            "item_id": "R19",
+            "source": "reddit",
+            "title": "Best local model for non-coding stuff",
+            "body": "Best local model for non-coding stuff\nI mostly use local models for talking through emotional and psychology stuff (real and fiction). Like why people act a certain way or whats going on in a relationship.   \n  \nI also use them for writing public speeches and for going through big text conversations like chat exports or long threads to get an actual insight on the dynamics between people not just summary.  \nAnother point I would like is breaking down political speeches to catch the subtle messaging and framing, what they implying on without saying it and who it is really aimed on. SHould work the reverse too, figuring out how to write and deliver a speech. Landing a  point without spelling it out.\n\nRight now Im using [Qwen Deckard](https://huggingface.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF) and its really good for my needs. But problem is that its going to be too heavy for my new rig so I need something lighter, faster and probably fresher. Long context is important because of the conversation analysis stuff.\n\nNew rig will most likely be Mac M5 Max 48GB.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycx6pq/best_local_model_for_noncoding_stuff/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 14,
+              "num_comments": 23
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I mostly use local models for talking through emotional and psychology stuff (real and fiction). Like why people act a certain way or whats going on in a relationship.   \n  \nI also use them for writing public speeches and for going through big text conversations like chat exports or long threads to get an actual insight on the dynamics between people not just summary.  \nAnother point I would like",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.38399999999999995
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "CleanYourTV Remove Ads Bloat Android TV",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 138,
+          "points": 365
+        }
+      },
+      "nomination": {
+        "name": "CleanYourTV Remove Ads Bloat Android TV",
+        "seed_score": 754.5,
+        "summary": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50762368",
+            "source": "hackernews",
+            "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "body": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "url": "https://cleanyour.tv",
+            "author": "kls0e",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 365,
+              "comments": 138
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about CleanYourTV: Remove Ads and Bloat from Android TV and Google",
+            "snippet": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50762368",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 72,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3295
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "macOS 27.3 New Accessibility Permission Warning",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 259,
+          "points": 357
+        }
+      },
+      "nomination": {
+        "name": "macOS 27.3 New Accessibility Permission Warning",
+        "seed_score": 653.3667,
+        "summary": "macOS 27.3: New \"Accessibility\" Permission Warning",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50752861",
+            "source": "hackernews",
+            "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+            "body": "macOS 27.3: New \"Accessibility\" Permission Warning",
+            "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+            "author": "latexr",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 357,
+              "comments": 259
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about macOS 27.3: New \"Accessibility\" Permission Warning",
+            "snippet": "macOS 27.3: New \"Accessibility\" Permission Warning",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50752861",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 79,
+            "source_quality": 0.8,
+            "local_rank_score": 0.13
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Rumor OpenAI Disclosed P=BQP Intelligence Community",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 144
+        }
+      },
+      "nomination": {
+        "name": "Rumor OpenAI Disclosed P=BQP Intelligence Community",
+        "seed_score": 637.5,
+        "summary": "Rumor: OpenAI Disclosed P=BQP to Intelligence Community",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R41",
+            "source": "reddit",
+            "title": "Rumor: OpenAI Disclosed P=BQP to Intelligence Community",
+            "body": "Rumor: OpenAI Disclosed P=BQP to Intelligence Community",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycylw3/rumor_openai_disclosed_pbqp_to_intelligence/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 281,
+              "num_comments": 144
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Rumor: OpenAI Disclosed P=BQP to Intelligence Community",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 85,
+            "source_quality": 0.6,
+            "local_rank_score": 0.34900000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "xAI Claude Gemini",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 115
+        }
+      },
+      "nomination": {
+        "name": "xAI Claude Gemini",
+        "seed_score": 622.5,
+        "summary": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R55",
+            "source": "reddit",
+            "title": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+            "body": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycgx8w/xai_cofounder_says_using_claude_feels_like_a/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 300,
+              "num_comments": 115
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 84,
+            "source_quality": 0.6,
+            "local_rank_score": 0.36100000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 140,
+          "points": 261
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 601.5,
+        "summary": "Claude still falls for old jailbreak exploits",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50764475",
+            "source": "hackernews",
+            "title": "Claude still falls for old jailbreak exploits",
+            "body": "Claude still falls for old jailbreak exploits",
+            "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+            "author": "speckx",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 261,
+              "comments": 140
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Claude still falls for old jailbreak exploits",
+            "snippet": "Claude still falls for old jailbreak exploits",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50764475",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 67,
+            "source_quality": 0.8,
+            "local_rank_score": 0.331
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Fears OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 145,
+          "points": 241
+        }
+      },
+      "nomination": {
+        "name": "Fears OpenAI",
+        "seed_score": 579.0,
+        "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50760716",
+            "source": "hackernews",
+            "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "body": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+            "author": "jcolot",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 241,
+              "comments": 145
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Fears over OpenAI missing revenue targets prompt tech sell-o",
+            "snippet": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50760716",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 67,
+            "source_quality": 0.8,
+            "local_rank_score": 0.318
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Unmodified 748B DeepSeek-v4.1-Flash RTX 4090",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 103,
+          "points": 397
+        }
+      },
+      "nomination": {
+        "name": "Unmodified 748B DeepSeek-v4.1-Flash RTX 4090",
+        "seed_score": 530.3301,
+        "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50751970",
+            "source": "hackernews",
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "body": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "author": "bobbitybobob",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 397,
+              "comments": 103
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "snippet": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50751970",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 70,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1275
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-17",
+      "heuristic_name": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 168
+        }
+      },
+      "nomination": {
+        "name": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT",
+        "seed_score": 510.0,
+        "summary": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R43",
+            "source": "reddit",
+            "title": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP",
+            "body": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycxhze/anthropic_warns_recursive_ai_selfimprovement/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 172,
+              "num_comments": 168
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 81,
+            "source_quality": 0.6,
+            "local_rank_score": 0.332
+          }
+        ]
+      }
+    }
+  ]
+}

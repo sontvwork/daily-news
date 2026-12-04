@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-05",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-05.json",
+ "fetched_at": "2026-12-04T23:55:42+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T05:32:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 12,
+  "ok": 12,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Claude Code 2.1.337 adds plugin install from git and background skills",
+   "category": "feature_update",
+   "event_time": "2026-12-04T19:25:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "facts": [
+    "Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away.",
+    "Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; background: false in its frontmatter keeps it in the conversation.",
+    "Claude Code retires its Artifact preview and live-room actions."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/PiebaldAI/status/2128980835764437484",
+     "official": false,
+     "author": "@PiebaldAI",
+     "check": "ok",
+     "created_at": "2026-12-04T22:32:40Z",
+     "text": "What's new in Claude Code 2.1.337 system prompts (+17,880 tokens):\n\nClaude Code retires its Artifact preview and live-room actions, and updates guidance on publishing to viewers outside the organization, Windows cloud tool permissions, live workspace diffs, and file expiry through the API.\n\n- Data: Background tasks changed event schema—Specifies when paused and ended tasks leave the background-task list, and notes that a process exit may send neither task event.\n- Data: Message Batches API reference (C#)—Replaces the abbreviated example with a complete one that uses ResultsStreaming and prints successes and errors by request ID.\n- Data: Message Batches API reference (PHP)—Corrects customID casing and shows how to use resultsStream() and match out-of-order results by request ID, including on the beta API.\n- Data: Message Batches API references (Python, TypeScript)—Examples unwrap the nested API error and check for invalid_request_error before telling the caller to fix and retry.\n- Data: Message Batches API (TypeScript)—Prints every text block instead of assuming the first block contains text, and adds a separate status message for canceled results.\n- Data: Claude API reference (PHP)—Adds Guzzle to the install example, links to the client options guide, and updates Vertex setup to use google/auth and region.\n- Data: Claude API reference (Ruby)—Says to pass workspace_id on each create call when the API key isn't tied to a single workspace.\n- Data: Claude Platform on AWS reference—Adds AWS client setup examples for Java, PHP, and Ruby, with the Java dependency and the case-sensitive Ruby class name.\n- Data: Files API reference (C#, Go, Java, PHP, Python, TypeScript)—Documents setting file expiry at upload through the stable API and warns that expiry isn't a guarantee of deletion.\n- Data: Files API reference (C#, PHP)—Switches the upload and file-reference examples from beta to the stable API and shows how to wrap file input with its content type.\n- Data: Files API…",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 1,
+     "views": 199
+    },
+    {
+     "url": "https://x.com/alexmichael/status/2128935066310984062",
+     "official": false,
+     "author": "@alexmichael",
+     "check": "ok",
+     "created_at": "2026-12-04T19:30:48Z",
+     "text": "Claude Code 2.1.337 just dropped, here's what matters\n\n> Install a plugin straight from a git address with /plugin install > Send a running skill to the background in Desktop, cloud, and Remote Control > Mods get picture cards and scrollable panes > Hooks can now spot Claude Desktop's own MCP servers, including ones that control the computer > /code-review no longer skips REVIEW.md rules in big repos > Fixed conversations being lost at exit when Claude Code ran in a terminal opened by another session",
+     "likes": 14,
+     "retweets": 0,
+     "replies": 0,
+     "views": 890,
+     "quote": {
+      "author": "@alexmichael",
+      "text": "Claude Code 2.1.336 just dropped, here's what matters\n\n> Answer a teammate agent's permission prompt from Remote Control\n> Search inside /help\n> Clickable file names and links in Claude Code Desktop's terminal\n> Enterprise Admin Console can now push hooks and a status line to your whole org\n> Fixed a freeze when an edit changed thousands of lines\n> Windows: stopping a Bash command now actually stops what it ran, like a running rm"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Cognition raises over $3 billion at $78 billion valuation for Devin",
+   "category": "funding",
+   "event_time": "2026-12-03T19:00:00Z",
+   "primary_url": "https://cognition.com/blog/cognition-at-78b",
+   "facts": [
+    "Cognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.",
+    "Since our last round in September, daily merged Devin PRs have gone up 95%, and our revenue run-rate has grown from nearly $900M to over $1.4B.",
+    "Approximately 20% of Devin sessions now involve security work, and Devin Security scans have grown 5x in the past two months."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ChanceMack/status/2128968215824863521",
+     "official": false,
+     "author": "@ChanceMack",
+     "check": "ok",
+     "created_at": "2026-12-04T21:42:31Z",
+     "text": "Cognition raised over $3 billion at a $78 billion valuation for Devin, its AI coding agent. The company says its revenue run-rate grew from nearly $900 million to over $1.4 billion since September.\n\nPlain English: a valuation has to follow revenue that is actually moving.",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 19
+    },
+    {
+     "url": "https://x.com/beamstart/status/2128953566656114847",
+     "official": false,
+     "author": "@beamstart",
+     "check": "ok",
+     "created_at": "2026-12-04T20:44:18Z",
+     "text": "AI startup Cognition announced a major funding round that values the company at $78 billion after raising more than $3 billion.\n\nThe round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir.…",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 8
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "GitHub Copilot Fusion leads Coding Agent Index and Terminal-Bench 4.1",
+   "category": "trend",
+   "event_time": "2026-12-04T18:00:00Z",
+   "primary_url": "https://www.tokenpost.com/news/technology/68665",
+   "facts": [
+    "Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index with a score of 60, at a third of the Cost per Task of Claude Opus 5.5 in Claude Code.",
+    "Copilot Fusion scores 71% on Terminal-Bench 4.1, ahead of Claude Opus 5.5 in Claude Code (max, 65%) and Gemini 4 Neon (65%).",
+    "Copilot Fusion uses 7.7M tokens per task, compared with 15.9M for Claude Opus 5.5 in Claude Code (max)."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/github/status/2128918241187934511",
+     "official": true,
+     "author": "@github",
+     "check": "ok",
+     "created_at": "2026-12-04T18:23:56Z",
+     "text": "ICYMI: Copilot Fusion #1 on Terminal-Bench 4.1, Azure DevOps integration in the Copilot app, new models in Copilot, and more. The November ship log is here ⬇️ https://x.com/i/article/2128610026847977472",
+     "likes": 37,
+     "retweets": 4,
+     "replies": 8,
+     "views": 14241
+    },
+    {
+     "url": "https://x.com/TeksEdge/status/2128980166860779648",
+     "official": false,
+     "author": "@TeksEdge",
+     "check": "ok",
+     "created_at": "2026-12-04T22:30:00Z",
+     "text": "🔥 So we love our Qwen4-35B, but we know a single model is not the future of AI.\n\nBack in June I posted about OpenRouter's Fusion and Mixture-of-Agents architectures?\n\nSo a new-ish multi-model orchestration system is now #1 on the independent Artificial Analysis Coding Agent Index.\n\nAnd it generates tokens at ~1/3 the API cost of Claude Opus 5.5 in Claude Code! \n\nLook at @ArtificialAnlys results ...\n\nCoding agent → Score → API cost/task\n🔥 GitHub Copilot Fusion Max → 60 → $4.13 👈\n🟢 Gemini 4 Neon XHigh → 59 → $6.86\n🔵 Devin Fusion → 58 → $8.75\n🟠 Claude Code + Opus 5.5 Max → 58 → $12.61\n\nAnd look at the total token consumption per task ...\n🔥 Copilot Fusion → 7.7M\n🔵 Devin Fusion → 12.4M\n🟢 Gemini 4 Neon → 13.8M\n🟠 Claude Opus 5.5 → 15.9M\n\nBottom Line\n~52% fewer tokens.\n~67% lower API cost.\nHigher composite benchmark score.\n\nAnd Fusion leads Terminal-Bench 4.1 ...\n🔥 Copilot Fusion → 71%\n🟠 Claude Opus 5.5 → 65%\n🟢 Gemini 4 Neon → 65%\n\nI dug into GitHub's documentation.\n\nCopilot Fusion dynamically selects between 3x run patterns ...\n1️⃣ Single\nOne model completes the task.\n2️⃣ Cascade\nAn efficient model generates a solution. A judge decides whether to accept it or escalate to a stronger model.\n3️⃣ Critique\nMultiple models review a draft in parallel, and the original model revises its response using their combined feedback.\n\nSo ...\n\nGitHub Copilot Fusion Standard already supports automatic routing to locally hosted models!\n✅ Microsoft MAI Code 1.1 Flash\n✅ Qwen3.8-Flash-Next\n✅ Ollama integration\n✅ Configurable local model endpoints\n✅ Custom agents assigned to local models\nLocal automatic routing is still in preview.\n\nThe leaderboard result was achieved using Fusion Max, NOT the local-model-enabled Fusion Standard configuration.\n\nFor local AI users... \n🖥️ Local models for routine coding tasks\n🖥️ Local models for specialized agent workloads\n☁️ Frontier cloud models when additional intelligence is needed\n\nAnd remember yesterday's Qwen4-35B-A3B release?\n\nCan't wait to see a…",
+     "likes": 9,
+     "retweets": 0,
+     "replies": 3,
+     "views": 1034
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Discussion praises Codex computer use integration over competitors",
+   "category": "discussion",
+   "event_time": "2026-12-04T22:24:00Z",
+   "primary_url": null,
+   "facts": [
+    "Codex’s computer use is seriously on another level. Neither Claude Code nor Antigravity seems to have matched this level of integration yet.",
+    "The impressive part isn't just that an AI can control a computer. It's how naturally the entire experience works, right from its first major release."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/BoboLinNotes/status/2128978654051123317",
+     "official": false,
+     "author": "@BoboLinNotes",
+     "check": "ok",
+     "created_at": "2026-12-04T22:24:00Z",
+     "text": "Codex’s computer use is seriously on another level. How did OpenAI ship something this polished while competitors are still catching up?\n\nNeither Claude Code nor Antigravity seems to have matched this level of integration yet, and even community-built harnesses are nowhere close.\n\nThe impressive part isn't just that an AI can control a computer. It's how naturally the entire experience works, right from its first major release.\n\nWith Gemini 4 Neon dominating the conversation, Codex may have found a much stronger competitive advantage than another model benchmark.\n\nComputer use could become one of GPT's biggest moats. And honestly, that's a scary lead to catch up with.",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 2,
+     "views": 272
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Free Claude Code skills package for product shipping workflow",
+   "category": "tool_launch",
+   "event_time": "2026-12-04T22:32:00Z",
+   "primary_url": null,
+   "facts": [
+    "I packaged how I use Claude Code into 5 free skills, one for each step of shipping a product: design, generate, back end, build and launch.",
+    "One command installs them: /plugin marketplace add spacedevin/claude-skills",
+    "MIT-licensed, and they work in any agent that reads SKILL.md."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/spacedevin/status/2128980730470711512",
+     "official": false,
+     "author": "@spacedevin",
+     "check": "ok",
+     "created_at": "2026-12-04T22:32:15Z",
+     "text": "I packaged how I use Claude Code into 5 free skills, one for each step of shipping a product: design, generate, back end, build and launch.\n\nOne command installs them:\n/plugin marketplace add spacedevin/claude-skills\n\nDesign: the PopCraft skill has Claude write a design as code, render it, look at the frames, fix what's off, and export MP4, GIF or PNG.\n\nSocial posts, editable UI mockups, motion graphics, pixel art, shaders and beat-cut video. The files stay editable.\n\nGenerate: hypery-generate gives Claude 1,000+ models for images, video, music, sound effects and voice.\n\nIt picks the model, tells you why in one line, waits for slow jobs, and saves the files. The first run walks you through sign-up.\n\nBack end: when Claude builds you an app, the Hypery skill adds sign-in, teams, AI and billing using your own app's public client ID.\n\nNo server to run, and no secrets in the code.\n\nBuild: the Dune skill opens files at the exact line, sets Dune as your editor, starts Dune Cloud workspaces from a GitHub repo, and drives the iOS Simulator with dune sim.\n\nLaunch: the Nihmbus skill drafts X threads, devto articles and LinkedIn posts and files each one with a due date for review.\n\nIt never posts on its own. This post went through it.\n\nMIT-licensed, and they work in any agent that reads SKILL.md:\n\nnpx skills add spacedevin/claude-skills\n\nhttp://github.com/spacedevin/claude-skills",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 59
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Multi-agent workbench SoduWork discussed for collaborative AI development",
+   "category": "discussion",
+   "event_time": "2026-12-04T05:52:00Z",
+   "primary_url": null,
+   "facts": [
+    "It’s an open-source workbench that allows multiple AI agents, potentially running on different models, to collaborate on development tasks.",
+    "An agent can focus on building something while another takes responsibility for reviewing the work, validating the output and checking whether the original requirements have actually been met."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Weeleey6/status/2128729218968134112",
+     "official": false,
+     "author": "@Weeleey6",
+     "check": "ok",
+     "created_at": "2026-12-04T05:52:50Z",
+     "text": "We’ve spent a lot of time trying to make AI agents smarter, but I think there’s another direction worth exploring.\n\nWhat if the real breakthrough isn’t having one agent do everything, but having multiple agents work together?\n\nLook at how complex software projects are managed today. You don’t expect one engineer to handle planning, development, testing and quality assurance all by themselves.\n\nEach stage requires a different skill set and an independent perspective.\n\nThat’s the exact concept @SoduWork is bringing to AI development workflows.\n\nIt’s an open-source workbench that allows multiple AI agents, potentially running on different models, to collaborate on development tasks.\n\nAn agent can focus on building something while another takes responsibility for reviewing the work, validating the output and checking whether the original requirements have actually been met.\n\nThis creates a separation between doing the work and proving that the work is correct.\n\nThere’s also an interesting focus on preserving successful workflows as reusable plugins, alongside requirements management and verification.\n\nI believe this is an important evolution in how we approach AI automation.\n\nInstead of constantly pushing individual models to become better at every possible task, we can build systems where different agents complement each other’s strengths.\n\nThere are still challenges around coordination, reliability and human oversight, but the underlying approach makes a lot of sense.\n\nDefinitely a project worth exploring if you’re following the multi-agent space.\n\nCheck it out 👇\nhttps://github.com/mdiri-ai/SoduWork",
+     "likes": 72,
+     "retweets": 66,
+     "replies": 66,
+     "views": 53244
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Devin Security Bot now live in Devin Security",
+   "category": "feature_update",
+   "event_time": "2026-12-04T21:28:00Z",
+   "primary_url": "https://docs.devin.ai/security/security-bot",
+   "facts": [
+    "Learn more and get started with the Security Bot, live today in Devin Security."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/cognition/status/2128964651811487771",
+     "official": true,
+     "author": "@cognition",
+     "check": "ok",
+     "created_at": "2026-12-04T21:28:21Z",
+     "text": "Learn more and get started with the Security Bot, live today in Devin Security:\n\nhttps://docs.devin.ai/security/security-bot",
+     "likes": 12,
+     "retweets": 0,
+     "replies": 0,
+     "views": 1457,
+     "reply_to": "@cognition"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Hot discussion on multi-model orchestration leading benchmarks over single models",
+   "category": "trend",
+   "event_time": "2026-12-04T22:30:00Z",
+   "primary_url": null,
+   "facts": [
+    "A new-ish multi-model orchestration system is now #1 on the independent Artificial Analysis Coding Agent Index.",
+    "GitHub Copilot Fusion Max → 60 → $4.13, Claude Code + Opus 5.5 Max → 58 → $12.61."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/TeksEdge/status/2128980166860779648",
+     "official": false,
+     "author": "@TeksEdge",
+     "check": "ok",
+     "created_at": "2026-12-04T22:30:00Z",
+     "text": "🔥 So we love our Qwen4-35B, but we know a single model is not the future of AI.\n\nBack in June I posted about OpenRouter's Fusion and Mixture-of-Agents architectures?\n\nSo a new-ish multi-model orchestration system is now #1 on the independent Artificial Analysis Coding Agent Index.\n\nAnd it generates tokens at ~1/3 the API cost of Claude Opus 5.5 in Claude Code! \n\nLook at @ArtificialAnlys results ...\n\nCoding agent → Score → API cost/task\n🔥 GitHub Copilot Fusion Max → 60 → $4.13 👈\n🟢 Gemini 4 Neon XHigh → 59 → $6.86\n🔵 Devin Fusion → 58 → $8.75\n🟠 Claude Code + Opus 5.5 Max → 58 → $12.61\n\nAnd look at the total token consumption per task ...\n🔥 Copilot Fusion → 7.7M\n🔵 Devin Fusion → 12.4M\n🟢 Gemini 4 Neon → 13.8M\n🟠 Claude Opus 5.5 → 15.9M\n\nBottom Line\n~52% fewer tokens.\n~67% lower API cost.\nHigher composite benchmark score.\n\nAnd Fusion leads Terminal-Bench 4.1 ...\n🔥 Copilot Fusion → 71%\n🟠 Claude Opus 5.5 → 65%\n🟢 Gemini 4 Neon → 65%\n\nI dug into GitHub's documentation.\n\nCopilot Fusion dynamically selects between 3x run patterns ...\n1️⃣ Single\nOne model completes the task.\n2️⃣ Cascade\nAn efficient model generates a solution. A judge decides whether to accept it or escalate to a stronger model.\n3️⃣ Critique\nMultiple models review a draft in parallel, and the original model revises its response using their combined feedback.\n\nSo ...\n\nGitHub Copilot Fusion Standard already supports automatic routing to locally hosted models!\n✅ Microsoft MAI Code 1.1 Flash\n✅ Qwen3.8-Flash-Next\n✅ Ollama integration\n✅ Configurable local model endpoints\n✅ Custom agents assigned to local models\nLocal automatic routing is still in preview.\n\nThe leaderboard result was achieved using Fusion Max, NOT the local-model-enabled Fusion Standard configuration.\n\nFor local AI users... \n🖥️ Local models for routine coding tasks\n🖥️ Local models for specialized agent workloads\n☁️ Frontier cloud models when additional intelligence is needed\n\nAnd remember yesterday's Qwen4-35B-A3B release?\n\nCan't wait to see a…",
+     "likes": 9,
+     "retweets": 0,
+     "replies": 3,
+     "views": 1034
+    },
+    {
+     "url": "https://x.com/ShengyuFu/status/2128908425338003924",
+     "official": false,
+     "author": "@ShengyuFu",
+     "check": "ok",
+     "created_at": "2026-12-04T17:44:56Z",
+     "text": "Copilot Fusion leads the Artificial Analysis Coding Agent Index at a third of the Cost per Task of Claude Opus 5.5 in Claude Code💪",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 39,
+     "quote": {
+      "author": "@ArtificialAnlys",
+      "text": "Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index with a score of 60, at a third of the Cost per Task of Claude Opus 5.5 in Claude Code\n\nCopilot Fusion orchestrates requests using multiple model families such as models from Anthropic and OpenAI. In the GitHub Copilot CLI, Copilot Fusion (max) scores 60 on the Coding Agent Index v2.1, 1 point ahead of Gemini 4 Neon in Antigravity CLI (xhigh, 59), and 2 points ahead of Claude Fable 5.2 in Claude Code (xhigh, 58)…"
+     }
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

@@ -1,0 +1,904 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "e1fda4c9acfb494b",
+  "generated_at": "2026-12-04T23:55:58.427629Z",
+  "from_date": "2026-12-03",
+  "to_date": "2026-12-04",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:55:58.380631Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:55:58.380637Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-04T23:55:58.286718Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 44,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-04T23:55:58.380561Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Agent harnesses need their eBPF",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 92,
+          "points": 295
+        },
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "Agent harnesses need their eBPF",
+        "seed_score": 522.0718,
+        "summary": "Agent harnesses need their eBPF",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50740535",
+            "source": "hackernews",
+            "title": "Agent harnesses need their eBPF",
+            "body": "Agent harnesses need their eBPF",
+            "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+            "author": "ronyw7",
+            "container": "Hacker News",
+            "published_at": "2026-12-03",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 295,
+              "comments": 92
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about Agent harnesses need their eBPF",
+            "snippet": "Agent harnesses need their eBPF",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50740535",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.125
+          },
+          {
+            "item_id": "R31",
+            "source": "reddit",
+            "title": "How long do you let a GUI agent work before checking in?",
+            "body": "How long do you let a GUI agent work before checking in?\nI'm curious about GUI agents running on your everyday desktop: how long do you leave one working before you look? What makes you stop it early, like repeating the same click or opening an app the task doesn't need?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ycxiv0/how_long_do_you_let_a_gui_agent_work_before/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm curious about GUI agents running on your everyday desktop: how long do you leave one working before you look? What makes you stop it early, like repeating the same click or opening an app the task doesn't need?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.297
+          },
+          {
+            "item_id": "R10",
+            "source": "reddit",
+            "title": "Another MCP for your new Qwen4: an isolated browser with Tor built in for private browsing",
+            "body": "Another MCP for your new Qwen4: an isolated browser with Tor built in for private browsing\nGive your agent a browser that's private and isolated. It can inject JavaScript for automation, and it even has built-in tools to solve captchas (you need a vision model for that).\n\nFor devs it has a viewer, so you can watch from your own browser what the model is doing. I use this the most when I'm building HTML projects and I tell the model to check the page for errors.\n\nI know a model can already use a browser. The difference is that this one has Tor, and you don't need to set up your host Chromium for debugging. It's fully contained in Docker, and each session erases itself after a while with no activity.\n\nGive it a try, and if you want to contribute let me know: https://github.com/hypersniper05/MCP-Private-Browser\n\nI also have an MCP manager that cuts down the tokens MCP servers use when you have a lot of them. It uses semantic search, and it has an algorithm that either exposes all the tools or hides them, so the agent doesn't see every tool at once. Check it out, it works well with the browser: https://github.com/hypersniper05/MCP-Manager",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycwmb2/another_mcp_for_your_new_qwen4_an_isolated/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Give your agent a browser that's private and isolated. It can inject JavaScript for automation, and it even has built-in tools to solve captchas (you need a vision model for that).\n\nFor devs it has a viewer, so you can watch from your own browser what the model is doing. I use this the most when I'm building HTML projects and I tell the model to check the page for errors.\n\nI know a model can alrea",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 30,
+            "source_quality": 0.6,
+            "local_rank_score": 0.255
+          },
+          {
+            "item_id": "R20",
+            "source": "reddit",
+            "title": "Any marketing guru here who is expert in voice ai?",
+            "body": "Any marketing guru here who is expert in voice ai?\nAny marketing guru here who is expert in voice ai? Need some suggestion:  \n  \nPls share your experiences in creating and selling voice ai agents to your clients?\n\ndoes clients look for agent that answers on web, voice, sms, whats app or voice only agents is still in demand? what are the most requested features?\n\nThanks in advance.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yd0tnn/any_marketing_guru_here_who_is_expert_in_voice_ai/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Any marketing guru here who is expert in voice ai? Need some suggestion:  \n  \nPls share your experiences in creating and selling voice ai agents to your clients?\n\ndoes clients look for agent that answers on web, voice, sms, whats app or voice only agents is still in demand? what are the most requested features?\n\nThanks in advance.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 7,
+            "source_quality": 0.6,
+            "local_rank_score": 0.362
+          },
+          {
+            "item_id": "R18",
+            "source": "reddit",
+            "title": "If you could only ship three controls before putting an agent in prod, which three, and which one did you regret skipping?",
+            "body": "If you could only ship three controls before putting an agent in prod, which three, and which one did you regret skipping?\nEvery list of \"what you need to run agents in production\" I read has fifteen items on it. Nobody ships fifteen things before the first agent goes live, so the order matters more than the list.\n\nMy own order, from running coding agents, support agents with refund authority, browser agents and data pipeline agents:\n\n1. Default deny on tools, enforced outside the model's context. Everything else assumes this.\n\n2. Approval on the exact action and arguments for anything that pays, sends externally or deletes. Not approval of a plan.\n\n3. A record written at execution time that the agent can't edit.\n\nWhat I left for later and paid for: spend caps per agent (a retry loop found that one for me), and any way for someone outside engineering to pause an agent.\n\nWhat I still think is overrated on day one: evals as a release gate, second-model reviewers, and anomaly detection. Useful later, but none of them stopped an incident for me early on.\n\nSo for people who've actually put agents in prod: what were your first three, in order? And what did you skip that came back to bite you?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yd26n6/if_you_could_only_ship_three_controls_before/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Every list of \"what you need to run agents in production\" I read has fifteen items on it. Nobody ships fifteen things before the first agent goes live, so the order matters more than the list.\n\nMy own order, from running coding agents, support agents with refund authority, browser agents and data pipeline agents:\n\n1. Default deny on tools, enforced outside the model's context. Everything else assu",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 7,
+            "source_quality": 0.6,
+            "local_rank_score": 0.258
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Shit Qwen4-35B-A3B is actually good",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 50
+        }
+      },
+      "nomination": {
+        "name": "Shit Qwen4-35B-A3B is actually good",
+        "seed_score": 223.5,
+        "summary": "I been having a lot affair with Qwen 3.8 27B, and I thought nothing could be as good in this parameter range, but Qwen4-35B-A3B is actually good. \n\n  \nThe problem with MOE models is that they normally shit the bed in long task loops, it happens with all of those, but this model is actually good at follow instructions. \n\ntesting it right now, and qwen 27B is closed to be dethroned!!",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R15",
+            "source": "reddit",
+            "title": "Shit, Qwen4-35B-A3B is actually good!",
+            "body": "Shit, Qwen4-35B-A3B is actually good!\nI been having a lot affair with Qwen 3.8 27B, and I thought nothing could be as good in this parameter range, but Qwen4-35B-A3B is actually good. \n\n  \nThe problem with MOE models is that they normally shit the bed in long task loops, it happens with all of those, but this model is actually good at follow instructions. \n\ntesting it right now, and qwen 27B is closed to be dethroned!!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycudl2/shit_qwen435ba3b_is_actually_good/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 99,
+              "num_comments": 50
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I been having a lot affair with Qwen 3.8 27B, and I thought nothing could be as good in this parameter range, but Qwen4-35B-A3B is actually good. \n\n  \nThe problem with MOE models is that they normally shit the bed in long task loops, it happens with all of those, but this model is actually good at follow instructions. \n\ntesting it right now, and qwen 27B is closed to be dethroned!!",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.351
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Qwen4-35B-A3B 9",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 52
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B 9",
+        "seed_score": 198.0,
+        "summary": "I added Qwen4-35B-A3B to my usual agentic bench, alongside Qwen3.8, Inkling 2 Mini, and the Claude models.\n\n**The bench, in short.** 9 real bugs taken from capy-flash's history, a C++/CUDA inference engine. 3 attempts per bug, max 80 steps, sandbox with no network and no build. Each fix is judged blind by Claude Opus 5. The bench remains private, so it isn't reproducible from outside; the engine's",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R5",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B as a coding agent: clean fixes, but overthinks (private bench, 9 real bugs)",
+            "body": "Qwen4-35B-A3B as a coding agent: clean fixes, but overthinks (private bench, 9 real bugs)\nI added Qwen4-35B-A3B to my usual agentic bench, alongside Qwen3.8, Inkling 2 Mini, and the Claude models.\n\n**The bench, in short.** 9 real bugs taken from capy-flash's history, a C++/CUDA inference engine. 3 attempts per bug, max 80 steps, sandbox with no network and no build. Each fix is judged blind by Claude Opus 5. The bench remains private, so it isn't reproducible from outside; the engine's code is. Nine bugs are few: differences under \\~0.15 are within noise.\n\n**Setup**. Qwen4-35B-A3B quantized by us (NVFP4 experts with BF16 activations, KL 0.095 vs BF16), capy-flash v0.17.0 on 2\u00d7 RTX 5070 Ti, reasoning enabled at default level. Agents: OpenCode 1.19.3 and pi 1.7.0.\n\n**Results**.  \n\\- OpenCode: 0.41 \\[0.19-0.64\\]. Close to Qwen3.8-Flash-Next (0.50) and Claude Haiku 5.5 (0.47), above Qwen3.8-27B (0.34).  \n\\- pi: 0.31 \\[0.16-0.48\\]. It's the only model that doesn't perform equal or better with pi compared to OpenCode (Flash-Next +0.04, 27B +0.12). Half the time and half the tokens, but 3 fixes don't compile.\n\n**It doesn't err, it hesitates.** On OpenCode, the judge rejects none of the 17 fixes as wrong or as doing nothing, and they all compile. It touches the right file 15 times out of 17, with the same precision as Flash-Next. No loops, no tool calls leaked into plain text.\n\nThe problem is that it writes little: in 10 out of 27 attempts it doesn't reach a fix. In 7 it runs out of the 80 steps, in 2 it reasons until hitting the 32k token response limit, in 1 it stops to ask \"Confirm option 1?\". 88% of tokens are reasoning and the first edit arrives at step 44 (median; Flash-Next 35).\n\n**Notes**  \n\\- This is our quantization: a good QAT would probably do better.  \n\\- My impression, not measured: left on its own it's too cautious, in interactive use or with more directive instructions it could perform much better.\n\nAll numbers: https://github.com/ValerioDolci/capy-flash/blob/main/docs/reports/agentic-bench.md  \nModel: https://huggingface.co/Feyd89/Qwen4-35B-A3B-NVFP4-capy-flash",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycylh7/qwen435ba3b_as_a_coding_agent_clean_fixes_but/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 80,
+              "num_comments": 52
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I added Qwen4-35B-A3B to my usual agentic bench, alongside Qwen3.8, Inkling 2 Mini, and the Claude models.\n\n**The bench, in short.** 9 real bugs taken from capy-flash's history, a C++/CUDA inference engine. 3 attempts per bug, max 80 steps, sandbox with no network and no build. Each fix is judged blind by Claude Opus 5. The bench remains private, so it isn't reproducible from outside; the engine's",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 97,
+            "source_quality": 0.6,
+            "local_rank_score": 0.36750000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Acute Effects Fasting Cognitive Performance",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 38,
+          "points": 61
+        }
+      },
+      "nomination": {
+        "name": "Acute Effects Fasting Cognitive Performance",
+        "seed_score": 148.5,
+        "summary": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50763966",
+            "source": "hackernews",
+            "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+            "body": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+            "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+            "author": "bpierre",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 61,
+              "comments": 38
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Acute Effects of Fasting on Cognitive Performance: A Systema",
+            "snippet": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50763966",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.251
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Qwen4-35B-A3B vs Qwen3.8-27B H200 7\u00d7 3.5",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B vs Qwen3.8-27B H200 7\u00d7 3.5",
+        "seed_score": 66.0,
+        "summary": "We ran both models through the same tests for our assistant app, to decide whether to switch.\n\n**Setup**\n\n* 1\u00d7 H200, vLLM's `qwen4` docker image (Dec 2026 build), FP8 weights for both, MTP 3 speculative decoding\n* Same app code, prompts and sampling for both. Web search was replayed from saved results, so both models saw the same pages.\n* About 640 questions: 163 everyday ones, \\~440 harder lookup",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R14",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B vs Qwen3.8-27B on the same H200: about 7\u00d7 faster, about 3.5 points lower on hard questions",
+            "body": "Qwen4-35B-A3B vs Qwen3.8-27B on the same H200: about 7\u00d7 faster, about 3.5 points lower on hard questions\nWe ran both models through the same tests for our assistant app, to decide whether to switch.\n\n**Setup**\n\n* 1\u00d7 H200, vLLM's `qwen4` docker image (Dec 2026 build), FP8 weights for both, MTP 3 speculative decoding\n* Same app code, prompts and sampling for both. Web search was replayed from saved results, so both models saw the same pages.\n* About 640 questions: 163 everyday ones, \\~440 harder lookup, fact and list questions, 33 in 11 languages, and 5 \"write me a single HTML/SVG file\" prompts\n\n**Results**\n\n* **Speed:** 354 vs 50 tok/s on one chat, and 1,642 vs 329 tok/s total at 8 chats at once. First visible word 0.30 s vs 1.20 s on one chat. With only 3B parameters active per token, it flies.\n* **Quality:** level on everyday questions (99.4% vs 98.8%), the 11 languages (100% both) and code files (3/5 both). About 3.5 points lower on hard questions (86.2% vs 89.7%).\n* **Behaviour:** it's noticeably more cautious. It says \"I'd rather not guess\" about twice as often on live facts like stock prices.\n\n**Gotchas if you're switching**\n\n* Sending `enable_thinking: false` together with `reasoning_effort` returns HTTP 400. Send `reasoning_effort: \"none\"` on its own instead.\n* `reasoning_effort: \"medium\"` isn't accepted. Only xhigh, high, low and none work.\n* Short classifier-style prompts (answer with one word) sometimes come back in a format our parser didn't expect. Constrain the output (a choice list or JSON schema) and don't rely on parsing free text.\n* The image's torch is built for CUDA 13.2. It runs on a 580 driver only because the image ships a CUDA forward-compatibility library. A bare pip install on a 580 driver crashed for us.\n\n**Caveats**\n\n* The H200's memory bandwidth favours a small-active MoE, so treat the speeds as a comparison between the two models, not a prediction for your GPU.\n* We haven't tuned sampling for Qwen4 yet. The recommended settings are temperature 1.0, top\\_p 0.95, top\\_k 20.\n* Hard-question scores leave out rows where a search couldn't be replayed. That's about 80 per model, the same set for both.\n\nVerdict for us: worth migrating, but not as a drop-in swap. The prompts and the thinking settings need work first.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycvxka/qwen435ba3b_vs_qwen3827b_on_the_same_h200_about_7/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 32,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "We ran both models through the same tests for our assistant app, to decide whether to switch.\n\n**Setup**\n\n* 1\u00d7 H200, vLLM's `qwen4` docker image (Dec 2026 build), FP8 weights for both, MTP 3 speculative decoding\n* Same app code, prompts and sampling for both. Web search was replayed from saved results, so both models saw the same pages.\n* About 640 questions: 163 everyday ones, \\~440 harder lookup",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 69,
+            "source_quality": 0.6,
+            "local_rank_score": 0.307
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Best local model for non-coding stuff",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 23
+        }
+      },
+      "nomination": {
+        "name": "Best local model for non-coding stuff",
+        "seed_score": 55.5,
+        "summary": "I mostly use local models for talking through emotional and psychology stuff (real and fiction). Like why people act a certain way or whats going on in a relationship.   \n  \nI also use them for writing public speeches and for going through big text conversations like chat exports or long threads to get an actual insight on the dynamics between people not just summary.  \nAnother point I would like",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R9",
+            "source": "reddit",
+            "title": "Best local model for non-coding stuff",
+            "body": "Best local model for non-coding stuff\nI mostly use local models for talking through emotional and psychology stuff (real and fiction). Like why people act a certain way or whats going on in a relationship.   \n  \nI also use them for writing public speeches and for going through big text conversations like chat exports or long threads to get an actual insight on the dynamics between people not just summary.  \nAnother point I would like is breaking down political speeches to catch the subtle messaging and framing, what they implying on without saying it and who it is really aimed on. SHould work the reverse too, figuring out how to write and deliver a speech. Landing a  point without spelling it out.\n\nRight now Im using [Qwen Deckard](https://huggingface.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF) and its really good for my needs. But problem is that its going to be too heavy for my new rig so I need something lighter, faster and probably fresher. Long context is important because of the conversation analysis stuff.\n\nNew rig will most likely be Mac M5 Max 48GB.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycx6pq/best_local_model_for_noncoding_stuff/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 14,
+              "num_comments": 23
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I mostly use local models for talking through emotional and psychology stuff (real and fiction). Like why people act a certain way or whats going on in a relationship.   \n  \nI also use them for writing public speeches and for going through big text conversations like chat exports or long threads to get an actual insight on the dynamics between people not just summary.  \nAnother point I would like",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 63,
+            "source_quality": 0.6,
+            "local_rank_score": 0.30100000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 19
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 42.0,
+        "summary": "Hey all.  \nI am currently experiencing some Agent crisis, I\u2019m not running it for too long but it\u2019s terrible, gets nothing done and wastes tons of tokens without nothing to show for it, as it gets worse and worse with time.  \nI am considering starting over  \nWhat harness would you use and what would you persist on doing again  \nWhat would be your top priority and what would you implement first?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R39",
+            "source": "reddit",
+            "title": "If you would\u2019ve restarted your AI agent journey, how would you approach it?",
+            "body": "If you would\u2019ve restarted your AI agent journey, how would you approach it?\nHey all.  \nI am currently experiencing some Agent crisis, I\u2019m not running it for too long but it\u2019s terrible, gets nothing done and wastes tons of tokens without nothing to show for it, as it gets worse and worse with time.  \nI am considering starting over  \nWhat harness would you use and what would you persist on doing again  \nWhat would be your top priority and what would you implement first?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ycuxfj/if_you_wouldve_restarted_your_ai_agent_journey/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 9,
+              "num_comments": 19
+            },
+            "relevance_hint": 0.18,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey all.  \nI am currently experiencing some Agent crisis, I\u2019m not running it for too long but it\u2019s terrible, gets nothing done and wastes tons of tokens without nothing to show for it, as it gets worse and worse with time.  \nI am considering starting over  \nWhat harness would you use and what would you persist on doing again  \nWhat would be your top priority and what would you implement first?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 55,
+            "source_quality": 0.6,
+            "local_rank_score": 0.371
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Saw HN GCP 20-minute 10 76k",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Saw HN GCP 20-minute 10 76k",
+        "seed_score": 27.0,
+        "summary": "Saw that HN thread yesterday where someone's GCP 20-minute budget alert fired 10 hours late and left them with a $76k bill. Honestly made me double check my own setup this morning.\n\nMost cloud budget alerts are just notifications, not actual circuit breakers. And when you have an autonomous agent running overnight (especially review loops or eval runs where two agents keep replying to each other),",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R24",
+            "source": "reddit",
+            "title": "How do you set real hard spend kill switches for overnight agents?",
+            "body": "How do you set real hard spend kill switches for overnight agents?\nSaw that HN thread yesterday where someone's GCP 20-minute budget alert fired 10 hours late and left them with a $76k bill. Honestly made me double check my own setup this morning.\n\nMost cloud budget alerts are just notifications, not actual circuit breakers. And when you have an autonomous agent running overnight (especially review loops or eval runs where two agents keep replying to each other), a stuck loop can burn through tokens surprisingly fast before anyone wakes up.\n\nRight now my workaround is pretty crude: a local step counter that kills the process after N iterations, plus separate prepaid API keys with low hard monthly caps so the worst case is annoying rather than catastrophic.\n\nCurious what people running agents in production or side projects actually trust for hard spend limits. Do you proxy everything through LiteLLM / a custom gateway with per-run dollar caps, or rely on provider tier limits? What broke on you before?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ycyv8x/how_do_you_set_real_hard_spend_kill_switches_for/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Saw that HN thread yesterday where someone's GCP 20-minute budget alert fired 10 hours late and left them with a $76k bill. Honestly made me double check my own setup this morning.\n\nMost cloud budget alerts are just notifications, not actual circuit breakers. And when you have an autonomous agent running overnight (especially review loops or eval runs where two agents keep replying to each other),",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 45,
+            "source_quality": 0.6,
+            "local_rank_score": 0.348
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Tips for a personal agent",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "Tips for a personal agent",
+        "seed_score": 24.0,
+        "summary": "I'm working on my own personal AI agent to handle a lot of the things I do digitally, I make a lot of different forms of content and things like that so it'll be a huge help in the long run. This is not my specialty at all, I dabble in a bit of coding here and there but this is definitely a little out of my depth, I'm just trying to learn. Right now it's pretty much just a simple chat bot with a l",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R33",
+            "source": "reddit",
+            "title": "Tips for a personal agent",
+            "body": "Tips for a personal agent\nI'm working on my own personal AI agent to handle a lot of the things I do digitally, I make a lot of different forms of content and things like that so it'll be a huge help in the long run. This is not my specialty at all, I dabble in a bit of coding here and there but this is definitely a little out of my depth, I'm just trying to learn. Right now it's pretty much just a simple chat bot with a layered memory system, but I'm looking for ideas on other things I can use it for besides the obvious. Originally I was gonna run it locally on my desktop, but I just transferred it over to a little mini pc setup running ubuntu. I've just been working on little tweaks since, but I made this switch so instead of running several local ports across my devices, I can just run a server with a custom application for all my devices, and now they won't have separate memories. Feel free to give any advice on this massive project at hand!",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ycwwx9/tips_for_a_personal_agent/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm working on my own personal AI agent to handle a lot of the things I do digitally, I make a lot of different forms of content and things like that so it'll be a huge help in the long run. This is not my specialty at all, I dabble in a bit of coding here and there but this is definitely a little out of my depth, I'm just trying to learn. Right now it's pretty much just a simple chat bot with a l",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 45,
+            "source_quality": 0.6,
+            "local_rank_score": 0.361
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Inkling 2 Mini 4-bit 15 GB",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "Inkling 2 Mini 4-bit 15 GB",
+        "seed_score": 16.5,
+        "summary": "Hi everyone,\n\nI quantized Inkling 2 Mini to 4 bits and put it on Hugging Face: https://huggingface.co/thousandml/Inkling-2-Mini-CQ-4bit\n\nInkling 2 Mini is the 26B looped mixture of experts model from Thinking Machines. The original release ships in NVFP4/MXFP8, which most consumer setups can't run directly. I converted it to BF16 and then quantized it with CQ, the 4-bit quantizer I built for my pr",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "Inkling 2 Mini in 4-bit (15 GB), with a way to run and fine-tune it on one 48 GB GPU",
+            "body": "Inkling 2 Mini in 4-bit (15 GB), with a way to run and fine-tune it on one 48 GB GPU\nHi everyone,\n\nI quantized Inkling 2 Mini to 4 bits and put it on Hugging Face: https://huggingface.co/thousandml/Inkling-2-Mini-CQ-4bit\n\nInkling 2 Mini is the 26B looped mixture of experts model from Thinking Machines. The original release ships in NVFP4/MXFP8, which most consumer setups can't run directly. I converted it to BF16 and then quantized it with CQ, the 4-bit quantizer I built for my project Training Factory. CQ doesn't need any calibration data. The checkpoint is 15.4 GB.\n\nThe attention layers and all the routed experts are in 4-bit. The embeddings, norms, routers, output layer and vision encoder stay in 16-bit. Every matrix gets checked after quantization, and any matrix whose error is above -22 dB stays in 16-bit and gets loaded automatically. I'd rather keep a few layers bigger than ship ones that hurt the model.\n\nI tested everything on a single A40 (48 GB). That covers running the model, training an adapter on top of the 4-bit base, and serving the fine-tuned model.\n\nYou need Transformers 5.25 or newer for Inkling. My installer pins an older version for vLLM, so use a separate environment for this model:\n\n```bash\ngit clone https://github.com/thousandml/training-factory.git\ncd training-factory\n./install.sh\n\npython -m venv --system-site-packages venv-inkling\nsource venv-inkling/bin/activate\npip install \"transformers>=5.25\"\n\nhf download thousandml/Inkling-2-Mini-CQ-4bit --local-dir ./models/Inkling-2-Mini-CQ-4bit\n```\n\nTo run it, there's a small server with an OpenAI-compatible endpoint:\n\n```bash\ncd training\npython serve_cq_hf.py --model ../models/Inkling-2-Mini-CQ-4bit --port 8000\n\ncurl localhost:8000/v1/chat/completions -H 'Content-Type: application/json' -d '{\n  \"messages\": [{\"role\": \"user\", \"content\": \"Name three primary colors.\"}],\n  \"max_tokens\": 300\n}'\n```\n\nTo be honest, this server is slow. It handles one request at a time through Transformers. My vLLM plugin doesn't support Inkling yet, so for now this is for trying the model, not for serving real traffic. The model also thinks before it answers, and the reply comes back with the thinking in front of the answer, so give it enough max_tokens.\n\nTo fine-tune it, you use GCMP, the LoRA replacement I've been working on. It trains far fewer parameters than LoRA (14 to 55 times fewer in my tests on Qwen3.8-27B). The routed experts stay frozen in 4-bit, and the adapter trains on the attention layers. Training data is a JSONL file with either plain text or chat messages:\n\n```bash\ncd training\npython train.py \\\n  --model ../models/Inkling-2-Mini-CQ-4bit \\\n  --data train.jsonl \\\n  --output ../outputs/inkling-gcmp \\\n  --adapter gcmp \\\n  --kernel-module cq.cq_kernels \\\n  --batch-size 1 --grad-accum 4\n\npython serve_cq_hf.py --model ../models/Inkling-2-Mini-CQ-4bit --adapter ../outputs/inkling-gcmp --port 8000\n```\n\nIn a short 20-step test on Alpaca, the loss went from 1.89 to 1.40. That only shows training works on the 4-bit base, it's not a benchmark. I haven't run proper benchmarks on this model yet. If you run any, I'd love to see the numbers.\n\nTraining Factory is source-available, not open source. The scripts are readable Python, but the quantization and adapter kernels ship compiled and do a license check. It's free during early access. The weights fall under the original Inkling 2 Mini license.\n\nI'm also working on Amazon Ergo (the 1.1T one) in the same format. It's quantizing right now and should be up soon.\n\nThanks for reading, feedback appreciated. Questions and bug reports are welcome here or on GitHub issues.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycweh5/inkling_2_mini_in_4bit_15_gb_with_a_way_to_run/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hi everyone,\n\nI quantized Inkling 2 Mini to 4 bits and put it on Hugging Face: https://huggingface.co/thousandml/Inkling-2-Mini-CQ-4bit\n\nInkling 2 Mini is the 26B looped mixture of experts model from Thinking Machines. The original release ships in NVFP4/MXFP8, which most consumer setups can't run directly. I converted it to BF16 and then quantized it with CQ, the 4-bit quantizer I built for my pr",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 33,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28400000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Cost of LLMs v/s Quality",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Cost of LLMs v/s Quality",
+        "seed_score": 15.0,
+        "summary": "I am building an AI first app. It is in the early stage which involves a recommendation layer and an AI layer to handle queries and requests. There are some AI agents i will be integrating. I am currently using cheap models to test and build the AI layer. I am a bit confused on how I should move forward in building as cost of token/conversation is inversely proportional to the quality of conversat",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R34",
+            "source": "reddit",
+            "title": "Cost of LLMs v/s Quality",
+            "body": "Cost of LLMs v/s Quality\nI am building an AI first app. It is in the early stage which involves a recommendation layer and an AI layer to handle queries and requests. There are some AI agents i will be integrating. I am currently using cheap models to test and build the AI layer. I am a bit confused on how I should move forward in building as cost of token/conversation is inversely proportional to the quality of conversation it can deliver. How should i strike a balance between the two. What as a founder, investors and user look? Any resource or guidance will be extremely helpful to understand.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ycwh9d/cost_of_llms_vs_quality/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I am building an AI first app. It is in the early stage which involves a recommendation layer and an AI layer to handle queries and requests. There are some AI agents i will be integrating. I am currently using cheap models to test and build the AI layer. I am a bit confused on how I should move forward in building as cost of token/conversation is inversely proportional to the quality of conversat",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 32,
+            "source_quality": 0.6,
+            "local_rank_score": 0.387
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Qwen 4 Swift Stata",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "Qwen 4 Swift Stata",
+        "seed_score": 15.0,
+        "summary": "I have been trying to track the latest development for Qwen 4, but I have two questions.   \n  \nFirst, do we know if a swift version is in the works? I have been using the Qwen 3.8 flash swift version on an older version of  Strata and it has worked great.   \n2. It seems the community is moving away from Strata, does anyone have suggestions?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R13",
+            "source": "reddit",
+            "title": "Qwen 4 Swift version and alt to Stata?",
+            "body": "Qwen 4 Swift version and alt to Stata?\nI have been trying to track the latest development for Qwen 4, but I have two questions.   \n  \nFirst, do we know if a swift version is in the works? I have been using the Qwen 3.8 flash swift version on an older version of  Strata and it has worked great.   \n2. It seems the community is moving away from Strata, does anyone have suggestions?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycw626/qwen_4_swift_version_and_alt_to_stata/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I have been trying to track the latest development for Qwen 4, but I have two questions.   \n  \nFirst, do we know if a swift version is in the works? I have been using the Qwen 3.8 flash swift version on an older version of  Strata and it has worked great.   \n2. It seems the community is moving away from Strata, does anyone have suggestions?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 14,
+            "source_quality": 0.6,
+            "local_rank_score": 0.265
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Qwen4-35B-A3B BigMoeOnEdge vs Strata GGUF",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B BigMoeOnEdge vs Strata GGUF",
+        "seed_score": 15.0,
+        "summary": "I ran both engines using the same file (Unsloth UD-IQ3\\_XXS) on five rented cards. Each engine operated via its own OpenAI-compatible server. I used the same client and the same two prompts (prose and code), with a temperature of 0, the \"thinking\" function disabled, and a 40k context window.\n\nThe values shown represent the decoding speed in tokens per second (decode tok/s), calculated as the media",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R3",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B: BigMoeOnEdge vs Strata on the same GGUF, 5 rented GPUs",
+            "body": "Qwen4-35B-A3B: BigMoeOnEdge vs Strata on the same GGUF, 5 rented GPUs\nI ran both engines using the same file (Unsloth UD-IQ3\\_XXS) on five rented cards. Each engine operated via its own OpenAI-compatible server. I used the same client and the same two prompts (prose and code), with a temperature of 0, the \"thinking\" function disabled, and a 40k context window.\n\nThe values shown represent the decoding speed in tokens per second (decode tok/s), calculated as the median of the second and third runs.\n\n|GPU|BigMoeOnEdge 0.52.0|Strata 0.2.26|Strata Compact pack, no MTP / MTP (prose)|\n|:-|:-|:-|:-|\n|RTX 5090|239 / 307|297 / 328|206 / 268|\n|RTX 4090|168 / 225|225 / 256|179 / 234|\n|RTX 3090|126 / 166|166 / 188|126 / 139|\n|RTX 5070 Ti 16 GB|114 / 150|169 / 191|150 / 189|\n|RTX 3060 12 GB|66 / 85|78 / 87|63 / 56|\n\nProse / code, tok/s.\n\nStrata is only very slightly ahead, but with BigMoeOnEdge, you can use any GGUF file and any quantization on any hardware or OS\u2014including phones, consumer laptops, etc. \n\nIs it a matter of the kernel, or of resource allocation?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yczo7i/qwen435ba3b_bigmoeonedge_vs_strata_on_the_same/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I ran both engines using the same file (Unsloth UD-IQ3\\_XXS) on five rented cards. Each engine operated via its own OpenAI-compatible server. I used the same client and the same two prompts (prose and code), with a temperature of 0, the \"thinking\" function disabled, and a 40k context window.\n\nThe values shown represent the decoding speed in tokens per second (decode tok/s), calculated as the media",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 35,
+            "source_quality": 0.6,
+            "local_rank_score": 0.273
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "SQL Genie Code Beta",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "SQL Genie Code Beta",
+        "seed_score": 15.0,
+        "summary": "Disclosure: I'm a Solutions Architect at Databricks.\n\nDatabricks SQL alerts are already solid for threshold monitoring on scheduled queries. Newer Beta flow: turn on Alertv2 Genie Analysis, then in alert Advanced settings choose Run Genie Code analysis on alert fire. When status moves to Triggered or Error, Genie runs an investigation; you get an Investigate link in history (and in some notificati",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R43",
+            "source": "reddit",
+            "title": "SQL alert fired? Genie Code can auto-investigate (Beta)",
+            "body": "SQL alert fired? Genie Code can auto-investigate (Beta)\nDisclosure: I'm a Solutions Architect at Databricks.\n\nDatabricks SQL alerts are already solid for threshold monitoring on scheduled queries. Newer Beta flow: turn on Alertv2 Genie Analysis, then in alert Advanced settings choose Run Genie Code analysis on alert fire. When status moves to Triggered or Error, Genie runs an investigation; you get an Investigate link in history (and in some notification templates: Slack, email, Teams, etc.). Less \"pager fired, now open five tabs\" and more \"here's a first pass at what broke.\"\n\nI often spend a lot more time once alert is fired, finding where the problem occured (descriptive to prescriptive analytics)\n\nAnyone using this in prod on-call? Worth the extra minute of analysis latency?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ycsy87/sql_alert_fired_genie_code_can_autoinvestigate/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Disclosure: I'm a Solutions Architect at Databricks.\n\nDatabricks SQL alerts are already solid for threshold monitoring on scheduled queries. Newer Beta flow: turn on Alertv2 Genie Analysis, then in alert Advanced settings choose Run Genie Code analysis on alert fire. When status moves to Triggered or Error, Genie runs an investigation; you get an Investigate link in history (and in some notificati",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 35,
+            "source_quality": 0.6,
+            "local_rank_score": 0.273
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-16",
+      "heuristic_name": "30 AI iPad",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "30 AI iPad",
+        "seed_score": 13.5,
+        "summary": "I've run a small business for a long time and I'm not a developer. About a month ago I committed to 30 minutes a day in code, not to become an engineer, but because I kept having opinions about AI tools without understanding what I was asking for.\n\nFirst project, on purpose boring: a check-in kiosk for our front desk. Someone walks in, taps through a few questions on an iPad instead of standing th",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R26",
+            "source": "reddit",
+            "title": "For non-developers who started building \u2014 what was your first project, and did you finish it? Mine is a lobby check-in kiosk.",
+            "body": "For non-developers who started building \u2014 what was your first project, and did you finish it? Mine is a lobby check-in kiosk.\nI've run a small business for a long time and I'm not a developer. About a month ago I committed to 30 minutes a day in code, not to become an engineer, but because I kept having opinions about AI tools without understanding what I was asking for.\n\nFirst project, on purpose boring: a check-in kiosk for our front desk. Someone walks in, taps through a few questions on an iPad instead of standing there while we find out who they are and why they came. Doctors' offices and pharmacies have had this for fifteen years. We have a clipboard.\n\nTwo things I've learned that I didn't expect:\n\n**Cutting scope was the real skill.** My first version asked for date of birth so I could match people to our records. Then I sat with it and decided I don't want to be the one holding that data on a tablet in a lobby. So the kiosk now does check-in only, who are you, how do you prefer to be reached, what brings you in today. Narrower, less useful on paper, and far more likely to actually go live. Every hour I spent on the ambitious version taught me less than the hour I spent deleting it.\n\n**The build isn't the hard part.** I can get the form working. What I can't yet work out is verification, knowing that the person at the desk is actually an existing customer. I can export our customer list, but whether that can talk to the system our records live in is the open question, and it's the thing standing between a nice form and something useful.\n\nSo two questions. For anyone who learned this later in life rather than in school: what did you build first, and did you finish it? And for people who've connected something they built to a system they don't control, how did you handle it when the integration path wasn't obvious?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ycysfd/for_nondevelopers_who_started_building_what_was/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've run a small business for a long time and I'm not a developer. About a month ago I committed to 30 minutes a day in code, not to become an engineer, but because I kept having opinions about AI tools without understanding what I was asking for.\n\nFirst project, on purpose boring: a check-in kiosk for our front desk. Someone walks in, taps through a few questions on an iPad instead of standing th",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 33,
+            "source_quality": 0.6,
+            "local_rank_score": 0.375
+          }
+        ]
+      }
+    }
+  ]
+}

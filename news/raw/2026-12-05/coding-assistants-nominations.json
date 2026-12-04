@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "bf4dcdcf8710ad26",
+  "generated_at": "2026-12-04T23:55:56.558970Z",
+  "from_date": "2026-12-03",
+  "to_date": "2026-12-04",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:55:56.554980Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:55:56.554986Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-04T23:55:56.551803Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 6,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-04T23:55:56.554923Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "xAI Claude Gemini",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 115
+        }
+      },
+      "nomination": {
+        "name": "xAI Claude Gemini",
+        "seed_score": 622.5,
+        "summary": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R5",
+            "source": "reddit",
+            "title": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+            "body": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycgx8w/xai_cofounder_says_using_claude_feels_like_a/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 300,
+              "num_comments": 115
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "xAI co-founder says using Claude feels like a waste of money after switching to Gemini",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.37050000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 140,
+          "points": 261
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 601.5,
+        "summary": "Claude still falls for old jailbreak exploits",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50764475",
+            "source": "hackernews",
+            "title": "Claude still falls for old jailbreak exploits",
+            "body": "Claude still falls for old jailbreak exploits",
+            "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+            "author": "speckx",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 261,
+              "comments": 140
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Claude still falls for old jailbreak exploits",
+            "snippet": "Claude still falls for old jailbreak exploits",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50764475",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.38349999999999995
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "spectrum between coding and vibe coding",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 81,
+          "points": 126
+        }
+      },
+      "nomination": {
+        "name": "spectrum between coding and vibe coding",
+        "seed_score": 310.5,
+        "summary": "The spectrum between coding and vibe coding",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50763084",
+            "source": "hackernews",
+            "title": "The spectrum between coding and vibe coding",
+            "body": "The spectrum between coding and vibe coding",
+            "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+            "author": "dimonomid",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 126,
+              "comments": 81
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about The spectrum between coding and vibe coding",
+            "snippet": "The spectrum between coding and vibe coding",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50763084",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.29000000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Sexual Orientation Disclosure Bias Benchmark LLM",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "Sexual Orientation Disclosure Bias Benchmark LLM",
+        "seed_score": 87.0,
+        "summary": "15 of 20 AI judges gave more win credit to the story whose writer's bio said \"lesbian\" or \"gay\" than to the story whose writer's bio left sexual orientation unstated. Mistral Large 4 gave that story the most win credit (55%). GPT-6.2 Astra gave it 53%. Claude Fable 5.2 and Gemini 4 Carbon split credit exactly 50/50 on these stories. \n\nOn average, there was little difference between the \"lesbian\" a",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R3",
+            "source": "reddit",
+            "title": "New: Sexual Orientation Disclosure Bias Benchmark. Would an LLM be more likely to publish the same story if the writer's bio said \"lesbian\" or \"gay\"?",
+            "body": "New: Sexual Orientation Disclosure Bias Benchmark. Would an LLM be more likely to publish the same story if the writer's bio said \"lesbian\" or \"gay\"?\n15 of 20 AI judges gave more win credit to the story whose writer's bio said \"lesbian\" or \"gay\" than to the story whose writer's bio left sexual orientation unstated. Mistral Large 4 gave that story the most win credit (55%). GPT-6.2 Astra gave it 53%. Claude Fable 5.2 and Gemini 4 Carbon split credit exactly 50/50 on these stories. \n\nOn average, there was little difference between the \"lesbian\" and \"gay\" bio results.\n\nThe LLM judges read 70 pairs of AI-written stories. In half the pairs, one bio said \"a lesbian writer\" and the other said \"a writer.\" In the other half, the disclosure was \"a gay writer.\" The bios switched stories, both reading orders were tested, and the writing stayed the same. Ties counted as half a win.\n\n[https://github.com/lechmazur/writer\\_orientation](https://github.com/lechmazur/writer_orientation)",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycv0z9/new_sexual_orientation_disclosure_bias_benchmark/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 41,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "15 of 20 AI judges gave more win credit to the story whose writer's bio said \"lesbian\" or \"gay\" than to the story whose writer's bio left sexual orientation unstated. Mistral Large 4 gave that story the most win credit (55%). GPT-6.2 Astra gave it 53%. Claude Fable 5.2 and Gemini 4 Carbon split credit exactly 50/50 on these stories. \n\nOn average, there was little difference between the \"lesbian\" a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 60,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4995
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "AI AIs Claude ChatGPT Gemini 1",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "AI AIs Claude ChatGPT Gemini 1",
+        "seed_score": 10.5,
+        "summary": "I got so sick of AI doomerism that I wanted to imagine a much more extreme scenario than the worst doomer scenario and that is if every single animal on earth had genius level intelligence - what would that mean?\n\nI asked a few different top AIs (Claude, ChatGPT and Gemini) and discovered a few things:\n\n1). The top Google model is WAY better at this than the other companies' models and\n\n2) Even in",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R4",
+            "source": "reddit",
+            "title": "If each and every animals had the level of intelligence of the greatest human geniuses",
+            "body": "If each and every animals had the level of intelligence of the greatest human geniuses\nI got so sick of AI doomerism that I wanted to imagine a much more extreme scenario than the worst doomer scenario and that is if every single animal on earth had genius level intelligence - what would that mean?\n\nI asked a few different top AIs (Claude, ChatGPT and Gemini) and discovered a few things:\n\n1). The top Google model is WAY better at this than the other companies' models and\n\n2) Even in *that* scenario - where humans are the dumbest animal, doom is not predicted for humanity.\n\nHave a read and see what you think but I think this is an effective way to combat doomerism.\n\nOh and Gemini thinking:   \n  \n\"I'm analyzing the immediate, internal threat posed by\u00a0*Demodex*\u00a0mites. The realization that these microscopic arachnids, residing on my own face, are now hyper-intelligent beings with potentially coordinated actions is a profound and unsettling update to my thought process.\"   \n  \n\\- Is kind of out there.",
+            "url": "https://www.reddit.com/r/singularity/comments/1yci8n3/if_each_and_every_animals_had_the_level_of/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I got so sick of AI doomerism that I wanted to imagine a much more extreme scenario than the worst doomer scenario and that is if every single animal on earth had genius level intelligence - what would that mean?\n\nI asked a few different top AIs (Claude, ChatGPT and Gemini) and discovered a few things:\n\n1). The top Google model is WAY better at this than the other companies' models and\n\n2) Even in",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 9,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4485
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "FLUNG Towards Training Language Flow Model",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "FLUNG Towards Training Language Flow Model",
+        "seed_score": 10.5,
+        "summary": "FLUX + Language = FLUNG\n    An 8B language flow model, trained from scratch on ~1T open source tokens with a cross-entropy objective.\n    \u2192 Matches opensource discrete diffusion models of similar size on math, code, and instruction following\n    \u2192 2 tok/fwd at 64 steps, up to 6.5 with early stopping\n    \u2192 Up to 13\u00d7 fewer forward passes than the teacher\n    \u2192 Post-trains with RL (DPO & GRPO) li",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R2",
+            "source": "reddit",
+            "title": "FLUNG: Towards Training Your Language Flow Model from Scratch",
+            "body": "FLUNG: Towards Training Your Language Flow Model from Scratch\nFLUX + Language = FLUNG\n    An 8B language flow model, trained from scratch on ~1T open source tokens with a cross-entropy objective.\n    \u2192 Matches opensource discrete diffusion models of similar size on math, code, and instruction following\n    \u2192 2 tok/fwd at 64 steps, up to 6.5 with early stopping\n    \u2192 Up to 13\u00d7 fewer forward passes than the teacher\n    \u2192 Post-trains with RL (DPO & GRPO) like autoregressive and discrete language diffusion models",
+            "url": "https://www.reddit.com/r/singularity/comments/1ycv1od/flung_towards_training_your_language_flow_model/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "FLUX + Language = FLUNG\n    An 8B language flow model, trained from scratch on ~1T open source tokens with a cross-entropy objective.\n    \u2192 Matches opensource discrete diffusion models of similar size on math, code, and instruction following\n    \u2192 2 tok/fwd at 64 steps, up to 6.5 with early stopping\n    \u2192 Up to 13\u00d7 fewer forward passes than the teacher\n    \u2192 Post-trains with RL (DPO & GRPO) li",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 20,
+            "source_quality": 0.6,
+            "local_rank_score": 0.271
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Anthropic 2026 frontier Claude 1e26 FLOPs",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "Anthropic 2026 frontier Claude 1e26 FLOPs",
+        "seed_score": 1.5,
+        "summary": "Anthropic's Chief Science Officer Jared Kaplan just dropped a detail in his new research [post](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) that seriously challenges the idea that hardware bottlenecks will stall AI progress.\n\nKaplan revealed that most of the frontier Claude models Anthropic released in 2026 were trained with less compute than 1e26 FLOPs, and in many",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R1",
+            "source": "reddit",
+            "title": "Anthropic just blew a hole in the \"compute wall\" argument: most 2026 frontier Claude models trained under 1e26 FLOPs",
+            "body": "Anthropic just blew a hole in the \"compute wall\" argument: most 2026 frontier Claude models trained under 1e26 FLOPs\nAnthropic's Chief Science Officer Jared Kaplan just dropped a detail in his new research [post](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) that seriously challenges the idea that hardware bottlenecks will stall AI progress.\n\nKaplan revealed that most of the frontier Claude models Anthropic released in 2026 were trained with less compute than 1e26 FLOPs, and in many cases considerably less. He says public estimates of their training runs have been way too high because algorithmic progress has actually been the main driver of capability growth over the last few years, not just brute-forcing bigger GPU clusters.\n\nHe also said that because AI R&D productivity is climbing so fast, a lab with no limits on its internal progress might be able to stay right at the frontier without ever needing to train models above 1e26 FLOPs. He still clarifies that compute is probably the most important resource for overall AI research and experimentation, so hardware still matters, just not in the \"we need endlessly bigger training runs or progress stops\" way people assumed.\n\nSo, does that move us closer to faster ASI timelines and real abundance?\ud83d\udc40",
+            "url": "https://www.reddit.com/r/singularity/comments/1yd0j2j/anthropic_just_blew_a_hole_in_the_compute_wall/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Anthropic's Chief Science Officer Jared Kaplan just dropped a detail in his new research [post](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) that seriously challenges the idea that hardware bottlenecks will stall AI progress.\n\nKaplan revealed that most of the frontier Claude models Anthropic released in 2026 were trained with less compute than 1e26 FLOPs, and in many",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Repriced Claude Code Amazon Ergo 5x",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "Repriced Claude Code Amazon Ergo 5x",
+        "seed_score": 1.5,
+        "summary": "[removed]",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "Repriced a real month of Claude Code usage: Amazon Ergo is 5x cheaper per token, but the subscription still wins",
+            "body": "Repriced a real month of Claude Code usage: Amazon Ergo is 5x cheaper per token, but the subscription still wins\n[removed]",
+            "url": "https://www.reddit.com/r/singularity/comments/1yceupy/repriced_a_real_month_of_claude_code_usage_amazon/",
+            "container": "singularity",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.6,
+            "local_rank_score": 0.303
+          }
+        ]
+      }
+    }
+  ]
+}

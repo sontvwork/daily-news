@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "79e8cd4bd5fff5a6",
+  "generated_at": "2026-12-04T23:56:00.506671Z",
+  "from_date": "2026-12-03",
+  "to_date": "2026-12-04",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:56:00.505369Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-04T23:56:00.505376Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 5,
+      "attempted": true,
+      "at": "2026-12-04T23:56:00.505185Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-04T23:56:00.505278Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Google",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 317,
+          "points": 552
+        }
+      },
+      "nomination": {
+        "name": "Google",
+        "seed_score": 1303.5,
+        "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50760520",
+            "source": "hackernews",
+            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "body": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+            "author": "sheep1165",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 552,
+              "comments": 317
+            },
+            "relevance_hint": 0.2,
+            "why_relevant": "HN story about Google sent me to collections: GCP's 20-min AI alert fired 1",
+            "snippet": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50760520",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.45499999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "OpenAI Struggling Raise Capital Air",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 319,
+          "points": 356
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Struggling Raise Capital Air",
+        "seed_score": 1012.5,
+        "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50756365",
+            "source": "hackernews",
+            "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "body": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+            "author": "ryan_j_naughton",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 356,
+              "comments": 319
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about OpenAI Is Struggling to Raise Capital: \"Air has come out of",
+            "snippet": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50756365",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 93,
+            "source_quality": 0.8,
+            "local_rank_score": 0.35050000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "CleanYourTV Remove Ads Bloat Android TV",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 138,
+          "points": 365
+        }
+      },
+      "nomination": {
+        "name": "CleanYourTV Remove Ads Bloat Android TV",
+        "seed_score": 754.5,
+        "summary": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50762368",
+            "source": "hackernews",
+            "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "body": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "url": "https://cleanyour.tv",
+            "author": "kls0e",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 365,
+              "comments": 138
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about CleanYourTV: Remove Ads and Bloat from Android TV and Google",
+            "snippet": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50762368",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 82,
+            "source_quality": 0.8,
+            "local_rank_score": 0.34600000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Fears OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 145,
+          "points": 241
+        }
+      },
+      "nomination": {
+        "name": "Fears OpenAI",
+        "seed_score": 579.0,
+        "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50760716",
+            "source": "hackernews",
+            "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "body": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+            "author": "jcolot",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 241,
+              "comments": 145
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Fears over OpenAI missing revenue targets prompt tech sell-o",
+            "snippet": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50760716",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 77,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3345
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "AI WebGPU",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 9,
+          "points": 15
+        }
+      },
+      "nomination": {
+        "name": "AI WebGPU",
+        "seed_score": 36.0,
+        "summary": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50766754",
+            "source": "hackernews",
+            "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+            "body": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+            "url": "https://offlaneai.com/",
+            "author": "MykhailoSailor",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 15,
+              "comments": 9
+            },
+            "relevance_hint": 0.22,
+            "why_relevant": "HN story about Show HN: AI tools that run in browser via WebGPU with no upl",
+            "snippet": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50766754",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.22,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.368
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-05",
+ "runs": [
+  {
+   "started_at": "2026-12-04T23:58:10+00:00",
+   "seconds": 2.5,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 10,
+   "articles_ok": 8,
+   "articles_error": 0,
+   "articles_skipped": 2,
+   "hn_ok": 6,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "8/10 bài gốc ok (2 bỏ qua), 6/6 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 2.5s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "article": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "status": "ok",
+    "title": "",
+    "chars": 16789,
+    "text": "## 2.1.337\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer\n- Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; `background: false` in its frontmatter keeps it in the conversation\n- Fixed more cases of Claude and artifact publish prompts calling an artifact private when other people can open it\n- Fixed Claude losing the git branch and status after a compaction in folders where `git status` is slow\n- Fixed multi-line commands copied from Claude's replies with their left margin not running correctly when pasted in shell mode\n- Fixed a long pasted `!` command running twice after pasting it again to expand it\n- Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off\n- Fixed background sessions being restarted with \"Session not responding\" when they were only slow to start\n- Fixed worktree sessions and subagents refusing commands that name a path or branch such as `tests/eval` or `x/source`\n- Fixed `/loop` and other session-only scheduled tasks running twice after forking a session that is still open\n- Self-hosted runner: Fixed a resumed session getting no branch when git refuses its pushed branch under `--push-outcome-on-release`, unless the local branch has unpushed commits\n- Fixed empty Remote Control sessions staying in the session list after Claude Code was killed before the first prompt\n- Fixed session names splitting Persian, Urdu or Hindi words and joined emoji at a zero-width joiner or non-joiner\n- Fixed cloud and self-hosted sessions telling Claude a workflow was lost after a restart, when it could be resumed without rerunning its finished agents\n- Fixed an in-process teammate's spinner showing the lead's effort, and its compaction between turns running at the lead's effort, when the teammate has its own level\n- Fixed `/diff` showing \"No diff content\" instead of file changes when git's `color.ui` or `color.diff` is `always`\n- Fixed voice dictation staying on while the external editor (Ctrl+G) was open or Claude Code was suspended (Ctrl+Z)\n- Fixed launches stopping when `--allowedTools` or `--tools` held an old tool name or a bare `*`, and the resume command printed at exit being refused for some lists (regression in 2.1.333)\n- Fixed cloud sessions at a usage limit sending a refused request for every new notification\n- Fixed background sessions attached from Terminal.app triggering a macOS prompt to control Terminal when they send a notification\n- Fixed messages being refused after `/login` to the Amazon Bedrock proxy of an organization managed in Anthropic's Enterprise Admin Console: Claude Code can now restart into the conversation\n- Fixed a case of `claude auth login` losing the new sign-in after a slow token renewal\n- Fixed computer use on macOS failing to type multi-line text that ends in a newline\n- Fixed `/feedback`, `/bug` and `/share` staying on \"Submitting report…\" and losing what you typed when the report couldn't be built\n- Windows: Fixed long Bash commands being cut short in Git Bash, and improved error notes and `cd` into temp folders, on Bedrock, Vertex, Foundry, gateway sign-ins, and with telemetry off\n- Fixed background subagents that had stopped to wait on a Monitor watch not waking in the terminal when the watch ended\n- Fixed signing in to an MCP server from VS Code, Claude Desktop or Remote Control deleting a still-working sign-in that another session had stored\n-…"
+   }
+  },
+  {
+   "url": "https://docs.devin.ai/security/security-bot",
+   "article": {
+    "url": "https://docs.devin.ai/security/security-bot",
+    "status": "ok",
+    "title": "Devin Security Bot: remediate vulnerabilities - Devin Docs",
+    "chars": 4561,
+    "text": "Devin Security\nDevin Security Bot: remediate vulnerabilities\nUse the Devin Security Bot to build a remediation plan for your security findings, open fixes, and work with code owners until vulnerabilities are merged.\nFinding vulnerabilities is no longer the hard part. Scanners and frontier models add findings faster than ever; getting fixes reviewed and merged is the challenge.\nThe Security Bot is a Devin Bot built into Devin Security. It acts as a member of your security team: it triages your findings, works with you on a remediation plan that fits how your organization ships fixes, then opens the fixes and works with code owners until they merge.\nThe Security Bot groups critical findings by root cause, orders the fixes easiest first, routes each one to the team that owns the code, and keeps the pull requests moving.\nStart chatting with the Security Bot\nOpen Security in the app at /security.\nIn the Security sidebar, select Security Bot. The first time you select it, Devin creates your own Security Bot.\nTell the Bot what you want fixed, for example:\nHelp us burn down our critical findings. App teams use Slack, but Payments tracks work in Jira.\nEach person gets their own Security Bot. To open a teammate’s Security Bot, go to the Security Bots page at /security/bots.\nCreating a Security Bot requires access to Devin Security and the permission to manage security findings. The Bot gets the same permissions to view and manage findings; it doesn’t start scans. If you don’t see the Security Bot, ask an administrator to check your access. See Access and permissions.\nCreate a remediation plan\nEvery security team has its own remediation process, so the Security Bot first works with you on a plan that fits yours.\nAgree the scope. The Bot asks which repositories and kinds of findings to work on, and shows the open findings by severity for each.\nClear the obvious ones. It closes duplicates of the same flaw and resolves findings that are already fixed on the default branch, and tells you what it closed.\nTriage. It rates each finding by its real severity in your code, not the rating its scanner gave it, and writes the reason in the finding’s note. It dismisses a finding only with evidence it can cite or a decision from you.\nPlan the batch. It proposes a batch, usually all the criticals, and sends you a plan that:\nGroups findings that share a root cause, so one change fixes several findings.\nOrders the pull requests, easiest first, so quick fixes merge while harder ones are in progress.\nEstimates how hard each fix is.\nNames the team that owns each fix and how to reach it, such as a Slack DM to the code owners or a ticket in their Jira project.\nChange the plan in the chat until it’s right. The Bot saves how your organization wants fixes created, reviewed, and delivered as your remediation policy, and follows it for every batch.\nExecute the plan\nOnce you approve the plan, the Bot works persistently until the batch is merged:\nOpens fixes. It starts a fix for every finding in the batch with Fix with Devin, so each pull request stays linked to its finding. Findings that share a root cause get one fix.\nGets them to the owners. It sends each pull request to the owning team the way the plan says, for example a Slack DM to the code owners or a ticket per finding in Jira, and follows up there.\nKeeps them moving. It resolves merge conflicts, fixes failing checks, answers review comments, and avoids duplicate work across pull requests.\nReports back. Each time it runs, it reports the open count by severity, pull requests opened and merged, and what needs you.\nThe Bot can run on a daily schedule so it keeps working without a message from you; it offers to set one up when you first talk to it. See Automations.\nRemediation policy\nThe remediation policy is your organization’s standing answer to how findings get fixed: when fixes are created, how they’re tested, reviewed, and merged, what counts as fixed, and how pull requests reach code owners. The Security…"
+   }
+  },
+  {
+   "url": "https://cognition.com/blog/cognition-at-78b",
+   "article": {
+    "url": "https://cognition.com/blog/cognition-at-78b",
+    "status": "ok",
+    "title": "Cognition at $78B: Building and Securing the World’s Software",
+    "chars": 2289,
+    "text": "Cognition at $78B: Building and Securing the World’s Software\nBy The Cognition Team2026.12.03\nCognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.\nSince our last round in September, daily merged Devin PRs have gone up 95%, and our revenue run-rate has grown from nearly $900M to over $1.4B. We launched both Devin Bots, our fastest-growing product yet, and Devin Security 2.0, while making all Devin sessions up to 40% more cost-efficient.\nWith this new capital, we’re focusing on two core priorities:\nAI that acts as a team of coworkers. Agents are now capable enough to work with you as a team of coworkers, not just as an assistant you hand individual tasks to. A Devin Bot can stay on top of an entire area of your software the way an engineering team would. Today, Bots are already keeping Android apps at parity with iOS, turning every bug report into a shipped fix, and maintaining P99 latency under 150 milliseconds.\nThe urgent need to secure the world’s software. Models have become extraordinarily capable at finding vulnerabilities, and attackers know it. Approximately 20% of Devin sessions now involve security work, and Devin Security scans have grown 5x in the past two months. We are rapidly building out our capabilities and team in this area.\nDevin is powering engineering teams at some of the most ambitious organizations in the world, including NVIDIA, Elevance Health, Fireworks, GE Aerospace, Mercedes-Benz, Goldman Sachs, Citi, NASA, and the US Navy. Since rolling out Devin less than three months ago, Gap has recovered millions in sales that would have been lost to downtime. Citi has deployed Devin across 14,000 engineers, driving 30% savings in tech vendor spend – an ROI of more than 20x. Decagon built their self-improving inference stack with Devin. And an engineer at Mercor recently described their use of Devin: “It’s super hard to grasp just how much more productive I am with Devin, 10 to 15 times is a lower bound.”\nThere is a massive market for intelligence, and our job is to bring it into the world’s companies: to make it useful, keep them secure, and help them accomplish far more than they could before. If that sounds like work you want to do, join us."
+   }
+  },
+  {
+   "url": "https://www.tokenpost.com/news/technology/68665",
+   "article": {
+    "url": "https://www.tokenpost.com/news/technology/68665",
+    "status": "ok",
+    "title": "GitHub Copilot Fusion Tops Coding-Agent Index With Score of 60 | TokenPost",
+    "chars": 1534,
+    "text": "1 min read\nAdd as a preferred source on Google\nGitHub Copilot Fusion Tops Coding-Agent Index With Score of 60\nFusion’s per-task cost ranges from $4.13 to $5.59, below Claude Code running Opus 5.5 Max at $11.42 or more.\nBy Simon Yoon\nPublished Dec 4, 2026, 12:15 PM EST\nMechanical keyboard beside balanced metal task blocks / TokenPost.ai\nGitHub Copilot Fusion ranked first in a coding-agent benchmark index with a score of 60 as of Dec. 4, while its per-task cost ranged from $4.13 to $5.59.\nUsers choose Standard, High or Max effort levels. Fusion then selects the underlying model and execution pattern for each task, using models from Anthropic and OpenAI and choosing among Single, Cascade and Critique modes.\nFusion’s Max configuration costs less than Claude Code running Opus 5.5 Max, which costs $11.42 or more per task. Fusion uses about 7.2 million to 7.7 million tokens per task, or about half the token usage of Opus 5.5.\nFusion posted strong resolution rates on Terminal-Bench. Its results on FrontierCode and SWE-Atlas-QnA were mixed.\nGitHub launched Fusion Oct. 28 at its GitHub Universe event and expanded it to the web, mobile and Visual Studio by mid-November. GitHub later made Copilot Fusion generally available across all Copilot plans.\nGitHub charges standard rates for Fusion without a separate orchestration fee. Paid Copilot subscribers received a 30% discount through Nov. 30, 2026.\nSimon Yoon\nReporter\nSimon Yoon reports on blockchain technology for TokenPost. Send corrections or tips to info@tokenpost.com."
+   }
+  },
+  {
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=50760520",
+   "hn": {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "points": 552,
+    "comments": 318
+   },
+   "comments": [
+    {
+     "author": "simonw",
+     "replies": 12,
+     "text": "This is why I hate budget alerts over hard caps. I like being able to sleep."
+    },
+    {
+     "author": "oezi",
+     "replies": 1,
+     "text": "Budget caps are in general availability on GCP since October 30th 2026 and cover Vertex. LLMs don't know yet unless you let them search.\nhttps://cloud.google.com/blog/topics/cost-management/google-..."
+    },
+    {
+     "author": "darkwater",
+     "replies": 13,
+     "text": "I'm sorry for this person but why are people writing walls of text with LLMs even to tell other humans horror stories about LLMs?\nI don't know, if it would happen to me I would be such in shock that at least I would like to write the words one by one with my own fingers guided by my own brain, even just as a mean of catharsis."
+    },
+    {
+     "author": "gpm",
+     "replies": 2,
+     "text": "OP it sounds like it's past time for you to be in contact with a lawyer about this. Navigating legal issues without guidance frequently makes things worse. This is more than enough money to justify a consultation."
+    },
+    {
+     "author": "r3trohack3r",
+     "replies": 3,
+     "text": "One of the advantages of CapEx AI is that you can’t blow past your budget like you can with OpEx\nIt’s an upfront expense that can take a decade to recover the cost on - but it’s also a fixed cost plus energy. And you instantly recover cost if you avoid a runaway job."
+    }
+   ],
+   "article": {
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "hn_url": "https://news.ycombinator.com/item?id=50740535",
+   "hn": {
+    "title": "Agent harnesses need their eBPF",
+    "points": 295,
+    "comments": 92
+   },
+   "comments": [
+    {
+     "author": "nostrebored",
+     "replies": 8,
+     "text": "There is an entire domain of classical planning that people developing harnesses are rediscovering. We have had SMT constraints running in production for two years, and it is largely a useful endeavor.\nThe entire gist of this can be summed up by saying that configs should be strongly typed and enforced.\nThe fact that people run agents without these constraints or this level of auditability should be concerning! The harnesses that people use and solutions built for them are generally just a…"
+    },
+    {
+     "author": "simonw",
+     "replies": 2,
+     "text": "I wish eBPF had chosen a different name.\nBPF = Berkeley Packet Filter. But it's way more than a packet filter - it's a fundamental technology for hooking into the system calls and other events used by a software.\nI spent years assuming it was just a network firewall. I bet I'm not the only person who made that mistake."
+    },
+    {
+     "author": "agentdev001",
+     "replies": 2,
+     "text": "I don't understand why folks go with Claude Code for these things. You cannot read the source code- why do something 'researchy' on top of it?"
+    },
+    {
+     "author": "mjg59",
+     "replies": 0,
+     "text": "This is not relevant to the material content of the article at all, but:\nThe acknowledgements section references \"The Author\", but the citations section and header list two authors. I know that I'm an outlier here coming from an academic background, but that's just an incredible number of red flags. An incredibly straightforward thing to get right is wrong."
+    },
+    {
+     "author": "Dayshine",
+     "replies": 3,
+     "text": "Does anyone know of any projects, or even paid services, which support even really basic policies like this agent sandbox can access these package repos and these authenticated APIs? With https MITM, a way to get git in and out without exposing your actual git service, cost limits, reasonable UX for terminal, etc?"
+    }
+   ],
+   "article": {
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "status": "ok",
+    "title": "Agent Harnesses Need Their eBPF · InfraAI & LDOS Blog",
+    "chars": 55726,
+    "text": "← All posts\nAgent Harnesses Need Their eBPF\nWe introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.\nAuthors\nRon Yifeng Wang, Aditya Akella\nAffiliation\nThe University of Texas at Austin\nPublished\nDecember 1, 2026\nWhen to compact decides whether the build finishes\nOpus 5.5 building a Mastodon-style server under a 100K context budget, one run per setup\nVanilla Claude Code\next\ncompaction\nClaude Code ends a session when the context refills right after compaction three times in a row.\nTL;DR\nSynthesizing entire systems with coding agents [1, 2] is becoming remarkably cheap and feasible, but trusting and maintaining the resulting code is not. Agent harnesses themselves are complex systems in their own right, spanning sandboxing, permissions, tool integrations, and execution loops. Many of these components are tricky to get right and costly to audit and maintain.\nIncreasingly, there is interest in agent-driven, self-evolving harnesses [3, 4], where agents modify this very code. While mainstream coding agents such as Claude Code and Codex rely on fixed execution heuristics chosen by harness developers (e.g., preset compaction thresholds, generic summarization prompts, and fixed reasoning effort), agents have task-specific context and intelligence that could help them make better execution decisions at runtime. As agents take on increasingly complex, long-horizon tasks, including scientific discovery, how can we give them control over execution while ensuring they respect safety and operator-defined rules?\nRecent work such as Exo [11] draws inspiration from OS exokernels [19,20], which isolate low-level resources while letting each application write its own resource management policies. The assumption is that each application is responsible for the correctness and performance of its policies, and bad implementations hurt the application itself. In an agent harness, however, this analogy breaks down. Poorly written policies and buggy implementations hurt the human operator, not just the agent: they burn the operator’s budget, violate project constraints, and cause tasks the operator cares about to fail. We outline the specific problems with applying the exokernel model to agent harnesses (Lessons from Exo).\nIn this post, we share our work on ext, a safe, extensible, self-improving agent harness. We believe eBPF, rather than the exokernel, offers the right mental model for protection in extensible agent harnesses. Our key insight is that we can give agents sufficient flexibility and extensibility to improve their execution through an interface narrow enough to verify every policy. The harness owns the mechanisms and enforces invariants, while agents write policies through typed hooks in a restricted language. Before loading any policy or revision, an SMT verifier (Z3) proves that it satisfies the built-in and operator-specified rules for every valid hook input. ext works with existing harnesses such as Claude Code without requiring modifications to their source code (Design and Implementation).\nOur early evaluation shows strong improvements in both safety and performance:\nProvable safety at scale: ext incurs zero rule violations across over 550 runs (Safety Audit). On a 1.2M-token incident-log QA task, ext enforced a $0.30 budget in all six runs and answered every question in five, using two project rules to help the agent stay within budget. In comparison, prior self-improving agents (Exo) overspent in two of six runs when told the budget, and all seven spending guards they implemented failed correctness tests (Cost Budget).\nMitigating compaction thrashing: On a 200K-window incident audit where vanilla Sonnet 4.6 aborted both runs (0/204), ext scored 199/204 and 204/204. On long SWE-Marathon builds under a 100K budget, ext increased the share of tests passed by 12 percentage points at…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50760520",
+   "hn_url": "https://news.ycombinator.com/item?id=50760520",
+   "hn": {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "points": 552,
+    "comments": 318
+   },
+   "comments": [
+    {
+     "author": "simonw",
+     "replies": 12,
+     "text": "This is why I hate budget alerts over hard caps. I like being able to sleep."
+    },
+    {
+     "author": "oezi",
+     "replies": 1,
+     "text": "Budget caps are in general availability on GCP since October 30th 2026 and cover Vertex. LLMs don't know yet unless you let them search.\nhttps://cloud.google.com/blog/topics/cost-management/google-..."
+    },
+    {
+     "author": "darkwater",
+     "replies": 13,
+     "text": "I'm sorry for this person but why are people writing walls of text with LLMs even to tell other humans horror stories about LLMs?\nI don't know, if it would happen to me I would be such in shock that at least I would like to write the words one by one with my own fingers guided by my own brain, even just as a mean of catharsis."
+    },
+    {
+     "author": "gpm",
+     "replies": 2,
+     "text": "OP it sounds like it's past time for you to be in contact with a lawyer about this. Navigating legal issues without guidance frequently makes things worse. This is more than enough money to justify a consultation."
+    },
+    {
+     "author": "r3trohack3r",
+     "replies": 3,
+     "text": "One of the advantages of CapEx AI is that you can’t blow past your budget like you can with OpEx\nIt’s an upfront expense that can take a decade to recover the cost on - but it’s also a fixed cost plus energy. And you instantly recover cost if you avoid a runaway job."
+    }
+   ],
+   "article": {
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "hn_url": "https://news.ycombinator.com/item?id=50763084",
+   "hn": {
+    "title": "The spectrum between coding and vibe coding",
+    "points": 129,
+    "comments": 81
+   },
+   "comments": [
+    {
+     "author": "rhipitr",
+     "replies": 0,
+     "text": "At work I still review things pretty closely and have more back and forth with agents as I code, but the amount of time I check every specific thing is decreasing. For one off ui/app things I make for just me, I care less about the code and more about how it works. The feedback loop of deploying small apps that do something just for me is fast enough I care less about the internal quality and more about its direct function I interact with."
+    },
+    {
+     "author": "smlavine",
+     "replies": 2,
+     "text": "One additional level between vibezero and vibereview is \"vibe search\". Taking advantage of agentic search and research capabilities without using it directly on code."
+    },
+    {
+     "author": "ada-h00k",
+     "replies": 1,
+     "text": "I mostly use vibejunior. I make the design decisions, but I don't read most of the code. There are rare instances where I have to step in because my LLM doesn't understand what I want or keeps making a specific mistake. Then I'll do a little hand coding, but other than that, an LLM can do it better than I can anyway. What has worked very well for me is simply having very comprehensive tests that simulate various usage scenarios and are then run with every commit."
+    },
+    {
+     "author": "natsucks",
+     "replies": 5,
+     "text": "What I am experiencing right now is an incentive towards vibefull whether I want it or not. Leadership wants deliverables ASAP. I don't know how to reconcile this with the importance of being able to vouche for / understand the code. Delivering doesn't necessarily require understanding all the time."
+    },
+    {
+     "author": "CodeWriter23",
+     "replies": 3,
+     "text": "Yeah, that's \"Vibe coding\" in a nutshell. Which is why I practice agenting coding.\nThe difference is I constrain the inference engine to produce the desired result. (aka improve the quality of my input) Because open gaps lead to the results based on how the engine was trained by others and that is rarely the result I desire.\nI've had to expand traditional design to be, for lack of a better term, AI-Friendly. That means more technical definition of the target. 'Store information in the database'…"
+    }
+   ],
+   "article": {
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "status": "ok",
+    "title": "The spectrum between coding and vibe coding [Dmitry Frank]",
+    "chars": 14796,
+    "text": "Table of Contents\nThe spectrum between coding and vibe coding\nLevels of LLM involvement\nProblems with vibejunior or vibefull\nMy typical working process\nLLMs for natural language text\nOther AI-related notes\nDevelopment and fun\nHow much time is actually saved by LLMs\nBenefits for non-developers\nEvidence of Claude sabotaging some work\nConfusion in the industry\nConclusion\nDiscussion\nThe spectrum between coding and vibe coding\n2026-11-28\n(In this text I'll be using terms “AI” and “LLM” pretty much interchangeably)\nIt's interesting how much the engineering community is split right now.\nOn one hand, we have very respectable people like Andrej Karpathy, who even in 2025 said that he doesn't read diffs anymore (and he also coined the term “vibe coding”), or Peter Steinberger who ships the code he doesn't read. Or Coinbase CEO even saying that non-technical teams are now shipping production code.\nOn the other hand, there are a lot of anti-AI folks, with the open-source subreddit issuing an extremely broad anti-AI policy (effectively banning even the Linux kernel, apparently), or this group of people who proudly say that they write code by hand. Technical communities like Hacker News, Reddit or Lobsters regularly have heated debates in the comments, where anti-AI folks call their opponents “ignorant” or worse.\nSo of course I don't expect everyone to agree with me here.\nMy personal take on that is, shortly: use AI for what it's good at as much as you can, but not more.\nNow, let me elaborate.\nLevels of LLM involvement\nWe need to introduce some vocabulary as a basis for discussion. To use an LLM or not to use an LLM is not black-and-white, and I find it most useful to categorize it roughly like this:\nvibezero: No LLM involvement at all. We just pretend it doesn't exist;\nvibereview: All code is written manually, but LLM is used to review the code and point out issues (and the human, again, fixes the issues manually);\nvibetyping: Most or all the code is written by an LLM, and the human reviews all of it, fully understands it, and owns the design and implementation;\nvibejunior: Most or all the code is written by an LLM, the human understands and owns the design, but does not read most of the code;\nvibefull: Everything is written by an LLM, the human only checks that it apparently works the way it's intended to work, and has no idea how it's implemented. Doesn't even have to be a technical person.\nWe shouldn't try to choose one single level for the whole project - depending on which part of the project you're implementing, we should select the most suitable level. For example I tend to go with slightly more vibe on tests for the production code, rather than production code itself.\nBut with LLMs as of late 2026, for regular churning out of backend or frontend code, I almost never see the point in using anything less than vibetyping, i.e. typing the actual code manually. There are exceptions to that rule: some small surgical changes and highly specialized code can deserve to be typed manually. Educational purposes are also a valid case. Surely there are more exceptions too, but they remain exceptions. A year ago I was still typing some code; now I almost don't. An LLM is so much faster, and the practical outcomes of vibezero or vibereview are no better than those of vibetyping, so what's the point. Churning out code is what LLMs are really good at, and not using them is just counterproductive.\nBut LLMs often don't have good taste, and that's the part which we should be very aware of. That's why we often have to stay in vibetyping, and only go to vibejunior or vibefull when we have good reasons to do so.\nProblems with vibejunior or vibefull\nLLMs have little strategic thinking on their own (without you helping them), and even if you give them enough context, they don't necessarily take advantage of it. They sometimes come up with the wrong abstractions and tradeoffs. And the wrong abstractions are probably the most dangerous kind of slop, since…"
+   }
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "hn_url": "https://news.ycombinator.com/item?id=50760716",
+   "hn": {
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "points": 241,
+    "comments": 145
+   },
+   "comments": [
+    {
+     "author": "jrflo",
+     "replies": 6,
+     "text": "Really odd for the article to connect OpenAI's rumored revenue to the tech sell off when the entire market is down 1.3% as of writing because of the jobs report being unexpectedly bad for November: https://apnews.com/article/jobs-unemployment-artificial-inte...\nReports on OpenAI's revenue are important, but I don't see how one can draw a line between that and the broader market given the other macro forces at play."
+    },
+    {
+     "author": "cmiles8",
+     "replies": 5,
+     "text": "2027 is going to get messy. Buckle up folks.\nWe’re overdue for a massive forest fire to wipe out over-valued startups and VCs and allow common sense to be restored from the ashes. The forecast for 2027 is very dry with high winds and lightning."
+    },
+    {
+     "author": "ddxv",
+     "replies": 1,
+     "text": "The Ramp AI Index has shown stagnant revenue growth since August despite climbing token usage."
+    },
+    {
+     "author": "somewatson",
+     "replies": 1,
+     "text": "Does this mean ram prices will finally come down?"
+    },
+    {
+     "author": "amelius",
+     "replies": 0,
+     "text": "That chip in the header image looks badly soldered."
+    }
+   ],
+   "article": {
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "status": "ok",
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off | OpenAI | The Guardian",
+    "chars": 5038,
+    "text": "OpenAI is lagging behind targets for the final three months of the year. Photograph: VCG/Getty Images\nOpenAI is lagging behind targets for the final three months of the year. Photograph: VCG/Getty Images\nFears over OpenAI missing revenue targets prompt tech sell-off\nChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO\nOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks.\nThe company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal.\nOpenAI – which decided against an initial public offering this year, citing safety concerns over artificial intelligence – ended November with annualised revenue of $50bn (£38.6bn).\nThat was roughly the same level as the figure two months earlier, and was almost a fifth lower than the company’s internal forecast for the fourth quarter.\n“We are still in the very early stages of realising the economic potential of this technology,” an OpenAI spokesperson said. “Our advertising business is scaling rapidly, and we’re unlocking significant new commercial opportunities in areas like cybersecurity.”\nNews of the sales slowdown sparked a wider tech sell-off, with South Korea’s tech-heavy Kospi index falling by 5.2% and Japan’s Nikkei sliding 2.7%. In London, the FTSE 100 avoided the sell-off as it had fewer stocks directly exposed to the AI sector.\nChris Beauchamp, the chief market analyst at the investment and trading platform IG, said that, after the questioning the Nvidia chief executive, Jensen Huang, faced from US lawmakers during a Senate hearing on Thursday, the AI market was once again looking shaky.\n“A chill wind is blowing through tech this morning on reports of OpenAI’s revenue struggles,” Beauchamp said. “[This] continues to weigh on sentiment across the globe. With Jensen Huang’s position looking increasingly untenable following his testimony, the foundations of the AI trade are now tottering again.”\nIn October, OpenAI revealed it was making about $20bn less in projected revenue than it had recently indicated to investors, raising questions about the breakneck growth in demand for AI.\nLast month, Anthropic, the maker of the AI assistant Claude, made its stock market debut, closing its first day of trading with a $1.3tn valuation.\nAfter a period of rocky trading, the company – which earlier this week said it would delay creating its next model by at least six weeks so it could work on safety and security – now has a market capitalisation of almost $1.6bn.\nThe success of OpenAI is seen as a bellwether of the wider health of the tech industry, given it is a leading customer of the chip companies Nvidia and Oracle.\nOpenAI, which said it has more than $130bn on its balance sheet, recently cut the size of its latest funding round and reduced its target valuation to $1.25tn.\nIts push to further monetise its model by rolling out advertising in ChatGPT has hit $3bn in annualised revenue.\nOn Friday Boris Vujčić, the vice-president of the European Central Bank, called on Europe to embrace AI while strengthening technological sovereignty.\nskip past newsletter promotion\nafter newsletter promotion\nSpeaking at the adopt AI international summit in Paris, he cited the impact of a US export-control directive that led Anthropic to suspend access to two of its most advanced models as an example of the risk of overdependence.\n“As AI becomes increasingly embedded in our economy, such a cut-off could prove highly disruptive,” Vujčić said. “So, Europe needs to build the infrastructure necessary to develop, train and deploy AI systems on its own terms – from energy, chips and computing power to the software, services and skills that bring AI into everyday use.”\nHe added…"
+   }
+  },
+  {
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50748168",
+   "hn": {
+    "title": "How far behind are open-weight models?",
+    "points": 801,
+    "comments": 622
+   },
+   "comments": [
+    {
+     "author": "shermantanktop",
+     "replies": 56,
+     "text": "This \"race\" mindset seems deeply embedded in the human psyche and leads smart people to have engage in fairly stupid discussions about benchmark score comparisons.\nIn reality 2 year old models are perfectly adequate for certain tasks given the right guardrails. 1 year old models are better in that they are faster, more accurate, etc. If you are trying to solve a problem, you've got tools.\nTracking speed-to-AGI is interesting (to some) but distinct from practical uses.\nBut what everyone seems to…"
+    },
+    {
+     "author": "agnosticmantis",
+     "replies": 7,
+     "text": "It's amazing that open models keep up this closely despite the asymmetrical information dynamics working against openness (let alone the vast disparity in hardware resources).\nEveryone likes to talk about distillation, but rarely do people point out that closed labs have been disproportionately benefiting from (or stealing, in their own lingo) the innovations of open models. An early example is GRPO proposed in the Deepseek R1 paper that drastically reduced memory requirements and is a standard…"
+    },
+    {
+     "author": "gpt5",
+     "replies": 13,
+     "text": "Claude Mythos was previewed on April 7. Fable 5 was the guard-railed version of it.\nThe top Chinese model on the chart is almost at the same level as Fable 5. So I would consider a more correct estimate to be 6-7 months behind.\nThere is another problem that isn’t discussed in the article which is that western AI labs have gone super exponential in performance since September (e.g. METR curve is no longer linear on a log scale chart). We don’t yet see that curve change on the Chinese models.…"
+    },
+    {
+     "author": "syntaxing",
+     "replies": 9,
+     "text": "With Deepseek Flash 1017 on a US provider + cache hits, I get 100M tokens per dollar (not a typo). I spend like $7 a month when I use it non stop. I occasionally splurge on Kimi or GLM when I need heavy lifting. I haven’t paid for any frontier models in over 6 months."
+    },
+    {
+     "author": "leugim",
+     "replies": 21,
+     "text": "I have the feeling that with a cheap, open Opus 5.5 it'd be more than enough for the rest of my life."
+    }
+   ],
+   "article": {
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "status": "ok",
+    "title": "How Far Behind Are Open-Weight Models? | Sebastian Raschka, PhD",
+    "chars": 2295,
+    "text": "With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to back this up with some numbers.\nSo I plotted the open-weight lag from May 2024 to December 2026. The Artificial Analysis Intelligence Index is useful for comparing new releases, and the evaluations it uses change between versions. To compare models over time on a common scale, I used the Artificial Analysis Progress Index v1.\nHow to read this chart below? For each major pen-weight model release listed there, it takes the day its weights became public and then looked back to the first day a (publicly available) proprietary model matched or exceeded its score. The difference between those dates is the lag at release. To give a concrete example using Kimi K3.1 Pro, the day it was released it was on par with Claude Fable 5.1, which was released 64 days ago.\nSeveral flagship open-weight releases were roughly 2 to 6 months behind at launch. Llama 3.1 405B was 71 days behind, DeepSeek-R1 was 130 days behind, Kimi K3 was 95 days behind, and Amazon Ergo was 175 days behind.\nThe stepped line tracks the best publicly available proprietary score. Each dot marks the day an open-weight model's weights became public. Its horizontal line goes back to the first proprietary model to reach that score. Click the figure to enlarge it.\n64 days in the plot is the lag when Kimi’s weights became public on November 4.\n93 days in the table is the lag as of December 3, 29 days after the weights release.\nOn December 3, 2026, Claude Fable 5.2 led the proprietary frontier with a score of 368. How far back do we have to go to find the scores of the open-weight leaders?\nKimi K3.1 Pro led open-weight models overall with a score of 337, a level Claude Fable 5.1 had reached 93 days earlier (about 3 months). The gap was 64 days when Kimi’s weights came out on November 4.\nAmazon Ergo led US open-weight models with a score of 323, a level Claude Fable 5 had reached 177 days earlier (about 6 months). The gap was 175 days when Ergo’s weights came out on December 1.\nThat puts the Chinese and US open-weight leaders about 3 months apart by this measure. Labs may have reached these scores earlier with private models.\n(Source: I originally posted this on LinkedIn.)"
+   }
+  }
+ ]
+}

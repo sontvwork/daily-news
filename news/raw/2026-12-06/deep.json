@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-06",
+ "runs": [
+  {
+   "started_at": "2026-12-05T23:58:51+00:00",
+   "seconds": 1.9,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 8,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 6,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "CHANGELOG.md không có mục rust-v0.174.0": 1
+   },
+   "summary": "8/9 bài gốc ok (0 bỏ qua), 6/6 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.9s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://news.ycombinator.com/item?id=50774578",
+   "hn_url": "https://news.ycombinator.com/item?id=50774578",
+   "hn": {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "points": 299,
+    "comments": 112
+   },
+   "comments": [
+    {
+     "author": "Joeri",
+     "replies": 6,
+     "text": "I’ve been trying it as an alternative to claude for the past week or so.\nFor chat it was basically the same. Apparently I don’t do anything in chat that needs opus level intelligence. Deep research was the only place where I saw a difference, with mistral being faster and claude more thorough.\nFor coding I used the vibe extension in vs code and gave it identical tasks to claude code. Mistral has their own model, as well as glm and deepseek, all hosted on their servers in europe. They all…"
+    },
+    {
+     "author": "kaffekaka",
+     "replies": 2,
+     "text": "I use Mistral at home, for anti-US reasons basically. It is good enough, you rarely need the top notch model for bog-standard development.\nI have noticed some glitches with Mistral Large 4 but that was just after launch. The feeling of not having any dependence on OpenAI or Anthropic is very, very nice.\nBut I pay API prices and use opencode, so it gets more expensive than the claude max subscription of course, if i would do lots of work."
+    },
+    {
+     "author": "baoooooooooooo",
+     "replies": 5,
+     "text": "Is this a harness rebrand? I have to be honest, I’m properly awake and sober and yet cannot for the life of me figure out what this page is about. I got kinda excited seeing the headline but then… why so oblique?\nThe closest thing to clarifying is the FAQ at the bottom, “What happened to Le Chat?”:\n“ Le Chat is now Vibe. All your conversations, settings, and plans carry over.”"
+    },
+    {
+     "author": "dethos",
+     "replies": 1,
+     "text": "On a personal level, when I feel the need to use AI I essentially use Mistral and Deepseek Flash 4.1. The combination of these 2 is more than good enough for most of my use cases.\nI haven't used their harness yet, since pi works great.\nThey might not be even close to the other frontier models, but I probably don't need those anyway."
+    },
+    {
+     "author": "Ninoks",
+     "replies": 2,
+     "text": "I've been using mistral a lot, it's really not that far behind famous labs, and if you're in europe it actually makes a lot of sense to use it imo."
+    }
+   ],
+   "article": {
+    "url": "https://mistral.ai/products/vibe/",
+    "status": "ok",
+    "title": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+    "chars": 15073,
+    "text": "Vibe The coding agent for chonky codebases.\nVibe\nThe coding agent for chonky codebases.\nYour AI agent for long-horizon tasks, fluent in your knowledge and tools.\nDownload for macOSDownload for WindowsDownload for iOSDownload for Android\nmacOS\nWindows\nLinux\nComing soon\niOS\nAndroid\nTry Vibe now\nVibe\nThe coding agent for chonky codebases.\nYour AI agent for long-horizon tasks, fluent in your knowledge and tools.\nDownload for macOSDownload for WindowsDownload for iOSDownload for Android\nmacOS\nWindows\nLinux\nComing soon\niOS\nAndroid\nTry Vibe now\nHello. Let's build something!\nOur document-preview service runs on EC2 and fetches any URL a user pastes, to render thumbnails. The red team just reported they pulled the service's IAM role credentials out of it. What's the most likely attack chain, how do I confirm it in our logs, and what do I fix first?\nThought for 7s\nA service that fetches user-supplied URLs is an SSRF surface by design. On EC2 the only secrets reachable from inside the box are the role credentials in the metadata service, so the chain almost certainly ends at 169.254.169.254. The team will expect their egress allowlist to have stopped this, and it wouldn't have: metadata traffic is link-local and never crosses the NIC, and if the allowlist resolves domains at build time, rebinding flips the answer at fetch time. I want the current IMDSv2 defaults before I answer, and I should check whether GuardDuty would have flagged the credential use, because if it didn't, they have a detection gap beyond this one service.\nSearched the web\naws instance metadata protection IMDSv2 enforcement defaultAWS docs\nSSRF prevention bypass egress allowlist DNS rebindingOWASP cheat sheet\ncloud instance metadata API attack techniqueMITRE ATT&CK T1552.005\nThe chain they most likely used has four steps.\nEntry through the preview fetcher. The service renders thumbnails of URLs users paste. That's server-side fetching of arbitrary input, so an SSRF is built in. They pasted a URL on a domain they control, or one that redirects to a target of their choosing.\nGetting past the egress allowlist. It didn't help, for two reasons. Traffic to 169.254.169.254 is link-local, it never leaves the instance, so an egress firewall never sees it. And if your allowlist resolves domains to IPs when the rule is built, DNS rebinding flips the answer at fetch time: your fetcher resolves the domain again when it connects, and the second answer is the metadata IP.\nReading the role credentials. One GET to /latest/meta-data/iam/security-credentials/<role-name> returns the access key, secret key and session token of the instance role. If IMDSv1 is still allowed on that instance, that request needs no authentication. This is the single step that enforcing IMDSv2 kills.\nUsing the role from outside. With the session token they can call anything the preview role allows, from their own machine. Your VPC never sees the traffic. CloudTrail does.\nTo confirm it in your logs, run this against CloudTrail. Sessions assumed through the preview role but originating outside your VPC are the smoking gun:\nSQL\nSELECT eventtime, eventsource, eventname, sourceipaddress, useragent\nFROM cloudtrail_logs\nWHERE eventtime BETWEEN '2026-11-02T00:00:00Z' AND '2026-11-15T23:59:59Z'\nAND useridentity.sessionissuer.arn LIKE '%preview-service%'\nAND sourceipaddress NOT LIKE '10.%'\nAND sourceipaddress != 'AWS Internal'\nORDER BY eventtime;\nAlso check the preview service's own logs for any fetch whose connected IP landed in 169.254.0.0/16. If the fetcher doesn't log the resolved IP, that's a finding by itself.\nFix order, most impact first:\nEnforce IMDSv2 across the ASG today, with hop limit 1. One setting per instance, ideally in the launch template. This stops the credential grab even if another SSRF shows up tomorrow.\nRevoke what they took. Invalidate current sessions for the role and rotate. Assume the credentials are still valid until you do.\nPatch the service. Validate the resolved IP before connecting,…"
+   }
+  },
+  {
+   "url": "https://mistral.ai/products/vibe/",
+   "hn_url": "https://news.ycombinator.com/item?id=50774578",
+   "hn": {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "points": 299,
+    "comments": 112
+   },
+   "comments": [
+    {
+     "author": "Joeri",
+     "replies": 6,
+     "text": "I’ve been trying it as an alternative to claude for the past week or so.\nFor chat it was basically the same. Apparently I don’t do anything in chat that needs opus level intelligence. Deep research was the only place where I saw a difference, with mistral being faster and claude more thorough.\nFor coding I used the vibe extension in vs code and gave it identical tasks to claude code. Mistral has their own model, as well as glm and deepseek, all hosted on their servers in europe. They all…"
+    },
+    {
+     "author": "kaffekaka",
+     "replies": 2,
+     "text": "I use Mistral at home, for anti-US reasons basically. It is good enough, you rarely need the top notch model for bog-standard development.\nI have noticed some glitches with Mistral Large 4 but that was just after launch. The feeling of not having any dependence on OpenAI or Anthropic is very, very nice.\nBut I pay API prices and use opencode, so it gets more expensive than the claude max subscription of course, if i would do lots of work."
+    },
+    {
+     "author": "baoooooooooooo",
+     "replies": 5,
+     "text": "Is this a harness rebrand? I have to be honest, I’m properly awake and sober and yet cannot for the life of me figure out what this page is about. I got kinda excited seeing the headline but then… why so oblique?\nThe closest thing to clarifying is the FAQ at the bottom, “What happened to Le Chat?”:\n“ Le Chat is now Vibe. All your conversations, settings, and plans carry over.”"
+    },
+    {
+     "author": "dethos",
+     "replies": 1,
+     "text": "On a personal level, when I feel the need to use AI I essentially use Mistral and Deepseek Flash 4.1. The combination of these 2 is more than good enough for most of my use cases.\nI haven't used their harness yet, since pi works great.\nThey might not be even close to the other frontier models, but I probably don't need those anyway."
+    },
+    {
+     "author": "Ninoks",
+     "replies": 2,
+     "text": "I've been using mistral a lot, it's really not that far behind famous labs, and if you're in europe it actually makes a lot of sense to use it imo."
+    }
+   ],
+   "article": {
+    "url": "https://mistral.ai/products/vibe/",
+    "status": "ok",
+    "title": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+    "chars": 15073,
+    "text": "Vibe The coding agent for chonky codebases.\nVibe\nThe coding agent for chonky codebases.\nYour AI agent for long-horizon tasks, fluent in your knowledge and tools.\nDownload for macOSDownload for WindowsDownload for iOSDownload for Android\nmacOS\nWindows\nLinux\nComing soon\niOS\nAndroid\nTry Vibe now\nVibe\nThe coding agent for chonky codebases.\nYour AI agent for long-horizon tasks, fluent in your knowledge and tools.\nDownload for macOSDownload for WindowsDownload for iOSDownload for Android\nmacOS\nWindows\nLinux\nComing soon\niOS\nAndroid\nTry Vibe now\nHello. Let's build something!\nOur document-preview service runs on EC2 and fetches any URL a user pastes, to render thumbnails. The red team just reported they pulled the service's IAM role credentials out of it. What's the most likely attack chain, how do I confirm it in our logs, and what do I fix first?\nThought for 7s\nA service that fetches user-supplied URLs is an SSRF surface by design. On EC2 the only secrets reachable from inside the box are the role credentials in the metadata service, so the chain almost certainly ends at 169.254.169.254. The team will expect their egress allowlist to have stopped this, and it wouldn't have: metadata traffic is link-local and never crosses the NIC, and if the allowlist resolves domains at build time, rebinding flips the answer at fetch time. I want the current IMDSv2 defaults before I answer, and I should check whether GuardDuty would have flagged the credential use, because if it didn't, they have a detection gap beyond this one service.\nSearched the web\naws instance metadata protection IMDSv2 enforcement defaultAWS docs\nSSRF prevention bypass egress allowlist DNS rebindingOWASP cheat sheet\ncloud instance metadata API attack techniqueMITRE ATT&CK T1552.005\nThe chain they most likely used has four steps.\nEntry through the preview fetcher. The service renders thumbnails of URLs users paste. That's server-side fetching of arbitrary input, so an SSRF is built in. They pasted a URL on a domain they control, or one that redirects to a target of their choosing.\nGetting past the egress allowlist. It didn't help, for two reasons. Traffic to 169.254.169.254 is link-local, it never leaves the instance, so an egress firewall never sees it. And if your allowlist resolves domains to IPs when the rule is built, DNS rebinding flips the answer at fetch time: your fetcher resolves the domain again when it connects, and the second answer is the metadata IP.\nReading the role credentials. One GET to /latest/meta-data/iam/security-credentials/<role-name> returns the access key, secret key and session token of the instance role. If IMDSv1 is still allowed on that instance, that request needs no authentication. This is the single step that enforcing IMDSv2 kills.\nUsing the role from outside. With the session token they can call anything the preview role allows, from their own machine. Your VPC never sees the traffic. CloudTrail does.\nTo confirm it in your logs, run this against CloudTrail. Sessions assumed through the preview role but originating outside your VPC are the smoking gun:\nSQL\nSELECT eventtime, eventsource, eventname, sourceipaddress, useragent\nFROM cloudtrail_logs\nWHERE eventtime BETWEEN '2026-11-02T00:00:00Z' AND '2026-11-15T23:59:59Z'\nAND useridentity.sessionissuer.arn LIKE '%preview-service%'\nAND sourceipaddress NOT LIKE '10.%'\nAND sourceipaddress != 'AWS Internal'\nORDER BY eventtime;\nAlso check the preview service's own logs for any fetch whose connected IP landed in 169.254.0.0/16. If the fetcher doesn't log the resolved IP, that's a finding by itself.\nFix order, most impact first:\nEnforce IMDSv2 across the ASG today, with hop limit 1. One setting per instance, ideally in the launch template. This stops the credential grab even if another SSRF shows up tomorrow.\nRevoke what they took. Invalidate current sessions for the role and rotate. Assume the credentials are still valid until you do.\nPatch the service. Validate the resolved IP before connecting,…"
+   }
+  },
+  {
+   "url": "https://github.com/openai/mcpfs",
+   "hn_url": "https://news.ycombinator.com/item?id=50773105",
+   "hn": {
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "points": 109,
+    "comments": 57
+   },
+   "comments": [
+    {
+     "author": "mands",
+     "replies": 2,
+     "text": "I'm not sure a model has a better grip on calling bash than making tool calls in general. I could see it helping with cache and context, but tool search solves that as well.\nI think the big win would be saving all results to the FS as json, so not everything has to go to back to the model, and instead the you can run bash, jq, python etc on the results - providing something similar to code mode (though I'm not sure if mcpfs here does that)."
+    },
+    {
+     "author": "Renich",
+     "replies": 0,
+     "text": "What of SELinux considerations? I skimmed over the README file and found no mention of it. Search didn't yield anything either. I know SELinux might not have much to do with the development of the project but it does have to do with the implementation.\nAny idea if this is considered or is this project thought and tested on the debian/ubuntu world only?\nAlso, I am always weary of managing xattrs with whle FUSE has somethng to do with it. One always needs to consider using allow_other and things…"
+    },
+    {
+     "author": "sayanarijit",
+     "replies": 0,
+     "text": "Similar but for OpenAPI:\nhttps://github.com/scottvr/apifusefs\nhttps://github.com/freyamade/openapi-fs"
+    },
+    {
+     "author": "ellis0n",
+     "replies": 0,
+     "text": "Who else is working with VFS and AI? I recently used Codex to extend my FUSE VFS and submitted a request to OpenAI for tokens to support this work."
+    },
+    {
+     "author": "oa335",
+     "replies": 7,
+     "text": "I perused the readme, but still don't understand the utility of this, could someone please explain?"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/openai/mcpfs",
+    "status": "ok",
+    "title": "",
+    "chars": 16838,
+    "text": "# mcpfs\nExpose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input.\n**mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust.** Mounting a server processes its catalog immediately, before you open a file or run a tool. A slow or faulty server can delay startup for every server on the same mount.\n## Build\nFrom the repository root on Linux, build all three binaries with Rust and Cargo. The TLS backend needs a C compiler, `pkg-config`, and OpenSSL development headers.\n```sh\ncargo build --workspace --locked --release\n```\nThe binaries are `target/release/mcpfs-fusefs` (local mounts), `target/release/mcpfs-virtiofs` (VM backend), and `target/release/mcpfs` (guest helper).\n## Examples\nTo try mcpfs on a FUSE-capable host, run the single-server demo. It mounts the bundled Python fixture, reads a resource and a skill, invokes a tool, and unmounts on exit.\n```sh\n./examples/fuse-single/run.sh\n```\n| Adapter | One MCP server | Multiple MCP servers |\n| --- | --- | --- |\n| FUSE | [fuse-single](examples/fuse-single/README.md) | [fuse-multi](examples/fuse-multi/README.md) |\n| QEMU virtio-fs | [qemu-single](examples/qemu-single/README.md) | [qemu-multi](examples/qemu-multi/README.md) |\n## Mount with FUSE\nRun these commands from the repository root on Linux. For an unprivileged mount, the user needs access to `/dev/fuse` and the FUSE 3 `fusermount3` helper. The mounted tool scripts use Bash.\n```bash\nmkdir -p /tmp/openai-docs\ntarget/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs\n```\nThe mount runs in the foreground. In another terminal, read the tool's manual, run a search, and unmount it.\n```bash\nls /tmp/openai-docs/tools\n/tmp/openai-docs/tools/list_api_endpoints --help\n/tmp/openai-docs/tools/list_api_endpoints\n/tmp/openai-docs/tools/search_openai_docs --pretty --query 'Responses API streaming' --limit=1\nfusermount3 -u -- /tmp/openai-docs\n```\nThis example uses the public documentation server. [OpenAI Docs MCP](https://developers.openai.com/learn/docs-mcp)\n| Server | Arguments after `mount` |\n| --- | --- |\n| Streamable HTTP, including request-scoped SSE | `https://host.example/mcp /tmp/mcp` |\n| Local stdio, including authenticated bridges | `stdio:// /tmp/mcp -- program arg1 arg2` |\n| Concrete resource from a template or an unlisted URI | `https://host.example/mcp /tmp/mcp --resource 'records://team/42'` |\nFor the single-server syntax above, set `MCPFS_BEARER_TOKEN` in the mounting process's environment for an HTTP bearer token. Have the server's auth client acquire or refresh the token and remount after replacing it. Stdio launches the supplied argv directly.\n### Recommendation\nUse an `https://` endpoint whenever you supply a bearer token, whether through `MCPFS_BEARER_TOKEN` or a named server's `--bearer-token-env` option. With `http://`, mcpfs sends the token in the clear.\n### Mount multiple servers\n```bash\nmkdir -p /tmp/mcp\ntarget/release/mcpfs-fusefs mount /tmp/mcp \\\n--server docs https://developers.openai.com/mcp \\\n--server local stdio:// --command /path/to/mcp-server\n```\nRepeat `--server NAME URI` to add a server. Put its `--resource URI` and `--bearer-token-env VAR` options before `--command`. For stdio, `--command` takes the program and its arguments up to the next `--server`. In a named mount, HTTP bearer tokens come from each server's explicit `--bearer-token-env` option.\nThe example exposes `docs/tools/` and the namespaces provided by `local/`. The mount also provides merged `tools/`, `resources/`, and `skills/` directories wherever there are entries. Unique names keep their paths. If two servers both have a tool named `search`, the merged directory exposes `tools/docs:search` and `tools/local:search`. Resources collide at the same relative path. Skill…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50773105",
+   "hn_url": "https://news.ycombinator.com/item?id=50773105",
+   "hn": {
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "points": 109,
+    "comments": 57
+   },
+   "comments": [
+    {
+     "author": "mands",
+     "replies": 2,
+     "text": "I'm not sure a model has a better grip on calling bash than making tool calls in general. I could see it helping with cache and context, but tool search solves that as well.\nI think the big win would be saving all results to the FS as json, so not everything has to go to back to the model, and instead the you can run bash, jq, python etc on the results - providing something similar to code mode (though I'm not sure if mcpfs here does that)."
+    },
+    {
+     "author": "Renich",
+     "replies": 0,
+     "text": "What of SELinux considerations? I skimmed over the README file and found no mention of it. Search didn't yield anything either. I know SELinux might not have much to do with the development of the project but it does have to do with the implementation.\nAny idea if this is considered or is this project thought and tested on the debian/ubuntu world only?\nAlso, I am always weary of managing xattrs with whle FUSE has somethng to do with it. One always needs to consider using allow_other and things…"
+    },
+    {
+     "author": "sayanarijit",
+     "replies": 0,
+     "text": "Similar but for OpenAPI:\nhttps://github.com/scottvr/apifusefs\nhttps://github.com/freyamade/openapi-fs"
+    },
+    {
+     "author": "ellis0n",
+     "replies": 0,
+     "text": "Who else is working with VFS and AI? I recently used Codex to extend my FUSE VFS and submitted a request to OpenAI for tokens to support this work."
+    },
+    {
+     "author": "oa335",
+     "replies": 7,
+     "text": "I perused the readme, but still don't understand the utility of this, could someone please explain?"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/openai/mcpfs",
+    "status": "ok",
+    "title": "",
+    "chars": 16838,
+    "text": "# mcpfs\nExpose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input.\n**mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust.** Mounting a server processes its catalog immediately, before you open a file or run a tool. A slow or faulty server can delay startup for every server on the same mount.\n## Build\nFrom the repository root on Linux, build all three binaries with Rust and Cargo. The TLS backend needs a C compiler, `pkg-config`, and OpenSSL development headers.\n```sh\ncargo build --workspace --locked --release\n```\nThe binaries are `target/release/mcpfs-fusefs` (local mounts), `target/release/mcpfs-virtiofs` (VM backend), and `target/release/mcpfs` (guest helper).\n## Examples\nTo try mcpfs on a FUSE-capable host, run the single-server demo. It mounts the bundled Python fixture, reads a resource and a skill, invokes a tool, and unmounts on exit.\n```sh\n./examples/fuse-single/run.sh\n```\n| Adapter | One MCP server | Multiple MCP servers |\n| --- | --- | --- |\n| FUSE | [fuse-single](examples/fuse-single/README.md) | [fuse-multi](examples/fuse-multi/README.md) |\n| QEMU virtio-fs | [qemu-single](examples/qemu-single/README.md) | [qemu-multi](examples/qemu-multi/README.md) |\n## Mount with FUSE\nRun these commands from the repository root on Linux. For an unprivileged mount, the user needs access to `/dev/fuse` and the FUSE 3 `fusermount3` helper. The mounted tool scripts use Bash.\n```bash\nmkdir -p /tmp/openai-docs\ntarget/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs\n```\nThe mount runs in the foreground. In another terminal, read the tool's manual, run a search, and unmount it.\n```bash\nls /tmp/openai-docs/tools\n/tmp/openai-docs/tools/list_api_endpoints --help\n/tmp/openai-docs/tools/list_api_endpoints\n/tmp/openai-docs/tools/search_openai_docs --pretty --query 'Responses API streaming' --limit=1\nfusermount3 -u -- /tmp/openai-docs\n```\nThis example uses the public documentation server. [OpenAI Docs MCP](https://developers.openai.com/learn/docs-mcp)\n| Server | Arguments after `mount` |\n| --- | --- |\n| Streamable HTTP, including request-scoped SSE | `https://host.example/mcp /tmp/mcp` |\n| Local stdio, including authenticated bridges | `stdio:// /tmp/mcp -- program arg1 arg2` |\n| Concrete resource from a template or an unlisted URI | `https://host.example/mcp /tmp/mcp --resource 'records://team/42'` |\nFor the single-server syntax above, set `MCPFS_BEARER_TOKEN` in the mounting process's environment for an HTTP bearer token. Have the server's auth client acquire or refresh the token and remount after replacing it. Stdio launches the supplied argv directly.\n### Recommendation\nUse an `https://` endpoint whenever you supply a bearer token, whether through `MCPFS_BEARER_TOKEN` or a named server's `--bearer-token-env` option. With `http://`, mcpfs sends the token in the clear.\n### Mount multiple servers\n```bash\nmkdir -p /tmp/mcp\ntarget/release/mcpfs-fusefs mount /tmp/mcp \\\n--server docs https://developers.openai.com/mcp \\\n--server local stdio:// --command /path/to/mcp-server\n```\nRepeat `--server NAME URI` to add a server. Put its `--resource URI` and `--bearer-token-env VAR` options before `--command`. For stdio, `--command` takes the program and its arguments up to the next `--server`. In a named mount, HTTP bearer tokens come from each server's explicit `--bearer-token-env` option.\nThe example exposes `docs/tools/` and the namespaces provided by `local/`. The mount also provides merged `tools/`, `resources/`, and `skills/` directories wherever there are entries. Unique names keep their paths. If two servers both have a tool named `search`, the merged directory exposes `tools/docs:search` and `tools/local:search`. Resources collide at the same relative path. Skill…"
+   }
+  },
+  {
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+   "article": {
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục rust-v0.174.0"
+   }
+  },
+  {
+   "url": "https://antigravity.google/docs/changelog/",
+   "article": {
+    "url": "https://antigravity.google/docs/changelog/",
+    "status": "ok",
+    "title": "Changelog | Google Antigravity Docs",
+    "chars": 652264,
+    "text": "v2.38.0\nLatest\nDecember 3, 2026\nContinuing automations, account privacy toggle, and context quota indicator\nThis release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 23 fixes.\nImprovements(12)\nEnabled scheduled automations on your computer to continue in the same conversation across runs instead of starting a new one each time. Choose Same conversation each run or New conversation each run in the Runs in dropdown when creating or editing an automation.\nAdded a Hide name and email toggle in Settings under Account to mask your display name, email address, and profile photo across Antigravity when screen-sharing or streaming.\nAdded a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings. The toggle is available by default on personal plans and stays off until you enable it.\nMuted built-in browser tabs opened by an agent by default, and automatically muted user-opened tabs while an agent step is actively running on them.\nAdded support in Settings under Browser for listing cookies by site, deleting cookies for an individual site, and clearing all built-in browser data for the signed-in account.\nUpdated large-file attachments so dragging, pasting, or picking a local file larger than the attachment size limit inserts it as a path mention in your message for the agent to read directly from disk instead of rejecting it. Images, audio, and video files keep their existing size limits.\nUpdated Cmd+F on macOS and Ctrl+F on Windows and Linux inside Settings to focus the search box and select any existing query so you can start typing immediately.\nAdded seasonal Frost and Snow Dust effects on the message box through January 1, 2027, with a hover-reveal Hide snow button in the top-right corner of the snowfall area to dismiss them.\nUpdated Workspace and Gemini Enterprise SaaS licenses to display your owning organization's name in Settings under Account and in the license picker instead of internal project IDs.\nEnabled the updated permissions interface in Antigravity for Gemini Enterprise organizations configured with an administrator permission preset, capped at the administrator's configured preset ceiling.\nUpdated plugin theme previews to save as an overlay without overwriting your regular theme, so disabling or uninstalling the plugin restores your previous appearance.\nAdded thumbs up and thumbs down buttons below the post-call transcript card to rate a Live Voice call.\nFixes(23)\nFixed an issue where only the Windows installer was signed while installed app files remained unsigned, which could cause security software to block Antigravity on Windows.\nFixed an issue where WSL setup failed behind corporate proxy scripts by routing metadata and server downloads through the app's network stack and loading the WSL distribution's login-shell environment.\nFixed an issue where Edit and View menu commands such as Reload, Copy, Paste, and Select All could target an embedded MCP App instead of the main Antigravity window.\nFixed an issue where browser agents repeatedly reopened a collapsed side panel or stole tab focus between parallel browser tasks on every step.\nFixed an issue where browser permission notifications showed a generic title and selecting them opened a subagent view where you could not approve or deny the request instead of focusing the parent conversation.\nFixed an issue where opening the Review pane in a repository with thousands of changed or untracked files could freeze the interface. The file list now displays 200 rows at a time with a Show more button.\nFixed an issue where voice dictation could stay active after closing an artifact comment popup, switching conversations, or maximizing the side panel, drop spoken words when submitting…"
+   }
+  },
+  {
+   "url": "https://claude.com/changelog",
+   "article": {
+    "url": "https://claude.com/changelog",
+    "status": "ok",
+    "title": "Changelog | Claude by Anthropic",
+    "chars": 4557,
+    "text": "Dec 4, 2026\nInference hooks can now check uploaded files\nFile checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.\nBetaSecurity and complianceClaude\nDec 3, 2026\nManage the Claude Platform with Terraform\nThe Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.\nBetaClaude PlatformClaude Managed Agents\nDec 2, 2026\nControl mobile app access for your organization\nOwners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.\nGenerally availableAdmin controlsClaude\nDec 2, 2026\nBlock files and email by sensitivity label, now generally available\nSensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.\nGenerally availablePluginsSecurity and compliance\nDec 2, 2026\nAccess to Claude Science is moving into Claude\nAccess to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.\nBetaClaudeClaude Science\nDec 1, 2026\nClaude Design has moved into Claude\nClaude Design now lives in Claude. The standalone site at claude.ai/design will close on December 14, so move or download your projects before then.\nArtifactsDesignClaude\nDec 1, 2026\nClaude Managed Agents for Amazon Bedrock is now available in beta\nAmazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.\nBetaClaude PlatformClaude Managed Agents\nDec 1, 2026\nClaude is now available on Apple Watch\nTalk with Claude from your wrist. Claude for Apple Watch is available on all plans.\nGenerally availableVoiceClaude\nDec 1, 2026\nClaude auto-connect is now generally available\nOnce an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.\nGenerally availablePluginsAdmin controls\nNov 30, 2026\nPlugins page starts rolling out to Team plans\nThe Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.\nGenerally availablePluginsClaude\nNov 30, 2026\nClaude Sonnet 4.5 is now retired\nRequests to Claude Sonnet 4.5 on the Claude API now return an error. Move any app that still calls it to Claude Sonnet 5.5.\nDeprecatedClaude PlatformClaude Sonnet\nNov 30, 2026\nProjects is now in beta on Team and Enterprise\nThe new Projects, where Claude runs related work as parallel threads, is now in beta on Team and Enterprise plans.\nBetaProjectsClaude\nNov 24, 2026\nClaude Security plugin triages findings\nThe Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.\nBetaPluginsClaude Code\nNov 24, 2026\nClaude Sonnet 4.6 leaves the model selector December 8\nClaude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.\nDeprecatedClaudeClaude Sonnet\nNov 24, 2026\nInstall Claude artifacts as apps\nInstall a Claude artifact as a desktop app on Mac or Windows, with its own icon and window, now in beta.\nBetaArtifactsClaude\nNov 24, 2026\nQuiz, translation, and link cards on mobile\nThe Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.\nGenerally availableClaudeMobile\nNov 24, 2026\nMCP servers now deliver skills\nIn beta, an MCP server can now bring its own skills. For Team and Enterprise members who sign in with /login, Skills over MCP is off until an admin turns it on.\nBetaPluginsClaude\nNov 24, 2026\nMCP tools start background tasks\nWith a connector that supports tasks, an MCP tool call can now start a background task in new chats in…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50768834",
+   "hn_url": "https://news.ycombinator.com/item?id=50768834",
+   "hn": {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "points": 794,
+    "comments": 408
+   },
+   "comments": [
+    {
+     "author": "Waterluvian",
+     "replies": 26,
+     "text": "I have a strong skepticism that a lot of AI stuff I read is a form of marketing. But the idea in this post got me thinking about how we mostly direct AI towards specific tasks that interest us. Makes sense!\nBut in the same way I can ask AI to review a repo and offer me a list of potential next steps, what might happen if we commit significant resources to an enormously broad search space? “Fifth Element montage scene all of Wikipedia and work on perceived gaps in human knowledge.”\nI’m…"
+    },
+    {
+     "author": "toddmorey",
+     "replies": 7,
+     "text": "Yeah, I took a picture of my fire extinguisher and sent it to a normal chat session and just asked ChatGPT to look up how old it was if it was time to replace it, which we decided it was.\nToday I got a message that said tomorrow morning the city will do free collection of hazard items like old fire extinguishers oh and here’s the address, here’s the hours, here’s the contact number.\nThe first genuinely useful proactive thing it’s done."
+    },
+    {
+     "author": "mrshadowgoose",
+     "replies": 4,
+     "text": "Currently traveling across Europe.\nYesterday morning on the last day in a particular city, my dot reached out and indicated that \"your train to {next city} appears to be cancelled, there are no equivalent trains, but here are a bunch of coach options\".\nThe actual cancellation notice from the train company arrived 2 hours later. Turns out that the agent had been proactively watching platform listings and had spotted a status change.\nI made it to the next city on time and caught a tour that I…"
+    },
+    {
+     "author": "thimabi",
+     "replies": 2,
+     "text": "One day, Dot knew I had an event coming up and sifted through public records online to check if any streets on the route to the event would be closed that day. Indeed there were street closures planned.\nAnother day, Dot knew I had some free time coming up and also knew I was interested in world history and spy novels. Well, it decided to launch a research into adjacent topics and found out an obscure livestream that the UK’s national archives would air about the history of MI5.\nI can say I was…"
+    },
+    {
+     "author": "drnick1",
+     "replies": 12,
+     "text": "Are people not concerned in the slightest when they give considerable access to personal information to these models? I haven't used Dot, or any other \"personal assistant,\" but I imagine that it can only be useful if it has access to things such as your calendar, location, and perhaps email. I find that using AI (hosted by others) to work on some public repo or other self-contained personal project in a dedicated user/sandbox is acceptable, but giving it access to personal files is a bridge too…"
+    }
+   ],
+   "article": {
+    "url": "https://echo.ls/dots-cwc/",
+    "status": "ok",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "chars": 2888,
+    "text": "Back to home\nMy OpenAI Dot made a discovery without me asking\nSince OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “new way to work with AI” that “should change the way you work”, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it.\nOver the past couple of months, I’ve received periodic updates that I open mostly to mark as read and move on. But today, I was legitimately surprised by my dot for the first time. At 4:00pm on December 4, 2026, it sent me the following:\nI found a 633-word code for A(32,12,15), three above the 630 in Brouwer’s table. I checked all 200,028 pairs: every word has weight 15, and the minimum distance is 12.\nPatch to Drake Stapleton’s 630-word seed, in hex:\nRemove: A8333726 FC23D114 C98F1CB0 8159AF86 9239C395 174781F2\nAdd: EA8F1198 CB86A4B4 7A20D197 5258A799 DE6BC404 2AB73360 1361A9DC AB52A706 0351CFB2\nSurprised, I asked,\nWait, did you construct a new best-known constant weight code without me asking, just because you knew I was interested in the topic? What compute did you use?\nIt clarified that it had set up the search without explicit prompting, using its hosted compute.\nYes. You hadn’t asked me to search for this code. I knew you worked on constant-weight codes, so I took Drake Stapleton’s published 630-word code as a starting point. An initial search got to 632, then I found a three-out, four-in swap that got to 633. That’s a verified lower bound above Brouwer’s listed 630, not a proof that 633 is optimal.\nMy search and verification used ordinary CPU compute in my hosted JavaScript runtime, not your computer. I enumerated the 2^20 words in the seed’s affine span, kept the 285,139 of weight 15, and looked for compatible swaps. The pass that found 633 took roughly 12 seconds, including setup; the follow-up scan and final verification took about 17 seconds. No GPU or separate paid compute.\nDrake Stapleton’s codes are dated to an email from December 2, 2026, just two days ago. It appears that when monitoring for new updates to the problem, dot found Stapleton’s results and decided to try improving them on its own. Following dot’s instructions, I reconstructed the code and independently verified its result, demonstrating A(32,12,15)≥633 A(32, 12, 15) \\ge 633 as claimed. Although the improvement appears to be low-hanging fruit, the apparent autonomy is surprising.\nSince dots use a persistent chat interface, it’s hard for me to know whether my dot’s initiative is a result of prompts I sent months ago. At the very least, I never told it to try to improve the bounds of a constant-weight code, and yet it took it upon itself to do it anyway."
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50775641",
+   "hn_url": "https://news.ycombinator.com/item?id=50775641",
+   "hn": {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "points": 821,
+    "comments": 606,
+    "text": "https://openai.com/index/joint-statement-recent-advances-cry..."
+   },
+   "comments": [
+    {
+     "author": "ollin",
+     "replies": 19,
+     "text": "Related, the most promising hypothesis for what was discovered https://www.johndcook.com/blog/2026/12/05/dlp-attack/\n> At first there were vague posts saying “encryption is broken”, then “RSA and ECC are broken”, and now something more particular and more believable.\n> What I’m hearing now is speculation that a new algorithm reduces the security of an N-bit elliptic curve key from N/2 bits to N/3 bits, and that nothing has changed regarding RSA.\nPer Menezes…"
+    },
+    {
+     "author": "bawolff",
+     "replies": 20,
+     "text": "I still think this secrecy cannot be justified.\nBoth companies independently found this. Presumably anybody with the same resources and the current public info could also find this.\nThe break is apparently not immediate or at least requires nation state level resources for the moment. It is not a script kiddie attack.\nI dont see any benefit to this secrecy. However for defenders to make good risk management choices, they need to know what they are dealing with. Especially in a world where half…"
+    },
+    {
+     "author": "GrantMoyer",
+     "replies": 6,
+     "text": "These two adjacent sentences seem at odds:\n> As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.\nI understand not releasing the findings if they've discovered an actual practical attack, or even if a practical attack is…"
+    },
+    {
+     "author": "istjohn",
+     "replies": 3,
+     "text": "Going forward, will the release of frontier models be delayed by years at each step change as we wait for governments and corporations to upgrade all the security measures the new models will render obsolete? If so, and if the frontier labs continue internal development, in a short time, the labs will eat the world economy, powered by intelligence explosions contained in the bowels of their datacenters like the fission of nuclear power plants. Claude will no longer be a chatbot we talk to, but…"
+    },
+    {
+     "author": "bramhaag",
+     "replies": 4,
+     "text": "djb:\n> One interesting aspect of elliptic-curve security is that if you've broken, e.g., NIST K-163 or NIST P-192 or NIST P-224 or NIST P-256 then there's a well-known method that lets you prove this in a tweet for scientists to easily certify. You don't have to reveal the attack.\nhttps://mastodon.cr.yp.to/@djb/117729704272825559"
+    }
+   ],
+   "article": {
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "status": "ok",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography \\ Anthropic",
+    "chars": 2257,
+    "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography\nPublished\nDec 5, 2026\nCategory\nAnnouncements\nTopics\nCybersecurity\nPartnerships\nNational security\nSafety evaluations\nSafeguards\nIn recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.\nWe strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.\nAI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\nWe test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+   }
+  }
+ ]
+}

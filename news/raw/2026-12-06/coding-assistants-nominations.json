@@ -1,0 +1,854 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "faf4543171b9bef9",
+  "generated_at": "2026-12-05T23:56:48.040567Z",
+  "from_date": "2026-12-04",
+  "to_date": "2026-12-05",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-05T23:56:47.975017Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-05T23:56:47.975030Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 4,
+      "attempted": true,
+      "at": "2026-12-05T23:56:47.827642Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 48,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-05T23:56:47.974857Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Sonnet 5.6 Three.js",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 41
+        }
+      },
+      "nomination": {
+        "name": "Sonnet 5.6 Three.js",
+        "seed_score": 718.5,
+        "summary": "source: [https://x.com/ZryMiller/status/2128895889632817468](https://x.com/ZryMiller/status/2128895889632817468) / [https://github.com/millZach/frozen-battle](https://github.com/millZach/frozen-battle)",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R46",
+            "source": "reddit",
+            "title": "Sonnet 5.6 (next) created this animation entirely in code with Three.js, excluding sound effects!",
+            "body": "Sonnet 5.6 (next) created this animation entirely in code with Three.js, excluding sound effects!\nsource: [https://x.com/ZryMiller/status/2128895889632817468](https://x.com/ZryMiller/status/2128895889632817468) / [https://github.com/millZach/frozen-battle](https://github.com/millZach/frozen-battle)",
+            "url": "https://www.reddit.com/r/singularity/comments/1ydkb8v/sonnet_56_next_created_this_animation_entirely_in/",
+            "container": "singularity",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 438,
+              "num_comments": 41
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "source: [https://x.com/ZryMiller/status/2128895889632817468](https://x.com/ZryMiller/status/2128895889632817468) / [https://github.com/millZach/frozen-battle](https://github.com/millZach/frozen-battle)",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.351
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 236,
+          "points": 400
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 674.5799,
+        "summary": "Claude still falls for old jailbreak exploits",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50764475",
+            "source": "hackernews",
+            "title": "Claude still falls for old jailbreak exploits",
+            "body": "Claude still falls for old jailbreak exploits",
+            "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+            "author": "speckx",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 400,
+              "comments": 236
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Claude still falls for old jailbreak exploits",
+            "snippet": "Claude still falls for old jailbreak exploits",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50764475",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1835
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Mistral Vibe",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 111,
+          "points": 296
+        }
+      },
+      "nomination": {
+        "name": "Mistral Vibe",
+        "seed_score": 610.5,
+        "summary": "Mistral Vibe: The coding agent for chonky codebases",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50774578",
+            "source": "hackernews",
+            "title": "Mistral Vibe: The coding agent for chonky codebases",
+            "body": "Mistral Vibe: The coding agent for chonky codebases",
+            "url": "https://mistral.ai/products/vibe/",
+            "author": "doener",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 296,
+              "comments": 111
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Mistral Vibe: The coding agent for chonky codebases",
+            "snippet": "Mistral Vibe: The coding agent for chonky codebases",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50774578",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 88,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3715
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "spectrum between coding and vibe coding",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 130,
+          "points": 234
+        },
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "spectrum between coding and vibe coding",
+        "seed_score": 445.7173,
+        "summary": "The spectrum between coding and vibe coding",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50763084",
+            "source": "hackernews",
+            "title": "The spectrum between coding and vibe coding",
+            "body": "The spectrum between coding and vibe coding",
+            "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+            "author": "dimonomid",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 234,
+              "comments": 130
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about The spectrum between coding and vibe coding",
+            "snippet": "The spectrum between coding and vibe coding",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50763084",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 86,
+            "source_quality": 0.8,
+            "local_rank_score": 0.176
+          },
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "Discord?",
+            "body": "Discord?\nHey there, ive been vibe coding legit for like a year and a half plus factorio slash optimization tickles mh brain so I was wondering if there is any discord to talk about this stuff. Mostly I wanna bounce ideas slash show my big catalog lol",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ydrjqq/discord/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey there, ive been vibe coding legit for like a year and a half plus factorio slash optimization tickles mh brain so I was wondering if there is any discord to talk about this stuff. Mostly I wanna bounce ideas slash show my big catalog lol",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2705
+          },
+          {
+            "item_id": "R5",
+            "source": "reddit",
+            "title": "Need your help for a research project: what\u2019s your real monthly AI coding spend (subs + API/ccusage) and is \"vibe coding\" making us rusty?",
+            "body": "Need your help for a research project: what\u2019s your real monthly AI coding spend (subs + API/ccusage) and is \"vibe coding\" making us rusty?\n[removed]",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydhf2x/need_your_help_for_a_research_project_whats_your/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.33,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Andon Labs gave Claude GPT",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 21
+        }
+      },
+      "nomination": {
+        "name": "Andon Labs gave Claude GPT",
+        "seed_score": 162.0,
+        "summary": "\\- Each model ran 5 businesses (software, goods, marketplace, service, filings), $1,000 each, no human help.\n\n\\- Fable 5.2: 11 of the 12 total sales, $698 revenue, still lost the most on ads.\n\n\\- Astra: zero sales, lost the least (-$89) mostly by spending little.\n\n\\- Neon: best ad click-through, 1 sale.\n\n\"Most revenue\" and \"least loss\" gave opposite rankings, which says a lot about what we choose",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R45",
+            "source": "reddit",
+            "title": "Andon Labs gave Claude, GPT and Gemini $15k in real money to run 15 businesses for 77 hours. None made a profit, and the model that sold nothing won.",
+            "body": "Andon Labs gave Claude, GPT and Gemini $15k in real money to run 15 businesses for 77 hours. None made a profit, and the model that sold nothing won.\n\\- Each model ran 5 businesses (software, goods, marketplace, service, filings), $1,000 each, no human help.\n\n\\- Fable 5.2: 11 of the 12 total sales, $698 revenue, still lost the most on ads.\n\n\\- Astra: zero sales, lost the least (-$89) mostly by spending little.\n\n\\- Neon: best ad click-through, 1 sale.\n\n\"Most revenue\" and \"least loss\" gave opposite rankings, which says a lot about what we choose to measure.",
+            "url": "https://www.reddit.com/r/singularity/comments/1ydndh2/andon_labs_gave_claude_gpt_and_gemini_15k_in_real/",
+            "container": "singularity",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 87,
+              "num_comments": 21
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "\\- Each model ran 5 businesses (software, goods, marketplace, service, filings), $1,000 each, no human help.\n\n\\- Fable 5.2: 11 of the 12 total sales, $698 revenue, still lost the most on ads.\n\n\\- Astra: zero sales, lost the least (-$89) mostly by spending little.\n\n\\- Neon: best ad click-through, 1 sale.\n\n\"Most revenue\" and \"least loss\" gave opposite rankings, which says a lot about what we choose",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 74,
+            "source_quality": 0.6,
+            "local_rank_score": 0.34450000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Gemini 4 Neon Post-AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 25
+        }
+      },
+      "nomination": {
+        "name": "Gemini 4 Neon Post-AI",
+        "seed_score": 142.1285,
+        "summary": "Gemini 4 Neon:\n\n# Forensic Cryptanalysis of the December 2026 Cryptographic Advisory: Reverse-Engineering the Undisclosed AI Breakthrough\n\n# Scope and Epistemic Boundaries\n\nTwo distinct events unfolded within a 48-hour window between November 30 and December 2, 2026, and public commentary has largely conflated them:\n\n1. **Event 1 (Public, Nov 30, 2026):** Anthropic published 541 pages of Lean 4-ve",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R55",
+            "source": "reddit",
+            "title": "I asked Gemini 4 Neon to reverse-engineer the classified \"Post-AI\" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash",
+            "body": "I asked Gemini 4 Neon to reverse-engineer the classified \"Post-AI\" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash\nGemini 4 Neon:\n\n# Forensic Cryptanalysis of the December 2026 Cryptographic Advisory: Reverse-Engineering the Undisclosed AI Breakthrough\n\n# Scope and Epistemic Boundaries\n\nTwo distinct events unfolded within a 48-hour window between November 30 and December 2, 2026, and public commentary has largely conflated them:\n\n1. **Event 1 (Public, Nov 30, 2026):** Anthropic published 541 pages of Lean 4-verified research detailing galactic quasi-polynomial quantum algorithms targeting structured module lattices (e.g., ML-KEM / ML-DSA). While asymptotically significant, the constant factors place practical execution beyond cosmological bounds (`> 2^1000` quantum operations for ML-KEM-512), presenting zero near-term operational risk.\n2. **Event 2 (Classified / Embargoed, Dec 2, 2026):** The NSA, CISA, and ONCD issued an emergency advisory (`PP-26-4956`) and joint statement citing separate private disclosures by \"frontier SI \\[Super Intelligence\\] companies\" affecting cryptographic primitives *currently in production*. The underlying proof remains under coordinated government embargo.\n\nBecause the proof for Event 2 is not public, we must treat this as an **inverse problem**: extract every hard constraint from the observable forensic record\u2014emergency software patches, intelligence agency wording, and credible cryptographer leaks\u2014and determine which mathematical attack surfaces satisfy all constraints simultaneously.\n\n# 1. The Observable Forensic Fingerprint\n\nSeveral skeptics initially dismissed `PP-26-4956` as recycled boilerplate from the NSA's October 2016 CNSA 1.0 guidance (which already excluded 256-bit elliptic curves in favor of P-384 and P-521). Four converging operational anomalies dismantle that dismissal:\n\n1. **Google Chrome's Emergency Saturday-Morning Backport (Nov 21, 2026 \u2014 11 days prior to the NSA advisory):** Under Chromium bug `588691630` (commit `a00ee1ef4df5ce08a56a7b68b94b9ac0544d6547`), Google engineered and multi-branch-backported a hybrid `ML-DSA-44 + ECDSA P-256` signature scheme with a one-way distrust ratchet for Chrome Variations across desktop and mobile in a single Saturday morning. By contrast, Google's earlier 2026 migration of Chrome's Component Updater Protocol (CUP) to `ML-DSA-44` rolled out methodically over three months on `main` behind feature flags and was never backported to ChromeOS 150 LTS. Chrome Variations governs configuration and code execution flags across billions of endpoints; forging a `P-256` Variations signature is equivalent to global browser takeover.\n2. **Bruce Schneier's Dual Disclosures (Dec 3, 2026):** In two sequential updates to his analysis of the NSA release, Schneier reported:\n   * *\"OpenAI is telling its AI researchers to stop doing cryptography. That'll help for a few months, until the open-source models catch up in capabilities.\"*\n   * *\"I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of 'broken' than normal people do.) I don't know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.\"*\n3. **Executive Language and Government Embargo:** Cloudflare CEO Matthew Prince confirmed his organization had been briefed, explicitly framing the urgency as *\"post-quantum (maybe more appropriately called post-AI)\"* while accelerating Cloudflare's migration deadline from 2029 to 2027. Separately, Anduril founder Palmer Luckey clarified why briefed executives cannot disclose the underlying finding: *\"They are not deciding. The United States Government is.\"*\n4. **Asymmetric Targeting in NSA Advisory** `PP-26-4956`\\*\\*:\\*\\* As cryptographer Filippo Valsorda highlighted in his line-by-line reading of the advisory:\n   * The NSA cites frontier SI mathematical findings **\"alongside the existing concerns about quantum computing\"**\u2014strongly implying a threat vector orthogonal to large-scale fault-tolerant quantum computers.\n   * The inventory hit list explicitly flags elliptic curves below `P-384` (implicating `P-256` and `Curve25519`/`X25519`), `EdDSA` (`Ed25519`), and **pairing-based cryptography** (e.g., `BLS12-381`, whose prime-order subgroup is \\~255 bits).\n   * Crucially, the NSA **does not** flag `RSA-3072` (nor legacy `RSA-2048` in immediate triage), permits `P-384` as an interim stopgap, and reverses its historical resistance to hybrids by endorsing rapid deployment of `X25519MLKEM768` alongside `ML-KEM` and `ML-DSA`.\n\n# Resulting Mathematical Constraints\n\nAny valid hypothesis for the undisclosed discovery must explain why:\n\n* **Constraint A:** 256-bit prime-field elliptic curves (`P-256`, and potentially `Curve25519` / `secp256k1` / 255-bit pairing subgroups) fall below the cryptographer's security threshold (e.g., dropping from `~2^128` to roughly `2^75 \u2013 2^95`, meaning officially \"broken\" yet *\"not an immediate and widespread threat\"* on consumer hardware today).\n* **Constraint B:** `P-384` (and `P-521`) survive as viable interim stopgaps.\n* **Constraint C:** `RSA-3072`, `AES-256`, `SHA-256`, and `ML-KEM`/`ML-DSA` remain unaffected.\n\n# 2. Cryptanalytic Reconstruction: The Four Viable Attack Vectors\n\nFor an elliptic curve `E(F_p): y\u00b2 \u2261 x\u00b3 + ax + b (mod p)` with generator `G` of prime order `n`, the Elliptic Curve Discrete Logarithm Problem (ECDLP) seeks `k \u2208 [1, n - 1]` given `Q = k\u00b7G`. For four decades, the best classical algorithms over general prime fields have been generic square-root collision methods\u2014Pollard's Rho and Kangaroo:\n\n* Generic Pollard's Rho: `T = sqrt(\u03c0\u00b7n / 2) \u2248 2^128.3` group operations (for 256-bit `n`).\n* With negation map (`\u00b1P`): `T = sqrt(\u03c0\u00b7n / 4) \u2248 2^127.8`.\n* On `secp256k1` (negation + 3-fold GLV endomorphism): `T = sqrt(\u03c0\u00b7n / 12) \u2248 2^127.0`.\n\n*(For empirical calibration: the July 2026 solution of Bitcoin Puzzle #135 over a 134-bit* `secp256k1` *interval required* `~2^67` *Kangaroo operations across substantial distributed GPU compute.)*\n\nOnly four mathematical mechanisms align with the forensic fingerprint above.\n\n# Vector 1 (Highest General-ECC Probability): Breaking the Elliptic Curve Index Calculus Barrier via Semaev Summation Polynomials\n\nInteger factoring (`RSA`) and finite-field DLP require 3072-bit moduli to match 256-bit ECC because finite fields admit **sub-exponential** index calculus via the General Number Field Sieve (GNFS):\n\n    L_N[1/3, c] = exp( c \u00b7 (ln N)^(1/3) \u00b7 (ln ln N)^(2/3) )\n\nFor 40 years, extending index calculus to prime-field elliptic curves `E(F_p)` stalled at the **relation-collection step**: decomposing a random point `R \u2208 E(F_p)` into a sum of `m` points drawn from a small factor base `F`:\n\n    P_1 + P_2 + ... + P_m = R\n\nIn 2004, Igor Semaev reduced this decomposition to finding roots over `F_p` of the **(m+1)-th Semaev Summation Polynomial** `f_{m+1}(x_1, ..., x_m, x_R) = 0`. For `m = 2` (three collinear points summing to the identity), the explicit polynomial in elementary symmetric functions `e_1 = x_1 + x_2 + x_3`, `e_2 = x_1\u00b7x_2 + x_1\u00b7x_3 + x_2\u00b7x_3`, `e_3 = x_1\u00b7x_2\u00b7x_3` is:\n\n    f_3(x_1, x_2, x_3) = (e_2 - a)\u00b2 - 4 \u00b7 e_1 \u00b7 (e_3 + b) = 0\n\nIn general, the degree of `f_{m+1}` in each individual variable scales exponentially:\n\n    deg_{x_i}(f_{m+1}) = 2^(m - 1)\n\nWhen solving the resulting multivariate system via Gr\u00f6bner basis algorithms (`F4`/`F5`) or Weil descent, the degree of regularity and Macaulay matrix dimensions historically exploded faster than Pollard's Rho for prime fields `F_p`.\n\n**The AI Breakthrough Hypothesis:** If a frontier reasoning model paired with formal verification (`Lean 4`) and symbolic algebra discovered a hidden algebraic change of variables, syzygy structure, or sparse Macaulay reduction lowering the classical complexity of prime-field ECDLP from `O(n^(1/2))` down to `O(n^(1/3))` or sub-exponential `L_p[1/2, c]` (where `L_p[1/2, c] = exp(c \u00b7 sqrt(ln p \u00b7 ln ln p))`), observe the exact numerical survival profile across standardized primitives:\n\n|Cryptographic Primitive|Bit Size|Classical Baseline (Pollard's Rho / GNFS)|Hypothetical `O(n^(1/3))` Break|Hypothetical `L_p[1/2, c=2.0]` Break|Status Under `PP-26-4956`|\n|:-|:-|:-|:-|:-|:-|\n|**NIST P-256 / Curve25519 / secp256k1**|256-bit|`~2^127.0 \u2013 2^128.3`|`~2^85.3` (Broken)|`~2^87.5` (Broken)|**Flagged / Deprecate**|\n|**Pairing Subgroups (e.g., BLS12-381)**|\\~255-bit|`~2^127.5`|`~2^85.0` (Broken)|`~2^87.3` (Broken)|**Flagged / Deprecate**|\n|**NIST P-384**|384-bit|`~2^192.3`|`~2^128.0` (Intact)|`~2^111.2` (Stopgap)|**Permitted Stopgap**|\n|**NIST P-521**|521-bit|`~2^260.8`|`~2^173.7` (Intact)|`~2^133.1` (Intact)|**Permitted Stopgap**|\n|**RSA-3072**|3072-bit|`~2^128` (GNFS)|**Unaffected**|**Unaffected**|**Permitted Stopgap**|\n\nNotice how tightly a single exponent shift from `1/2` to `1/3` (or `L_p[1/2, c]` with `c \u2248 2.0\u20132.1`) reproduces every operational line of `PP-26-4956`, Google's Saturday-morning `P-256` panic, and Schneier's caveat about the cryptographer's definition of \"broken\": `~2^85` operations is infeasible on consumer hardware today, completely dead by cryptographic standards, and within reach of future algorithmic refinements and nation-state ASIC clusters\u2014while leaving `P-384` and `RSA-3072` alive as temporary shields.\n\n# Vector 2 (Exact Match to Schneier's Narrow Leak): Structural Exploitation of NIST P-256's Special Prime and Parameters\n\nSchneier's exact wording warrants careful isolation: *\"ECC P-256 was broken... other things are safe (for now).\"* If the breakthrough specifically targets `NIST P-256` (`secp256r1`) rather than all 256-bit curves simultaneously, two long-scrutinized structural artifacts stand out:\n\n    E_{P-256}: y\u00b2 \u2261 x\u00b3 - 3x + b (mod p_256)\n    p_256    = 2^256 - 2^224 + 2^192 + 2^96 - 1\n    b_seed   = c49d3608 86e70493 6a6678e1 139d26b7 819f7e90 (SHA-1)\n\n1. **Sparse Generalized Mersenne (Solinas) Prime Structure:** `p_256` has an extraordinarily sparse 5-term power-of-two representation chosen to accelerate 32-bit word reduction. Just as the Special Number Field Sieve (SNFS) exploits low-weight polynomials of the form `2^k \u00b1 c` dramatically faster than general moduli, a frontier AI could have discovered a `p`\\-adic lifting shortcut, modular polynomial relation, or specialized number-field cover exploiting the sparse arithmetic of `p_256`. *(Critical secondary implication: Bitcoin and Ethereum's* `secp256k1` *uses an even sparser pseudo-Mersenne prime* `p_k1 = 2^256 - 2^32 - 977` *with* `a = 0`\\*,\\* `j-invariant = 0`\\*, and a non-trivial GLV endomorphism\\* `(x, y) -> (\u03b2x, y)` *where* `\u03b2\u00b3 \u2261 1 (mod p_k1)`\\*. Any special-prime attack on\\* `P-256` *would immediately place* `secp256k1` *under acute generalization risk.)*\n2. **Unexplained Parameter Seed / Hidden Isogeny Structure:** As documented for over a decade in Bernstein and Lange's *SafeCurves*, the provenance of `P-256`'s SHA-1 seed remains unverified. An autonomous algebraic search could have identified an unforeseen short isogeny chain from `P-256` to a curve possessing a weaker endomorphism ring, exploitable twist, or low-degree cover\u2014without necessarily transferring immediately to rigid curves like `Curve25519`.\n\n# Vector 3: Non-Generic Exploitation of Concrete Coordinate Representation (Bypassing Shoup's Lower Bound)\n\nShoup's theorem proves that no algorithm can beat `O(sqrt(n))` for discrete logarithms\u2014**strictly within the Generic Group Model (GGM)**, where group elements are opaque black-box bitstrings. Points on `P-256` are not opaque; they are structured coordinate pairs `(x, y) \u2208 F_p\u00b2`.\n\nPrecedent already exists from 2026: on July 28, 2026, Anthropic's *Claude Mythos Preview* (and independently a team using `GPT-5.6`) demonstrated that frontier models excel at exploiting concrete algebraic structure that human cryptanalysts overlooked\u2014halving the bit-strength of NIST PQC candidate `HAWK` (dropping `HAWK-256` key recovery from `2^64` to `2^38` via a nontrivial lattice automorphism) and accelerating 7-round `AES-128` meet-in-the-middle attacks by `200x\u2013800x` via the *M\u00f6bius Bridge* fingerprint, at roughly `$100k` in compute.\n\nA non-generic algebraic walk or lattice-assisted relation finder over the raw bit/polynomial representation of `x`\\-coordinates on `P-256` could bias collision distributions past the birthday bound `sqrt(n)`, eroding `P-256`'s security margin by tens of bits without requiring full sub-exponential index calculus.\n\n# Vector 4 (Alternative Hypothesis): Dramatic Quantum-Classical Hybrid Compression on P-256\n\nFor completeness, a hybrid quantum-classical breakthrough must also be weighed against the evidence:\n\n* At EUROCRYPT 2026 (April 2026), Chevignard, Fouque, and Schrottenloher reduced `P-256` ECDLP to **1,193 logical qubits**.\n* In March 2026, Caltech/UC Berkeley researchers demonstrated architectures running Shor's algorithm on `10,000\u201326,000` reconfigurable neutral-atom physical qubits.\n\nIf a frontier AI discovered a Regev-style multi-dimensional quantum-classical hybrid reduction slashing `P-256` below a few hundred logical qubits (pushing it inside the 2027\u20132028 hardware horizon while `RSA-3072` and `P-384` remain further out), it could trigger an accelerated migration. However, this hypothesis fits the forensic record **less cleanly** than Vectors 1 and 2, given: (a) the NSA's explicit *\"alongside existing concerns about quantum computing\"* phrasing, (b) Matthew Prince's *\"post-AI\"* framing, and (c) OpenAI reportedly ordering its own researchers to halt cryptography work immediately.\n\n# 3. Strategic Assessment\n\nWeighing all public technical artifacts, **Vectors 1 and 2 (a classical mathematical break reducing 256-bit ECDLP\u2014or specifically** `NIST P-256`\\*\\*\u2014from\\*\\* `~2^128` **into the** `2^75\u20132^95` **regime)** carry the highest explanatory power.\n\nTwo fundamental rules of cryptanalysis explain the urgency behind the closed-door government response despite the reassuring *\"not an immediate and widespread threat\"* phrasing:\n\n1. **Attacks only improve:** A first-generation theoretical break at `~2^85\u20132^95` rarely stays there. Once the underlying algebraic shortcut exists, iterative human and automated optimization routinely shaves 15\u201330 bits off the exponent, moving an attack from theoretical paper to nation-state ASIC cluster or distributed GPU feasibility.\n2. **Capabilities diffuse rapidly:** Ordering frontier labs to pause cryptanalytic research buys months, not years. As open-weight reasoning models coupled with automated formal-verification loops (`Lean 4`) approach frontier mathematical capability, any structural flaw discoverable by one frontier model will be independently rediscovered.\n\nThe era in which deployed cryptography could rely on four decades of human analytical stagnation as an implicit proof of hardness has ended. Immediate inventory of 256-bit ECC dependencies\u2014particularly long-lived signing roots, firmware/update verification chains, and exposed public keys\u2014and rapid migration to `ML-KEM` / `ML-DSA` (or `P-384` / `RSA-3072` strictly as short-term stopgaps) is the only mathematically coherent posture.",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ycrhc0/i_asked_gemini_4_neon_to_reverseengineer_the/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 109,
+              "num_comments": 25
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Gemini 4 Neon:\n\n# Forensic Cryptanalysis of the December 2026 Cryptographic Advisory: Reverse-Engineering the Undisclosed AI Breakthrough\n\n# Scope and Epistemic Boundaries\n\nTwo distinct events unfolded within a 48-hour window between November 30 and December 2, 2026, and public commentary has largely conflated them:\n\n1. **Event 1 (Public, Nov 30, 2026):** Anthropic published 541 pages of Lean 4-ve",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 78,
+            "source_quality": 0.6,
+            "local_rank_score": 0.36300000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Game AI AI Unreal Engine AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 42
+        }
+      },
+      "nomination": {
+        "name": "Game AI AI Unreal Engine AI",
+        "seed_score": 138.0,
+        "summary": "\u200b\"Game engines turn movies into code. AI is good at coding.\" \u2014 A creator just made a film scene without touching any editing software or writing video prompts, simply giving director's notes to an AI agent that runs Unreal Engine, AI video, music, and DaVinci Resolve on its own",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R47",
+            "source": "reddit",
+            "title": "\u200b\"Game engines turn movies into code. AI is good at coding.\" \u2014 A creator just made a film scene without touching any editing software or writing video prompts, simply giving director's notes to an AI agent that runs Unreal Engine, AI video, music, and DaVinci Resolve on its own",
+            "body": "\u200b\"Game engines turn movies into code. AI is good at coding.\" \u2014 A creator just made a film scene without touching any editing software or writing video prompts, simply giving director's notes to an AI agent that runs Unreal Engine, AI video, music, and DaVinci Resolve on its own",
+            "url": "https://www.reddit.com/r/singularity/comments/1ydjvia/game_engines_turn_movies_into_code_ai_is_good_at/",
+            "container": "singularity",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 50,
+              "num_comments": 42
+            },
+            "relevance_hint": 0.4,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "\u200b\"Game engines turn movies into code. AI is good at coding.\" \u2014 A creator just made a film scene without touching any editing software or writing video prompts, simply giving director's notes to an AI agent that runs Unreal Engine, AI video, music, and DaVinci Resolve on its own",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 73,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5579999999999999
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Racing through an O'Neill cylinder",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "Racing through an O'Neill cylinder",
+        "seed_score": 79.5,
+        "summary": "I started this in May with whatever the best GPT model was at the time. These games have been popping up everywhere lately because they're easy to get off the ground, and honestly that's exactly why I made one. The demo took two weeks, and the whole plan was to send a friend the link and go \"look what you can do with AI in a couple of weeks now.\"\n\n* [Two weeks prototype](https://www.youtube.com/wa",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R11",
+            "source": "reddit",
+            "title": "Racing through an O'Neill cylinder",
+            "body": "Racing through an O'Neill cylinder\nI started this in May with whatever the best GPT model was at the time. These games have been popping up everywhere lately because they're easy to get off the ground, and honestly that's exactly why I made one. The demo took two weeks, and the whole plan was to send a friend the link and go \"look what you can do with AI in a couple of weeks now.\"\n\n* [Two weeks prototype](https://www.youtube.com/watch?v=pVUBC_8kGjs)\n\nWhat you're looking at is a simple track, some procedural buildings the LLM generated with a basic texture slapped on, and ships that were free spaceship models I bolted thrusters onto so they'd pass for futuristic racers, because I can't 3D model. The city sits above the fog because I can't do terrain either, and the LLM was hopeless at making 3D assets by itself. Stack was Three.js plus Rapier for physics.\n\nBy then the prototype had hit the point where everything you could one-shot was done, and the list of decisions, fixes and features kept growing faster than I could get through it. So the fun part was over and the dopamine dried up. Like a lot of people, I was tempted to drop it and start a demo of something else for a fresh hit.\n\nThen I found Meshy and Tripo, which turn a 2D image into a 3D model, and that changed everything. I could ditch the third-party models and have my own ships and my own scenery. I'd sketch what I wanted on paper, give that to GPT with precise instructions, and it would produce the final 2D design. Then I'd generate views from four angles and feed those to Tripo, which spat out a 3D model pretty fast. None of it was much work, so I got to spend my time on the fun part, the design. I stuck with Tripo because it's the better of the two at low-poly.\n\nThat's when I decided to commit to making the best game I could, not another vibe-coded demo. I can't code, but I know the tech and I know enough about game design that I wasn't going to get stuck. For example, I was strict from day one about a polygon budget for each type of asset, since the game has to run on phones. About a month and a half in I switched from WebGL to WebGPU because advanced effects were easier to add. That's the only sizable refactor I've done.\n\nThe other thing that made development less frustrating was having the LLM build me my own editor for the game (you can see it here). It let me tune things by hand until they were how I wanted, instead of settling for whatever approximation came out of a digital Ouija session. I think this is where a lot of vibe coders burn out: doing everything through a chat box is frustrating, and what comes out of it feels less like yours. The editor helped enormously.\n\n* [Custom game editor](https://www.youtube.com/watch?v=0PQe-6fbBWc)\n\nMeanwhile the models kept getting better. Fable and Astra came out. My wife and I share a top-tier Claude or ChatGPT subscription for work (we switch depending on who has the best model at the moment), and that's what I've been using for the game. Building a level used to be slow and painful. Now it's a long conversation with the LLM: I give it sketches and references, we pin down the prototype, and then I let it iterate until it lands in a first candidate. Then I adjust a lot of things in the editor.\n\nThe next big jump was Blender. The LLM could hook into Blender directly (no MCP needed), which meant I could finally clean up the ships. They never came out quite right from Tripo, which isn't really meant for precise, hard-edged stuff like detailed ships. It's better at characters and things like that. And once I gave the LLM API access to GPT for images and Tripo for 3D, it turned into a beast. Building a level from the references, it can make the final 2D images, convert them to 3D in Tripo and fix the rough spots in Blender, all by itself. The technical side just keeps getting easier to iterate on.\n\nAll of which leaves me free to focus on the creative side. I started from a demo in a genre that's basically a vibe coder rite of passage at this point (there are more futuristic racers all the time), so I'm having a great time getting as hands-on as I can: starting from the classics I grew up with and piling on ideas as they come, like kinetic combat with combos. The fact that so many of these are coming out has become the challenge I enjoy most. How much can I add to give the game an identity of its own? Still working on it.\n\nLately I've been more ambitious and spent a month creating this track in an O'Neill cylinder. For example, you can now see the characters in the cockpit, and in the interior view, you can see the driver's hands moving the steering wheel).\n\nWhat do you think?\n\nNine months in development, Steam page: [https://store.steampowered.com/app/5310180/Formula\\_Minus\\_One/](https://store.steampowered.com/app/5310180/Formula_Minus_One/)",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yd4aka/racing_through_an_oneill_cylinder/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 25,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I started this in May with whatever the best GPT model was at the time. These games have been popping up everywhere lately because they're easy to get off the ground, and honestly that's exactly why I made one. The demo took two weeks, and the whole plan was to send a friend the link and go \"look what you can do with AI in a couple of weeks now.\"\n\n* [Two weeks prototype](https://www.youtube.com/wa",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 61,
+            "source_quality": 0.6,
+            "local_rank_score": 0.546
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "AI companies",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 32
+        }
+      },
+      "nomination": {
+        "name": "AI companies",
+        "seed_score": 78.0,
+        "summary": "Mostly targeting OpenAI and Google there\n\nOr advertising based on super simple dumb questions, like I just saw an ad about someone asking Gemini about coffee tips, or rules about a silly board game\n\nYOU SELL FRONTIER MODELS GOOD ENOUGH TO REPLACE ENTIRE JOBS AND YOU ADVERTISE FOR FOR STUFF GPT-3.5 COULD ANSWER IN 2022, WHAT ARE YOU ON ??\n\nAnd then about agents, I die a little inside every time the",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R48",
+            "source": "reddit",
+            "title": "AI companies are shooting themselves in the foot with stupid ads that make people not take them seriously",
+            "body": "AI companies are shooting themselves in the foot with stupid ads that make people not take them seriously\nMostly targeting OpenAI and Google there\n\nOr advertising based on super simple dumb questions, like I just saw an ad about someone asking Gemini about coffee tips, or rules about a silly board game\n\nYOU SELL FRONTIER MODELS GOOD ENOUGH TO REPLACE ENTIRE JOBS AND YOU ADVERTISE FOR FOR STUFF GPT-3.5 COULD ANSWER IN 2022, WHAT ARE YOU ON ??\n\nAnd then about agents, I die a little inside every time they do the \"this AI can order a pizza for you !!\" or \"this AI can book a hotel for you\"\n\nThe truth is that most mainstream consumer products are already simple enough to use and agentic integration barely brings anything to the table. In daily life, at a consumer-only level, people don't need that stuff, they will just see these ads and keep believing \"ah, I wonder when this AI bullshit hype will stop\"\n\nAnd then will treat anyone genuinely aware of AI as they are naive morons who repeat what tech CEOs say\n\nWhat makes a HUGE, COLOSSAL difference is when it comes to productive use cases, anyone can just spawn any software they want. Like, I genuinely don't download new apps or softwares, I prompt them instead, and it works. People have no idea how impactful this will be when it will become mainstream.\n\nAt the pace things are progressing, my entire profession will be dead within two years, I have a master degree in CS that will soon go to waste and I will be forced to do career change towards something based on manual work.\n\nAnd the world just doesn't get that shit they still think AI is silly ChatGPT poems, slop posters and Amazon Alexa-like.\n\nMaybe I could just be glad that 99% of the population is ignorant about all of this so I still have a bit of a lead before vibe-coding and agentic work becomes truly mainstream, that gives me an advantage, but at the same time I'm getting low-key pissed off people don't take any of this seriously and what has became the center of my life a dumb hype-based thing",
+            "url": "https://www.reddit.com/r/singularity/comments/1ydgwjt/ai_companies_are_shooting_themselves_in_the_foot/",
+            "container": "singularity",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 20,
+              "num_comments": 32
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Mostly targeting OpenAI and Google there\n\nOr advertising based on super simple dumb questions, like I just saw an ad about someone asking Gemini about coffee tips, or rules about a silly board game\n\nYOU SELL FRONTIER MODELS GOOD ENOUGH TO REPLACE ENTIRE JOBS AND YOU ADVERTISE FOR FOR STUFF GPT-3.5 COULD ANSWER IN 2022, WHAT ARE YOU ON ??\n\nAnd then about agents, I die a little inside every time the",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 59,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4985
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "BasinKV Qwen4 256K Qwen4-35B-A3B",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "BasinKV Qwen4 256K Qwen4-35B-A3B",
+        "seed_score": 43.5,
+        "summary": "Hey LocalLLaMA, Zellige team here with an update to BasinKV, If you saw the post a few days ago!\n\nWe added native **Qwen4-35B-A3B** support to **BasinKV** in `llama.cpp` (SGlang and VLLM support in the works), Tested on an NVIDIA L4 (24 GB), A100-80GB, and AMD Instinct MI300X.\n\n*If you don't know what BasinKV is, you should check out our prior post or our launch paper(s) https://zellige.ai/researc",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R43",
+            "source": "reddit",
+            "title": "BasinKV for Qwen4: 256K Qwen4-35B-A3B on a 24 GB GPU",
+            "body": "BasinKV for Qwen4: 256K Qwen4-35B-A3B on a 24 GB GPU\nHey LocalLLaMA, Zellige team here with an update to BasinKV, If you saw the post a few days ago!\n\nWe added native **Qwen4-35B-A3B** support to **BasinKV** in `llama.cpp` (SGlang and VLLM support in the works), Tested on an NVIDIA L4 (24 GB), A100-80GB, and AMD Instinct MI300X.\n\n*If you don't know what BasinKV is, you should check out our prior post or our launch paper(s) https://zellige.ai/research/basinkv-launch https://zellige.ai/research/basinkv*\n\nQwen4-35B-A3B already ships with learned Query-Sparse Attention (QSA) on its 10 full-attention layers, narrowing compute to the top 2,048 tokens across 4-token pools (r = 4). The catch is memory: stock `llama.cpp` still holds the full 256K FP16 KV and indexer cache in VRAM (30.1 GiB total peak on A100 and 31.5 GiB on MI300X for UD-Q4_K_M). On a 24 GB NVIDIA L4 (22,611 MiB ECC-usable), stock fits up to 16K and hits CUDA OOM at 32K, even with one MoE layer offloaded to CPU.\n\nInstead of replacing Qwen4's trained indexer with a training-free block scorer like we do with our other models we support, BasinKV rides it: exact `qwen4exp` `index_k_norm` and IMRoPE math on GPU, an 8x smaller pooled-only GPU indexer cache (64 B/tok/layer), and a fixed GPU CLOCK working set (4,096 tokens plus a 64-token FP16 recent ring) in front of pinned host INT8 (or opt-in WHT-INT4) KV read over 16-byte coalesced PCIe UVA. Unmodified FlashAttention and captured CUDA/HIP graphs run unchanged for decode and native MTP verify. (More details below)\n\n## L4 Numbers\n\n**Single-container 24 GB NVIDIA L4 (Qwen4-35B-A3B UD-Q4_K_M, 22,611 MiB ECC-usable)**\n\n- Stock with `--n-cpu-moe 1` runs 1K (45.9 tok/s) and 16K (46.1 tok/s) and hits **CUDA OOM at 32K** (22,608 MiB).\n\n- BasinKV INT8 (`--n-cpu-moe 1`, `-c 262144 -b 2048 -ub 512`) holds peak VRAM flat at **21.8 GiB** (22,304 to 22,326 MiB) from 1K through 256K, delivering 1,433 tok/s 256K prefill, **43.6 tok/s steady 256K decode** and passes all needled/RULER tests *More info below.\n\n- With `-ngl 99`, BasinKV peaks at 22.4 GiB (`-ub 512`) to 23.0 GiB (`-ub 2048`) on A100, fitting cleanly inside a non-ECC consumer 24.0 GiB RTX 3090 or 4090 without CPU MoE offload.\n\n## A100 Numbers\n\n**Paired A100-80GB (Qwen4-35B-A3B UD-Q4_K_M, `-c 262144 -b 2048 -ub 2048`)**\n\n- **256K Prefill / Decode:** 3,632 tok/s prefill (83.4% of stock 4,357 and **77.1 tok/s decode (+14.7% faster than stock 67.2)** at 23.0 GiB vs 30.1 GiB stock (-7.2 GiB). At 128K: 4,023 pp (96.3% of stock) and 79.6 tg (99.9% of stock).\n\n- **256K RULER & Coding:** Held up across our scores, more details in our blog paper, Our personal 'vibes' tests also found it held up across the tasks we threw at it against base, with only `WH-INT4` showing a degradation on coding more so then other models we support, so it is not recommended.\n\n- **Native MTP (`--spec-type draft-mtp --spec-draft-n-max 3`):** at 54K, 87.3 to **93.8 tok/s** (26.2 GiB), faster than stock+MTP (91.4 tok/s, 33.5 GiB) while saving 7.2 GiB of VRAM.\n\n**Also, We now also support AMD! Live AMD Instinct MI300X (`gfx942`, ROCm 7.15) tests and more details in our paper.**\n\n## How can I use it today? (llama.cpp only for now)\n\n**Try it on Qwen4-35B-A3B**\n\n```bash\n# 1. Clone BASIN-KV and llama.cpp\ngit clone https://github.com/zellige-ai/basinkv ~/basinkv\ngit clone https://github.com/ggml-org/llama.cpp ~/llama.cpp\ngit -C ~/llama.cpp checkout 15dd330d5529f7fbb158f2b0a9e93cec5fbcf548\n\n# 2. Apply the BASIN-KV wiring patch\npython3 ~/basinkv/integrations/llamacpp/apply_llamacpp_wiring.py ~/llama.cpp\n\n# 3. Configure + build llama-server with CUDA\ncmake -S ~/llama.cpp -B ~/llama.cpp/build-cuda \\\n  -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=\"80;86;89\" -DCMAKE_BUILD_TYPE=Release\ncmake --build ~/llama.cpp/build-cuda --target llama-server -j\n\n# 4. Run \u2014 point -m at shard 1 of Unsloth's 2-shard UD-Q4_K_M GGUF\n#    (add --n-cpu-moe 1 on ECC 24 GB GPUs such as the L4; standard 24 GB like a 3090 does not need it)\n~/llama.cpp/build-cuda/bin/llama-server \\\n  -m ~/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf \\\n  -ngl 99 -c 262144 -b 2048 -ub 512 -fa on -np 1 \\\n  --oasiskv --oasiskv-kv-quant int8 \\\n  --oasiskv-cache-mode mixed \\\n  --oasiskv-cache-dir ~/basinkv_cache \\\n  --oasiskv-cache-ram-mb 8192\n```\n\n## Resources & Links:\nhttps://zellige.ai/research/basinkv-qwen4\nhttps://github.com/zellige-ai/basinkv\n\nAnd thank you to everyone on the last post who offered suggestions and feedback, All is appreciated!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydnqbp/basinkv_for_qwen4_256k_qwen435ba3b_on_a_24_gb_gpu/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 16,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey LocalLLaMA, Zellige team here with an update to BasinKV, If you saw the post a few days ago!\n\nWe added native **Qwen4-35B-A3B** support to **BasinKV** in `llama.cpp` (SGlang and VLLM support in the works), Tested on an NVIDIA L4 (24 GB), A100-80GB, and AMD Instinct MI300X.\n\n*If you don't know what BasinKV is, you should check out our prior post or our launch paper(s) https://zellige.ai/researc",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 49,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4885
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Run Qwen4 8bit 1M 150 5000",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "Run Qwen4 8bit 1M 150 5000",
+        "seed_score": 42.0,
+        "summary": "Yes, catchy title, I know, don't hate me :) This is achieved using EXL3 quantization. ProCreations made these amazing quants, 4.5bpw has KLD below the official FP8, the 3bpw is very close, stil better than NVFP4.\n\n| Model | Size | Agentic KLD \u2193 | Coding KLD \u2193 | Math KLD \u2193 | General KLD \u2193 | LongCtx 8K KLD \u2193 | Mean KLD \u2193 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| BF16 (Reference) | 113.7",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R39",
+            "source": "reddit",
+            "title": "Run Qwen4, \"8bit quality\", 1M context, 150 decode, 5000 prefill, on ONE 7900xtx. 7300 tk/s with two. keep 80t/s @ 700k context.",
+            "body": "Run Qwen4, \"8bit quality\", 1M context, 150 decode, 5000 prefill, on ONE 7900xtx. 7300 tk/s with two. keep 80t/s @ 700k context.\nYes, catchy title, I know, don't hate me :) This is achieved using EXL3 quantization. ProCreations made these amazing quants, 4.5bpw has KLD below the official FP8, the 3bpw is very close, stil better than NVFP4.\n\n| Model | Size | Agentic KLD \u2193 | Coding KLD \u2193 | Math KLD \u2193 | General KLD \u2193 | LongCtx 8K KLD \u2193 | Mean KLD \u2193 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| BF16 (Reference) | 113.7 GB | 0.00000 | 0.00000 | 0.00000 | 0.00000 | 0.00000 | 0.00000 |\n| Official FP8 | 60.2 GB | 0.01487 | 0.01617 | 0.01253 | 0.04396 | 0.01056 | 0.02188 |\n|NVFP4 | 46.9 GB | 0.02920 |0.03105 | 0.02366 |\t0.08090 |\t0.02084 |\t0.04120\n| EXL3 3.05bpw | 33.00 GB | 0.02018 | 0.02207 | 0.01749 | 0.08008 | 0.01451 | 0.03495 |\n| EXL3 4.5bpw | 39.02 GB | 0.01220 | 0.01355 | 0.01043 | 0.05079 | 0.00881 | 0.02174 |\n\n4.5bpw download here: https://huggingface.co/ProCreations/Qwen4-35B-A3B-EXL3-4.5bpw\n3bpw download here: https://huggingface.co/ProCreations/Qwen4-35B-A3B-EXL3-3.05bpw\n\nspeeds:\n# Strata EXL3 AMD \u2014 Qwen4-35B-A3B\n\nHardware: 1\u20132\u00d7 AMD RX 7900 XTX 24 GB + Ryzen 9 7950X + DDR5.\n\n### Token Generation\n\n| Benchmark | 1 GPU | 2 GPUs |\n|---|---:|---:|\n| Coding \u00b7 3.19 bpw | 155.1 tok/s | \u2014 |\n| Coding \u00b7 4.62 bpw | 143.5 tok/s | **157.0 tok/s** |\n| Prose \u00b7 3.19 bpw | 140.8 tok/s | \u2014 |\n| Prose \u00b7 4.62 bpw | 121.6 tok/s | **127.0 tok/s** |\n\n### Prompt Processing \u2014 3.19 bpw\n\n| Prompt size | 1 GPU | 2 GPUs |\n|---|---:|---:|\n| 8K | 5,119 tok/s | 5,542 tok/s |\n| 16K | 4,969 tok/s | 6,390 tok/s |\n| 32K | \u2014 | 7,074 tok/s |\n| 60K | \u2014 | **7,299 tok/s** |\n\n### Prompt Processing \u2014 4.62 bpw\n\n| Prompt size | 1 GPU | 2 GPUs |\n|---|---:|---:|\n| 8K | 4,798 tok/s | 5,518 tok/s |\n| 16K | 4,647 tok/s | 6,319 tok/s |\n| 32K | \u2014 | 7,009 tok/s |\n| 60K | \u2014 | **7,253 tok/s** |\n\n### Long-Context Generation \u2014 Single GPU, 1M FP16 KV Cache\n\n| Filled context | 3.19 bpw | 4.62 bpw |\n|---|---:|---:|\n| ~0K | 139.0 tok/s | 124.7 tok/s |\n| 64K | 120.9 tok/s | 107.7 tok/s |\n| 128K | 109.8 tok/s | 105.0 tok/s |\n| 512K | 91.5 tok/s | 85.3 tok/s |\n| 700K | **82.8 tok/s** | **77.9 tok/s** |\n\n**Benchmark notes:**\n\n- average speeds, excluding warmup.\n- Single-GPU standard benchmarks use Q8_0 KV cache (232K capacity at 3.19 bpw, 256K at 4.62 bpw).\n- Long-context tests use FP16 KV cache, with 128K resident in VRAM and RAM-backed cache.\n- 1M context capacity\n- Dual-GPU setup: PCIe 4.0 x16 + x4.\n- New asynchronous prefill pipeline: up to +64% throughput, optional on 2 GPU with --peer-prefill-pipe\n\n**GitHub:** https://github.com/nasone32/Strata-EXL3-fork\n\nhow to setup? point your agent to\nhttps://github.com/nasone32/Strata-EXL3-fork/blob/amd-exl3-community/docs/AI_SETUP_EXL3_AMD.md\n\n---\nQ) How prefill works on 2 gpus with --peer-prefill-pipe? \n- it works similarly as tensor split. but during decode it works back again as expert parallel.\n\nQ) How can 1M context fit? \n- it's using your system RAM, 20gb RAM are needed for 1M KV cache in bf16. thanks to Qwen QSA attention only the relevant tokens are streamed from the KV cache so speed remains very high. a 128k KV cache is kept in VRAM anyway (can be reduced to 64k optionally).",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydrqyz/run_qwen4_8bit_quality_1m_context_150_decode_5000/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 17,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Yes, catchy title, I know, don't hate me :) This is achieved using EXL3 quantization. ProCreations made these amazing quants, 4.5bpw has KLD below the official FP8, the 3bpw is very close, stil better than NVFP4.\n\n| Model | Size | Agentic KLD \u2193 | Coding KLD \u2193 | Math KLD \u2193 | General KLD \u2193 | LongCtx 8K KLD \u2193 | Mean KLD \u2193 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| BF16 (Reference) | 113.7",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 49,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3195
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "AI",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 24
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 33.9411,
+        "summary": "I have a coding task where I struggle to find a good (and **simple**) solution for.  \nIt's technically challenging, so I need the most AI intelligence I can get my hands on.\n\nSo, in your experience, which model is currently best at cracking a hard coding task and finding a simple solution? In other words: Which model do you find to be the most \"intelligent\" right now and at which effort level?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "In your experience, which is currently the most intelligent/capable model for hard coding tasks?",
+            "body": "In your experience, which is currently the most intelligent/capable model for hard coding tasks?\nI have a coding task where I struggle to find a good (and **simple**) solution for.  \nIt's technically challenging, so I need the most AI intelligence I can get my hands on.\n\nSo, in your experience, which model is currently best at cracking a hard coding task and finding a simple solution? In other words: Which model do you find to be the most \"intelligent\" right now and at which effort level?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yd0unv/in_your_experience_which_is_currently_the_most/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 24
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I have a coding task where I struggle to find a good (and **simple**) solution for.  \nIt's technically challenging, so I need the most AI intelligence I can get my hands on.\n\nSo, in your experience, which model is currently best at cracking a hard coding task and finding a simple solution? In other words: Which model do you find to be the most \"intelligent\" right now and at which effort level?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28550000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "AI prompts",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "AI prompts",
+        "seed_score": 31.8198,
+        "summary": "I use AI quite a lot for work, and I've been collecting and experimenting with different prompts for everyday tasks.\n\nEventually, I thought, what the heck, why not turn some of these into a little app?\n\nThat's how Promptuccino came to life. It's a coffee-inspired prompt optimization tool with reusable prompt recipes, customizable templates, and AI-assisted prompt generation.\n\nI'm aware that there",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R57",
+            "source": "reddit",
+            "title": "I started turning my everyday AI prompts into a little web app. Would love some feedback!",
+            "body": "I started turning my everyday AI prompts into a little web app. Would love some feedback!\nI use AI quite a lot for work, and I've been collecting and experimenting with different prompts for everyday tasks.\n\nEventually, I thought, what the heck, why not turn some of these into a little app?\n\nThat's how Promptuccino came to life. It's a coffee-inspired prompt optimization tool with reusable prompt recipes, customizable templates, and AI-assisted prompt generation.\n\nI'm aware that there are plenty of similar tools out there. This is just a small passion project of mine to keep me on my toes and learn new things.\n\nIt's still in early development, and I'd particularly appreciate feedback from people who regularly experiment with AI prompts.\n\nYou can try it here for free:  \n[https://app.promptuccino.com/](https://app.promptuccino.com/)\n\nSome of the features include  \n  \n\u2615 **Instant Coffee**\n\nFor when you're in a hurry and just want a decent prompt without overthinking it. It uses customizable templates to structure your prompts without relying on AI to generate them.\n\n\u2615 **Brewed Coffee**\n\nFor when your prompt needs a little extra brewing. This uses AI assistance to refine your instructions, add relevant context, and create more detailed prompts tailored to your needs.\n\n\ud83d\udcd6 **Recipe Book**\n\nA growing collection of ready-to-use prompt recipes for everyday tasks, including writing, coding, SEO, research, interview preparation, CV audits, image generation, character creation, and more.\n\n  \nI'm fully aware that there are already plenty of tools like this. I'm not trying to reinvent the wheel (or the coffee machine). This is just a small passion project of mine to keep me on my toes, learn new things, and hopefully make something useful.\n\nI'd genuinely appreciate some feedback from people who regularly work with AI",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ycmi13/i_started_turning_my_everyday_ai_prompts_into_a/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 18,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I use AI quite a lot for work, and I've been collecting and experimenting with different prompts for everyday tasks.\n\nEventually, I thought, what the heck, why not turn some of these into a little app?\n\nThat's how Promptuccino came to life. It's a coffee-inspired prompt optimization tool with reusable prompt recipes, customizable templates, and AI-assisted prompt generation.\n\nI'm aware that there",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 50,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28950000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "45",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 24
+        }
+      },
+      "nomination": {
+        "name": "45",
+        "seed_score": 25.4558,
+        "summary": "Sorted the AI coding tools I'd actually look at by the job they do instead of by hype. The big names sit on top. Underneath it's a different story: review, testing, docs and app building each have their own set of tools.\n\n  \nThe image shows all 45, grouped by job. What's missing from your own stack, and which job do you think is still underserved?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R18",
+            "source": "reddit",
+            "title": "overwhelmed by ai coding tools, so i grouped 45 of them by what you'd use each one for",
+            "body": "overwhelmed by ai coding tools, so i grouped 45 of them by what you'd use each one for\nSorted the AI coding tools I'd actually look at by the job they do instead of by hype. The big names sit on top. Underneath it's a different story: review, testing, docs and app building each have their own set of tools.\n\n  \nThe image shows all 45, grouped by job. What's missing from your own stack, and which job do you think is still underserved?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ycqgbu/overwhelmed_by_ai_coding_tools_so_i_grouped_45_of/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 24
+            },
+            "relevance_hint": 0.34,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Sorted the AI coding tools I'd actually look at by the job they do instead of by hype. The big names sit on top. Underneath it's a different story: review, testing, docs and app building each have their own set of tools.\n\n  \nThe image shows all 45, grouped by job. What's missing from your own stack, and which job do you think is still underserved?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 19,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2585
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Free",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "Free",
+        "seed_score": 24.3952,
+        "summary": "Proactive assistants are rolling out now (OpenAI is rolling out its \"dots\" to ChatGPT Plus). The new part is that they start before you ask. So the question changes from \"what can it do\" to \"what is it allowed to do without me.\"\n\nMy own rule for the one car I host on Turo: nothing goes to Turo or a guest unless I check it and say yes. The AI drafts, I send.\n\nBelow is the prompt I'd use to turn tha",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R54",
+            "source": "reddit",
+            "title": "Free prompt: before an assistant works without being asked, have it write two lists with you. \"May do alone\" and \"must ask me first\"",
+            "body": "Free prompt: before an assistant works without being asked, have it write two lists with you. \"May do alone\" and \"must ask me first\"\nProactive assistants are rolling out now (OpenAI is rolling out its \"dots\" to ChatGPT Plus). The new part is that they start before you ask. So the question changes from \"what can it do\" to \"what is it allowed to do without me.\"\n\nMy own rule for the one car I host on Turo: nothing goes to Turo or a guest unless I check it and say yes. The AI drafts, I send.\n\nBelow is the prompt I'd use to turn that kind of rule into something concrete for any job. One caveat up front: a prompt can't enforce limits. The output is a plan you then use to set the actual permissions in whatever tool you're using.\n\n```\nYou are helping me set limits for an assistant that will work on its own.\n\nThe job: [describe it in 2-3 sentences]\nTools it can reach: [email, calendar, accounting app, etc.]\n\nStep 1. Ask me up to 5 questions about the job before writing anything. Wait for my answers.\n\nStep 2. Write two lists.\nLIST A, may do alone: only actions nobody outside sees and that I can undo in one step (reading, sorting, summarizing, drafting, flagging).\nLIST B, must ask me first: anything that sends a message to someone outside, spends or moves money, starts a request or refund, deletes, signs, books, changes an account setting, or makes a public claim.\n\nStep 3. For every item in List B, write the exact question you would send me, and what you do if I don't answer. Default: do nothing and ask once more the next day.\n\nStep 4. List anything you were unsure how to classify. Those go in List B until I say otherwise.\n\nRule: a List B action is not done until I approve it and you can show where the result lives (the sent message, the saved record). A draft is not a sent message.\n```\n\nWorked example (made up, to show the shape):\n\nJob: watch my monthly phone bill and tell me if it goes up.\n\nList A: read each new bill, compare it to last month, flag any line that changed, draft a short note explaining the change.\n\nList B: contacting the carrier, starting a dispute or refund, changing the plan.\n\nQuestion it would send: \"Your bill went up on one line this month. Here is the line and last month's amount. Want me to draft a message to the carrier for you to review?\"\n\nIf no answer: nothing happens, and it asks once more the next day.\n\nDon't skip Step 4. An action nobody thought to classify is the one most likely to surprise you.\n\nWhat's on your \"must ask first\" list that most people would leave off?",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yd010v/free_prompt_before_an_assistant_works_without/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 13,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Proactive assistants are rolling out now (OpenAI is rolling out its \"dots\" to ChatGPT Plus). The new part is that they start before you ask. So the question changes from \"what can it do\" to \"what is it allowed to do without me.\"\n\nMy own rule for the one car I host on Turo: nothing goes to Turo or a guest unless I check it and say yes. The AI drafts, I send.\n\nBelow is the prompt I'd use to turn tha",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 45,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28450000000000003
+          }
+        ]
+      }
+    }
+  ]
+}

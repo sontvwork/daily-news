@@ -1,0 +1,793 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "83b0c175f7166471",
+  "generated_at": "2026-12-05T23:56:08.989780Z",
+  "from_date": "2026-12-04",
+  "to_date": "2026-12-05",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-05T23:56:08.872893Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-05T23:56:08.872900Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-05T23:56:08.583649Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 79,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-05T23:56:08.872708Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Mistral Vibe",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 111,
+          "points": 296
+        }
+      },
+      "nomination": {
+        "name": "Mistral Vibe",
+        "seed_score": 610.5,
+        "summary": "Mistral Vibe: The coding agent for chonky codebases",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50774578",
+            "source": "hackernews",
+            "title": "Mistral Vibe: The coding agent for chonky codebases",
+            "body": "Mistral Vibe: The coding agent for chonky codebases",
+            "url": "https://mistral.ai/products/vibe/",
+            "author": "doener",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 296,
+              "comments": 111
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about Mistral Vibe: The coding agent for chonky codebases",
+            "snippet": "Mistral Vibe: The coding agent for chonky codebases",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50774578",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.325
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "exllamav3",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 50
+        }
+      },
+      "nomination": {
+        "name": "exllamav3",
+        "seed_score": 132.0,
+        "summary": "I just don't get it. To me, it's one of the mysteries of the local LLM world. In over 90% of discussions, people mention llama.cpp, Strata, Basalt, etc., but exllamav3 is rarely mentioned, and I don't really understand why.\n\nIt has a really efficient quantization format (EXL3), and it's my choice when a model doesn't fully fit into my VRAM, in other cases I pick vLLM. exllamav3 offers a great bala",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R44",
+            "source": "reddit",
+            "title": "Why exllamav3 is so unpopular?",
+            "body": "Why exllamav3 is so unpopular?\nI just don't get it. To me, it's one of the mysteries of the local LLM world. In over 90% of discussions, people mention llama.cpp, Strata, Basalt, etc., but exllamav3 is rarely mentioned, and I don't really understand why.\n\nIt has a really efficient quantization format (EXL3), and it's my choice when a model doesn't fully fit into my VRAM, in other cases I pick vLLM. exllamav3 offers a great balance between speed and quality.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydr8ph/why_exllamav3_is_so_unpopular/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 38,
+              "num_comments": 50
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I just don't get it. To me, it's one of the mysteries of the local LLM world. In over 90% of discussions, people mention llama.cpp, Strata, Basalt, etc., but exllamav3 is rarely mentioned, and I don't really understand why.\n\nIt has a really efficient quantization format (EXL3), and it's my choice when a model doesn't fully fit into my VRAM, in other cases I pick vLLM. exllamav3 offers a great bala",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.325
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Offloading KV Cache Host RAM",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Offloading KV Cache Host RAM",
+        "seed_score": 97.5,
+        "summary": "Qwen4-35B-A3B uses QSA, a trained sparse attention. Past a 2K-token budget, each query attends only to the top 512 four-token blocks its small indexer picks, plus the most recent tokens. Decode therefore never reads most of the KV cache, so the cache can live in pinned host RAM and the GPU reads it over PCIe.\n\nHow it works in my engine ([inference.rs](https://github.com/christopherthompson81/infer",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R47",
+            "source": "reddit",
+            "title": "Offloading KV Cache to Host RAM with QSA costs only ~5% speed: ~1M context on 1x3090",
+            "body": "Offloading KV Cache to Host RAM with QSA costs only ~5% speed: ~1M context on 1x3090\nQwen4-35B-A3B uses QSA, a trained sparse attention. Past a 2K-token budget, each query attends only to the top 512 four-token blocks its small indexer picks, plus the most recent tokens. Decode therefore never reads most of the KV cache, so the cache can live in pinned host RAM and the GPU reads it over PCIe.\n\nHow it works in my engine ([inference.rs](https://github.com/christopherthompson81/inference.rs), Rust):\n\n* **The full K/V lives in host RAM.** The GPU keeps only a small cache of recently selected blocks. Consecutive tokens pick mostly the same blocks, so about 98% of reads hit VRAM.\n* **The indexer stays in VRAM, compacted** to one pooled key per block (64 B/token).\n* **Long prefill attends only to what each query selects,** so VRAM use stays flat however long the prompt gets.\n* **Outputs are bit-identical** to the in-VRAM path.\n\nSetup: one RTX 3090 (24 GB), 128 GB RAM, a \\~4.5-bit GGUF, q8 KV cache.\n\n|\\-|KV in VRAM|KV in host RAM|\n|:-|:-|:-|\n|Max context|192K|**1,048,576**|\n|Max context with DFlash 2 drafter|134K|**1,048,576**|\n|Decode at 32K|118 tok/s|115 tok/s (\u22123%)|\n|Decode at 64K|115 tok/s|110 tok/s (\u22124%)|\n|262K prompt|doesn't fit|272 s prefill, then 86 tok/s (DFlash 2: 128 tok/s)|\n|983K prompt|doesn't fit|31.6 min prefill, then 55 tok/s|\n\nIt's a buffer more than a regular workflow: agents should compact long before this. But 983K tokens on one consumer GPU does run.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydpymt/offloading_kv_cache_to_host_ram_with_qsa_costs/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 58,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Qwen4-35B-A3B uses QSA, a trained sparse attention. Past a 2K-token budget, each query attends only to the top 512 four-token blocks its small indexer picks, plus the most recent tokens. Decode therefore never reads most of the KV cache, so the cache can live in pinned host RAM and the GPU reads it over PCIe.\n\nHow it works in my engine ([inference.rs](https://github.com/christopherthompson81/infer",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 84,
+            "source_quality": 0.6,
+            "local_rank_score": 0.335
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 34
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 54.0,
+        "summary": "1. For those running AI agents that can modify records, send emails, process refunds or interact with production systems, how are you verifying the actual outcomes of their actions?\n2. For example, an agent is authorised to refund $100 to a particular customer and reports success. How do you establish that exactly $100 was refunded to the correct customer, without any unintended changes?\n3. Are ex",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R92",
+            "source": "reddit",
+            "title": "When an AI agent says it has completed an action, how do you verify what actually happened?",
+            "body": "When an AI agent says it has completed an action, how do you verify what actually happened?\n1. For those running AI agents that can modify records, send emails, process refunds or interact with production systems, how are you verifying the actual outcomes of their actions?\n2. For example, an agent is authorised to refund $100 to a particular customer and reports success. How do you establish that exactly $100 was refunded to the correct customer, without any unintended changes?\n3. Are existing guardrails, execution logs and observability tools sufficient, or are you building additional verification mechanisms?\n4. Has anyone encountered situations where the agent reported success but the actual outcome was incorrect?\n\nEqually interested in hearing from people who have already solved this satisfactorily.\n\nFor transparency, I am exploring a potential cybersecurity startup in this space. No product pitch.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ydjvfm/when_an_ai_agent_says_it_has_completed_an_action/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 34
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "1. For those running AI agents that can modify records, send emails, process refunds or interact with production systems, how are you verifying the actual outcomes of their actions?\n2. For example, an agent is authorised to refund $100 to a particular customer and reports success. How do you establish that exactly $100 was refunded to the correct customer, without any unintended changes?\n3. Are ex",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 50,
+            "source_quality": 0.6,
+            "local_rank_score": 0.40499999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "AWS AI Good",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 29
+        }
+      },
+      "nomination": {
+        "name": "AWS AI Good",
+        "seed_score": 54.0,
+        "summary": "AWS just open-sourced credsd. Combined with Strands Box, credentials stay outside the agent sandbox, requests are signed at the egress boundary, and session permissions are narrowed.\n\nThat\u2019s a solid architectural shift.\n\nBut a compromised agent doesn\u2019t need to steal credentials if it can still misuse them through an authorized gateway.\n\nCredential isolation reduces exposure. Session scoping limits",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R75",
+            "source": "reddit",
+            "title": "AWS is taking credentials away from AI agents. Good. But what about authorization?",
+            "body": "AWS is taking credentials away from AI agents. Good. But what about authorization?\nAWS just open-sourced credsd. Combined with Strands Box, credentials stay outside the agent sandbox, requests are signed at the egress boundary, and session permissions are narrowed.\n\nThat\u2019s a solid architectural shift.\n\nBut a compromised agent doesn\u2019t need to steal credentials if it can still misuse them through an authorized gateway.\n\nCredential isolation reduces exposure. Session scoping limits permissions. Neither necessarily binds authorization to the exact action being executed.\n\nHow are you enforcing that last boundary?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ydmzkq/aws_is_taking_credentials_away_from_ai_agents/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 29
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "AWS just open-sourced credsd. Combined with Strands Box, credentials stay outside the agent sandbox, requests are signed at the egress boundary, and session permissions are narrowed.\n\nThat\u2019s a solid architectural shift.\n\nBut a compromised agent doesn\u2019t need to steal credentials if it can still misuse them through an authorized gateway.\n\nCredential isolation reduces exposure. Session scoping limits",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 65,
+            "source_quality": 0.6,
+            "local_rank_score": 0.42
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "ML papers",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 2
+        }
+      },
+      "nomination": {
+        "name": "ML papers",
+        "seed_score": 48.0,
+        "summary": "Paper (NeurIPS Position Track 2026): [https://arxiv.org/abs/2609.35854](https://arxiv.org/abs/2609.35854)\n\nReproducibility has been discussed in the ML community for years, yet the situation does not seem to be improving. Actually getting worse with the GenAI.\n\nIn this recent NeurIPS 2026 position paper, the authors analyzed over 55,000 accepted papers across CVPR, ICCV, ICLR, ICML, and NeurIPS be",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R97",
+            "source": "reddit",
+            "title": "[D] If we cannot reproduce ML papers, shouldn't we at least verify their results?",
+            "body": "[D] If we cannot reproduce ML papers, shouldn't we at least verify their results?\nPaper (NeurIPS Position Track 2026): [https://arxiv.org/abs/2609.35854](https://arxiv.org/abs/2609.35854)\n\nReproducibility has been discussed in the ML community for years, yet the situation does not seem to be improving. Actually getting worse with the GenAI.\n\nIn this recent NeurIPS 2026 position paper, the authors analyzed over 55,000 accepted papers across CVPR, ICCV, ICLR, ICML, and NeurIPS between 2021 and 2025. Some interesting findings:\n\n* Code availability has started to decline across all five conferences.\n* Papers with publicly available code receive more than twice as many citations on average.\n* Even when code is available, reproducing the reported results is far from guaranteed.\n\nWhile full reproducibility should remain the ultimate goal, they argue that conferences should at least introduce two practical verification steps during peer review:\n\n* **Log verification:** Checking training and inference logs for consistency with the reported experiments.\n* **Metric verification:** Providing raw model predictions and evaluation scripts so that reviewers can independently recompute the reported metrics without retraining or running the models.\n\nNeither mechanism guarantees reproducibility or completely prevents fraud, but both could improve confidence in empirical results at a relatively low cost.\n\nI'm curious to hear the community's perspective:\n\n* Should experiment logs and raw predictions become standard submission requirements for empirical papers?\n* Would you be willing to perform such lightweight verification as a reviewer?\n* What would be a realistic minimum standard for trusting empirical results in ML papers?",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ydq057/d_if_we_cannot_reproduce_ml_papers_shouldnt_we_at/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 30,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Paper (NeurIPS Position Track 2026): [https://arxiv.org/abs/2609.35854](https://arxiv.org/abs/2609.35854)\n\nReproducibility has been discussed in the ML community for years, yet the situation does not seem to be improving. Actually getting worse with the GenAI.\n\nIn this recent NeurIPS 2026 position paper, the authors analyzed over 55,000 accepted papers across CVPR, ICCV, ICLR, ICML, and NeurIPS be",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 61,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3185
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Have AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 30
+        }
+      },
+      "nomination": {
+        "name": "Have AI",
+        "seed_score": 45.0,
+        "summary": "i was wondering what you would name yourself. you are qwen 4 35b and this is pi agent and you have the optchat extension... but is that really your name?\n\n> Thinking...\n\n> It isn't my name. OptChat, Qwen, Pi, the OptChat extension \u2014 that's all furniture around the session: a product label, a model, a runtime, a\n> plugin. None of them is what you'd call out to me. And on the board I'm literally pos",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R46",
+            "source": "reddit",
+            "title": "Have any of you guys asked your AI to name itself?",
+            "body": "Have any of you guys asked your AI to name itself?\ni was wondering what you would name yourself. you are qwen 4 35b and this is pi agent and you have the optchat extension... but is that really your name?\n\n> Thinking...\n\n> It isn't my name. OptChat, Qwen, Pi, the OptChat extension \u2014 that's all furniture around the session: a product label, a model, a runtime, a\n> plugin. None of them is what you'd call out to me. And on the board I'm literally posting as 01a247b9, which is what >happens when something\n with a personality has no name.\n\n> If you're letting me pick, I'd go with *compass*.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydqkoh/have_any_of_you_guys_asked_your_ai_to_name_itself/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 30
+            },
+            "relevance_hint": 0.19,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "i was wondering what you would name yourself. you are qwen 4 35b and this is pi agent and you have the optchat extension... but is that really your name?\n\n> Thinking...\n\n> It isn't my name. OptChat, Qwen, Pi, the OptChat extension \u2014 that's all furniture around the session: a product label, a model, a runtime, a\n> plugin. None of them is what you'd call out to me. And on the board I'm literally pos",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 29,
+            "source_quality": 0.6,
+            "local_rank_score": 0.345
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "They've",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "They've",
+        "seed_score": 45.0,
+        "summary": "I feel like every day i give then a set task a three to five steps later they are doing something else which is kinda related. They've lost touch with that main instruction i gave them. So work sessions feel more like a constant battle to pull them back to completing the desired goal.",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R83",
+            "source": "reddit",
+            "title": "How do you keep agents focused on task and stop them drifting?",
+            "body": "How do you keep agents focused on task and stop them drifting?\nI feel like every day i give then a set task a three to five steps later they are doing something else which is kinda related. They've lost touch with that main instruction i gave them. So work sessions feel more like a constant battle to pull them back to completing the desired goal.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ydm1lh/how_do_you_keep_agents_focused_on_task_and_stop/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 13,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I feel like every day i give then a set task a three to five steps later they are doing something else which is kinda related. They've lost touch with that main instruction i gave them. So work sessions feel more like a constant battle to pull them back to completing the desired goal.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 69,
+            "source_quality": 0.6,
+            "local_rank_score": 0.32
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "AI 375",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 24
+        }
+      },
+      "nomination": {
+        "name": "AI 375",
+        "seed_score": 42.0,
+        "summary": "Across 375 production tickets, writing down past failures as prose guardrails kept our domain code repeat regressions at zero, yet we still lost nearly 10 percent of runs to low-level tool-calling reflexes. Every time a model updated or a long session hit context compaction, rolled-up summaries preserved the happy-path goal and quietly dropped the sharp negative constraints first.\n\nWe ended up tre",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R70",
+            "source": "reddit",
+            "title": "How do you keep your AI coding rules file from turning into a stale junk drawer?",
+            "body": "How do you keep your AI coding rules file from turning into a stale junk drawer?\nAcross 375 production tickets, writing down past failures as prose guardrails kept our domain code repeat regressions at zero, yet we still lost nearly 10 percent of runs to low-level tool-calling reflexes. Every time a model updated or a long session hit context compaction, rolled-up summaries preserved the happy-path goal and quietly dropped the sharp negative constraints first.\n\nWe ended up treating our rule list like garbage-collected software instead of an append-only document: an explicit Active, Dormant, and Graduated lifecycle backed by clean-vs-loaded probes, a simple economic cutoff for moving rare traps out of prose into 15ms lints or unit tests, and reloading phase-scoped rules fresh from disk after compaction.\n\nWhat is the oldest rule still sitting in your team's agent instructions that nobody has tested in six months\u2014and have you found a clean way to retire stale ones without reintroducing old bugs?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ydoksy/how_do_you_keep_your_ai_coding_rules_file_from/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 24
+            },
+            "relevance_hint": 0.16,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Across 375 production tickets, writing down past failures as prose guardrails kept our domain code repeat regressions at zero, yet we still lost nearly 10 percent of runs to low-level tool-calling reflexes. Every time a model updated or a long session hit context compaction, rolled-up summaries preserved the happy-path goal and quietly dropped the sharp negative constraints first.\n\nWe ended up tre",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 55,
+            "source_quality": 0.6,
+            "local_rank_score": 0.436
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Run Qwen4 8bit 1M 150 5000",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "Run Qwen4 8bit 1M 150 5000",
+        "seed_score": 42.0,
+        "summary": "Yes, catchy title, I know, don't hate me :) This is achieved using EXL3 quantization. ProCreations made these amazing quants, 4.5bpw has KLD below the official FP8, the 3bpw is very close, stil better than NVFP4.\n\n| Model | Size | Agentic KLD \u2193 | Coding KLD \u2193 | Math KLD \u2193 | General KLD \u2193 | LongCtx 8K KLD \u2193 | Mean KLD \u2193 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| BF16 (Reference) | 113.7",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R43",
+            "source": "reddit",
+            "title": "Run Qwen4, \"8bit quality\", 1M context, 150 decode, 5000 prefill, on ONE 7900xtx. 7300 tk/s with two. keep 80t/s @ 700k context.",
+            "body": "Run Qwen4, \"8bit quality\", 1M context, 150 decode, 5000 prefill, on ONE 7900xtx. 7300 tk/s with two. keep 80t/s @ 700k context.\nYes, catchy title, I know, don't hate me :) This is achieved using EXL3 quantization. ProCreations made these amazing quants, 4.5bpw has KLD below the official FP8, the 3bpw is very close, stil better than NVFP4.\n\n| Model | Size | Agentic KLD \u2193 | Coding KLD \u2193 | Math KLD \u2193 | General KLD \u2193 | LongCtx 8K KLD \u2193 | Mean KLD \u2193 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| BF16 (Reference) | 113.7 GB | 0.00000 | 0.00000 | 0.00000 | 0.00000 | 0.00000 | 0.00000 |\n| Official FP8 | 60.2 GB | 0.01487 | 0.01617 | 0.01253 | 0.04396 | 0.01056 | 0.02188 |\n|NVFP4 | 46.9 GB | 0.02920 |0.03105 | 0.02366 |\t0.08090 |\t0.02084 |\t0.04120\n| EXL3 3.05bpw | 33.00 GB | 0.02018 | 0.02207 | 0.01749 | 0.08008 | 0.01451 | 0.03495 |\n| EXL3 4.5bpw | 39.02 GB | 0.01220 | 0.01355 | 0.01043 | 0.05079 | 0.00881 | 0.02174 |\n\n4.5bpw download here: https://huggingface.co/ProCreations/Qwen4-35B-A3B-EXL3-4.5bpw\n3bpw download here: https://huggingface.co/ProCreations/Qwen4-35B-A3B-EXL3-3.05bpw\n\nspeeds:\n# Strata EXL3 AMD \u2014 Qwen4-35B-A3B\n\nHardware: 1\u20132\u00d7 AMD RX 7900 XTX 24 GB + Ryzen 9 7950X + DDR5.\n\n### Token Generation\n\n| Benchmark | 1 GPU | 2 GPUs |\n|---|---:|---:|\n| Coding \u00b7 3.19 bpw | 155.1 tok/s | \u2014 |\n| Coding \u00b7 4.62 bpw | 143.5 tok/s | **157.0 tok/s** |\n| Prose \u00b7 3.19 bpw | 140.8 tok/s | \u2014 |\n| Prose \u00b7 4.62 bpw | 121.6 tok/s | **127.0 tok/s** |\n\n### Prompt Processing \u2014 3.19 bpw\n\n| Prompt size | 1 GPU | 2 GPUs |\n|---|---:|---:|\n| 8K | 5,119 tok/s | 5,542 tok/s |\n| 16K | 4,969 tok/s | 6,390 tok/s |\n| 32K | \u2014 | 7,074 tok/s |\n| 60K | \u2014 | **7,299 tok/s** |\n\n### Prompt Processing \u2014 4.62 bpw\n\n| Prompt size | 1 GPU | 2 GPUs |\n|---|---:|---:|\n| 8K | 4,798 tok/s | 5,518 tok/s |\n| 16K | 4,647 tok/s | 6,319 tok/s |\n| 32K | \u2014 | 7,009 tok/s |\n| 60K | \u2014 | **7,253 tok/s** |\n\n### Long-Context Generation \u2014 Single GPU, 1M FP16 KV Cache\n\n| Filled context | 3.19 bpw | 4.62 bpw |\n|---|---:|---:|\n| ~0K | 139.0 tok/s | 124.7 tok/s |\n| 64K | 120.9 tok/s | 107.7 tok/s |\n| 128K | 109.8 tok/s | 105.0 tok/s |\n| 512K | 91.5 tok/s | 85.3 tok/s |\n| 700K | **82.8 tok/s** | **77.9 tok/s** |\n\n**Benchmark notes:**\n\n- average speeds, excluding warmup.\n- Single-GPU standard benchmarks use Q8_0 KV cache (232K capacity at 3.19 bpw, 256K at 4.62 bpw).\n- Long-context tests use FP16 KV cache, with 128K resident in VRAM and RAM-backed cache.\n- 1M context capacity\n- Dual-GPU setup: PCIe 4.0 x16 + x4.\n- New asynchronous prefill pipeline: up to +64% throughput, optional on 2 GPU with --peer-prefill-pipe\n\n**GitHub:** https://github.com/nasone32/Strata-EXL3-fork\n\nhow to setup? point your agent to\nhttps://github.com/nasone32/Strata-EXL3-fork/blob/amd-exl3-community/docs/AI_SETUP_EXL3_AMD.md\n\n---\nQ) How prefill works on 2 gpus with --peer-prefill-pipe? \n- it works similarly as tensor split. but during decode it works back again as expert parallel.\n\nQ) How can 1M context fit? \n- it's using your system RAM, 20gb RAM are needed for 1M KV cache in bf16. thanks to Qwen QSA attention only the relevant tokens are streamed from the KV cache so speed remains very high. a 128k KV cache is kept in VRAM anyway (can be reduced to 64k optionally).",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydrqyz/run_qwen4_8bit_quality_1m_context_150_decode_5000/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 17,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Yes, catchy title, I know, don't hate me :) This is achieved using EXL3 quantization. ProCreations made these amazing quants, 4.5bpw has KLD below the official FP8, the 3bpw is very close, stil better than NVFP4.\n\n| Model | Size | Agentic KLD \u2193 | Coding KLD \u2193 | Math KLD \u2193 | General KLD \u2193 | LongCtx 8K KLD \u2193 | Mean KLD \u2193 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| BF16 (Reference) | 113.7",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 68,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29300000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "WhatsApp Gemini DroidRun AutoGLM Ordering Sending",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 18
+        }
+      },
+      "nomination": {
+        "name": "WhatsApp Gemini DroidRun AutoGLM Ordering Sending",
+        "seed_score": 42.0,
+        "summary": "I don't mean a cloud phone or a demo. I mean your real phone, with your bank app and WhatsApp on it. Gemini does a version of this now, and there are open-source ones like DroidRun and AutoGLM.\n\nI keep going back and forth on it. Ordering food, sure. Sending messages as me, probably not. Anything involving money, I have no idea.\n\nHas anyone tried any of these? do they work properly?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R57",
+            "source": "reddit",
+            "title": "Would you let an agent use the apps on your actual phone?",
+            "body": "Would you let an agent use the apps on your actual phone?\nI don't mean a cloud phone or a demo. I mean your real phone, with your bank app and WhatsApp on it. Gemini does a version of this now, and there are open-source ones like DroidRun and AutoGLM.\n\nI keep going back and forth on it. Ordering food, sure. Sending messages as me, probably not. Anything involving money, I have no idea.\n\nHas anyone tried any of these? do they work properly?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yds3sa/would_you_let_an_agent_use_the_apps_on_your/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 10,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I don't mean a cloud phone or a demo. I mean your real phone, with your bank app and WhatsApp on it. Gemini does a version of this now, and there are open-source ones like DroidRun and AutoGLM.\n\nI keep going back and forth on it. Ordering food, sure. Sending messages as me, probably not. Anything involving money, I have no idea.\n\nHas anyone tried any of these? do they work properly?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 65,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29000000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "AI acting",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "AI acting",
+        "seed_score": 34.5,
+        "summary": "I'm exploring the governance and security architecture of AI agents, particularly systems that can interact with external tools, modify data and delegate tasks to other agents.\n\nOne question keeps coming up:\n\n**How can a system reliably establish that an agent's instruction or authorization genuinely comes from the legitimate human authority?**\n\nFor example:\n\n* An agent reads a Notion document con",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R61",
+            "source": "reddit",
+            "title": "How do you prove that an AI agent is acting under genuine human authorization?",
+            "body": "How do you prove that an AI agent is acting under genuine human authorization?\nI'm exploring the governance and security architecture of AI agents, particularly systems that can interact with external tools, modify data and delegate tasks to other agents.\n\nOne question keeps coming up:\n\n**How can a system reliably establish that an agent's instruction or authorization genuinely comes from the legitimate human authority?**\n\nFor example:\n\n* An agent reads a Notion document containing an instruction attributed to a human.\n* Another AI agent may have created or modified that document.\n* The system has no independent way to establish whether the human actually approved it.\n* The agent nevertheless treats the document as authoritative.\n\nThis raises several questions:\n\n1. How do you distinguish an actual human approval from an AI-generated transcription of that approval?\n2. Should authorization be stored outside the agent's accessible workspace?\n3. How do you bind an approval to a specific action, its parameters and its intended scope?\n4. How do you handle revocation, expiration and delegation between agents?\n5. What practical architectures have you implemented or evaluated?\n\nI'm particularly interested in approaches combining deterministic authorization, human approval and independently verifiable audit trails.\n\nI'm not looking for a theoretical list of security principles. I'd appreciate concrete implementations, lessons learned, limitations and references to existing standards or projects.\n\nThanks for sharing your experience.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ydqgir/how_do_you_prove_that_an_ai_agent_is_acting_under/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm exploring the governance and security architecture of AI agents, particularly systems that can interact with external tools, modify data and delegate tasks to other agents.\n\nOne question keeps coming up:\n\n**How can a system reliably establish that an agent's instruction or authorization genuinely comes from the legitimate human authority?**\n\nFor example:\n\n* An agent reads a Notion document con",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 60,
+            "source_quality": 0.6,
+            "local_rank_score": 0.415
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Title 5 AI agents",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "Title 5 AI agents",
+        "seed_score": 33.0,
+        "summary": "**Body:**\n\nI help businesses set up AI agents. Most people make the same 5 mistakes.\n\n**1. Starting too big**  \nDon't automate a whole job. Start with one small task.\n\n**2. Skipping the plan**  \nIf you can't explain the steps, the AI can't do them. Write the steps down first.\n\n**3. No human check**  \nLet the AI do the work, but have a person review it. Trust it more over time.\n\n**4. Not tracking r",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R93",
+            "source": "reddit",
+            "title": "Title: 5 mistakes to avoid when you start using AI agents at work",
+            "body": "Title: 5 mistakes to avoid when you start using AI agents at work\n**Body:**\n\nI help businesses set up AI agents. Most people make the same 5 mistakes.\n\n**1. Starting too big**  \nDon't automate a whole job. Start with one small task.\n\n**2. Skipping the plan**  \nIf you can't explain the steps, the AI can't do them. Write the steps down first.\n\n**3. No human check**  \nLet the AI do the work, but have a person review it. Trust it more over time.\n\n**4. Not tracking results**  \nCount how much time you save and how many mistakes it makes. Otherwise you're just guessing.\n\n**5. Giving it too much access**  \nOnly give it the tools it needs. Nothing extra.\n\nTreat an AI agent like a new employee. Start small, check the work, then give it more.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ydjtkf/title_5_mistakes_to_avoid_when_you_start_using_ai/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**Body:**\n\nI help businesses set up AI agents. Most people make the same 5 mistakes.\n\n**1. Starting too big**  \nDon't automate a whole job. Start with one small task.\n\n**2. Skipping the plan**  \nIf you can't explain the steps, the AI can't do them. Write the steps down first.\n\n**3. No human check**  \nLet the AI do the work, but have a person review it. Trust it more over time.\n\n**4. Not tracking r",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 58,
+            "source_quality": 0.6,
+            "local_rank_score": 0.439
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "AI anyone",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 16
+        }
+      },
+      "nomination": {
+        "name": "AI anyone",
+        "seed_score": 28.5,
+        "summary": "how are handling situations where the agent cant do something on its own and needs a human to step in.\n\nIt could be anything  making a decision, providing missing information, helping the agent when its stuck, or even doing something in the physical world.\n\nHow are you handling this currently? How does the agent reach out to a human, get the task done, and continue with its workflow?\n\nHas anyone a",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R60",
+            "source": "reddit",
+            "title": "What do you do when your AI agent needs a human to get something done?",
+            "body": "What do you do when your AI agent needs a human to get something done?\nhow are handling situations where the agent cant do something on its own and needs a human to step in.\n\nIt could be anything  making a decision, providing missing information, helping the agent when its stuck, or even doing something in the physical world.\n\nHow are you handling this currently? How does the agent reach out to a human, get the task done, and continue with its workflow?\n\nHas anyone actually run into this problem while building or deploying agents? Would love to hear some real-world examples and how you are dealing with them.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ydroo1/what_do_you_do_when_your_ai_agent_needs_a_human/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 16
+            },
+            "relevance_hint": 0.18,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "how are handling situations where the agent cant do something on its own and needs a human to step in.\n\nIt could be anything  making a decision, providing missing information, helping the agent when its stuck, or even doing something in the physical world.\n\nHow are you handling this currently? How does the agent reach out to a human, get the task done, and continue with its workflow?\n\nHas anyone a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.40099999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Frontier 5 Terminal-Bench-Science Teams",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "Frontier 5 Terminal-Bench-Science Teams",
+        "seed_score": 24.3952,
+        "summary": "Published results on agent swarms are inconsistent. Some studies report that teams reach comparable outcomes in less time or exceed a single agent, and other reports indicate that collaboration lowers the success rate. The study here examines task structure as one possible source of the inconsistency. It asks which task properties could allow a team to outperform a single agent, and whether fronti",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R102",
+            "source": "reddit",
+            "title": "Frontier agent swarms on 5 Terminal-Bench-Science tasks. Teams were faster on parallel work, but pass rates did not reliably improve. [R]",
+            "body": "Frontier agent swarms on 5 Terminal-Bench-Science tasks. Teams were faster on parallel work, but pass rates did not reliably improve. [R]\nPublished results on agent swarms are inconsistent. Some studies report that teams reach comparable outcomes in less time or exceed a single agent, and other reports indicate that collaboration lowers the success rate. The study here examines task structure as one possible source of the inconsistency. It asks which task properties could allow a team to outperform a single agent, and whether frontier models use those properties when a team is available.\n\nThe study used the following setup.\n\n* Five Terminal-Bench-Science tasks, selected at random across a range of leaderboard pass rates.\n* Five properties hypothesized to favor a team. These are parallelizable subcomponents, method exploration, distinct roles, discovery, and ambiguity. An LLM jury (Grok 4.7, GPT-6-Luna, Gemini-4-Neon) rated each task, with manual corrections. The ratings are assessments of the task descriptions and have not been validated as predictions.\n* Teams of 4 and 8 agents on Harbor, with a shared sandbox and a message channel. No roles were assigned.\n* GPT-6-Astra (Codex) and Opus 5.5 (Claude Code) at medium reasoning effort. Each configuration had 5 trials. Spin glass had no eight-agent runs.\n\nResults are reported as passes out of 5 trials, with 1, 4, and 8 agents.\n\n* Spin glass. GPT-6-Astra 5, 5, n/a. Opus 5.5 5, 5, n/a.\n* Inelastic materials. GPT-6-Astra 5, 5, 5. Opus 5.5 0, 2, 1.\n* Stereo DEM. GPT-6-Astra 2, 4, 5. Opus 5.5 3, 2, 1.\n* Nanoindentation. GPT-6-Astra 0, 0, 0. Opus 5.5 2, 1, 2.\n* CMB cross-inference. GPT-6-Astra 0, 2, 2. Opus 5.5 0, 0, 0.\n\nParallel decomposition reduced wall-clock time. On spin glass, Opus teams averaged about 110 minutes against 314 for a single agent, with matching pass rates. GPT-6-Astra times were similar with and without a team (about 4.4 and 5.2 minutes).\n\nTranscript review showed differences in behavior that align with the outcomes. On Stereo DEM, the passing GPT-6-Astra teams continued to evaluate candidate alignments on data not used to fit them. The failing Opus teams stopped once the result appeared physically plausible. On inelastic materials, Opus teams assigned labels to whole groups of materials at once, so a single incorrect label affected six materials. GPT-6-Astra teams inspected individual files and discussed ambiguous labels. On nanoindentation, teams calibrated once and assigned one sample to each agent, with no independent verification step. Nine of 10 failing Opus runs and every GPT-6-Astra run missed the same creep correction.\n\nThe main finding is that frontier agent swarms did not demonstrate the use of these properties to gain an edge over single agents. Tasks that combined several properties remained difficult. Given the sample sizes, the observed differences appear to track team behaviors such as verification and continued exploration more closely than team size.",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ycytkw/frontier_agent_swarms_on_5_terminalbenchscience/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 19,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Published results on agent swarms are inconsistent. Some studies report that teams reach comparable outcomes in less time or exceed a single agent, and other reports indicate that collaboration lowers the success rate. The study here examines task structure as one possible source of the inconsistency. It asks which task properties could allow a team to outperform a single agent, and whether fronti",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.16,
+            "freshness": 10,
+            "engagement_score": 59,
+            "source_quality": 0.6,
+            "local_rank_score": 0.188
+          }
+        ]
+      }
+    }
+  ]
+}

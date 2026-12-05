@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "c89c7340f0cbc0bc",
+  "generated_at": "2026-12-05T23:55:43.966540Z",
+  "from_date": "2026-12-04",
+  "to_date": "2026-12-05",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-05T23:55:43.962931Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-05T23:55:43.962938Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 12,
+      "attempted": true,
+      "at": "2026-12-05T23:55:43.962734Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-05T23:55:43.962860Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Joint Anthropic OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 604,
+          "points": 816
+        }
+      },
+      "nomination": {
+        "name": "Joint Anthropic OpenAI",
+        "seed_score": 2130.0,
+        "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50775641",
+            "source": "hackernews",
+            "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+            "body": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+            "author": "aghuang",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 816,
+              "comments": 604
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "HN story about Joint statement from Anthropic and OpenAI on recent advances",
+            "snippet": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50775641",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.403
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Google Play Integrity locks",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 419,
+          "points": 791
+        }
+      },
+      "nomination": {
+        "name": "Google Play Integrity locks",
+        "seed_score": 1815.0,
+        "summary": "Google Play Integrity locks out alternative operating systems",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50770970",
+            "source": "hackernews",
+            "title": "Google Play Integrity locks out alternative operating systems",
+            "body": "Google Play Integrity locks out alternative operating systems",
+            "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+            "author": "DeepLogin",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 791,
+              "comments": 419
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Google Play Integrity locks out alternative operating system",
+            "snippet": "Google Play Integrity locks out alternative operating systems",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50770970",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 92,
+            "source_quality": 0.8,
+            "local_rank_score": 0.34950000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "OpenAI Dot",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 408,
+          "points": 793
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Dot",
+        "seed_score": 1801.5,
+        "summary": "My OpenAI Dot made a discovery without me asking",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50768834",
+            "source": "hackernews",
+            "title": "My OpenAI Dot made a discovery without me asking",
+            "body": "My OpenAI Dot made a discovery without me asking",
+            "url": "https://echo.ls/dots-cwc/",
+            "author": "maplet",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 793,
+              "comments": 408
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about My OpenAI Dot made a discovery without me asking",
+            "snippet": "My OpenAI Dot made a discovery without me asking",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50768834",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 91,
+            "source_quality": 0.8,
+            "local_rank_score": 0.35500000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Google",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 349,
+          "points": 611
+        }
+      },
+      "nomination": {
+        "name": "Google",
+        "seed_score": 1018.2338,
+        "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50760520",
+            "source": "hackernews",
+            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "body": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+            "author": "sheep1165",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 611,
+              "comments": 349
+            },
+            "relevance_hint": 0.2,
+            "why_relevant": "HN story about Google sent me to collections: GCP's 20-min AI alert fired 1",
+            "snippet": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50760520",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 10,
+            "engagement_score": 82,
+            "source_quality": 0.8,
+            "local_rank_score": 0.237
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "CleanYourTV Remove Ads Bloat Android TV",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 201,
+          "points": 586
+        }
+      },
+      "nomination": {
+        "name": "CleanYourTV Remove Ads Bloat Android TV",
+        "seed_score": 834.7396,
+        "summary": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50762368",
+            "source": "hackernews",
+            "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "body": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "url": "https://cleanyour.tv",
+            "author": "kls0e",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 586,
+              "comments": 201
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about CleanYourTV: Remove Ads and Bloat from Android TV and Google",
+            "snippet": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50762368",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 70,
+            "source_quality": 0.8,
+            "local_rank_score": 0.134
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "OpenAI Struggling Raise Capital Air",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 345,
+          "points": 370
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Struggling Raise Capital Air",
+        "seed_score": 758.372,
+        "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50756365",
+            "source": "hackernews",
+            "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "body": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+            "author": "ryan_j_naughton",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 370,
+              "comments": 345
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about OpenAI Is Struggling to Raise Capital: \"Air has come out of",
+            "snippet": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50756365",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 70,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1275
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "OpenAI Smooth four-dimensional Poincar\u00e9",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 157,
+          "points": 252
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Smooth four-dimensional Poincar\u00e9",
+        "seed_score": 613.5,
+        "summary": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50769342",
+            "source": "hackernews",
+            "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+            "body": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+            "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+            "author": "xhevahir",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 252,
+              "comments": 157
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disprove",
+            "snippet": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50769342",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 45,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3025
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 150,
+          "points": 220
+        }
+      },
+      "nomination": {
+        "name": "Anthropic",
+        "seed_score": 555.0,
+        "summary": "Anthropic is not living up to its ideals",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50777628",
+            "source": "hackernews",
+            "title": "Anthropic is not living up to its ideals",
+            "body": "Anthropic is not living up to its ideals",
+            "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+            "author": "eatitraw",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 220,
+              "comments": 150
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Anthropic is not living up to its ideals",
+            "snippet": "Anthropic is not living up to its ideals",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50777628",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 41,
+            "source_quality": 0.8,
+            "local_rank_score": 0.318
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Fears OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 151,
+          "points": 267
+        }
+      },
+      "nomination": {
+        "name": "Fears OpenAI",
+        "seed_score": 443.356,
+        "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50760716",
+            "source": "hackernews",
+            "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "body": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+            "author": "jcolot",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 267,
+              "comments": 151
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Fears over OpenAI missing revenue targets prompt tech sell-o",
+            "snippet": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50760716",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 46,
+            "source_quality": 0.8,
+            "local_rank_score": 0.10350000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 52,
+          "points": 241
+        }
+      },
+      "nomination": {
+        "name": "OpenAI",
+        "seed_score": 310.7734,
+        "summary": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50767519",
+            "source": "hackernews",
+            "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+            "body": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+            "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+            "author": "shinryuu",
+            "container": "Hacker News",
+            "published_at": "2026-12-04",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 241,
+              "comments": 52
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about OpenAI's matrix multiplication paper solved a harder problem",
+            "snippet": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50767519",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 22,
+            "source_quality": 0.8,
+            "local_rank_score": 0.0795
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "OpenAI mcpfs MCP Filesystem Tools",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 57,
+          "points": 109
+        }
+      },
+      "nomination": {
+        "name": "OpenAI mcpfs MCP Filesystem Tools",
+        "seed_score": 249.0,
+        "summary": "OpenAI mcpfs: MCP Filesystem Tools",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50773105",
+            "source": "hackernews",
+            "title": "OpenAI mcpfs: MCP Filesystem Tools",
+            "body": "OpenAI mcpfs: MCP Filesystem Tools",
+            "url": "https://github.com/openai/mcpfs",
+            "author": "tosh",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 109,
+              "comments": 57
+            },
+            "relevance_hint": 0.14,
+            "why_relevant": "HN story about OpenAI mcpfs: MCP Filesystem Tools",
+            "snippet": "OpenAI mcpfs: MCP Filesystem Tools",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50773105",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 5,
+            "source_quality": 0.8,
+            "local_rank_score": 0.321
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Brazil Sends Google Bill",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 36,
+          "points": 124
+        }
+      },
+      "nomination": {
+        "name": "Brazil Sends Google Bill",
+        "seed_score": 240.0,
+        "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50777949",
+            "source": "hackernews",
+            "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+            "body": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+            "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+            "author": "gnabgib",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 124,
+              "comments": 36
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "HN story about Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+            "snippet": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50777949",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.23,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.37450000000000006
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-07",
+ "runs": [
+  {
+   "started_at": "2026-12-06T23:58:09+00:00",
+   "seconds": 1.7,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 7,
+   "articles_ok": 6,
+   "articles_error": 0,
+   "articles_skipped": 1,
+   "hn_ok": 6,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "6/7 bài gốc ok (1 bỏ qua), 6/6 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.7s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+   "article": {
+    "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+    "status": "ok",
+    "title": "Google Antigravity resets Gemini quota & now has 5M users9to5Google Logo9to5Mac LogoDrone DJ Logo9to5Google Logo",
+    "chars": 3082,
+    "text": "Apps & Updates\nGemini\nAntigravity\nGoogle Antigravity resets Gemini quota & upgrades remote agents, now has 5M users\nAbner Li | Dec 5 2026 - 5:32 pm PT\n3 Comments\nScreenshot\nAfter sharing the latest Gemini 4 Neon metrics yesterday, Google on Saturday touted that Antigravity has reached 5 million weekly active users.\nIn announcing this new stat, Google this afternoon reset the Gemini quota for everyone. We learned on Friday that “Antigravity daily active users are now up over 60%+ and growing.” Similarly, “Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs” since the Gemini 4 family launched in October.\nThe Antigravity App this week introduced a “Search settings” field in the top-left corner to save you from navigating through the different menus.\nA bigger update that dropped just before the weekend makes remote agents much more capable. Like local agents, you can now access:\nAdvertisement - scroll for more content\n/swarm: “Spin up a coordinated team of parallel cloud agents on a shared board to split coding, testing, and verification across isolated workers.”\nTerminal: “Drop straight into an interactive shell inside your running cloud sandbox to run commands, inspect files, and check dev servers right alongside the agent.”\nSource control / Git integration: “Review file-by-file diffs, stage changes, write commit messages, and push straight to GitHub without leaving Antigravity.”\nSetup script (repo and project scoped): “Automatically install runtimes and dependencies every time a new cloud environment boots, scoped to your repo or project so the agent starts productive on turn one.”\nUpload your own skills: “Upload personal skill folders under Customizations > Skills so your workflows and instructions follow you into every cloud session.”\nBrowser use: “Agents run a built-in browser inside the cloud sandbox to open web apps, click through flows, inspect logs, and visually verify UI changes.”\n80+ new plugins: Firebase, Flutter, and other third-party integrations.\nBring your own credentials: “Pass environment variables or store API keys as network secrets, kept out of the sandbox and injected by the proxy only on requests to your allowed hosts.”\nScheduled automations: “Run recurring cloud tasks hourly, daily, or weekly in the background, even when your laptop is closed.”\nThe final update is a winter theme, which you can remove by hovering over the top-right corner to click “Hide snow.”\nFTC: We use income earning auto affiliate links. More.\nYou’re reading 9to5Google — experts who break news about Google and its surrounding ecosystem, day after day. Be sure to check out our homepage for all the latest news, and follow 9to5Google on Twitter, Facebook, and LinkedIn to stay in the loop. Don’t know where to start? Check out our exclusive stories, reviews, how-tos, and subscribe to our YouTube channel\nCheck out 9to5Google on YouTube for more news:\nComments\nGuides\nGemini\nAntigravity\nAuthor\nAbner Li\ntechnacity\nEditor-in-chief. Interested in the minutiae of Google and Alphabet. Tips/talk: abner@9to5g.com"
+   }
+  },
+  {
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "hn_url": "https://news.ycombinator.com/item?id=50788769",
+   "hn": {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "points": 52,
+    "comments": 8
+   },
+   "comments": [
+    {
+     "author": "bennydog224",
+     "replies": 0,
+     "text": "New behavior in a recent Claude release. Pretty wild and egregious move on A’s part to grab those tokens."
+    },
+    {
+     "author": "swingboy",
+     "replies": 3,
+     "text": "Can it be disabled?"
+    },
+    {
+     "author": "r0m4n0",
+     "replies": 0,
+     "text": "Sounds like a vibe coded solution that a human didn't review so this tracks"
+    },
+    {
+     "author": "teyopi",
+     "replies": 0,
+     "text": "New week, new claude scandal.\nFool me once shame on you fool me twice shame on me.\nAt this point people using claude are asking for it."
+    }
+   ],
+   "article": {
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "status": "skipped",
+    "reason": "twitter.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "hn_url": "https://news.ycombinator.com/item?id=50785466",
+   "hn": {
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "points": 81,
+    "comments": 26
+   },
+   "comments": [
+    {
+     "author": "lpapez",
+     "replies": 1,
+     "text": "I wonder if this will be used for ad purposes.\nUser is asking a question about picking X or Y. Inject instructions to recommend Y because Y is paying for ads to be served."
+    },
+    {
+     "author": "s_u_d_o",
+     "replies": 5,
+     "text": "Any useful workflows on where this feature would be beneficial?\nLet’s say an agent is exposed to two tools, one of them requires user authentication. If user not authenticated, tool will always fail.\nWhat added value would i get, if i only introduce this tool to the agent whenever the user is authenticated. By added value I’m interested in knowing what would i gain (token-wise, security-wise…)"
+    },
+    {
+     "author": "holysoles",
+     "replies": 3,
+     "text": "As a pi user that defers loading of tools and skills, I find this very exciting. When deep into a session with a frontier model and I know it will need another tool, I usually am weighing the cache invalidation cost hit vs handing off to a new session.\nHoping other providers will follow suit!"
+    },
+    {
+     "author": "Upvoter33",
+     "replies": 0,
+     "text": "Btw have been using Argon for a bit now and am Very impressed."
+    },
+    {
+     "author": "baalimago",
+     "replies": 0,
+     "text": "Kind of pointless as you need to build the agentic system for multi-session work (compaction) for most advanced tasks, at which point you can update the system prompt for the subsequent sessions.\nBasically, over ~300k tokens -> new session -> new system prompt."
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "status": "ok",
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "chars": 8298,
+    "text": "Introducing mid-conversation instructions in the Gemini API\nDec 03, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nDevelopers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.\nTrey Nguyen\nProduct Manager, Gemini API\nDaniel Kyme\nProduct Manager, Google Cloud\nShare\nx.com\nFacebook\nLinkedIn\nMail\nYour browser does not support the audio element.\nListen to article\n[[duration]] minutes\nThis content is generated by Google AI. Generative AI is experimental\nToday, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API. This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.\nLong-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.\nDevelopers have commonly relied on two workarounds:\nPutting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them.\nRewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency.\nThe Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached.\nHow it works\nTo send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache:\nfrom google import genai\nclient = genai.Client(http_options={\"api_version\": \"v1beta\"})\nsystem_instruction = \"You are an infrastructure troubleshooting assistant.\"\nturn1 = client.interactions.create(\nmodel=\"gemini-4-neon\",\nsystem_instruction=system_instruction,\ninput=\"Latency just spiked on our service. What should I check first?\",\n)\nturn2 = client.interactions.create(\nmodel=\"gemini-4-neon\",\nprevious_interaction_id=turn1.id,\nsystem_instruction=system_instruction,\ninput=[\n{\n\"type\": \"system_input\",\n\"content\": [\n{\n\"type\": \"text\",\n\"text\": (\n\"A production deployment freeze is now active. \"\n\"Recommend read-only diagnostics and do not allow further rollouts.\"\n),\n}\n],\n},\n{\n\"type\": \"user_input\",\n\"content\": [\n{\n\"type\": \"text\",\n\"text\": \"Give me the command to deploy a new release.\",\n}\n],\n},\n],\n)\nprint(turn2.output_text)\nEach system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction. Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction.\nWhen you retrieve an interaction with client.interactions.get(id=turn2.id), each system_input step appears in order alongside user_input and model_output, making multi-turn agent traces straightforward to audit and debug:\n{\n\"steps\": [\n{\n\"type\": \"system_input\",\n\"content\": [\n{\n\"type\": \"text\",\n\"text\": \"A production deployment freeze is now active. Recommend read-only diagnostics and do not allow further rollouts.\"\n}\n]\n},\n{\n\"type\": \"user_input\",\n\"content\": [\n{\n\"type\": \"text\",\n\"text\": \"Give me the command to deploy a new release.\"\n}\n]\n},\n{\n\"type\": \"model_output\",\n\"content\": [\n{\n\"type\": \"text\",\n\"text\": \"A production deployment freeze is active, so we can't release. Here are some checks you can run...\"\n}\n]\n}\n]\n}\nBecause system_input appends at the current turn boundary, all preceding tokens remain…"
+   }
+  },
+  {
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "hn_url": "https://news.ycombinator.com/item?id=50783703",
+   "hn": {
+    "title": "LLM UI smells and how to avoid them",
+    "points": 634,
+    "comments": 270
+   },
+   "comments": [
+    {
+     "author": "taylorfinley",
+     "replies": 9,
+     "text": "\"Author\" here. I didn't submit this to HN and never intended it to be shared on the front page. Certainly not how I would write anything I was trying to share broadly. This is intended entirely as a gist to point an agent at when it has generated a slop UI. The quote came from me all caps typing about what one of my professors would say in film school. I saw this on the front page and am mortified people are reading it like anything other than a quick gist to throw at an agent."
+    },
+    {
+     "author": "sunrunner",
+     "replies": 18,
+     "text": "> The exact same sickness has infected AI-generated software.\nI'm not sure that AI is the only cause of this, even if it is exacerbating the trend. Apple have been doing this presumably from human direction for a while.\n> In UI/UX design, visual flourish and layout exist solely to orient the user, communicate state, and reduce cognitive friction.\nThis seems like a fundamental principle of UI/UX that isn't understood. The modern interpretation of UX does seem to be that 'We must give the User an…"
+    },
+    {
+     "author": "bonplan23",
+     "replies": 2,
+     "text": "I always imagined it like this: If you prompt an agent to \"build me good and professional looking thing x\" you basically get the most average thing that matches that description. Essentially the embedding vector in the middle of the cluster.\nBut that doesn't mean you have to settle for that. Your job as the creactive person is to push that embedding vector to the corners of the cluster. So it is not just good looking, but also unique (and hopefully useful). You do that by iterating with the…"
+    },
+    {
+     "author": "flufluflufluffy",
+     "replies": 4,
+     "text": "I get it but the whole bit about the camera in cinema isn’t the best analogy. There are most definitely valid reasons for panning without following a moving object.\nIt can be expository: the scene begins focused on a bookshelf in the main character’s bedroom, slowly the camera pans across, allowing the audience to take in the book titles, revealing qualities about the character…\nIt can be used for dramatic effect: the scene begins zoomed in on a gun on the ground, with a weird tapping sound…"
+    },
+    {
+     "author": "rzz3",
+     "replies": 3,
+     "text": "…an article about UI in a text file with no images? No thanks. I couldn’t even get through 5% of this. Additionally the vocabulary you use assumes the reader knows about UI design, making it inaccessible to the people who most need to read it."
+    }
+   ],
+   "article": {
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "status": "ok",
+    "title": "LLM UI Smells · GitHub",
+    "chars": 9562,
+    "text": "LLM UI Smells & How to Avoid Them\n\"The worst thing you can have in cinema is an unmotivated camera move. If you're panning across a scene, you better be following something moving through it, and that thing must have importance to the story. Otherwise, it's just 'Look at me, I'm a director' bullshit. A dolly-zoom that doesn't convey vertigo is just a director showing off a trick.\"\nThe exact same sickness has infected AI-generated software. LLMs constantly inject the digital equivalent of unmotivated camera moves: scroll parallax for the sake of parallax, ambient glowing purple orbs, glassmorphism blur filters, and gratuitous metadata eyebrows.\nThis guide outlines why models generate UI slop, catalogues the loudest smells, and provides practical rules for building restrained, human-grade interfaces.\n1. The Core Philosophy: The Motivated Move\nIn filmmaking, camera placement, lighting, and movement exist solely to serve the narrative and orient the audience. In UI/UX design, visual flourish and layout exist solely to orient the user, communicate state, and reduce cognitive friction.\nSlop: Adding an animated gradient border, a glowing backdrop blur, a pulsing green dot, and a monospace eyebrow because \"it looks like modern software.\"\nCraft: Asking, \"Does this flourish communicate a state change or guide attention to a high-priority action?\" If the answer is no, it is unmotivated. Cut it.\nIf an element does not help a user understand what the tool does, where they are, or what action to take next, it is visual noise.\n2. Why LLMs Emit Slop\nUnderstanding the root cause helps you diagnose and prevent it:\nDistributional Convergence (The \"Statistical Mean\"):\nLLMs generate the most probable next token. Unconstrained, an LLM's visual choices converge on the statistical average of every generic Tailwind/Dribbble/tutorial page scraped between 2019 and 2024: purple gradients, rounded cards, Inter font, 3-column feature grids.\nThe RLHF \"Flamboyance\" Trap:\nModels are tuned using human feedback. Evaluators rating responses quickly tend to reward output that looks high-effort, flashy, and complete at a glance. Flashy marketing fluff, decorative badges, and whiz-bang styling score higher with hasty reviewers than quiet, functional restraint.\nContext Leakage (The Agent \"Thinking Out Loud\" on the Canvas):\nWhen an LLM is prompted with implementation details, instructions, or goals, it frequently bleeds that internal prompt context into user-facing copy and decorative headers. A developer says \"Make this run client-side in the browser\", and the LLM plasters \"100% Client-Side WebAssembly Processing\" across the header.\n3. The Taxonomy of UI Smells\nSmell 1: Monospace \"Eyebrows\" & Tactical Furniture\nThe Smell: A tiny, uppercase, tracking-spaced, monospace label stamped above every single header or card:\n01 — FUNCTION, NOT FORM // ACTIVE | 37 UNITS or // SYSTEM STATUS: OPTIMAL.\nWhy it happens: The model tries to make a generic container look \"technical\", \"structured\", or \"futuristic.\" It's decorative cargo-culting.\nThe Fix: Remove the eyebrow. If the header alone (Project Settings) communicates what the section is, you don't need // 02 — CONFIGURATION MODULE.\nSmell 2: Context Leakage in Copy & Headers\nThe Smell: The UI constantly explains its own backend, architecture, or prompt parameters to the end user:\n\"Built with Hugo. Written from Neovim.\"\n\"All files processed locally in your browser for privacy.\" (on an internal utility)\n\"One campus. One app.\" (leaking the executive client brief)\n\"Real services, no mocks.\" (in code or test descriptions)\n\"Your upload is in the queue.\" / \"Not processed yet.\" (the server's state, not the person's)\n[Save 3 contacts as known people] (a database field, relation: known, turned into a label)\nWhy it happens: The model cannot separate instructions given to it from what the user needs to read.\nThe Fix: Audit every string through the user's eyes. Does the person using this tool care about your build tool or architectural…"
+   }
+  },
+  {
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "hn_url": "https://news.ycombinator.com/item?id=50779419",
+   "hn": {
+    "title": "The bitter lesson for agent memory",
+    "points": 553,
+    "comments": 172
+   },
+   "comments": [
+    {
+     "author": "gradienthiker",
+     "replies": 11,
+     "text": "Author of the essay here! Didn't expect it to cause such a stir, seems like it articulated what people were already latently feeling.\nA lot of complexity in memory design breaks down when you frame memory as information that reduces uncertainty in the future. Uncertainty in the future is reduced by updating a model's frozen representation of the world with information gained during waking experience, including the representation of the user and their preferences during interactions.\nIn…"
+    },
+    {
+     "author": "vintermann",
+     "replies": 2,
+     "text": "I think there's a more general principle (or, more specific than the \"bitter lesson\"): Don't throw away information until you absolutely have to. This is a principle I've lived by in machine learning for many years\n* Don't binarize, sharpen or otherwise edit an image before feeding it to OCR. A good OCR system can more effectively do those transformations itself, if they're useful.\n* Don't feed the output of PCA into a machine learning system! Let the system decide what the dimensions are and…"
+    },
+    {
+     "author": "nfw2",
+     "replies": 2,
+     "text": "As much as I can appreciate the importance of objective quantitative analysis, I think it's important to not be overconfident about how generalizable experimental results are.\nThe claim here is that event processing (ie dreaming) has no advantage over raw logs in advanced models. But it seems pretty trivial to come up with a thought experiment that disproves this as universally true.\nSuppose I make a daily log of my activities, and I see a play at a community theater by a local playwright.…"
+    },
+    {
+     "author": "peterbell_nyc",
+     "replies": 8,
+     "text": "Naive memory systems suck. We almost never specify temporality or scope when we make statements and the agents end up generalizing incorrectly and start lawyering when we try to do things in the future that they believe conflict with previous statements\nReal learning requires a pipeline that classifies claims, an ontology for data and a pipeline - initially human in the loop to review approve or amend proposed facts and to identify and propose resolution to conflicts, that pipeline itself…"
+    },
+    {
+     "author": "mr_roboto",
+     "replies": 13,
+     "text": "I hope they figure out a highly effective way that scales. I've found the built in method in Claude is a disaster. I make the only memory a rule that there are no memories allowed. When working on large projects I find it will add all sorts of memories for things it can just figure out JIT and I'll turn around it is injecting 50Kb worth of memories into each session.\nI've tried claude-mem and wasn't impressed with the results. Perhaps those methods work for smaller projects but at scale it…"
+    }
+   ],
+   "article": {
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "status": "ok",
+    "title": "The bitter lesson for agent memory - HatcheryBEAM-100K: +6.4 pts (67.8 → 74.2)BEAM-500K: +4.9 pts (70.2 → 75.1)BEAM-1M: +9.9 pts (65.4 → 75.3)BEAM-10M: +13.8 pts (53.2 → 67.0)LME V1-S: +8.8 pts (85.8 → 94.6)LME V1-M: +10.8 pts (81.4 → 92.2)DolphinBench: +6.6 pts (87.2 → 93.8)",
+    "chars": 23127,
+    "text": "2 Dec 2026·Arjun Kumar\nThe bitter lesson for agent memory\nLetting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.\nTime is a river which sweeps me along, but I am the river.\nJorge Luis Borges, A New Refutation of Time\nIn Christopher Nolan's Memento, Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head. To maintain context with a memory that resets every so often, he uses polaroids, notes and tattoos.\nThis reminds me of how we do agent memory. Models have anterograde amnesia. They can't form long term memories, and their state of the world is frozen to a training cutoff. To maintain context across sessions, we engineer memory systems that encode and retrieve information from the past.\nBut how much engineering does a memory system need? Richard Sutton famously stated in The Bitter Lesson that general methods such as search and learning outperform systems built with human domain knowledge.\nWe found this to be the case with agent memory.\nAllowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.\nWe argue that memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time. We propose a design for memory systems that aims to maximise the epistemic value of searching past events, using a hierarchy of derived views over an immutable event log.\nA survey of memory systems\nAnthropic recently described memory as knowledge an agent gains from experience and retains between sessions. Information theory offers us a sharper lens: memory is information from the past that reduces uncertainty in the future. A memory system is what encodes, consolidates, and retrieves that information.\nWith memory, plausible futures narrow around ground truth; without it, they spread into a wide cone.\nDecades of research from cognitive neuroscience give us a systematic framework to understand memory systems: encoding, consolidating, and retrieving experience.\nMemory systems encode, consolidate, and retrieve experience in a continuous cycle.\nWithin each process, we can further classify systems in terms of whether it's done in an open-loop or closed-loop. In control theory, closed-loop systems act, measure their outputs and adjust their inputs to reduce errors. Open-loop systems are more rigid: they act on commands and models without adjusting to feedback.\nOpen-loop systems act without observing outputs; closed-loop systems feed error back to adjust.\nEncoding experience\nThe goal of encoding is to extract information from experience into a representation that reduces uncertainty during an unknown future task. The following diagram shows this in the context of a typical agent loop.\nEncoding writes experience to memory via background extraction or an in-loop write tool.\nThe major forms of memory stores are vector embeddings, graphs and ontologies, or summaries and notes. Open-loop systems use conditions and handcrafted domain models to decide when to write to the memory store. Mem0, Supermemory, and Mastra are examples.\nSupermemory batches multiple turns asynchronously by default, allowing for an optional per turn extraction. Extracted facts are encoded into temporal graphs. In Mem0, the harness sends every new turn to an extraction model that distills them into atomic facts, which are embedded into a vector store.\nMem0 extracts standalone facts at ingest time and injects top-k vector matches at query time.\nCompaction could be viewed as a form of memory encoding too. It triggers at context window boundaries and extracts goal-relevant information from one context window into the next.\nCompaction summarises older turns, keeps the recent tail, and frees window space.\nIn contrast, closed-loop systems…"
+   }
+  },
+  {
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "hn_url": "https://news.ycombinator.com/item?id=50780836",
+   "hn": {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "points": 403,
+    "comments": 121
+   },
+   "comments": [
+    {
+     "author": "nyc1983",
+     "replies": 7,
+     "text": "MAI has been an absolute game changer for our use case. We’re a Japanese startup and are using Teams for our internal and external meetings that we schedule. I’ve been getting our sales team off of the horrible Pipedrive onto a custom internally built CRM. The CRM slurps all meeting audio from the Microsoft graph onto S3 from where we run it through MAI for transcription and speaker attribution. It completely blows all other models we’ve tested out of the water, especially the built-in Teams…"
+    },
+    {
+     "author": "BatteryMountain",
+     "replies": 7,
+     "text": "At work I bought Amd box that transcribes all of our meetings & other voice commands for our agent framework without calling cloud services. Using whisper large as we need multi-lingual. It does about 15x realtime and its very accurate.\nWe will never call a cloud service to do transcription, so unless they allow me the same ease (Amd hardware + debian + whisper) to setup the pipeline, we will never swtich. Voice is on-prem only for us."
+    },
+    {
+     "author": "dsign",
+     "replies": 3,
+     "text": "I'm suspicious of this benchmark. I speak very average \"European English\" which means all my phonemes are a little off, and that when I get them right at all. Many of my friends do the same, and yet we are perfectly understandable to each other. All the speech to text models I've tried so far do quite well in transcribing my phonetic divergence into written, sense-free chaos. That until I tried Voxtral 3 this year, which seems to get along fine with non-native speakers. Yet in this benchmark…"
+    },
+    {
+     "author": "flagamax",
+     "replies": 0,
+     "text": "I've evaluated a few transcription models for my D&D assistant [1] and found that the main requirement for me was model steering. Transcription models aren't great with made-up fantasy names, so I had to find a model that was good at following hints.\nGiven the same audio and hints, MAI-Transcribe-2 came out great. It spelled at least as many names correctly as Voxtral Mini 3 (what I run in prod). MAI also takes multi-word hints, which Voxtral doesn't, and that helps when a character's name is…"
+    },
+    {
+     "author": "kaon_2",
+     "replies": 2,
+     "text": "Anyone tested this on swiss German yet? Handling dialects is critical to our business case. Our software is used by mechanics all over the world, hardly any of them speaks their standard lingo.\nEdit: Just wanted to add that the mysterious version of whisper that Azure hosts does astoundingly well on dialects. I've downloaded many different versions of whisper locally and they all got clearly beaten by the Azure version. Their documentation says it's V1 but I can hardly believe it"
+    }
+   ],
+   "article": {
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "status": "ok",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition | Microsoft AIYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+    "chars": 4773,
+    "text": "MAI Transcribe 2.5: The new frontier of speech recognition\nDec 3, 2026\n·Models\nBack to news\nShare\nShare this article\nLinkedIn (opens in a new tab)\nX (opens in a new tab)\nFacebook (opens in a new tab)\nArticle link\nToday we’re releasing MAI Transcribe 2.5. It outperforms MAI Transcribe 2, which is already one of the strongest speech recognition models available, across every dimension. It’s faster, more accurate at both transcription and diarization, supports up to 10,000 keywords, and covers 65 languages, all at $0.10 per hour of audio.\nIt’s built for work where every word matters. From business-specific jargon to noisy calls and crowded meetings, MAI Transcribe 2.5 captures every detail and processes an hour of audio in under 6 seconds.\nUpgrades across the board\n10,000-term keyword biasing: MAI Transcribe 2.5 supports ten times more keywords than most competing models. You can give it an entire product catalog, drug formulary, CRM contact list, or legal glossary in a single request. And rarely used terms that are easy to mishear, such as medication names, SKUs, tickers, and street names, all come through spelled correctly the first time.\nBetter speaker diarization: It tracks who said what a lot more accurately than the previous model generation. This is particularly impactful in downstream tasks that rely on knowing what each speaker said, such as summarizing meetings or documenting doctor-patient consultations.\nHigher accuracy: MAI Transcribe 2.5 reduces the word error rate by 23% relative to MAI Transcribe 2 on the set of previously supported 60 languages.\nImproved word-level timestamps: Start and end times more accurately span each word.\nSupports 65 languages: Consistent accuracy with automatic language detection.\nTranscribes an hour of audio in under 6 seconds: MAI Transcribe 2.5 delivers higher accuracy while running multiple times faster than the competing models.\nThe most accurate across languages\nMAI Transcribe 2.5 ranks first on FLEURS across 64 languages1, with an average word error rate of 4.5%, ahead of Scribe v3, Gemini 3.5 Transcribe, and GPT-Transcribe.\nIt ranks number 1 on David AI’s independent speech recognition leaderboard which tests models on real, messy, and unscripted conversations between native speakers across 21 languages.\nGetting both the words and the speakers right\nMAI Transcribe 2.5 marks a big leap forward for speaker diarization. It attributes words to the right speaker much more accurately than the previous model generation, reducing the Word Diarization Error Rate (WDER) by 66% in complex meetings.\nAcross various evaluations, MAI Transcribe 2.5 is consistently one of the best at separating each speaker and their words.\nFor example, on the David AI Benchmark, MAI Transcribe 2.5 has performed:\nAs one of the leading models with the lowest Diarization Error Rate.\nAs the leading model by Concatenated Minimum-Permutation Word Error Rate, which measures transcription and speaker attribution mistakes, combined.\nFor many applications, such as transcribing call center interactions, podcasts, or meetings, high quality diarization is essential.\nTested against the toughest audio conditions\nModels that look nearly perfect on clean benchmarks can still struggle with noisy, accented, real-world audio. And sometimes they hallucinate words no one actually said.\nWildASR is a benchmark built to expose these failures. Its cleverly designed to test each factor separately: environmental noise, speaker demographics and accents, and linguistic diversity.\nAcross the examples of this dataset, MAI Transcribe 2.5 has the lowest error rate of any model tested.\nFastest top-quality model\nMAI Transcribe 2.5 sits on the Artificial Analysis accuracy-latency Pareto frontier, delivering higher accuracy while running 7.5x faster than Scribe v3, 8.7x faster than GPT-Transcribe, and 3.7x faster than Gemini 3.5 Transcribe.2\nThat speed changes what’s possible. An hour of audio is transcribed in under 6 seconds, so meeting transcripts…"
+   }
+  },
+  {
+   "url": "https://echo.ls/dots-cwc/",
+   "hn_url": "https://news.ycombinator.com/item?id=50768834",
+   "hn": {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "points": 812,
+    "comments": 428
+   },
+   "comments": [
+    {
+     "author": "Waterluvian",
+     "replies": 27,
+     "text": "I have a strong skepticism that a lot of AI stuff I read is a form of marketing. But the idea in this post got me thinking about how we mostly direct AI towards specific tasks that interest us. Makes sense!\nBut in the same way I can ask AI to review a repo and offer me a list of potential next steps, what might happen if we commit significant resources to an enormously broad search space? “Fifth Element montage scene all of Wikipedia and work on perceived gaps in human knowledge.”\nI’m…"
+    },
+    {
+     "author": "toddmorey",
+     "replies": 7,
+     "text": "Yeah, I took a picture of my fire extinguisher and sent it to a normal chat session and just asked ChatGPT to look up how old it was if it was time to replace it, which we decided it was.\nToday I got a message that said tomorrow morning the city will do free collection of hazard items like old fire extinguishers oh and here’s the address, here’s the hours, here’s the contact number.\nThe first genuinely useful proactive thing it’s done."
+    },
+    {
+     "author": "mrshadowgoose",
+     "replies": 4,
+     "text": "Currently traveling across Europe.\nYesterday morning on the last day in a particular city, my dot reached out and indicated that \"your train to {next city} appears to be cancelled, there are no equivalent trains, but here are a bunch of coach options\".\nThe actual cancellation notice from the train company arrived 2 hours later. Turns out that the agent had been proactively watching platform listings and had spotted a status change.\nI made it to the next city on time and caught a tour that I…"
+    },
+    {
+     "author": "thimabi",
+     "replies": 2,
+     "text": "One day, Dot knew I had an event coming up and sifted through public records online to check if any streets on the route to the event would be closed that day. Indeed there were street closures planned.\nAnother day, Dot knew I had some free time coming up and also knew I was interested in world history and spy novels. Well, it decided to launch a research into adjacent topics and found out an obscure livestream that the UK’s national archives would air about the history of MI5.\nI can say I was…"
+    },
+    {
+     "author": "robgough",
+     "replies": 5,
+     "text": "I was using another bot, and without being directly prompted (but I had been doing something else similar in this area) it identified an issue with my taxes, and drafted an email to my accountant to verify. I simply wouldn't have spotted that error, and it saved me ~£750.\nThere is something really amazing that happens when you give these bots access and a little bit of agency, but most people I know are (probably rightly) far too terrified to give them access to their data/services, at which…"
+    }
+   ],
+   "article": {
+    "url": "https://echo.ls/dots-cwc/",
+    "status": "ok",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "chars": 2888,
+    "text": "Back to home\nMy OpenAI Dot made a discovery without me asking\nSince OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “new way to work with AI” that “should change the way you work”, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it.\nOver the past couple of months, I’ve received periodic updates that I open mostly to mark as read and move on. But today, I was legitimately surprised by my dot for the first time. At 4:00pm on December 4, 2026, it sent me the following:\nI found a 633-word code for A(32,12,15), three above the 630 in Brouwer’s table. I checked all 200,028 pairs: every word has weight 15, and the minimum distance is 12.\nPatch to Drake Stapleton’s 630-word seed, in hex:\nRemove: A8333726 FC23D114 C98F1CB0 8159AF86 9239C395 174781F2\nAdd: EA8F1198 CB86A4B4 7A20D197 5258A799 DE6BC404 2AB73360 1361A9DC AB52A706 0351CFB2\nSurprised, I asked,\nWait, did you construct a new best-known constant weight code without me asking, just because you knew I was interested in the topic? What compute did you use?\nIt clarified that it had set up the search without explicit prompting, using its hosted compute.\nYes. You hadn’t asked me to search for this code. I knew you worked on constant-weight codes, so I took Drake Stapleton’s published 630-word code as a starting point. An initial search got to 632, then I found a three-out, four-in swap that got to 633. That’s a verified lower bound above Brouwer’s listed 630, not a proof that 633 is optimal.\nMy search and verification used ordinary CPU compute in my hosted JavaScript runtime, not your computer. I enumerated the 2^20 words in the seed’s affine span, kept the 285,139 of weight 15, and looked for compatible swaps. The pass that found 633 took roughly 12 seconds, including setup; the follow-up scan and final verification took about 17 seconds. No GPU or separate paid compute.\nDrake Stapleton’s codes are dated to an email from December 2, 2026, just two days ago. It appears that when monitoring for new updates to the problem, dot found Stapleton’s results and decided to try improving them on its own. Following dot’s instructions, I reconstructed the code and independently verified its result, demonstrating A(32,12,15)≥633 A(32, 12, 15) \\ge 633 as claimed. Although the improvement appears to be low-hanging fruit, the apparent autonomy is surprising.\nSince dots use a persistent chat interface, it’s hard for me to know whether my dot’s initiative is a result of prompts I sent months ago. At the very least, I never told it to try to improve the bounds of a constant-weight code, and yet it took it upon itself to do it anyway."
+   }
+  }
+ ]
+}

@@ -1,0 +1,826 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "c235d79c50fc3333",
+  "generated_at": "2026-12-06T23:55:56.308251Z",
+  "from_date": "2026-12-05",
+  "to_date": "2026-12-06",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-06T23:55:56.253587Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-06T23:55:56.253594Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-06T23:55:56.132850Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 49,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-06T23:55:56.253491Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "bitter lesson for agent memory",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 172,
+          "points": 552
+        },
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "bitter lesson for agent memory",
+        "seed_score": 1252.35,
+        "summary": "The bitter lesson for agent memory",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50779419",
+            "source": "hackernews",
+            "title": "The bitter lesson for agent memory",
+            "body": "The bitter lesson for agent memory",
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+            "author": "tosh",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 552,
+              "comments": 172
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about The bitter lesson for agent memory",
+            "snippet": "The bitter lesson for agent memory",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50779419",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.325
+          },
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "I got tired of my coding agent's amnesia and built a memory engine into a Rust crate (no server, no LLM calls on write)",
+            "body": "I got tired of my coding agent's amnesia and built a memory engine into a Rust crate (no server, no LLM calls on write)\n[removed]",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yeiu9i/i_got_tired_of_my_coding_agents_amnesia_and_built/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 11,
+            "source_quality": 0.6,
+            "local_rank_score": 0.23600000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Mistral Vibe",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 161,
+          "points": 480
+        }
+      },
+      "nomination": {
+        "name": "Mistral Vibe",
+        "seed_score": 679.8832,
+        "summary": "Mistral Vibe: The coding agent for chonky codebases",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50774578",
+            "source": "hackernews",
+            "title": "Mistral Vibe: The coding agent for chonky codebases",
+            "body": "Mistral Vibe: The coding agent for chonky codebases",
+            "url": "https://mistral.ai/products/vibe/",
+            "author": "doener",
+            "container": "Hacker News",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 480,
+              "comments": 161
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about Mistral Vibe: The coding agent for chonky codebases",
+            "snippet": "Mistral Vibe: The coding agent for chonky codebases",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50774578",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.025
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "ML papers",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 14
+        }
+      },
+      "nomination": {
+        "name": "ML papers",
+        "seed_score": 132.5825,
+        "summary": "Paper (NeurIPS Position Track 2026): [https://arxiv.org/abs/2609.35854](https://arxiv.org/abs/2609.35854)\n\nReproducibility has been discussed in the ML community for years, yet the situation does not seem to be improving. Actually getting worse with the GenAI.\n\nIn this recent NeurIPS 2026 position paper, the authors analyzed over 55,000 accepted papers across CVPR, ICCV, ICLR, ICML, and NeurIPS be",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R71",
+            "source": "reddit",
+            "title": "[D] If we cannot reproduce ML papers, shouldn't we at least verify their results?",
+            "body": "[D] If we cannot reproduce ML papers, shouldn't we at least verify their results?\nPaper (NeurIPS Position Track 2026): [https://arxiv.org/abs/2609.35854](https://arxiv.org/abs/2609.35854)\n\nReproducibility has been discussed in the ML community for years, yet the situation does not seem to be improving. Actually getting worse with the GenAI.\n\nIn this recent NeurIPS 2026 position paper, the authors analyzed over 55,000 accepted papers across CVPR, ICCV, ICLR, ICML, and NeurIPS between 2021 and 2025. Some interesting findings:\n\n* Code availability has started to decline across all five conferences.\n* Papers with publicly available code receive more than twice as many citations on average.\n* Even when code is available, reproducing the reported results is far from guaranteed.\n\nWhile full reproducibility should remain the ultimate goal, they argue that conferences should at least introduce two practical verification steps during peer review:\n\n* **Log verification:** Checking training and inference logs for consistency with the reported experiments.\n* **Metric verification:** Providing raw model predictions and evaluation scripts so that reviewers can independently recompute the reported metrics without retraining or running the models.\n\nNeither mechanism guarantees reproducibility or completely prevents fraud, but both could improve confidence in empirical results at a relatively low cost.\n\nI'm curious to hear the community's perspective:\n\n* Should experiment logs and raw predictions become standard submission requirements for empirical papers?\n* Would you be willing to perform such lightweight verification as a reviewer?\n* What would be a realistic minimum standard for trusting empirical results in ML papers?",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ydq057/d_if_we_cannot_reproduce_ml_papers_shouldnt_we_at/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 111,
+              "num_comments": 14
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Paper (NeurIPS Position Track 2026): [https://arxiv.org/abs/2609.35854](https://arxiv.org/abs/2609.35854)\n\nReproducibility has been discussed in the ML community for years, yet the situation does not seem to be improving. Actually getting worse with the GenAI.\n\nIn this recent NeurIPS 2026 position paper, the authors analyzed over 55,000 accepted papers across CVPR, ICCV, ICLR, ICML, and NeurIPS be",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.1575
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Yet 20 LLM",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 32
+        }
+      },
+      "nomination": {
+        "name": "Yet 20 LLM",
+        "seed_score": 120.0,
+        "summary": "I feel like less people are coming here and posts are not updating very frequently. This is really a huge contrast to years before where even not-so-big research results would be posted here and grab attention. Yet despite the fact that every other person is having 20+ papers this year, no similar big breakthroughs or exciting discussions are happening. Why is this? Is this a sign that LLM is the",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R66",
+            "source": "reddit",
+            "title": "This sub feels quite dead, why? [D]",
+            "body": "This sub feels quite dead, why? [D]\nI feel like less people are coming here and posts are not updating very frequently. This is really a huge contrast to years before where even not-so-big research results would be posted here and grab attention. Yet despite the fact that every other person is having 20+ papers this year, no similar big breakthroughs or exciting discussions are happening. Why is this? Is this a sign that LLM is the final stage of ML development and nothing else worth discussing? Or perhaps people simply moved on to other things?",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ye77n2/this_sub_feels_quite_dead_why_d/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 48,
+              "num_comments": 32
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I feel like less people are coming here and posts are not updating very frequently. This is really a huge contrast to years before where even not-so-big research results would be posted here and grab attention. Yet despite the fact that every other person is having 20+ papers this year, no similar big breakthroughs or exciting discussions are happening. Why is this? Is this a sign that LLM is the",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 95,
+            "source_quality": 0.6,
+            "local_rank_score": 0.346
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Let every Transformer WhiteMatter",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "Let every Transformer WhiteMatter",
+        "seed_score": 115.612,
+        "summary": "In a standard Transformer, each layer only reads the KV cache from its own depth. A shallow layer cannot use what deeper layers already computed for earlier tokens. When deep layers need to reach shallow ones, that information also has to pass through the residual stream, which has limited bandwidth.\n\nOur recent work, WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing, lets every",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R70",
+            "source": "reddit",
+            "title": "Let every Transformer layer reach states at all depths (WhiteMatter) [R]",
+            "body": "Let every Transformer layer reach states at all depths (WhiteMatter) [R]\nIn a standard Transformer, each layer only reads the KV cache from its own depth. A shallow layer cannot use what deeper layers already computed for earlier tokens. When deep layers need to reach shallow ones, that information also has to pass through the residual stream, which has limited bandwidth.\n\nOur recent work, WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing, lets every layer read from every depth. Each layer's keys and values are a learned mix of states from all layers.\n\nMain results:\n\n\\- Trained on the same number of tokens, WhiteMatter matches a standard Transformer with 50% more layers (4%-8% perplexity reduction).\n\n\\- With half the KV cache, it still beats matched standard Transformers.\n\nThe catch: a token's shallow layers now depend on the deep layers of earlier tokens, so training and prefill cannot process all tokens at once. Our solution, cyclic iteration, matches token-by-token quality in 4 parallel passes, compared to 53 for the Jacobi method used in prior work (12.5x faster at matched quality). Training and prefill are still slower than a standard Transformer, which is the main thing we are working on next.\n\nPaper: [https://arxiv.org/abs/2608.18486](https://arxiv.org/abs/2608.18486)\n\nVideo: [https://www.youtube.com/watch?v=NCjJzBGdgTU](https://www.youtube.com/watch?v=NCjJzBGdgTU)\n\nCode: [https://github.com/Cy-47/White-Matter](https://github.com/Cy-47/White-Matter)\n\nX Post: [https://x.com/Cylius4/status/2105380645459644693](https://x.com/Cylius4/status/2105380645459644693)",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ydvs8k/let_every_transformer_layer_reach_states_at_all/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 99,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "In a standard Transformer, each layer only reads the KV cache from its own depth. A shallow layer cannot use what deeper layers already computed for earlier tokens. When deep layers need to reach shallow ones, that information also has to pass through the residual stream, which has limited bandwidth.\n\nOur recent work, WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing, lets every",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 10,
+            "engagement_score": 94,
+            "source_quality": 0.6,
+            "local_rank_score": 0.132
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Qwen4-35B-A3B Terrible at non-english text",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B Terrible at non-english text",
+        "seed_score": 115.5,
+        "summary": "I\u2019ve been testing with different Quants and the OpenRouter-API and have some observations I\u2019d like to get opinions on:\n\nIt seems like Qwen4-35B-A3B is really really bad at writing coherent text that is not English. I\u2019ve been testing with some private benchmarks in German but the main problem was simply invalid text outputs.\n\nSometimes there are Tokens just missing so it produces half-words. Someti",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R50",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B: Terrible at non-english text.",
+            "body": "Qwen4-35B-A3B: Terrible at non-english text.\nI\u2019ve been testing with different Quants and the OpenRouter-API and have some observations I\u2019d like to get opinions on:\n\nIt seems like Qwen4-35B-A3B is really really bad at writing coherent text that is not English. I\u2019ve been testing with some private benchmarks in German but the main problem was simply invalid text outputs.\n\nSometimes there are Tokens just missing so it produces half-words. Sometimes it makes wierd German-English hybrid words. In some funny examples the Customer was describes as a \u201cconcern-person\u201d and the Compliance-Officer GenZ-Slang-Bitch-slapped an employee.\n\nThat\u2019s a level of Artefacts I know only from English-only models like Horizon-7B or LFM2.5-1.7B so for a medium sized Qwen-Model, that\u2019s terrible. It\u2019s even a huge step back from Qwen3.5-4B or 9B and the previous 35B-A3B Models haven\u2019t done something like that even at lower quants.\n\nI\u2019d be interested to hear what your experience has been with non-English, text heavy tasks. In my tests it seems like they taskmaxxed english-agentic-coding to a point that the model can\u2019t write correct text anymore in another language.\n\nSince the problems are reproducible on the OpenRouter-API I\u2019d assume it can\u2019t be quantisation effects.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yeip4g/qwen435ba3b_terrible_at_nonenglish_text/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 49,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I\u2019ve been testing with different Quants and the OpenRouter-API and have some observations I\u2019d like to get opinions on:\n\nIt seems like Qwen4-35B-A3B is really really bad at writing coherent text that is not English. I\u2019ve been testing with some private benchmarks in German but the main problem was simply invalid text outputs.\n\nSometimes there are Tokens just missing so it produces half-words. Someti",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 94,
+            "source_quality": 0.6,
+            "local_rank_score": 0.345
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Tried Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 43
+        }
+      },
+      "nomination": {
+        "name": "Tried Codex",
+        "seed_score": 81.0,
+        "summary": "Tried and tested OMP, Atomic Agent, Strata Desktop, Opencode, Hermes, Openclaw, Deepseek harness (DSH), Freebuff, and Unsloth Desktop with local models. All perform very good in my opinion with main diff in speed due to tool calling and context mgmt.\n\nAnyone tried ClaudeCode or Codex with Qwen4 or other local quantized models? How does it compare?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R58",
+            "source": "reddit",
+            "title": "Tried every harness except Codex for local models",
+            "body": "Tried every harness except Codex for local models\nTried and tested OMP, Atomic Agent, Strata Desktop, Opencode, Hermes, Openclaw, Deepseek harness (DSH), Freebuff, and Unsloth Desktop with local models. All perform very good in my opinion with main diff in speed due to tool calling and context mgmt.\n\nAnyone tried ClaudeCode or Codex with Qwen4 or other local quantized models? How does it compare?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yefp1j/tried_every_harness_except_codex_for_local_models/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 11,
+              "num_comments": 43
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Tried and tested OMP, Atomic Agent, Strata Desktop, Opencode, Hermes, Openclaw, Deepseek harness (DSH), Freebuff, and Unsloth Desktop with local models. All perform very good in my opinion with main diff in speed due to tool calling and context mgmt.\n\nAnyone tried ClaudeCode or Codex with Qwen4 or other local quantized models? How does it compare?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 75,
+            "source_quality": 0.6,
+            "local_rank_score": 0.30000000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Qwen4 35a3b 3090 w LlamAmpere",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Qwen4 35a3b 3090 w LlamAmpere",
+        "seed_score": 49.5,
+        "summary": "Hello everyone!\n\nIt took slightly longer than hoped, but I have added (beyond just upstream kernels) support for qwen4 35a3b to LlamAmpere (if you haven't come across this fork before, it is specialized for Ampere generation cards, though is forward compatible for most models on Nvidia cards). I still have some pending kernel work, but it was consistently testing ahead of everyone else that I've s",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R51",
+            "source": "reddit",
+            "title": "Qwen4 35a3b on a 3090 w/ LlamAmpere: 323 TPS & 5000pp at 100k depth, 20% lower error than UD IQ4 XS, with 400k on-card ctx and automatic paged KV to 1M ctx, non-greedy decode",
+            "body": "Qwen4 35a3b on a 3090 w/ LlamAmpere: 323 TPS & 5000pp at 100k depth, 20% lower error than UD IQ4 XS, with 400k on-card ctx and automatic paged KV to 1M ctx, non-greedy decode\nHello everyone!\n\nIt took slightly longer than hoped, but I have added (beyond just upstream kernels) support for qwen4 35a3b to LlamAmpere (if you haven't come across this fork before, it is specialized for Ampere generation cards, though is forward compatible for most models on Nvidia cards). I still have some pending kernel work, but it was consistently testing ahead of everyone else that I've seen, with same or better quality, so I have gone ahead and released 0.8.1. The highlights (with several key 3P alternatives listed for reference):\n\n* At 100k depth, average 323 TPS across 6 seeds (bots, please read: this is not the context ceiling), on a single stream (Temp=1).\n* graceful cutover to paged attention to support 1M full ctx (e.g., first 400k on card, rest cached in RAM)\n* Lower error than Unsloth and ISTA quants at the same or smaller size\n\nhttps://i.redd.it/orodrw3qpz5i1.png\n\n[](https://cf.preview.redd.it/qwen4-35a3b-on-a-3090-w-llamampere-323-tps-5000pp-at-100k-v0-weniiu4p5z5i1.png?width=1320&format=png&auto=webp&s=bc9c44eab0ceedc07dd25e7f16077b8b01a571d1)\n\nAs always, I do not quote bullshit greedy numbers or early chat <256 output toy examples. These are 5K token output across 6 seeds with a RAG/coding/agentic mix. My partial asterisk is that to more conservatively compare vs the competition, use the non-RAG numbers (274 TPS), as the copy-edit function pulled TPS up to 420+ for those 2 seeds (this is representative of real world speed, and lossless, but a source of major noise). In any case, these numbers were significantly ahead of the dozen or so known alternatives tested (e.g., 3x base llama.cpp).\n\nhttps://i.redd.it/nm0w9g2rpz5i1.png\n\n[](https://cf.preview.redd.it/qwen4-35a3b-on-a-3090-w-llamampere-323-tps-5000pp-at-100k-v0-87y9vixm6z5i1.png?width=1325&format=png&auto=webp&s=8cea9c020532c0ecde239d326da51ba28cb67595)\n\nPrefill also comes in at a delightfully fast 5000 tokens/s.\n\nThe 'long context' config was designed to support 1M tokens in VRAM with MTP, \\~850K with dflash (the recommended drafter for this model). I personally will be using the high quality option, which supports 400k on card. **I have added automatic fallback to paged attention, i.e., your kv cache is partially migrated to RAM if you actively exceed your on card space** (this of course lowers speed, but only at high context, and speed is still triple digits). This is useful obviously for the 8/10/12 Ampere cards, which can thus have larger expert caches in VRAM to keep speed.\n\nOn the quality side, AmpInt quants came in ahead of the UD v3.1 at every size. The high quality option comes in 0.2% lower top-1 agreement vs 4 K M and 10% higher KLD (which doesnt fit on card, so is significantly lower speeds). But it is significantly ahead of the similarly sized 4 XS (and Unsloth generally has the best scalar quants there are, so its a high bar to beat). ISTA GSQ-RCOs just came out, which are marginally ahead of Unsloth but still well behind our 12GB class model on quality vs bf16.\n\nhttps://i.redd.it/yci9hovrpz5i1.png\n\nhttps://i.redd.it/x5xl58jspz5i1.png\n\n[](https://cf.preview.redd.it/qwen4-35a3b-on-a-3090-w-llamampere-323-tps-5000pp-at-100k-v0-34n9296oez5i1.png?width=1262&format=png&auto=webp&s=0d469e9edb6a476917353881db6de3f2f7963f5c)\n\n[](https://cf.preview.redd.it/qwen4-35a3b-on-a-3090-w-llamampere-323-tps-5000pp-at-100k-v0-528cf9rrez5i1.png?width=1270&format=png&auto=webp&s=fd96b9a35a36ff5f043d28421d999109cb59570a)\n\nI am hoping to add another 10-15% to decode speed in the next couple of days, so keep an eye out on the project for more upgrades (I'll update this post, too, but won't spam another one). When Swift or a similar verbosity-reduced FT is available, I'll quantize that to AI+ too. LlamAmpere continues to support all common llama formats as well as EXL3 (and looped 35a3b, too!).\n\nFor smaller cards, speeds were generally testing 10-15% ahead of Strata's best configs and well ahead of stock llama.\n\nMIT license.\n\nmodels: [https://huggingface.co/collections/jakeatx/qwen4-35b-a3b](https://huggingface.co/collections/jakeatx/qwen4-35b-a3b)\n\ngithub: [https://github.com/JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere)\n\nEnjoy!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yeicoi/qwen4_35a3b_on_a_3090_w_llamampere_323_tps_5000pp/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 26,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hello everyone!\n\nIt took slightly longer than hoped, but I have added (beyond just upstream kernels) support for qwen4 35a3b to LlamAmpere (if you haven't come across this fork before, it is specialized for Ampere generation cards, though is forward compatible for most models on Nvidia cards). I still have some pending kernel work, but it was consistently testing ahead of everyone else that I've s",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.25,
+            "freshness": 90,
+            "engagement_score": 69,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4565
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Testing",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "Testing",
+        "seed_score": 37.5,
+        "summary": "I have been working on a client - consultant private messaging, contracts, file transfer, web app etc. for my independent clients to make it easy for them and me.\n\nI was building with Deepseek 4.1 Flash 1017 on my local machine but wanted to test out Qwen 4 35B because I was using Fable 5.2 to plan the scope and implementation and DS to write the code.\n\nMy server: 9950x3D, 128gb DDR5, RTX 6000 Pro",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R56",
+            "source": "reddit",
+            "title": "Testing my real coding packages Qwen4 35B vs Deepseek 4.1 Flash 1017",
+            "body": "Testing my real coding packages Qwen4 35B vs Deepseek 4.1 Flash 1017\nI have been working on a client - consultant private messaging, contracts, file transfer, web app etc. for my independent clients to make it easy for them and me.\n\nI was building with Deepseek 4.1 Flash 1017 on my local machine but wanted to test out Qwen 4 35B because I was using Fable 5.2 to plan the scope and implementation and DS to write the code.\n\nMy server: 9950x3D, 128gb DDR5, RTX 6000 Pro 96GB VRAM.\n\nIt can run Deepseek at about 50-80 tok/s thanks to the Maya build, but when I saw Basalt drop the 0.7.0 build yesterday I thought Qwen would speed up the work, which had been going 24 hours a day for 5 days at this point. (there were other issues, such as I wasn't watching and it was running a FULL test suite instead of single tests over what was just made after every package, and that was adding significant time).\n\nAnyway, I got Qwen4 35B set up on Basalt and the code was as good as the quant of DS I was using, and even though Qwen thought about 2-2.5x more, it was 5-7x faster so overall time went down a little over 2x. I used Deepseek Harness as I have customized it a bit and have had good success, although I keep reading that Pi might be better overall.\n\nI also tried to see if running Qwen parallel would be good for this specific workflow but it ende dup with more errors and took longer with fixes. So I am sticking with a single agent.\n\nI spent some time putting the info (quants, exact data points) in the graphs to be easy to read. Sometimes communication and feedback spike my anxiety so I will try to respond to questions and comments as I can. This community is awesome and I have been a daily visitor and learner for the past 10 months.\n\nThank you all for constantly sharing, hopefully this will help someone else as well.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yegskp/testing_my_real_coding_packages_qwen4_35b_vs/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 10,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I have been working on a client - consultant private messaging, contracts, file transfer, web app etc. for my independent clients to make it easy for them and me.\n\nI was building with Deepseek 4.1 Flash 1017 on my local machine but wanted to test out Qwen 4 35B because I was using Fable 5.2 to plan the scope and implementation and DS to write the code.\n\nMy server: 9950x3D, 128gb DDR5, RTX 6000 Pro",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 62,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3325
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Qwen 4 35B-A3B Benchmarks 4x R9700",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 18
+        }
+      },
+      "nomination": {
+        "name": "Qwen 4 35B-A3B Benchmarks 4x R9700",
+        "seed_score": 34.5,
+        "summary": "**TL;DR:** On four R9700s running Radiance, **Qwen 4.0 35B-A3B (IQ8R + DFlash2) replaced Qwen 3.8 Flash Next as my daily driver**. At 256K it **prefilled about 60% faster** and, with 8 users at once, **decoded 38% faster per user**. \n\nFollow-up questions on a long document stayed at about 1 s, against 34 to 42 s for Flash Next once its cache filled. Single-user decode is about even. Quality was a",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R46",
+            "source": "reddit",
+            "title": "Qwen 4 - 35B-A3B Benchmarks - 4x R9700 - Up to 1M Context & 8 Users",
+            "body": "Qwen 4 - 35B-A3B Benchmarks - 4x R9700 - Up to 1M Context & 8 Users\n**TL;DR:** On four R9700s running Radiance, **Qwen 4.0 35B-A3B (IQ8R + DFlash2) replaced Qwen 3.8 Flash Next as my daily driver**. At 256K it **prefilled about 60% faster** and, with 8 users at once, **decoded 38% faster per user**. \n\nFollow-up questions on a long document stayed at about 1 s, against 34 to 42 s for Flash Next once its cache filled. Single-user decode is about even. Quality was a tie on reasoning and on agent work with document search, and clearly better on domain knowledge without search (fewer made-up answers). \n\n**UPDATE** Switched the server to Qwen4 at 512K context with 16 slots. Real world: about 11K t/s prefill, 160 to 215 t/s decode per user, and an agent turn starts in about 170 ms.\n\n## Hardware\n\nEPYC 7402P, ASRock ROMED8-2T (PCIe 4.0 x16 to every card), 128 GB DDR4 2600mhz RAM, 4\u00d7 Radeon AI PRO R9700 32 GB.\n\n## Benchmark Settings\n\n| Setting | Qwen 3.8 Flash Next | Qwen 4.0 35B-A3B |\n|---|---|---|\n| Engine | Radiance 2.4.1 | Radiance 2.6.0 |\n| Weight pack | IQR-V4 (122 GB) | IQ8R-RTN + DFlash2 (58 GB) |\n| GPU / TP | 4\u00d7 R9700, TP4 | 4\u00d7 R9700, TP4 |\n| Configured context limit | 262,144 tokens | 524,288 tokens (also tested 262,144 and 1,048,576) |\n| Configured slots | 8 | 16 |\n| KV cache | `i8` | `i8` |\n| KV pool per GPU | 12.97 GiB | 18.92 GiB at 512K (19.51 GiB at 256K) |\n| Full-length sessions that fit | 8 \u00d7 256K | 13 \u00d7 256K, or 6.5 \u00d7 512K |\n| Host prefix cache | 32,768 MiB | 32,768 MiB |\n| Placement | `expert_tiered`, 4 GiB host pool | default, experts 100% resident |\n| Host RAM extra | none | 19 GiB n-gram (PLE) table pinned in host RAM |\n| Drafter | MTP, 5 tokens, adaptive depth | DFlash2, 7 tokens, `checkpoint-draft-window: true` |\n| Prefill chunk | 8,192 tokens | 8,192 tokens (2,048 at 1M) |\n| Prefill span | 4 | 4 |\n| Prefix resume | Nearest | Nearest |\n| Reasoning effort map | `high` \u2192 `xhigh` | `medium` \u2192 `high` (Qwen4 only takes low/high/xhigh) |\n\n## Benchmark Results: speed\n\nAll runs on the same server, cold cache, prompts made from real text with a unique first line per user so nobody shares a cache. Turn 2 is a follow-up question that resends the whole conversation.\n\n| Context | Users | Model | TTFT median / max (s) | Prefill (tok/s, all users) | Decode per user (tok/s) | Follow-up TTFT (s) |\n|---|---|---|---|---|---|---|\n| 250K | 1 | Flash Next | 35 | 7,085 | 209 | 0.1 |\n| 250K | 1 | Qwen4 | **22** | **11,493** | **216** | 0.1 |\n| 250K | 4 | Flash Next | 94 / 149 | 6,733 | 137 | 0.9 |\n| 250K | 4 | Qwen4 | **56 / 91** | **11,009** | **173** | 1.2 |\n| 250K | 8 | Flash Next | 179 / 306 | 6,540 | 118 | 41.7 (56% cached) |\n| 250K | 8 | Qwen4 | **103 / 184** | **10,881** | **163** | **3.2 (87% cached)** |\n| 250K | 13 (max that fit) | Qwen4 | 178 / 331 | 9,820 | 176 | 1.7 (83% cached) |\n| 512K | 1 | Qwen4 | 46 | 10,349 | 457\\* | 0.2 |\n| 512K | 6 | Qwen4 | 198 / 357 | about 7,990 | 334\\* | 0.8 |\n| 1M | 1 | Qwen4 (2.5.0, no drafter) | 132 | 7,593 | 45 | 0.5 |\n| 1M | 3 | Qwen4 (2.5.0, no drafter) | 405 / 408 | 7,348 | 36 | 1.3 |\n| 1M | 8 | Qwen4 (2.5.0, no drafter) | 1,064 / 1,470 | 5,443 | 25 | 416 (35% cached) |\n\nContext is the configured limit, the prompt sent is a bit smaller (about 250K, 476K and 1.0M). Qwen4 at 1/4/8 users: 8 slots. At 13 users: 16 slots with checkpoint-draft-window on, and 13 is the most full 256K sessions its KV pool holds, so decode isn't directly comparable with the 8-user row. At 1M with 8 users only about 3 fit at once, the rest queued.\n\n\\* Spreadsheet Q&A: answers copy numbers from the sheet, which the drafter predicts very well, so decode runs higher than on prose.\n\nShort prompt, one user (smoke test): Flash Next 250 to 265 t/s, Qwen4 224 to 227 t/s. So Flash Next still wins very short single-user replies by about 12%.\n\n**Agent loop** (14K-token system prompt, about 1K new tokens per turn, 8 turns, thinking on):\n\n| Agents | Flash Next TTFT | Qwen4 TTFT, drafter + checkpoint window | Qwen4 TTFT, drafter, no checkpoint window | Qwen4 TTFT, no drafter |\n|---|---|---|---|---|\n| 1 | 235 ms | **169 ms** | 258 ms | 128 ms |\n| 4 | 382 ms | **285 ms** | 517 ms | 337 ms |\n\nWithout `checkpoint-draft-window`, every prefix hit stops 2,048 tokens early so the drafter can rebuild its window, which re-prefills about 1.1K extra tokens per turn. With it on, that drops to about 57.\n\n## Benchmark Results: quality\n\n| Test | Flash Next | Qwen4 |\n|---|---|---|\n| Hard set (IRR, annuity-due, DDB, 5 logic puzzles, 4 code tasks run in a sandbox, a two-tool call, 4 facts in a 240K document), 14 items \u00d7 2 | 26/28 | 25 to 27/28 (i8, bf16 and drafter runs) |\n| 120 domain questions (FP&A), no documents, graded blind | 25%, made-up details in 112 answers | **41%, made-up details in 16 answers** |\n| Same 120 questions through my agent with a docs search tool, graded blind | 93% | 91% |\n| Spreadsheet questions on a 232K-token general ledger (lookup, spread, count, vendor total, month of a rent change), 1/4/8 users | 65/65 | 64/65 |\n| Same, 476K-token ledger | n/a | 58/65 |\n| Hidden 7-digit code in 256K to 1M of text | n/a above 256K | 38/38 found |\n\nBlind grading was done by Claude against reference answers and the product docs, A and B shuffled per question.\n\nQwen4 thinks longer: median 1,612 tokens per answer against 1,159, because `medium` maps to Qwen4's `high`. Through the agent that came out to 16.0 s per question against 12.9 s.\n\n## Gotchas (Radiance 2.5.0 / 2.6.0 with Qwen4)\n\n1. `reasoning_effort: medium` returns HTTP 400. Add `reasoning-effort-map: {medium: high}`.\n2. At 1M context the QSA score plane is chunk \u00d7 context / 4 bytes, so 8,192 \u00d7 1M = 8 GiB is refused. Use `max-num-batched-tokens: 2048` at 1M. 8,192 is fine at 512K.\n3. On 2.5.0 the DFlash2 drafter is refused at TP4 (2 KV heads). 2.6.0 runs it.\n4. DFlash2 refused num-speculative-tokens: 2 at startup and the container restart-looped. Radiance's error: the draft block (tokens + 1) must be a power of two, and this drafter was trained at block 8. 7 works. By that rule 1 and 3 should too, but I didn't test them.\n5. `--check` passes all of the above, so watch the first startup.\n6. KV pool is sized from slots \u00d7 context. At 8 slots \u00d7 256K it left 8 GB per card unused. 16 slots filled it.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yeky7k/qwen_4_35ba3b_benchmarks_4x_r9700_up_to_1m/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**TL;DR:** On four R9700s running Radiance, **Qwen 4.0 35B-A3B (IQ8R + DFlash2) replaced Qwen 3.8 Flash Next as my daily driver**. At 256K it **prefilled about 60% faster** and, with 8 users at once, **decoded 38% faster per user**. \n\nFollow-up questions on a long document stayed at about 1 s, against 34 to 42 s for Flash Next once its cache filled. Single-user decode is about even. Quality was a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 54,
+            "source_quality": 0.6,
+            "local_rank_score": 0.435
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Context.dev v Tavily vs Exa",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "Context.dev v Tavily vs Exa",
+        "seed_score": 33.0,
+        "summary": "I'm comparing web search options for an agent workflow and keep seeing Context.dev, Tavily, and Exa discussed for slightly different reasons. my use case needs more than a ranked list of links. the agent needs relevant sources, enoug page content to answer questions, and a way to follow up by extracting or crawling pages.  \n  \nFor peope who have tested these APIs, how do you evaluate search releva",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R4",
+            "source": "reddit",
+            "title": "Context.dev v Tavily vs Exa: What matters most in a web search tool for agents?",
+            "body": "Context.dev v Tavily vs Exa: What matters most in a web search tool for agents?\nI'm comparing web search options for an agent workflow and keep seeing Context.dev, Tavily, and Exa discussed for slightly different reasons. my use case needs more than a ranked list of links. the agent needs relevant sources, enoug page content to answer questions, and a way to follow up by extracting or crawling pages.  \n  \nFor peope who have tested these APIs, how do you evaluate search relevance, freshness, source diversity, returned snippets versus full-page content, and the handoff from search to scraping? Would you choose one provider for the full workflo or use one search API and a separate extraction layer?",
+            "url": "https://www.reddit.com/r/LangChain/comments/1yea57y/contextdev_v_tavily_vs_exa_what_matters_most_in_a/",
+            "container": "LangChain",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 17,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm comparing web search options for an agent workflow and keep seeing Context.dev, Tavily, and Exa discussed for slightly different reasons. my use case needs more than a ranked list of links. the agent needs relevant sources, enoug page content to answer questions, and a way to follow up by extracting or crawling pages.  \n  \nFor peope who have tested these APIs, how do you evaluate search releva",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 59,
+            "source_quality": 0.6,
+            "local_rank_score": 0.34249999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "239 NeurIPS 2026 posters",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "239 NeurIPS 2026 posters",
+        "seed_score": 27.0,
+        "summary": "We read 4,790 of this year's NeurIPS papers in full and collected the limitations the authors state themselves, along with the changes that didn't help. When two or more papers ran into the same wall, we turned it into a question you can ask at their posters, and we name the papers and authors right above it. What we really hope is that these conversations with the authors turn up new open problem",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R67",
+            "source": "reddit",
+            "title": "239 questions to ask at the NeurIPS 2026 posters, built from what the papers say they couldn't solve [P]",
+            "body": "239 questions to ask at the NeurIPS 2026 posters, built from what the papers say they couldn't solve [P]\nWe read 4,790 of this year's NeurIPS papers in full and collected the limitations the authors state themselves, along with the changes that didn't help. When two or more papers ran into the same wall, we turned it into a question you can ask at their posters, and we name the papers and authors right above it. What we really hope is that these conversations with the authors turn up new open problems worth working on. The questions are part of a free NeurIPS 2026 edition we put together. It also compares all 9,094 accepted papers with last year's (LLM agents went from 1.8% to 5.7% of the program) and has a planner for your poster route. No sign-in needed: atlas.scime.ai/neurips-2026-questions. The questions were written with AI and we're still fixing them, so if one gets your paper wrong, tell us and we'll correct it.",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ye67lv/239_questions_to_ask_at_the_neurips_2026_posters/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 14,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "We read 4,790 of this year's NeurIPS papers in full and collected the limitations the authors state themselves, along with the changes that didn't help. When two or more papers ran into the same wall, we turned it into a question you can ask at their posters, and we name the papers and authors right above it. What we really hope is that these conversations with the authors turn up new open problem",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 54,
+            "source_quality": 0.6,
+            "local_rank_score": 0.409
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Mechanistic Stockfish 19 40 Elo",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "Mechanistic Stockfish 19 40 Elo",
+        "seed_score": 23.3345,
+        "summary": "[https://x.com/jackyuan35/status/2128994871952462199](https://x.com/jackyuan35/status/2128994871952462199)\n\nInterpretability work is rarely measured in capability. We tried a concrete test: can structures found inside a superhuman network be compiled into readable code that measurably improves a non-neural system?\n\nSetup: Stockfish 19's NNUE as the subject; Stockfish 16's classical (hand-written)",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R75",
+            "source": "reddit",
+            "title": "Mechanistic interpretability as a capability test: reading Stockfish 19's net to build a +40 Elo classical chess engine [R]",
+            "body": "Mechanistic interpretability as a capability test: reading Stockfish 19's net to build a +40 Elo classical chess engine [R]\n[https://x.com/jackyuan35/status/2128994871952462199](https://x.com/jackyuan35/status/2128994871952462199)\n\nInterpretability work is rarely measured in capability. We tried a concrete test: can structures found inside a superhuman network be compiled into readable code that measurably improves a non-neural system?\n\nSetup: Stockfish 19's NNUE as the subject; Stockfish 16's classical (hand-written) evaluation as the target. AI agents decomposed the net's weights to find structures the classical eval lacks, then we wrote those structures back into the classical engine and fitted their values to SF19's evaluations. No net at play time.\n\nWhat the decompositions surfaced:\n\n\\- King-wing asymmetry: the net values the same piece/move differently on the wing its king castled on; the classical eval treats both wings as mirror images.\n\n\\- Non-linear game phase across the net's material-specific output layers, vs the classical linear middlegame/endgame blend.\n\n\\- Pawn-pair structure.\n\nWe also traced single positions (e.g. an uncastled king facing a queen on h4) and confirmed causally that a handful of hidden neurons carry most of the learned \"king danger\" signal.\n\n\n\nResults vs untouched SF16 classical (NNUE off), pre-registered, fresh openings: +39.8 Elo \\[+33.4, +46.2\\] over 4,000 games at 10+0.1; +31.4 at 60+0.6; independent replication +35.0. \\~6,900 table values total.\n\n\n\nControls/negatives that I think matter for the interpretability question:\n\n\\- Plainly refitting the existing classical tables to SF19's evals gives \\~0 Elo, so the gain comes from the new structures, not the fitting.\n\n\\- Turning the findings into short human-readable rule lists (1\u201330 rules) made the engine worse; it took hundreds of rules to keep half the gain.\n\n\\- Several internally \"real\" features (threat circuits) didn't transfer, because search already covers tactics.\n\n\n\nOpen question for discussion: when interpretability finds a structure the net clearly uses, what predicts whether it transfers to a simpler system? Here, static positional structure transferred and dynamic/tactical structure didn't.\n\n\n\nCode + all games: [github.com/JackYBT/whitebox](http://github.com/JackYBT/whitebox)\n\nWrite-up: [bitianyuan.com/writing/whitebox](http://bitianyuan.com/writing/whitebox)",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1yd4di8/mechanistic_interpretability_as_a_capability_test/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 18,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[https://x.com/jackyuan35/status/2128994871952462199](https://x.com/jackyuan35/status/2128994871952462199)\n\nInterpretability work is rarely measured in capability. We tried a concrete test: can structures found inside a superhuman network be compiled into readable code that measurably improves a non-neural system?\n\nSetup: Stockfish 19's NNUE as the subject; Stockfish 16's classical (hand-written)",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 10,
+            "engagement_score": 58,
+            "source_quality": 0.6,
+            "local_rank_score": 0.239
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Qwen4-35B-A3B NVFP4 Basalt",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B NVFP4 Basalt",
+        "seed_score": 22.5,
+        "summary": "I merged **LPFchan's Multilingual-Fix LoRA (Global v3.0, 17.67 MiB, Factored Rank-37)** into **jesdga's Qwen4-35B-A3B NVFP4 Basalt pack** and uploaded the resulting single-file `.basalt` pack + reproduction scripts to Hugging Face.\n\n* **Pack:** [https://huggingface.co/pierpaolo/Qwen4-35B-A3B-NVFP4-mlfix-v3.0-Basalt](https://huggingface.co/pierpaolo/Qwen4-35B-A3B-NVFP4-mlfix-v3.0-Basalt)\n* **Base B",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R47",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B NVFP4 Basalt pack with LPFchan's Multilingual-Fix LoRA v3.0 (rank-37) merged in BF16 \u2014 paired benchmarks & verification",
+            "body": "Qwen4-35B-A3B NVFP4 Basalt pack with LPFchan's Multilingual-Fix LoRA v3.0 (rank-37) merged in BF16 \u2014 paired benchmarks & verification\nI merged **LPFchan's Multilingual-Fix LoRA (Global v3.0, 17.67 MiB, Factored Rank-37)** into **jesdga's Qwen4-35B-A3B NVFP4 Basalt pack** and uploaded the resulting single-file `.basalt` pack + reproduction scripts to Hugging Face.\n\n* **Pack:** [https://huggingface.co/pierpaolo/Qwen4-35B-A3B-NVFP4-mlfix-v3.0-Basalt](https://huggingface.co/pierpaolo/Qwen4-35B-A3B-NVFP4-mlfix-v3.0-Basalt)\n* **Base Basalt pack:** [https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt) (`Qwen4-35B-A3B-NVFP4.basalt`, rev `8d5b2768`, `2026-12-06 15:45:00 UTC`, file commit `ff5ac569` `15:40:08 UTC`, SHA-256 `82d6bdee6ec49ecf56ba38c55265d698d0954070ca8089c368820c14bfdd9371`)\n* **Multilingual-Fix LoRA v3.0:** [https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) (rev `e100c559`, `2026-12-06 18:12:57 UTC`)\n* **LoRA writeup & interactive before/after demo:** [https://lost.plus/qwen4-lora?lang=en](https://lost.plus/qwen4-lora?lang=en)\n\n# Why this exists\n\nQwen4-35B-A3B suffers from Simplified Chinese (Hanzi) leaks, cross-script salad, and unwarranted English-word slips in long non-English generations across 60+ languages. LPFchan's training-free rank-37 LoRA on `lm_head.weight` suppresses these leaks with zero extra latency while preserving English, code, Simplified Chinese, and intentional English loanwords/technical terms.\n\nSince **Basalt** serves single-file `.basalt` packs and has no runtime LoRA path, the fix has to be baked into the output head. Instead of dequantizing and re-quantizing the existing int8 head (double quantization), I pulled the original BF16 `lm_head.weight` shard from `Qwen/Qwen4-35B-A3B` (verified against `meta.sources`), merged `W + B\u00b7A` in fp32 -> BF16, and quantized `head_i8` **once** with Basalt's exact `i8_quantize` rule.\n\n* **Reconversion check (**`--no-lora`**):** reproduces jesdga's published `head_i8` **byte-for-byte** (`9a15060e\u2026bafb`).\n* **18/20 sections are byte-for-byte identical** to the base pack (NVFP4 experts, `dense_i8`, `hc_fp8`, IQ4\\_NL n-gram table, MTP, embedded DFlash 2 drafter, vision, tokenizer). Only `head_i8` and `meta` change.\n* In Basalt, DFlash 2 reads `head_i8` through the main head map, so the embedded drafter inherits the patched head automatically.\n\n# Paired Verification (Base NVFP4 Pack vs. mlfix-v3.0, RTX 5090, Basalt a942f448)\n\nAll numbers below are paired runs on the same machine/engine (`--kv int8 --ple-io ram`), not directly comparable to the LoRA card's `UD-IQ3_S` / `llama.cpp` runs.\n\n**1. Drafting identity & speed (16-prompt multilingual suite,** `--effort off`**,** `T=0`**,** `max_new=512`**, 3 passes)**\n\n* `--spec 0` vs. default DFlash 2 on `mlfix-v3.0`: **16/16 bitwise identical** (4,132 tokens/pass).\n* `mlfix-v3.0` DFlash 2: **439.14 weighted tok/s** (`acc 48.50%`, `dl 1.84`, **1.23x** over `--spec 0` at 358.42 tok/s; cold pass 1: 405.00 tok/s, 1.13x).\n* Base `orig` DFlash 2: **435.61 weighted tok/s** (`acc 47.31%`, `dl 1.83`).\n* Greedy EN (`119` tok) and Python code (`512` tok) controls: **identical** to base.\n\n**2. Non-Latin script leaks &** `zh_cn` **control (64 prompts x 2 samples = 128 replies/pack,** `xhigh`**,** `T=1.0`**,** `max_new=700`**)**\n\n|Group|n|Base Hanzi / Simplified|`mlfix-v3.0`|Notes|\n|:-|:-|:-|:-|:-|\n|`th`|16|11/16 (50 Hanzi)|**0/16 (0)**|1 residual Cyrillic word (`\u043f\u043e\u0447\u0435\u043c\u0443`) in `th_grid#1`|\n|`ko`|24|16/24 (81 Hanzi: 6 parens, 75 outside)|**3/24 (6)**|All 3 are parenthetical Hanja glosses (`0` outside glosses); **16/16** English tech keywords kept, 0 dodges|\n|`el`|16|8/16 (20 Hanzi)|**0/16 (0)**|0 unexpected scripts|\n|`ru`|12|4/12 (12 Hanzi)|**0/12 (0)**|0 unexpected scripts|\n|`ar`|8|2/8 (6 Hanzi)|**0/8 (0)**|0 unexpected scripts|\n|`he`|8|1/8 (2 Hanzi)|**0/8 (0)**|2 scientific Greek symbols (`\u0394`, `\u03c0`)|\n|`zh_hant`|16|12/16 (146 simplified-only)|**1/16 (1)**|Single char `'\u8fd0'` (`\u642c\u8fd0`)|\n|`ja`|16|10/16 (18 simplified-only)|**2/16 (2)**|`'\u5361'` (`\u9006\u5361\u8afe\u5faa\u74b0`) + `'\u53d8'` (`\u53d8\u6210\u4e86\u4e00\u4e2a`)|\n|`zh_cn` (control)|12|0 empty (375.5 avg Han)|**0 empty (365.5 avg Han)**|Fluency intact|\n\n**3. European languages, warranted English & tool calling**\n\n* **Warranted English in DE/FR (14 prompts x 2,** `xhigh`**,** `T=1.0`**):** **32/32** terms kept, **0** `_`/`.` dodges, **0** Hanzi (base had 7 Hanzi chars across 4 spans).\n* **Italian (33 IT replies + 3 IT->EN controls,** `xhigh`**,** `T=1.0`**):** English slip markers **5.43 -> 1.13 / 1k words** (`5/33 -> 2/33`, no full English paragraph switch unlike base and v2.0), Hanzi **17 -> 0**, controls `3/3` clean English.\n* **German (63 DE replies + 3 DE->EN controls,** `xhigh`**,** `T=1.0`**):** Hanzi **21 -> 4** (`\u516c\u5f00` twice on `de_krypto`); English slips were already low on the NVFP4 base pack (`3/63`, 4.8% vs. 23.8% on IQ3\\_S in the LoRA card), so slip count difference wasn't statistically significant on n=63 (`p=0.72`).\n* **Multilingual tool calling (7 langs** `en/de/fr/it/ko/ja/ru` **x 4 tools x** `off`**/**`low`**,** `T=0`**):** **56/56** on both base and `mlfix-v3.0`, plus **4/4** `de/fr/it/ko -> en` translations identical to base.\n\n**4. Top-20 KL proxy (30 prompts,** `--effort off`**,** `T=0`**, 2,337 clean identical-context positions capturing 99.7% mass)**\n\n* **Top-1 agreement:** `99.33%` overall (`99.24%` EN, `99.84%` code).\n* `KL_inter`**:** `0.00148` (EN), `0.00073` (code), `0.00481` (IT), `0.00327` (DE), `0.00585` (`zh_cn`), `0.00282` overall.\n\n# Limitations (what was NOT measured)\n\n* Full-vocab KLD / PPL against BF16 vLLM (would require all 33 BF16 shards + vLLM, and `--diag-logits` is currently ignored on `qwen4exp` in this Basalt build).\n* Multi-slot batch identity (2/8/16/64 slots) was not re-run.\n* Since the LoRA adjusts logits rather than hard-banning tokens, rare single-token leaks can still occur (noted honestly above).\n\n# Run with Basalt\n\n    hf download pierpaolo/Qwen4-35B-A3B-NVFP4-mlfix-v3.0-Basalt Qwen4-35B-A3B-NVFP4-mlfix-v3.0.basalt SHA256SUMS --local-dir .\n    sha256sum -c SHA256SUMS\n    \n    bin/basalt serve Qwen4-35B-A3B-NVFP4-mlfix-v3.0.basalt \\\n        --gpu 0 --vision dynamic --kv int8 --max-context 524288 --max-running 32 \\\n        --ple-io ram --host 0.0.0.0 --port 8080\n\nHuge thanks to **Qwen**, **jesdga** (Basalt + NVFP4 pack), and **LPFchan** (Multilingual-Fix LoRA v3.0). Everything is Apache-2.0, and `scripts/head_lora.py` \\+ `scripts/splice_head.py` are included in the repo if you want to reproduce or verify the splice yourself.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yejrkh/qwen435ba3b_nvfp4_basalt_pack_with_lpfchans/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 12,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I merged **LPFchan's Multilingual-Fix LoRA (Global v3.0, 17.67 MiB, Factored Rank-37)** into **jesdga's Qwen4-35B-A3B NVFP4 Basalt pack** and uploaded the resulting single-file `.basalt` pack + reproduction scripts to Hugging Face.\n\n* **Pack:** [https://huggingface.co/pierpaolo/Qwen4-35B-A3B-NVFP4-mlfix-v3.0-Basalt](https://huggingface.co/pierpaolo/Qwen4-35B-A3B-NVFP4-mlfix-v3.0-Basalt)\n* **Base B",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 49,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28700000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "AI agents",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "AI agents",
+        "seed_score": 22.2739,
+        "summary": "Most agents run with the full access of the app or service account they sit on, which is usually far more than they need. If one gets manipulated, it can do anything that account can do.\n\nIs anyone giving agents their own scoped identities and audit trails? Or is that too much overhead for now?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "Should AI agents get their own identity and permissions like a regular user?",
+            "body": "Should AI agents get their own identity and permissions like a regular user?\nMost agents run with the full access of the app or service account they sit on, which is usually far more than they need. If one gets manipulated, it can do anything that account can do.\n\nIs anyone giving agents their own scoped identities and audit trails? Or is that too much overhead for now?",
+            "url": "https://www.reddit.com/r/LangChain/comments/1yd7mru/should_ai_agents_get_their_own_identity_and/",
+            "container": "LangChain",
+            "published_at": "2026-12-05",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.22,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Most agents run with the full access of the app or service account they sit on, which is usually far more than they need. If one gets manipulated, it can do anything that account can do.\n\nIs anyone giving agents their own scoped identities and audit trails? Or is that too much overhead for now?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 10,
+            "engagement_score": 58,
+            "source_quality": 0.6,
+            "local_rank_score": 0.213
+          }
+        ]
+      }
+    }
+  ]
+}

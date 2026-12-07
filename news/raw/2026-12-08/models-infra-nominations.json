@@ -1,0 +1,850 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "e12e5dcb5ffe9b2f",
+  "generated_at": "2026-12-07T23:56:13.326003Z",
+  "from_date": "2026-12-06",
+  "to_date": "2026-12-07",
+  "domain": "new LLM models open-weight MCP inference agentic coding vibe coding OpenAI Anthropic Google DeepMind Claude GPT Gemini Qwen DeepSeek Kimi",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-07T23:56:13.263703Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-07T23:56:13.263710Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 64,
+      "attempted": true,
+      "detail": "r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/ChatGPT rising: HTTP 403: Blocked; r/ChatGPT top: HTTP 403: Blocked; r/ClaudeAI rising: HTTP 403: Blocked; r/ClaudeAI top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/artificial rising: HTTP 403: Blocked; r/artificial top: HTTP 403: Blocked",
+      "at": "2026-12-07T23:56:13.261864Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 11,
+      "attempted": true,
+      "at": "2026-12-07T23:56:13.263632Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "MiniMax GPU memory using SSDs AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 248
+        }
+      },
+      "nomination": {
+        "name": "MiniMax GPU memory using SSDs AI",
+        "seed_score": 3472.5,
+        "summary": "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R63",
+            "source": "reddit",
+            "title": "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+            "body": "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+            "url": "https://www.reddit.com/r/singularity/comments/1yeykir/minimax_casually_drops_a_way_to_replace_expensive/",
+            "container": "singularity",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2067,
+              "num_comments": 248
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.34450000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "LLM UI smells",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 349,
+          "points": 1087
+        }
+      },
+      "nomination": {
+        "name": "LLM UI smells",
+        "seed_score": 1523.108,
+        "summary": "LLM UI smells and how to avoid them",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50783703",
+            "source": "hackernews",
+            "title": "LLM UI smells and how to avoid them",
+            "body": "LLM UI smells and how to avoid them",
+            "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+            "author": "supermatt",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1087,
+              "comments": 349
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about LLM UI smells and how to avoid them",
+            "snippet": "LLM UI smells and how to avoid them",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50783703",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.164
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Making open-source models reliable research assistants",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 340,
+          "points": 971
+        }
+      },
+      "nomination": {
+        "name": "Making open-source models reliable research assistants",
+        "seed_score": 1390.5255,
+        "summary": "Making open-source models reliable research assistants for mathematicians",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50784883",
+            "source": "hackernews",
+            "title": "Making open-source models reliable research assistants for mathematicians",
+            "body": "Making open-source models reliable research assistants for mathematicians",
+            "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+            "author": "iamjs",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 971,
+              "comments": 340
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about Making open-source models reliable research assistants for m",
+            "snippet": "Making open-source models reliable research assistants for mathematicians",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50784883",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 97,
+            "source_quality": 0.8,
+            "local_rank_score": 0.187
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Local models are good enough now",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 488,
+          "points": 625
+        },
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "Local models are good enough now",
+        "seed_score": 1361.042,
+        "summary": "Local models are good enough now",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50783316",
+            "source": "hackernews",
+            "title": "Local models are good enough now",
+            "body": "Local models are good enough now",
+            "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+            "author": "potluri",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 625,
+              "comments": 488
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Local models are good enough now",
+            "snippet": "Local models are good enough now",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50783316",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 93,
+            "source_quality": 0.8,
+            "local_rank_score": 0.15700000000000003
+          },
+          {
+            "item_id": "R2",
+            "source": "reddit",
+            "title": "Can ChatGPT build realistic 3D anatomy with nothing but prompts?",
+            "body": "Can ChatGPT build realistic 3D anatomy with nothing but prompts?\nI wanted to see how far I could push ChatGPT in building complex, interactive 3D anatomy models using nothing but prompts.\n\nI started with a temporary chat and asked it to build an interactive model of the human hand. The first draft took just 1 minute and 24 seconds to generate, but the result was pretty bad. After another round of prompting, the model looked surprisingly good.\n\nHowever, I discovered something interesting. ChatGPT didn't create the realistic bones from scratch. Instead, it found and used an existing open-source anatomical database.\n\nWhat surprised me most was how well it implemented more complex functionality:\n\n* Separating bones and muscles in anatomically meaningful directions.\n* Creating interactive cross-section tools similar to those in CAD software.\n* Automatically adjusting camera angles and object transparency.\n* Animating a beating human heart, including cardiac cycle phases, valve movements, and blood flow.\n\nOn the other hand, when I asked it to fix unrealistic 3D geometry, it struggled considerably, even after multiple prompts and reference images.\n\nMy takeaway is that AI still relies heavily on human-created assets, tools, and libraries. But its ability to put these pieces together and automate tedious development tasks is remarkable.\n\nI documented the experiment, including the prompting process, successes, and failures, in this video.\n\n**Video:** [https://www.youtube.com/watch?v=7\\_nEMKD7Roc](https://www.youtube.com/watch?v=7_nEMKD7Roc)\n\nI'm curious if others have had similar experiences with ChatGPT when building complex 3D applications.",
+            "url": "https://www.reddit.com/r/ChatGPT/comments/1yfhw3v/can_chatgpt_build_realistic_3d_anatomy_with/",
+            "container": "ChatGPT",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I wanted to see how far I could push ChatGPT in building complex, interactive 3D anatomy models using nothing but prompts.\n\nI started with a temporary chat and asked it to build an interactive model of the human hand. The first draft took just 1 minute and 24 seconds to generate, but the result was pretty bad. After another round of prompting, the model looked surprisingly good.\n\nHowever, I discov",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 4,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2745
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Claude Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 162,
+          "points": 572
+        }
+      },
+      "nomination": {
+        "name": "Claude Anthropic",
+        "seed_score": 778.5246,
+        "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50788769",
+            "source": "hackernews",
+            "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+            "body": "Claude now burns your own tokens preparing bug reports for Anthropic",
+            "url": "https://twitter.com/game00dev/status/2129709935953076495",
+            "author": "bennydog224",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 572,
+              "comments": 162
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about Claude now burns your own tokens preparing bug reports for A",
+            "snippet": "Claude now burns your own tokens preparing bug reports for Anthropic",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50788769",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 72,
+            "source_quality": 0.8,
+            "local_rank_score": 0.16199999999999998
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "MAI Transcribe 2.5",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 133,
+          "points": 426
+        }
+      },
+      "nomination": {
+        "name": "MAI Transcribe 2.5",
+        "seed_score": 592.909,
+        "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50780836",
+            "source": "hackernews",
+            "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+            "body": "MAI Transcribe 2.5: The new frontier of speech recognition",
+            "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+            "author": "gmays",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 426,
+              "comments": 133
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about MAI Transcribe 2.5: The new frontier of speech recognition",
+            "snippet": "MAI Transcribe 2.5: The new frontier of speech recognition",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50780836",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 62,
+            "source_quality": 0.8,
+            "local_rank_score": 0.113
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "OpenAI CFO reveals 3B",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 199,
+          "points": 358
+        }
+      },
+      "nomination": {
+        "name": "OpenAI CFO reveals 3B",
+        "seed_score": 590.7877,
+        "summary": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50784182",
+            "source": "hackernews",
+            "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+            "body": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+            "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+            "author": "Noaidi",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 358,
+              "comments": 199
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about OpenAI's CFO reveals \"$3B ad run rate\" was annualized off on",
+            "snippet": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50784182",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 65,
+            "source_quality": 0.8,
+            "local_rank_score": 0.116
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Cohere Transcribe 2 Open-Weight Speech Recognition",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 73,
+          "points": 200
+        }
+      },
+      "nomination": {
+        "name": "Cohere Transcribe 2 Open-Weight Speech Recognition",
+        "seed_score": 409.5,
+        "summary": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50799662",
+            "source": "hackernews",
+            "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+            "body": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+            "url": "https://cohere.com/blog/transcribe-2",
+            "author": "handfuloflight",
+            "container": "Hacker News",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 200,
+              "comments": 73
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "HN story about Cohere Transcribe 2: Open-Weight Speech Recognition",
+            "snippet": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50799662",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 35,
+            "source_quality": 0.8,
+            "local_rank_score": 0.33799999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Build 100 Local Family Medical Companion",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 102,
+          "points": 254
+        }
+      },
+      "nomination": {
+        "name": "Build 100 Local Family Medical Companion",
+        "seed_score": 377.595,
+        "summary": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50787943",
+            "source": "hackernews",
+            "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+            "body": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+            "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+            "author": "robrain",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 254,
+              "comments": 102
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Build a 100% Local Family Medical Companion on Mac with Goog",
+            "snippet": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50787943",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 46,
+            "source_quality": 0.8,
+            "local_rank_score": 0.10350000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Open Music Theory",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 92,
+          "points": 257
+        }
+      },
+      "nomination": {
+        "name": "Open Music Theory",
+        "seed_score": 370.1704,
+        "summary": "Open Music Theory",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50780145",
+            "source": "hackernews",
+            "title": "Open Music Theory",
+            "body": "Open Music Theory",
+            "url": "https://viva.pressbooks.pub/openmusictheory/",
+            "author": "gregsadetsky",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 257,
+              "comments": 92
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Open Music Theory",
+            "snippet": "Open Music Theory",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50780145",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 44,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1275
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "OpenAI chief scientist Jakub Pachocki AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 121
+        }
+      },
+      "nomination": {
+        "name": "OpenAI chief scientist Jakub Pachocki AI",
+        "seed_score": 346.5,
+        "summary": "Link to article:\n\nhttps://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\nLink to tweets:\n\nhttps://x.com/deredleritt3r/status/2129956429607903461\n\nhttps://x.com/w01fe/status/2129978219168477372",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R54",
+            "source": "reddit",
+            "title": "OpenAI chief scientist Jakub Pachocki: AI helping to develop research ideas now, possibility of breakthroughs over the next months, calls for stopping point in training smarter models",
+            "body": "OpenAI chief scientist Jakub Pachocki: AI helping to develop research ideas now, possibility of breakthroughs over the next months, calls for stopping point in training smarter models\nLink to article:\n\nhttps://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\nLink to tweets:\n\nhttps://x.com/deredleritt3r/status/2129956429607903461\n\nhttps://x.com/w01fe/status/2129978219168477372",
+            "url": "https://www.reddit.com/r/singularity/comments/1yfagcg/openai_chief_scientist_jakub_pachocki_ai_helping/",
+            "container": "singularity",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 110,
+              "num_comments": 121
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Link to article:\n\nhttps://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\nLink to tweets:\n\nhttps://x.com/deredleritt3r/status/2129956429607903461\n\nhttps://x.com/w01fe/status/2129978219168477372",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 68,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3385
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Open MediaTek MT7601U USB WiFi cards",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 83,
+          "points": 239
+        }
+      },
+      "nomination": {
+        "name": "Open MediaTek MT7601U USB WiFi cards",
+        "seed_score": 341.5326,
+        "summary": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50788025",
+            "source": "hackernews",
+            "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+            "body": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+            "url": "https://github.com/matu6968/open-mt7601u-fw",
+            "author": "mateusz6768",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 239,
+              "comments": 83
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Open source firmware for MediaTek MT7601U USB WiFi cards",
+            "snippet": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50788025",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 41,
+            "source_quality": 0.8,
+            "local_rank_score": 0.0985
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Explosive Essay",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 156
+        }
+      },
+      "nomination": {
+        "name": "Explosive Essay",
+        "seed_score": 304.5,
+        "summary": "Too long to post here since the full essay is over 2,000 words long. I've never seen a CEO work so tirelessly to try to sabotage his own company: \n\nhttps://x.com/DarioAmodei/status/2129809812921962563",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R64",
+            "source": "reddit",
+            "title": "In Explosive New Essay, Anthropic CEO Dario Amodei States He Will Pursue Substantially Stronger AI Regulations In 2027 In Order To Slow Down Recursive Self Improvement",
+            "body": "In Explosive New Essay, Anthropic CEO Dario Amodei States He Will Pursue Substantially Stronger AI Regulations In 2027 In Order To Slow Down Recursive Self Improvement\nToo long to post here since the full essay is over 2,000 words long. I've never seen a CEO work so tirelessly to try to sabotage his own company: \n\nhttps://x.com/DarioAmodei/status/2129809812921962563",
+            "url": "https://www.reddit.com/r/singularity/comments/1yevgkw/in_explosive_new_essay_anthropic_ceo_dario_amodei/",
+            "container": "singularity",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 47,
+              "num_comments": 156
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Too long to post here since the full essay is over 2,000 words long. I've never seen a CEO work so tirelessly to try to sabotage his own company: \n\nhttps://x.com/DarioAmodei/status/2129809812921962563",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 62,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3195
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Dario Amodei Anthropic California AI AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 51
+        }
+      },
+      "nomination": {
+        "name": "Dario Amodei Anthropic California AI AI",
+        "seed_score": 148.5,
+        "summary": "Dario Amodei reveals an investor hit Anthropic with \"over-the-top, mafia-style threats\" over California's AI safety bill\u2014and says the AI safety crowd accidentally created their own worst enemies",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R55",
+            "source": "reddit",
+            "title": "Dario Amodei reveals an investor hit Anthropic with \"over-the-top, mafia-style threats\" over California's AI safety bill\u2014and says the AI safety crowd accidentally created their own worst enemies",
+            "body": "Dario Amodei reveals an investor hit Anthropic with \"over-the-top, mafia-style threats\" over California's AI safety bill\u2014and says the AI safety crowd accidentally created their own worst enemies",
+            "url": "https://www.reddit.com/r/singularity/comments/1yfa568/dario_amodei_reveals_an_investor_hit_anthropic/",
+            "container": "singularity",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 48,
+              "num_comments": 51
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Dario Amodei reveals an investor hit Anthropic with \"over-the-top, mafia-style threats\" over California's AI safety bill\u2014and says the AI safety crowd accidentally created their own worst enemies",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 55,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2995
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "AI 2017 2026 There Post-Transformer",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 21
+        }
+      },
+      "nomination": {
+        "name": "AI 2017 2026 There Post-Transformer",
+        "seed_score": 130.5,
+        "summary": "If you kind of look at how AI has evolved over the last few years, I feel like we've gone through two pretty distinct phases.\n\nThe first one started in 2017 with the \"Attention Is All You Need\" paper.\n\nThat was the beginning of the Transformer era. For years, the focus was on scaling pre-training. More parameters, more data, bigger models.\u00a0\n\nAnd then, suddenly, it turned out that in 2024, new a",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R61",
+            "source": "reddit",
+            "title": "AI from 2017 to 2026: There's a whole Post-Transformer architecture research that's getting interesting",
+            "body": "AI from 2017 to 2026: There's a whole Post-Transformer architecture research that's getting interesting\nIf you kind of look at how AI has evolved over the last few years, I feel like we've gone through two pretty distinct phases.\n\nThe first one started in 2017 with the \"Attention Is All You Need\" paper.\n\nThat was the beginning of the Transformer era. For years, the focus was on scaling pre-training. More parameters, more data, bigger models.\u00a0\n\nAnd then, suddenly, it turned out that in 2024, new approaches were already starting to beat the traditional approach of parameter scaling. And that was the era of reasoning models. The era of reinforcement learning, where scaling was no longer just about parameters or pre-training, but about investing more energy and effort into inference. We got into inference-heavy models to push the limits of what could be inferred.\n\nLonger chains of thought, more tokens to work through difficult problems. The focus shifted from how much a model could learn during training to how much effort it could put into solving a problem at inference time. And this approach worked remarkably well.  \n  \nBut by 2025, we were already starting to see questions around the limits of inference-time scaling in the research world. And throughout 2026, we started seeing similar discussions in the applied world, with diminishing returns on inference compute.\n\nNow, we are getting into the second barrier i.e. scaling inference. The first was that more data and more parameters during pre-training were no longer delivering the same improvements. Now, we're starting to see similar limitations with scaling inference compute.  \nI think this brings us to what could be the third act of AI which might be less about scaling and more about improving how efficiently models solve problems.\n\nThat could mean learning from fewer examples, adapting reasoning based on the problem, retaining useful information from previous attempts, and getting better with experience instead of repeatedly making the same mistakes.\n\nIMO the next breakthrough won't come from models thinking for longer, but from models becoming better at deciding what they need to think about in the first place.\n\nGoing forward in 2027 as we run into congestion problems for resources and compute bottlenecks, we need more intelligence per watt, per token, per dollar. And I strongly believe that post-transformer architectures are the unlock to this, and that architectures like Dragon Hatchling (BDH), Mamba, RWKV, LFMs will bring the necessary ingredients.   \n  \nNeed an opinion on what  people think the role of post-Transformer architectures will be in shaping the next phase of AI as we head into 2027?",
+            "url": "https://www.reddit.com/r/singularity/comments/1yf3ucf/ai_from_2017_to_2026_theres_a_whole/",
+            "container": "singularity",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 66,
+              "num_comments": 21
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "If you kind of look at how AI has evolved over the last few years, I feel like we've gone through two pretty distinct phases.\n\nThe first one started in 2017 with the \"Attention Is All You Need\" paper.\n\nThat was the beginning of the Transformer era. For years, the focus was on scaling pre-training. More parameters, more data, bigger models.\u00a0\n\nAnd then, suddenly, it turned out that in 2024, new a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 52,
+            "source_quality": 0.6,
+            "local_rank_score": 0.33549999999999996
+          }
+        ]
+      }
+    }
+  ]
+}

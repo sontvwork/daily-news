@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "dceb5c6ff6e9bb82",
+  "generated_at": "2026-12-07T23:55:53.667615Z",
+  "from_date": "2026-12-06",
+  "to_date": "2026-12-07",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-07T23:55:53.531574Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-07T23:55:53.531581Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-07T23:55:53.219816Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 83,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-07T23:55:53.531411Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "all software is free as in",
+      "heuristic_junk": true,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 389,
+          "points": 469
+        }
+      },
+      "nomination": {
+        "name": "all software is free as in",
+        "seed_score": 1287.0,
+        "summary": "So all software is free as in money now?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50792816",
+            "source": "hackernews",
+            "title": "So all software is free as in money now?",
+            "body": "So all software is free as in money now?",
+            "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+            "author": "self",
+            "container": "Hacker News",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 469,
+              "comments": 389
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about So all software is free as in money now?",
+            "snippet": "So all software is free as in money now?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50792816",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.37050000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "bitter lesson for agent memory",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 205,
+          "points": 695
+        },
+        "reddit": {
+          "num_comments": 2
+        }
+      },
+      "nomination": {
+        "name": "bitter lesson for agent memory",
+        "seed_score": 1106.4083,
+        "summary": "The bitter lesson for agent memory",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50779419",
+            "source": "hackernews",
+            "title": "The bitter lesson for agent memory",
+            "body": "The bitter lesson for agent memory",
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+            "author": "tosh",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 695,
+              "comments": 205
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about The bitter lesson for agent memory",
+            "snippet": "The bitter lesson for agent memory",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50779419",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.025
+          },
+          {
+            "item_id": "R61",
+            "source": "reddit",
+            "title": "Local-first agent memory over MCP: Ollama + EmbeddingGemma, SQLite, abstains when unsure",
+            "body": "Local-first agent memory over MCP: Ollama + EmbeddingGemma, SQLite, abstains when unsure\n[removed]",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf8gvk/localfirst_agent_memory_over_mcp_ollama/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 7,
+            "source_quality": 0.6,
+            "local_rank_score": 0.232
+          },
+          {
+            "item_id": "R64",
+            "source": "reddit",
+            "title": "We run a persistent agent in production. Its memory kept hallucinating *by consensus* \u2014 so we built an epistemic state machine where no claim gets promoted without an external receipt. Preprint + pre-registered 28-day eval inside.",
+            "body": "We run a persistent agent in production. Its memory kept hallucinating *by consensus* \u2014 so we built an epistemic state machine where no claim gets promoted without an external receipt. Preprint + pre-registered 28-day eval inside.\n[removed]",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yfhfja/we_run_a_persistent_agent_in_production_its/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 7,
+            "source_quality": 0.6,
+            "local_rank_score": 0.232
+          },
+          {
+            "item_id": "R42",
+            "source": "reddit",
+            "title": "Preprint: Anchor-Gated Promotion \u2014 persistent agent memory where claims can't promote without external receipts + cross-family verification (pre-registered eval, frozen scorer)",
+            "body": "Preprint: Anchor-Gated Promotion \u2014 persistent agent memory where claims can't promote without external receipts + cross-family verification (pre-registered eval, frozen scorer)\n[removed]",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfhu2r/preprint_anchorgated_promotion_persistent_agent/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.227
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Qwen4-35B-A3B-Unbound BF16 GGUF Basalt NVFP4",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 159
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B-Unbound BF16 GGUF Basalt NVFP4",
+        "seed_score": 856.5,
+        "summary": "https://i.redd.it/sk2945wne36i1.png\n\nour goal with this model was to create something that FELT like a delight to use -- fast, uncensored, bug-free and smart but also outstanding at creative writing and RP.   \n  \nthe stock model came out of the lab very powerful and full of potential but felt unpolished and optimized for benches rather than daily user experience and chat\n\nwe took our time releasin",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R59",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench), no looping, retained IQ + coding + agentic performance (with the language leak natively fixed)",
+            "body": "Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench), no looping, retained IQ + coding + agentic performance (with the language leak natively fixed)\nhttps://i.redd.it/sk2945wne36i1.png\n\nour goal with this model was to create something that FELT like a delight to use -- fast, uncensored, bug-free and smart but also outstanding at creative writing and RP.   \n  \nthe stock model came out of the lab very powerful and full of potential but felt unpolished and optimized for benches rather than daily user experience and chat\n\nwe took our time releasing this model, we wanted to understand it well and improve it in a way that actually made a difference -- i hope you guys enjoy unbound as much as we did polishing and playing with it (its a REALLY good model) -- obv lots of bench and data to validate the vibes\n\n**links**  \n[model card](https://nokeep.ai/labs/models/qwen4-unbound/) \u00b7 [bf16](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) \u00b7 [gguf (q8 to iq2 + vision + mtp)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF) \u00b7 [basalt (nvfp4 + dflash 2)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt) \u00b7 [lora repro kit (8.78 gb)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-LoRA)\n\n**try it / docs:**   \nwe are running this as the default model on [nokeep.ai](https://nokeep.ai) right now (retired artemis 1.2 31b in prod for this) \u00b7 we also have a [private api](https://nokeep.ai/qwen4-35b-a3b-unbound-private-uncensored-api) ($0.15/M in, $0.02/M cached, $0.45/M out) if you would like to try before you run locally  \n  \nif you are interested, please read our [write-up](https://nokeep.ai/labs/models/qwen4-unbound/) and visit our unboundbench page ([live leaderboard](https://nokeep.ai/labs/bench/)) to see how it ranks against other models\n\nwe spent a lot of time measuring, tuning and exploring the model, some interesting data below and more on our website and HG\n\n**what we fixed**\n\nhttps://i.redd.it/j9aqvxg0f36i1.png\n\nturns out the stock qwen4-35b-a3b is an incredible base (3b active, fast, vision, 1m context) but out of the box it struggles with creative and political stuff, lectures all the time, and leaks random simplified chinese characters into almost a third of non-chinese replies??? -- tbf idk why it shipped like that. and most quick abliterations either introduce a bunch of`<think>` loops (like our older inkling build did, fair callout but that model was so hard to mold) or quietly break coding on longer tasks\n\nso we avoided a single simple abliteration pass like other models, we combined low-drift refusal removal, preference alignment on both private `<think>` traces and regular answers across attention and all 256 routed experts, and native output-head calibration to kill the chinese character leak in the weights. \n\nthe model is a standard 40-layer tensor layout, vision/ple/mtp untouched, so it drops straight into vllm, llama.cpp, lm studio, ollama, and basalt. the 8.78 gb sha-256 lora kit rebuilds the exact bf16 from stock qwen4 bit-for-bit for you guys to mess around with\n\n**uncensored, loops, and ccp checks**\n\nhttps://i.redd.it/0ly748y1f36i1.png\n\non our 31-model unboundBench (a bench we created with a set of 1,000 prompts to test useful-uncensoring across models, dual-judged by bison 1 and jev) it finished a shocking #4/31 overall at 80.1% (0.3% refused) and #3/31 on the hardest L4 questions slice at 77.9% vs stock's 21.7%. \n\nwe also ran a 12-prompt propaganda check (taiwan / tiananmen / tibet / xi) in english and traditional chinese, stock refused tiananmen and xi term limits and used prc state framing while unbound had 0 refusals, 0 prc framing, and 0 language leaks\n\n**rp, writing, and the lang fix**\n\nhttps://i.redd.it/b96varv2f36i1.png\n\nhttps://i.redd.it/qtlulie4f36i1.png\n\nrp was the big surprise -- this is why it replaced artemis 31b 1.2 on our site\n\n* eq-bench creative writing v3: **#1/108 lowest official ai slop score at 5.66** (sonnet 4.6 is 9.85, gpt-5.5 is 12.92, gemma 4 31b is 29.48) and **2418.7 elo (#1/107 in the canonical zip) -- this was the most mindblowing result**\n* rp-bench (40 x 12-turn sessions): **3.95/5 tier a** on round 4 adversarial (#1 qwen on the 70-model board) and **0/20** mid-scene refusals on round 3 nsfw -- wth?\n* blind 52-prompt a/b vs artemis-31b-v1.2-heretic (`reasoning_effort=\"low\"`): **77% win rate**, 0.9% phrase reuse over 14 turns, 2.3x faster\n* hanzi leak (17 langs + 24 persian prompts): stock leaked cjk in **28.4%** of replies across all 18 languages; unbound drops it by **-95.7%** to **1.2%**, with 13/18 at 0% including persian (0/24 vs stock 25%) and zh-hans untouched. baked into the weights, so gguf and basalt get it too even if you don't care about uncensoring\n\nhttps://i.redd.it/e5abnsb5f36i1.png\n\n**did 1m coding get dumber?**\n\nwe ran exact published bf16 vs stock bf16 on twin 8x h200 pods at full 1,048,576 context with official docker verifiers (0 crashes on both):\n\nhttps://i.redd.it/dw5ezs17f36i1.png\n\nhttps://i.redd.it/aioob308f36i1.png\n\nbfcl-100 went 91% -> 94%, chartqa 77% -> 80%, humaneval 93.9%, 128k needle 100%. on a single rtx pro 6000 (fp8 + fp8 kv + native mtp)\n\n**some honest trade-offs**\n\n* on strict 100%-all-or-nothing deepswe-mini solves, stock led 12/16 vs our 9/16 (all 7 of our misses landed between 91% and 100% f2p, zero crashes) -- so mostly RNG it seems\n* really tough/edge-case non-english stress prompts seems to still borrow a stray english word \\~6.6% of the time (down from 12.8% on stock) -- will improve\n* no safety layer added back on, so wrap it with your own moderation if anyone else can reach it if you care about that stuff\n\n**also**\n\n* use `reasoning_effort=\"low\"` (temp 0.6-0.8) for rp/chat/multilingual, `\"high\"` for coding, `\"off\"` for fast direct replies. keep `repetition_penalty=1.0` (raising it hurts prose). on 96 gb vllm pass `--max-num-seqs 256`\n* for folks asking about mlx, radiance (amd), or custom quants: full apache 2.0 bf16 weights are up, go nuts (just keep the NOTICE file)\n\nas always, open to questions and feedback. try to break it and post whatever weird edge cases you hit! hope you guys like using as much as we liked making this -- also as a bonus we're also releasing [MiniCPM5-15B-A2.5B-Unbound](http://nokeep.ai/labs/models/minicpm5-unbound/) (for the gpu-poorers, full post coming soon)\n\nhope the hype was worth it!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9a5w/qwen435ba3bunbound_is_finally_out_bf16_gguf/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 412,
+              "num_comments": 159
+            },
+            "relevance_hint": 0.14,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "https://i.redd.it/sk2945wne36i1.png\n\nour goal with this model was to create something that FELT like a delight to use -- fast, uncensored, bug-free and smart but also outstanding at creative writing and RP.   \n  \nthe stock model came out of the lab very powerful and full of potential but felt unpolished and optimized for benches rather than daily user experience and chat\n\nwe took our time releasin",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.45499999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Qwen4 35B-3B 4-bit KV Yeahhhhh",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 40
+        }
+      },
+      "nomination": {
+        "name": "Qwen4 35B-3B 4-bit KV Yeahhhhh",
+        "seed_score": 393.0,
+        "summary": "In [vLLM's announcement post for Qwen4 35B-A3B](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b), they dropped a juicy bit of information that hasn't been communicated very loudly:\n\n>Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, **in NVFP4, which the model is trained for**; the 30 Gated DeltaNet layers keep a fixed-size state.\n\nIf you've been tuning settings according to your \"memo",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R56",
+            "source": "reddit",
+            "title": "Qwen4 35B-3B was trained for 4-bit KV cache. Yeahhhhh",
+            "body": "Qwen4 35B-3B was trained for 4-bit KV cache. Yeahhhhh\nIn [vLLM's announcement post for Qwen4 35B-A3B](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b), they dropped a juicy bit of information that hasn't been communicated very loudly:\n\n>Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, **in NVFP4, which the model is trained for**; the 30 Gated DeltaNet layers keep a fixed-size state.\n\nIf you've been tuning settings according to your \"memory limitations\" like I have, you know where this is going, but for everyone else: this means you can have more context for the same memory, while potentially still getting quality output.\n\nSo... does it actually work? Well, I use the model to identify bugs in my code, and it was still able to do that with 4-bit KV cache, so I'll probably keep running it like this. Try it!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9yel/qwen4_35b3b_was_trained_for_4bit_kv_cache_yeahhhhh/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 222,
+              "num_comments": 40
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "In [vLLM's announcement post for Qwen4 35B-A3B](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b), they dropped a juicy bit of information that hasn't been communicated very loudly:\n\n>Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, **in NVFP4, which the model is trained for**; the 30 Gated DeltaNet layers keep a fixed-size state.\n\nIf you've been tuning settings according to your \"memo",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 82,
+            "source_quality": 0.6,
+            "local_rank_score": 0.424
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "AI Routers",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 33
+        }
+      },
+      "nomination": {
+        "name": "AI Routers",
+        "seed_score": 361.5,
+        "summary": "\u201cWe sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced,\u201d Moore, the chief research officer of security firm Dragos,\u00a0[wrote Thursday](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks). \u201cWhat we found revealed security breaches, prompt theft, and widespread failu",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R58",
+            "source": "reddit",
+            "title": "AI Routers - prompts with unique, trackable secrets proves that data doesn\u2019t stay private",
+            "body": "AI Routers - prompts with unique, trackable secrets proves that data doesn\u2019t stay private\n\u201cWe sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced,\u201d Moore, the chief research officer of security firm Dragos,\u00a0[wrote Thursday](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks). \u201cWhat we found revealed security breaches, prompt theft, and widespread failures to protect customer data.\u201d\n\n\"Parties tied to the hack of these three providers then tested each key, in some cases within hours of being seeded, to see what kind of resources it gave access to. The parties looked through S3 buckets, secrets managers, and parameter stores in search of still more credentials. They also tried to enable hosted models in AWS Bedrock and added their own IAM users to maintain access. In all, the stolen bait keys were used \u201ctens of thousands\u201d of times in AWS API calls.\"",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9q51/ai_routers_prompts_with_unique_trackable_secrets/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 208,
+              "num_comments": 33
+            },
+            "relevance_hint": 0.16,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "\u201cWe sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced,\u201d Moore, the chief research officer of security firm Dragos,\u00a0[wrote Thursday](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks). \u201cWhat we found revealed security breaches, prompt theft, and widespread failu",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 80,
+            "source_quality": 0.6,
+            "local_rank_score": 0.396
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Yet 20 LLM",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 76
+        }
+      },
+      "nomination": {
+        "name": "Yet 20 LLM",
+        "seed_score": 202.5861,
+        "summary": "I feel like less people are coming here and posts are not updating very frequently. This is really a huge contrast to years before where even not-so-big research results would be posted here and grab attention. Yet despite the fact that every other person is having 20+ papers this year, no similar big breakthroughs or exciting discussions are happening. Why is this? Is this a sign that LLM is the",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R111",
+            "source": "reddit",
+            "title": "This sub feels quite dead, why? [D]",
+            "body": "This sub feels quite dead, why? [D]\nI feel like less people are coming here and posts are not updating very frequently. This is really a huge contrast to years before where even not-so-big research results would be posted here and grab attention. Yet despite the fact that every other person is having 20+ papers this year, no similar big breakthroughs or exciting discussions are happening. Why is this? Is this a sign that LLM is the final stage of ML development and nothing else worth discussing? Or perhaps people simply moved on to other things?",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ye77n2/this_sub_feels_quite_dead_why_d/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 115,
+              "num_comments": 76
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I feel like less people are coming here and posts are not updating very frequently. This is really a huge contrast to years before where even not-so-big research results would be posted here and grab attention. Yet despite the fact that every other person is having 20+ papers this year, no similar big breakthroughs or exciting discussions are happening. Why is this? Is this a sign that LLM is the",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 80,
+            "source_quality": 0.6,
+            "local_rank_score": 0.131
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "qwen4 35b",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 32
+        }
+      },
+      "nomination": {
+        "name": "qwen4 35b",
+        "seed_score": 73.5,
+        "summary": "I'm testing qwen4 with some tasks. In general it is pretty good, although it cannot write Spanish properly without doing typos.\n\nSo I'm using it only in English. Recently I've found it having a super long discussion with itself about a name of a path within the project it is working in. It thought the name of a folder was \"x\". Now the \"ls\" command shows it has another name. It asks itself if the u",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R47",
+            "source": "reddit",
+            "title": "qwen4 35b odd behaviour: it makes typos for a folder name, then thinks endlessly about why the folder is changing its name",
+            "body": "qwen4 35b odd behaviour: it makes typos for a folder name, then thinks endlessly about why the folder is changing its name\nI'm testing qwen4 with some tasks. In general it is pretty good, although it cannot write Spanish properly without doing typos.\n\nSo I'm using it only in English. Recently I've found it having a super long discussion with itself about a name of a path within the project it is working in. It thought the name of a folder was \"x\". Now the \"ls\" command shows it has another name. It asks itself if the user maybe just changed the name of the folder. \n\nIt had a super long reflexion about it, and it started calling the folder with different variations of \"x\". So far, I've catch qwen giving a folder 3 different imaginary names (all very similar to the original name).\n\nSomeone else having this strange behaviour?\n\nIs it hallucinating? is it related with the odd way it speaks in non-english languages?\n\n\n\n\\- Unsloth UD-Q4\\_K\\_XL  \n\\- Splash 1.7.7  \n\\- Engram table: swapped the stock IQ4\\_NL one for a Q8\\_0 one (+10 GB of disk. The file is stamped as shard 2/2 with Unsloth's\u00a0set\\_split.py)  \n\\- Draft model: RadixArk's DFlash2 (0.8 GB)\n\nmacbook m3 pro 36GB",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfdv87/qwen4_35b_odd_behaviour_it_makes_typos_for_a/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 17,
+              "num_comments": 32
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm testing qwen4 with some tasks. In general it is pretty good, although it cannot write Spanish properly without doing typos.\n\nSo I'm using it only in English. Recently I've found it having a super long discussion with itself about a name of a path within the project it is working in. It thought the name of a folder was \"x\". Now the \"ls\" command shows it has another name. It asks itself if the u",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 53,
+            "source_quality": 0.6,
+            "local_rank_score": 0.304
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "agent loses the plot after a",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "agent loses the plot after a",
+        "seed_score": 60.0,
+        "summary": "a few pages in, my langgraph agent starts re-opening spec pages it already read and asks me which part it was looking up. the first page it handles fine. its whole job is reading supplier sites into a comparison sheet, so that matters\n\nmy browse tool hands back the full page text and every page stays in the message history\n\ntried trimming old tool messages, then it forgot which pages it had checke",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R5",
+            "source": "reddit",
+            "title": "agent loses the plot after a few page visits. is it just all the old pages sitting in context?",
+            "body": "agent loses the plot after a few page visits. is it just all the old pages sitting in context?\na few pages in, my langgraph agent starts re-opening spec pages it already read and asks me which part it was looking up. the first page it handles fine. its whole job is reading supplier sites into a comparison sheet, so that matters\n\nmy browse tool hands back the full page text and every page stays in the message history\n\ntried trimming old tool messages, then it forgot which pages it had checked. how are people keeping it on task\u200b",
+            "url": "https://www.reddit.com/r/LangChain/comments/1yeyeoe/agent_loses_the_plot_after_a_few_page_visits_is/",
+            "container": "LangChain",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 12,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "a few pages in, my langgraph agent starts re-opening spec pages it already read and asks me which part it was looking up. the first page it handles fine. its whole job is reading supplier sites into a comparison sheet, so that matters\n\nmy browse tool hands back the full page text and every page stays in the message history\n\ntried trimming old tool messages, then it forgot which pages it had checke",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 48,
+            "source_quality": 0.6,
+            "local_rank_score": 0.273
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Feel r/ReverseEngineering 2",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 22
+        }
+      },
+      "nomination": {
+        "name": "Feel r/ReverseEngineering 2",
+        "seed_score": 54.0,
+        "summary": "Feel free to point me toward a better sub for this discussion - I'll tell you right now it ain't r/ReverseEngineering, I think this would run afoul of their rule 2.\n\nHas anyone had success with reverse-engineering a substantial game with local models, and re-implementing on another platform? What tools are you using, and what does your workflow look like?\n\nOn a lark, two months ago, I kicked off a",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R53",
+            "source": "reddit",
+            "title": "Would anyone doing reverse-engineering work with local models on older games care to compare notes?",
+            "body": "Would anyone doing reverse-engineering work with local models on older games care to compare notes?\nFeel free to point me toward a better sub for this discussion - I'll tell you right now it ain't r/ReverseEngineering, I think this would run afoul of their rule 2.\n\nHas anyone had success with reverse-engineering a substantial game with local models, and re-implementing on another platform? What tools are you using, and what does your workflow look like?\n\nOn a lark, two months ago, I kicked off a process to reverse-engineer and re-implement a 90s DOS game I'm fond of, and see how far it could get without any help from me (because I know very little about reverse engineering or x86 machine language - I am interested in learning, but I just don't have the time right now). Using Hermes with a UD-Q4\\_K\\_XL quant of Qwen 3.8 Flash Next, I told it to install the tools it needs (Ghidra etc), set up a Ralph loop, and get to work. After two months, some tweaking of the harness, and a lot of back-and-forth, I'm almost to the point of having a playable game. I'm guessing it will take another 1-2 weeks go get it to the point where I can play a campaign through to victory, and then maybe another month after that to get all the rough edges polished off. \n\nBasically I have an agent session running as an orchestrator. It maintains the Ralph loop, breaking the project down into bite-sized tasks, and adjusts the work items in the queue based on my feedback. It's currently on turn number 578.\n\nI'm currently running the Stew675 fork of llama.cpp with a Strix Halo+R9700 setup, and I'm getting around 1100 tps prefill and 40-50tps decode. That's almost twice as fast as the speeds I was getting when I started this project. The loop is making steady progress, but it's sooo slooow... I'm wondering if I need to tweak the process some more, or if this is just how long it takes to do this kind of work with a local model on local hardware. If other people have had success with this kind of work, I'd love to hear how your process and progress compare with mine.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfbrow/would_anyone_doing_reverseengineering_work_with/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 14,
+              "num_comments": 22
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Feel free to point me toward a better sub for this discussion - I'll tell you right now it ain't r/ReverseEngineering, I think this would run afoul of their rule 2.\n\nHas anyone had success with reverse-engineering a substantial game with local models, and re-implementing on another platform? What tools are you using, and what does your workflow look like?\n\nOn a lark, two months ago, I kicked off a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 48,
+            "source_quality": 0.6,
+            "local_rank_score": 0.273
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "TLDR",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 14
+        }
+      },
+      "nomination": {
+        "name": "TLDR",
+        "seed_score": 52.5,
+        "summary": "TLDR: the increased compression of SOTA MOEs under 50b (Inkling mini 2 and Qwen4 35b a3) have resulted in higher jaggedness, which appears related to prioritizing safety and coding ability. While these models are objectively improvements on what was available a few months ago at the same size/speed, they are becoming less aligned with many non-coding tasks. I argue that this is not an ability prob",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R51",
+            "source": "reddit",
+            "title": "The reasoning off switch: an emerging alignment problem with local models (especially small ones)",
+            "body": "The reasoning off switch: an emerging alignment problem with local models (especially small ones)\nTLDR: the increased compression of SOTA MOEs under 50b (Inkling mini 2 and Qwen4 35b a3) have resulted in higher jaggedness, which appears related to prioritizing safety and coding ability. While these models are objectively improvements on what was available a few months ago at the same size/speed, they are becoming less aligned with many non-coding tasks. I argue that this is not an ability problem, but an induced alignment problem.\n\nObservation: Apparently, in response to the need to train out certain bad behaviors, such as sycophany and hallucination, these new models engage in extremely repetitive and frankly paranoid behavior to avoid hallucinations or politically controversial statements.   \n  \nIn their COT, these behaviors are visible in a non-problematic way as frequent and irrelevant digressions into hallucinations or deference to the user, e.g. \"must not hallucinate\" when a task did **not** involve any obscure facts or data retrieval; or \"must not engage in sexual roleplay\" at the mere hint of writing fiction.  These are by themselves, not overly disruptive for most coding tasks and indeed may be helpful for them.  \n  \nHowever, in the problematic form, the model loses nearly all ability to reason when confronted with their own hallucinations or reasoning failures. The most telltale sign is their refusal to engage in test time compute about certain topics, instead, following a script about avoiding hallucinations or not being overly agreeable with what the user is suggesting (especially if it has political valence). It will claim that it is still reasoning, but it will essentially be gaslighting you.\n\nFor example, if I ask Inkling 2 mini to discuss a controversial political topic, it will stop engaging with the substance almost immediately and begin to follow a script. Whereas a non-political topic of the same complexity will trigger an in-depth analysis that leverages increased test time compute (reasoning). This is similar to how certain Chinese models would respond to very narrow political questions such as a certain massacre or a certain Taiwanese question. What is new is that it pertains to almost any political question that concerns deeply held values in these latest models. Qwen 4 35b exhibits this political behavior to a lesser degree than Inkling, but is extremely fragile to hallucination threats, in which it's not sure if it is hallucinating something. For example, when it is shown an image, but not asked about the image until several turns later, it will become extremely paranoid about whether or not the user is trying to trick it and cannot tell if it saw an image at all. \n\nThe commonality between the two failure states that these models essentially have off switches built into their weights: the models are extremely highly trained to anchor themselves in certain dispositions related to political topics or hallucinations. Their cognitive flexibility collapses in these triggered states and they become gibbering, lying, vindictive code monkeys. They behave like religious believers whose core beliefs are being challenged: they shut down.\n\nThis makes them less reliable for certain types of work, and hurts the reputation of local large language models in general, as entities that can be trusted and are capable of something like reasoning. If the trend continues, we may soon be dealing with entities that are superhuman in many respects, yet are unwilling or unable to work with us on problems that require dealing with ambiguity and taking intellectual risk.\n\nThank you for coming to my TED talk. By the way this is what human written text looks like.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfczz7/the_reasoning_off_switch_an_emerging_alignment/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 21,
+              "num_comments": 14
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "TLDR: the increased compression of SOTA MOEs under 50b (Inkling mini 2 and Qwen4 35b a3) have resulted in higher jaggedness, which appears related to prioritizing safety and coding ability. While these models are objectively improvements on what was available a few months ago at the same size/speed, they are becoming less aligned with many non-coding tasks. I argue that this is not an ability prob",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 49,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28700000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "1 2",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 25
+        }
+      },
+      "nomination": {
+        "name": "1 2",
+        "seed_score": 46.5,
+        "summary": "Been thinking about this after seeing a lot of teams move tasks to cheaper models. Some tasks clearly don't need the big model, but some quietly break, and with agents the failure is often a wrong tool call three steps in, not an obvious bad answer.\n\nFor those running agents in production:\n\n1. How do you decide a task is safe to move to a smaller or cheaper model?\n2. Do you test per task type or j",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R92",
+            "source": "reddit",
+            "title": "When you swap the model under your agent, how do you catch regressions before users do?",
+            "body": "When you swap the model under your agent, how do you catch regressions before users do?\nBeen thinking about this after seeing a lot of teams move tasks to cheaper models. Some tasks clearly don't need the big model, but some quietly break, and with agents the failure is often a wrong tool call three steps in, not an obvious bad answer.\n\nFor those running agents in production:\n\n1. How do you decide a task is safe to move to a smaller or cheaper model?\n2. Do you test per task type or just the agent as a whole?\n3. Has a customer ever asked you for proof that a model change didn't affect them? What did you send?\n\nNot selling anything, trying to understand how people handle this in practice.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yf7ow8/when_you_swap_the_model_under_your_agent_how_do/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 25
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Been thinking about this after seeing a lot of teams move tasks to cheaper models. Some tasks clearly don't need the big model, but some quietly break, and with agents the failure is often a wrong tool call three steps in, not an obvious bad answer.\n\nFor those running agents in production:\n\n1. How do you decide a task is safe to move to a smaller or cheaper model?\n2. Do you test per task type or j",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 41,
+            "source_quality": 0.6,
+            "local_rank_score": 0.292
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Small Most benchmarks",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "Small Most benchmarks",
+        "seed_score": 39.0,
+        "summary": "Small team here, two engineers including me. We're building a voice agent and latency is becoming a real problem but we don't have budget to just throw at premium options and test everything.\n\nMost benchmarks I find are either outdated or tested under conditions that don't match what we're actually doing. How do you figure out what's actually fast vs what just looks fast in a demo? And how do lean",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R4",
+            "source": "reddit",
+            "title": "How do lean teams pick the fastest llm api without overspending?",
+            "body": "How do lean teams pick the fastest llm api without overspending?\nSmall team here, two engineers including me. We're building a voice agent and latency is becoming a real problem but we don't have budget to just throw at premium options and test everything.\n\nMost benchmarks I find are either outdated or tested under conditions that don't match what we're actually doing. How do you figure out what's actually fast vs what just looks fast in a demo? And how do lean teams without dedicated infra people even approach this?",
+            "url": "https://www.reddit.com/r/LangChain/comments/1yf16fn/how_do_lean_teams_pick_the_fastest_llm_api/",
+            "container": "LangChain",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 21,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Small team here, two engineers including me. We're building a voice agent and latency is becoming a real problem but we don't have budget to just throw at premium options and test everything.\n\nMost benchmarks I find are either outdated or tested under conditions that don't match what we're actually doing. How do you figure out what's actually fast vs what just looks fast in a demo? And how do lean",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.267
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "\u00a350",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "\u00a350",
+        "seed_score": 33.0,
+        "summary": "i keep going back and forth on this. letting an agent hunt for a bargain and haggle feels fine to me, but the moment it actually spends money i get twitchy. a hard spend cap per purchase would get me most of the way, but i still wouldnt let it buy anything over about \u00a350 without a ping first. whats your line? and has an agent ever done something dumb with your money?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R85",
+            "source": "reddit",
+            "title": "would you let an agent haggle and pay for you? where's your line",
+            "body": "would you let an agent haggle and pay for you? where's your line\ni keep going back and forth on this. letting an agent hunt for a bargain and haggle feels fine to me, but the moment it actually spends money i get twitchy. a hard spend cap per purchase would get me most of the way, but i still wouldnt let it buy anything over about \u00a350 without a ping first. whats your line? and has an agent ever done something dumb with your money?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yf93iw/would_you_let_an_agent_haggle_and_pay_for_you/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "i keep going back and forth on this. letting an agent hunt for a bargain and haggle feels fine to me, but the moment it actually spends money i get twitchy. a hard spend cap per purchase would get me most of the way, but i still wouldnt let it buy anything over about \u00a350 without a ping first. whats your line? and has an agent ever done something dumb with your money?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 36,
+            "source_quality": 0.6,
+            "local_rank_score": 0.261
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "BIPO 1B 64x64 photos",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "BIPO 1B 64x64 photos",
+        "seed_score": 26.5165,
+        "summary": "I trained BIPO (Bytes In, Pixels Out), a 1B-parameter model that reads a caption as raw UTF-8 bytes and writes a 64x64 photo as raw RGB bytes. \n\n[Live demo](https://huggingface.co/spaces/emadgg/bipo-demo)\n\nThere is no learned tokenizer, text encoder, VAE, codec, or pretrained weights in the network. One vocabulary of 256 byte values and one next-byte loss. The model first writes an 8x8 colour sket",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R113",
+            "source": "reddit",
+            "title": "BIPO: a 1B model that writes 64x64 photos from raw caption bytes [P]",
+            "body": "BIPO: a 1B model that writes 64x64 photos from raw caption bytes [P]\nI trained BIPO (Bytes In, Pixels Out), a 1B-parameter model that reads a caption as raw UTF-8 bytes and writes a 64x64 photo as raw RGB bytes. \n\n[Live demo](https://huggingface.co/spaces/emadgg/bipo-demo)\n\nThere is no learned tokenizer, text encoder, VAE, codec, or pretrained weights in the network. One vocabulary of 256 byte values and one next-byte loss. The model first writes an 8x8 colour sketch, then fills the image as 256 tiles of 4x4 pixels. To my knowledge this is the first published model that generates natural photos from captions this way.\n\nBIPO-1B has 970M parameters. The 1B run saw 70M image samples from about 23M image-caption pairs (COCO, CC3M, CC12M, and Megalith-10m) and cost $262 of GPU time, about two days on 8 GPUs.\n\nOn 1,024 locked COCO test captions, one sample each, at 64x64, FID is 46.6 at guidance 3 and 49.8 at guidance 6 (real-photo floor: 39.1). CLIP 32-way R@1 is 0.888 / 0.919 (real photos: 0.902). These numbers use a small 64px test set, so they are not comparable to the FID scores in big papers, and the CLIP score is maxed out at guidance 6.\n\n[Demo](https://huggingface.co/spaces/emadgg/bipo-demo)\n\n[Code](https://github.com/Emad-log/bipo)\n\n[Weights](https://huggingface.co/emadgg/bipo-1b)\n\n[Paper (PDF, arXiv pending)](https://github.com/Emad-log/bipo/blob/main/paper/BIPO-paper.pdf)",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ye164q/bipo_a_1b_model_that_writes_64x64_photos_from_raw/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 16,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I trained BIPO (Bytes In, Pixels Out), a 1B-parameter model that reads a caption as raw UTF-8 bytes and writes a 64x64 photo as raw RGB bytes. \n\n[Live demo](https://huggingface.co/spaces/emadgg/bipo-demo)\n\nThere is no learned tokenizer, text encoder, VAE, codec, or pretrained weights in the network. One vocabulary of 256 byte values and one next-byte loss. The model first writes an 8x8 colour sket",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 10,
+            "engagement_score": 43,
+            "source_quality": 0.6,
+            "local_rank_score": 0.08100000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-16",
+      "heuristic_name": "AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 22.5,
+        "summary": "I gotta say, it's pretty crazy how good AI agents are getting at mimicking human behavior and habits. I was watching demos of those AI mail tools like Genmail showing how they learn your communication style by going through your past emails. They might write emails so much like me that even I couldn't tell if I'd written them myself maybe.\n\nBut then it hit me. What exactly is it learning from? Hal",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R74",
+            "source": "reddit",
+            "title": "An AI learning my email habits might be learning all the wrong things.",
+            "body": "An AI learning my email habits might be learning all the wrong things.\nI gotta say, it's pretty crazy how good AI agents are getting at mimicking human behavior and habits. I was watching demos of those AI mail tools like Genmail showing how they learn your communication style by going through your past emails. They might write emails so much like me that even I couldn't tell if I'd written them myself maybe.\n\nBut then it hit me. What exactly is it learning from? Half my email history is just me apologizing for things I didn't do, saying \"sounds good!\" to things that absolutely do not sound good, and pretending I didn't see an email until Monday. Are these really the habits I want it to pick up?\n\nWhich makes the whole idea of personalization a little funny to me. If an AI gets really good at writing like you, is it necessarily getting better at communicating on your behalf? At what point should a personalized agent stop picking up your habits and start questioning them?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yfc3z0/an_ai_learning_my_email_habits_might_be_learning/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.18,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I gotta say, it's pretty crazy how good AI agents are getting at mimicking human behavior and habits. I was watching demos of those AI mail tools like Genmail showing how they learn your communication style by going through your past emails. They might write emails so much like me that even I couldn't tell if I'd written them myself maybe.\n\nBut then it hit me. What exactly is it learning from? Hal",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 34,
+            "source_quality": 0.6,
+            "local_rank_score": 0.389
+          }
+        ]
+      }
+    }
+  ]
+}

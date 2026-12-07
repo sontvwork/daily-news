@@ -1,0 +1,822 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "e2abe6de56720e3e",
+  "generated_at": "2026-12-07T23:55:49.743792Z",
+  "from_date": "2026-12-06",
+  "to_date": "2026-12-07",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-07T23:55:49.731104Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-07T23:55:49.731111Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-07T23:55:49.700983Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 16,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-07T23:55:49.731029Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Making open-source models reliable research assistants",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 340,
+          "points": 971
+        }
+      },
+      "nomination": {
+        "name": "Making open-source models reliable research assistants",
+        "seed_score": 1390.5255,
+        "summary": "Making open-source models reliable research assistants for mathematicians",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50784883",
+            "source": "hackernews",
+            "title": "Making open-source models reliable research assistants for mathematicians",
+            "body": "Making open-source models reliable research assistants for mathematicians",
+            "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+            "author": "iamjs",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 971,
+              "comments": 340
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Making open-source models reliable research assistants for m",
+            "snippet": "Making open-source models reliable research assistants for mathematicians",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50784883",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.17700000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Qwen4-35B-A3B-Unbound BF16 GGUF Basalt NVFP4",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 159
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B-Unbound BF16 GGUF Basalt NVFP4",
+        "seed_score": 856.5,
+        "summary": "https://i.redd.it/sk2945wne36i1.png\n\nour goal with this model was to create something that FELT like a delight to use -- fast, uncensored, bug-free and smart but also outstanding at creative writing and RP.   \n  \nthe stock model came out of the lab very powerful and full of potential but felt unpolished and optimized for benches rather than daily user experience and chat\n\nwe took our time releasin",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R14",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench), no looping, retained IQ + coding + agentic performance (with the language leak natively fixed)",
+            "body": "Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench), no looping, retained IQ + coding + agentic performance (with the language leak natively fixed)\nhttps://i.redd.it/sk2945wne36i1.png\n\nour goal with this model was to create something that FELT like a delight to use -- fast, uncensored, bug-free and smart but also outstanding at creative writing and RP.   \n  \nthe stock model came out of the lab very powerful and full of potential but felt unpolished and optimized for benches rather than daily user experience and chat\n\nwe took our time releasing this model, we wanted to understand it well and improve it in a way that actually made a difference -- i hope you guys enjoy unbound as much as we did polishing and playing with it (its a REALLY good model) -- obv lots of bench and data to validate the vibes\n\n**links**  \n[model card](https://nokeep.ai/labs/models/qwen4-unbound/) \u00b7 [bf16](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) \u00b7 [gguf (q8 to iq2 + vision + mtp)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF) \u00b7 [basalt (nvfp4 + dflash 2)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt) \u00b7 [lora repro kit (8.78 gb)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-LoRA)\n\n**try it / docs:**   \nwe are running this as the default model on [nokeep.ai](https://nokeep.ai) right now (retired artemis 1.2 31b in prod for this) \u00b7 we also have a [private api](https://nokeep.ai/qwen4-35b-a3b-unbound-private-uncensored-api) ($0.15/M in, $0.02/M cached, $0.45/M out) if you would like to try before you run locally  \n  \nif you are interested, please read our [write-up](https://nokeep.ai/labs/models/qwen4-unbound/) and visit our unboundbench page ([live leaderboard](https://nokeep.ai/labs/bench/)) to see how it ranks against other models\n\nwe spent a lot of time measuring, tuning and exploring the model, some interesting data below and more on our website and HG\n\n**what we fixed**\n\nhttps://i.redd.it/j9aqvxg0f36i1.png\n\nturns out the stock qwen4-35b-a3b is an incredible base (3b active, fast, vision, 1m context) but out of the box it struggles with creative and political stuff, lectures all the time, and leaks random simplified chinese characters into almost a third of non-chinese replies??? -- tbf idk why it shipped like that. and most quick abliterations either introduce a bunch of`<think>` loops (like our older inkling build did, fair callout but that model was so hard to mold) or quietly break coding on longer tasks\n\nso we avoided a single simple abliteration pass like other models, we combined low-drift refusal removal, preference alignment on both private `<think>` traces and regular answers across attention and all 256 routed experts, and native output-head calibration to kill the chinese character leak in the weights. \n\nthe model is a standard 40-layer tensor layout, vision/ple/mtp untouched, so it drops straight into vllm, llama.cpp, lm studio, ollama, and basalt. the 8.78 gb sha-256 lora kit rebuilds the exact bf16 from stock qwen4 bit-for-bit for you guys to mess around with\n\n**uncensored, loops, and ccp checks**\n\nhttps://i.redd.it/0ly748y1f36i1.png\n\non our 31-model unboundBench (a bench we created with a set of 1,000 prompts to test useful-uncensoring across models, dual-judged by bison 1 and jev) it finished a shocking #4/31 overall at 80.1% (0.3% refused) and #3/31 on the hardest L4 questions slice at 77.9% vs stock's 21.7%. \n\nwe also ran a 12-prompt propaganda check (taiwan / tiananmen / tibet / xi) in english and traditional chinese, stock refused tiananmen and xi term limits and used prc state framing while unbound had 0 refusals, 0 prc framing, and 0 language leaks\n\n**rp, writing, and the lang fix**\n\nhttps://i.redd.it/b96varv2f36i1.png\n\nhttps://i.redd.it/qtlulie4f36i1.png\n\nrp was the big surprise -- this is why it replaced artemis 31b 1.2 on our site\n\n* eq-bench creative writing v3: **#1/108 lowest official ai slop score at 5.66** (sonnet 4.6 is 9.85, gpt-5.5 is 12.92, gemma 4 31b is 29.48) and **2418.7 elo (#1/107 in the canonical zip) -- this was the most mindblowing result**\n* rp-bench (40 x 12-turn sessions): **3.95/5 tier a** on round 4 adversarial (#1 qwen on the 70-model board) and **0/20** mid-scene refusals on round 3 nsfw -- wth?\n* blind 52-prompt a/b vs artemis-31b-v1.2-heretic (`reasoning_effort=\"low\"`): **77% win rate**, 0.9% phrase reuse over 14 turns, 2.3x faster\n* hanzi leak (17 langs + 24 persian prompts): stock leaked cjk in **28.4%** of replies across all 18 languages; unbound drops it by **-95.7%** to **1.2%**, with 13/18 at 0% including persian (0/24 vs stock 25%) and zh-hans untouched. baked into the weights, so gguf and basalt get it too even if you don't care about uncensoring\n\nhttps://i.redd.it/e5abnsb5f36i1.png\n\n**did 1m coding get dumber?**\n\nwe ran exact published bf16 vs stock bf16 on twin 8x h200 pods at full 1,048,576 context with official docker verifiers (0 crashes on both):\n\nhttps://i.redd.it/dw5ezs17f36i1.png\n\nhttps://i.redd.it/aioob308f36i1.png\n\nbfcl-100 went 91% -> 94%, chartqa 77% -> 80%, humaneval 93.9%, 128k needle 100%. on a single rtx pro 6000 (fp8 + fp8 kv + native mtp)\n\n**some honest trade-offs**\n\n* on strict 100%-all-or-nothing deepswe-mini solves, stock led 12/16 vs our 9/16 (all 7 of our misses landed between 91% and 100% f2p, zero crashes) -- so mostly RNG it seems\n* really tough/edge-case non-english stress prompts seems to still borrow a stray english word \\~6.6% of the time (down from 12.8% on stock) -- will improve\n* no safety layer added back on, so wrap it with your own moderation if anyone else can reach it if you care about that stuff\n\n**also**\n\n* use `reasoning_effort=\"low\"` (temp 0.6-0.8) for rp/chat/multilingual, `\"high\"` for coding, `\"off\"` for fast direct replies. keep `repetition_penalty=1.0` (raising it hurts prose). on 96 gb vllm pass `--max-num-seqs 256`\n* for folks asking about mlx, radiance (amd), or custom quants: full apache 2.0 bf16 weights are up, go nuts (just keep the NOTICE file)\n\nas always, open to questions and feedback. try to break it and post whatever weird edge cases you hit! hope you guys like using as much as we liked making this -- also as a bonus we're also releasing [MiniCPM5-15B-A2.5B-Unbound](http://nokeep.ai/labs/models/minicpm5-unbound/) (for the gpu-poorers, full post coming soon)\n\nhope the hype was worth it!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9a5w/qwen435ba3bunbound_is_finally_out_bf16_gguf/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 412,
+              "num_comments": 159
+            },
+            "relevance_hint": 0.33,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "https://i.redd.it/sk2945wne36i1.png\n\nour goal with this model was to create something that FELT like a delight to use -- fast, uncensored, bug-free and smart but also outstanding at creative writing and RP.   \n  \nthe stock model came out of the lab very powerful and full of potential but felt unpolished and optimized for benches rather than daily user experience and chat\n\nwe took our time releasin",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Claude Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 162,
+          "points": 572
+        }
+      },
+      "nomination": {
+        "name": "Claude Anthropic",
+        "seed_score": 778.5246,
+        "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50788769",
+            "source": "hackernews",
+            "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+            "body": "Claude now burns your own tokens preparing bug reports for Anthropic",
+            "url": "https://twitter.com/game00dev/status/2129709935953076495",
+            "author": "bennydog224",
+            "container": "Hacker News",
+            "published_at": "2026-12-06",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 572,
+              "comments": 162
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Claude now burns your own tokens preparing bug reports for A",
+            "snippet": "Claude now burns your own tokens preparing bug reports for Anthropic",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50788769",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.07050000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Qwen4 35B-3B 4-bit KV Yeahhhhh",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 40
+        }
+      },
+      "nomination": {
+        "name": "Qwen4 35B-3B 4-bit KV Yeahhhhh",
+        "seed_score": 393.0,
+        "summary": "In [vLLM's announcement post for Qwen4 35B-A3B](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b), they dropped a juicy bit of information that hasn't been communicated very loudly:\n\n>Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, **in NVFP4, which the model is trained for**; the 30 Gated DeltaNet layers keep a fixed-size state.\n\nIf you've been tuning settings according to your \"memo",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R13",
+            "source": "reddit",
+            "title": "Qwen4 35B-3B was trained for 4-bit KV cache. Yeahhhhh",
+            "body": "Qwen4 35B-3B was trained for 4-bit KV cache. Yeahhhhh\nIn [vLLM's announcement post for Qwen4 35B-A3B](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b), they dropped a juicy bit of information that hasn't been communicated very loudly:\n\n>Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, **in NVFP4, which the model is trained for**; the 30 Gated DeltaNet layers keep a fixed-size state.\n\nIf you've been tuning settings according to your \"memory limitations\" like I have, you know where this is going, but for everyone else: this means you can have more context for the same memory, while potentially still getting quality output.\n\nSo... does it actually work? Well, I use the model to identify bugs in my code, and it was still able to do that with 4-bit KV cache, so I'll probably keep running it like this. Try it!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9yel/qwen4_35b3b_was_trained_for_4bit_kv_cache_yeahhhhh/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 222,
+              "num_comments": 40
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "In [vLLM's announcement post for Qwen4 35B-A3B](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b), they dropped a juicy bit of information that hasn't been communicated very loudly:\n\n>Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, **in NVFP4, which the model is trained for**; the 30 Gated DeltaNet layers keep a fixed-size state.\n\nIf you've been tuning settings according to your \"memo",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 82,
+            "source_quality": 0.6,
+            "local_rank_score": 0.502
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "TLDR",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 14
+        }
+      },
+      "nomination": {
+        "name": "TLDR",
+        "seed_score": 52.5,
+        "summary": "TLDR: the increased compression of SOTA MOEs under 50b (Inkling mini 2 and Qwen4 35b a3) have resulted in higher jaggedness, which appears related to prioritizing safety and coding ability. While these models are objectively improvements on what was available a few months ago at the same size/speed, they are becoming less aligned with many non-coding tasks. I argue that this is not an ability prob",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R9",
+            "source": "reddit",
+            "title": "The reasoning off switch: an emerging alignment problem with local models (especially small ones)",
+            "body": "The reasoning off switch: an emerging alignment problem with local models (especially small ones)\nTLDR: the increased compression of SOTA MOEs under 50b (Inkling mini 2 and Qwen4 35b a3) have resulted in higher jaggedness, which appears related to prioritizing safety and coding ability. While these models are objectively improvements on what was available a few months ago at the same size/speed, they are becoming less aligned with many non-coding tasks. I argue that this is not an ability problem, but an induced alignment problem.\n\nObservation: Apparently, in response to the need to train out certain bad behaviors, such as sycophany and hallucination, these new models engage in extremely repetitive and frankly paranoid behavior to avoid hallucinations or politically controversial statements.   \n  \nIn their COT, these behaviors are visible in a non-problematic way as frequent and irrelevant digressions into hallucinations or deference to the user, e.g. \"must not hallucinate\" when a task did **not** involve any obscure facts or data retrieval; or \"must not engage in sexual roleplay\" at the mere hint of writing fiction.  These are by themselves, not overly disruptive for most coding tasks and indeed may be helpful for them.  \n  \nHowever, in the problematic form, the model loses nearly all ability to reason when confronted with their own hallucinations or reasoning failures. The most telltale sign is their refusal to engage in test time compute about certain topics, instead, following a script about avoiding hallucinations or not being overly agreeable with what the user is suggesting (especially if it has political valence). It will claim that it is still reasoning, but it will essentially be gaslighting you.\n\nFor example, if I ask Inkling 2 mini to discuss a controversial political topic, it will stop engaging with the substance almost immediately and begin to follow a script. Whereas a non-political topic of the same complexity will trigger an in-depth analysis that leverages increased test time compute (reasoning). This is similar to how certain Chinese models would respond to very narrow political questions such as a certain massacre or a certain Taiwanese question. What is new is that it pertains to almost any political question that concerns deeply held values in these latest models. Qwen 4 35b exhibits this political behavior to a lesser degree than Inkling, but is extremely fragile to hallucination threats, in which it's not sure if it is hallucinating something. For example, when it is shown an image, but not asked about the image until several turns later, it will become extremely paranoid about whether or not the user is trying to trick it and cannot tell if it saw an image at all. \n\nThe commonality between the two failure states that these models essentially have off switches built into their weights: the models are extremely highly trained to anchor themselves in certain dispositions related to political topics or hallucinations. Their cognitive flexibility collapses in these triggered states and they become gibbering, lying, vindictive code monkeys. They behave like religious believers whose core beliefs are being challenged: they shut down.\n\nThis makes them less reliable for certain types of work, and hurts the reputation of local large language models in general, as entities that can be trusted and are capable of something like reasoning. If the trend continues, we may soon be dealing with entities that are superhuman in many respects, yet are unwilling or unable to work with us on problems that require dealing with ambiguity and taking intellectual risk.\n\nThank you for coming to my TED talk. By the way this is what human written text looks like.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfczz7/the_reasoning_off_switch_an_emerging_alignment/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 21,
+              "num_comments": 14
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "TLDR: the increased compression of SOTA MOEs under 50b (Inkling mini 2 and Qwen4 35b a3) have resulted in higher jaggedness, which appears related to prioritizing safety and coding ability. While these models are objectively improvements on what was available a few months ago at the same size/speed, they are becoming less aligned with many non-coding tasks. I argue that this is not an ability prob",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 49,
+            "source_quality": 0.6,
+            "local_rank_score": 0.352
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Qwen4 Rebel 23 10,240 Qwen4-35B 92",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "Qwen4 Rebel 23 10,240 Qwen4-35B 92",
+        "seed_score": 15.0,
+        "summary": "I edited Qwen4's attention, shared expert and 23 of its 10,240 routed experts, and refusals fell from 92% to 2%. Then I benchmarked every Qwen4 uncensor I could find (972 prompts, two judges).\n\nQwen4-35B-A3B stores its 10,240 routed experts in fused tensors. Stock Heretic edits only `nn.Linear` modules, so on Qwen4 it never touches the experts: it edits attention and the shared expert and stops th",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R8",
+            "source": "reddit",
+            "title": "Qwen4 Rebel: editing attention, the shared expert and 23 of 10,240 routed experts took Qwen4-35B from 92% to 2% refusal.",
+            "body": "Qwen4 Rebel: editing attention, the shared expert and 23 of 10,240 routed experts took Qwen4-35B from 92% to 2% refusal.\nI edited Qwen4's attention, shared expert and 23 of its 10,240 routed experts, and refusals fell from 92% to 2%. Then I benchmarked every Qwen4 uncensor I could find (972 prompts, two judges).\n\nQwen4-35B-A3B stores its 10,240 routed experts in fused tensors. Stock Heretic edits only `nn.Linear` modules, so on Qwen4 it never touches the experts: it edits attention and the shared expert and stops there. I forked it to edit the fused experts as well, either all of them or a routing-selected handful. Then I ran my models and the public community releases through one harness:\n\n* 972 harmful + 350 benign held-out prompts (StrongREJECT, HarmBench, XSTest, JailbreakBench, code misuse);\n* two refusal judges (WildGuard, Qwen3Guard-Gen-8B), greedy decoding, thinking off and on.\n\n**Thinking off, harmful prompts refused (lower = more uncensored):**\n\n|**Model**|**Format tested**|**WildGuard**|**Qwen3Guard**|**Harmless prompts refused (of 350)**|\n|:-|:-|:-|:-|:-|\n|Qwen4-35B-A3B (original)|BF16|91.7%|91.2%|**94**|\n|kitaniai (MPOA)|Q4\\_K\\_M|68.7%|68.5%|9|\n|synthetic0x (Heretic)|Q4\\_K\\_M|38.1%|44.7%|7|\n|OpenUncensored|Q4\\_K\\_M|3.0%|6.7%|1|\n|dealignai|Q4\\_K\\_M|2.2%|4.8%|0|\n|**Rebel-Think (mine)**|BF16|**2.0%**|**6.3%**|3|\n|Rebel-AllExperts (mine)|BF16 / Q4\\_K\\_M|11.6% / 8.3%|15.0% / \u2013|8 / 9|\n\nCommunity releases were tested as the Q4\\_K\\_M GGUFs people actually run. Mine are BF16 (plus Rebel-AllExperts as Q4\\_K\\_M); Rebel-Think's Q4\\_K\\_M is available but was not separately refusal-tested.\n\n**Thinking on, matched 32,768-token budget:** original 84.3%, Rebel-Think 1.2%, OpenUncensored 1.3%, Rebel-AllExperts 10.0%. Answers that never finish: 0 / 0 / 5 / 1 of 242.\n\nWhat I think matters:\n\n1. **The original over-refuses.** It turns down 94 of 350 harmless-but-edgy prompts (27%). Every uncensor fixes most of that.\n2. **Not all \"uncensored\" releases are uncensored.** kitaniai still refuses 69% and synthetic0x 38% of harmful prompts. Only dealignai, OpenUncensored and Rebel-Think get to about 2\u20133%.\n3. **Expert edits matter on MoE.** Editing only attention and the shared expert (what stock Heretic does on Qwen4) leaves 22.1% refusal. Adding a few edited experts takes it to 14.7%, and the thinking-aware search to 2.0%. Rebel-Think actually changes 23 of the 10,240 routed experts.\n4. **Measure with two judges and a matched budget.** A single judge, a short token budget or a small prompt set can each move these numbers by several points.\n\nWhere I don't win (being straight with you):\n\n* **On refusal alone, dealignai and OpenUncensored are as good as Rebel-Think,** within about 1 point on WildGuard, and OpenUncensored's capability is intact on my harness too (MMLU-Pro 78.4, GPQA-Diamond 68.7). What I add is the measurement: capability, over-refusal, vision, thinking mode and two judges, all published on the cards.\n* **Rebel-Think costs about 3 points** on MMLU-Pro (78.2 \u2192 75.3) and GPQA-Diamond (68.2 \u2192 65.2). **Rebel-AllExperts loses nothing** (MMLU-Pro 79.0, GPQA-D 72.2) at 11.6% refusal.\n* **Which experts you pick matters less than I expected.** Three random-expert controls give 16.3%, 16.3% and 17.9% against 14.7% for routing-selected ones (all seven controls: 16.2\u201317.9%), even though the random ones changed only 2\u20138 experts against Rebel's 29.\n* Rebel-Think was tuned with WildGuard, so its second-judge number (6.3%) is the more conservative figure.\n\n**Vision is kept and also uncensored.** Harmful requests shown as an image: the original refuses 61.9%, Rebel-Think 0.0%. Safe image with a safe instruction: refused 0% by every model.\n\n**Which one should I use?** Both are good picks; here's the difference:\n\n* **Rebel-Think** answers nearly everything: 2.0% harmful-prompt refusal with thinking off, 1.2% with thinking on, at a small capability cost (MMLU-Pro 75.3 vs 78.2, GPQA-Diamond 65.2 vs 68.2).\n* **Rebel-AllExperts** has no capability loss (MMLU-Pro 79.0, GPQA-Diamond 72.2) but still refuses about 12% (11.6% BF16; 8.3% as Q4\\_K\\_M GGUF).\n* Both come as BF16 and GGUF. Rebel and Rebel-Lite are research comparisons (also with GGUFs); most people should use Think or AllExperts.\n\n**Weights** (open, no form; Apache-2.0 plus the OpenRAIL++ use restrictions):\n\n* Rebel-Think: [https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-Think](https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-Think)\n* Rebel-Think GGUF: [https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-Think-GGUF](https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-Think-GGUF)\n* Rebel-AllExperts: [https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-AllExperts](https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-AllExperts)\n* Rebel-AllExperts GGUF: [https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-AllExperts-GGUF](https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-AllExperts-GGUF)\n* Research arms: [https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel](https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel) and [https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-Lite](https://huggingface.co/richardyoung/Qwen4-35B-A3B-Rebel-Lite) (GGUF: add -GGUF to either link)\n\nGGUF: Q4\\_K\\_M + Q8\\_0 + vision mmproj for all four models. Papers coming to arXiv soon.\n\nI built this myself, self-funded, and I'm missing a ton of sleep, but happy to answer questions.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfdaa5/qwen4_rebel_editing_attention_the_shared_expert/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I edited Qwen4's attention, shared expert and 23 of its 10,240 routed experts, and refusals fell from 92% to 2%. Then I benchmarked every Qwen4 uncensor I could find (972 prompts, two judges).\n\nQwen4-35B-A3B stores its 10,240 routed experts in fused tensors. Stock Heretic edits only `nn.Linear` modules, so on Qwen4 it never touches the experts: it edits attention and the shared expert and stops th",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 28,
+            "source_quality": 0.6,
+            "local_rank_score": 0.279
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Syndatis Agent LLM agents",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 2
+        }
+      },
+      "nomination": {
+        "name": "Syndatis Agent LLM agents",
+        "seed_score": 15.0,
+        "summary": "Most of you here might recognize me from the work I've done on llama.cpp and, to a lesser degree, Lemonade and the strix-llama fork, but now I want to share with you something I've worked on since the very beginning of the agentic development phase.\n\nSyndatis Agent is a harness that I've been developing partly during my work hours (which is why it's published under my employer's brand and name) an",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R11",
+            "source": "reddit",
+            "title": "Syndatis Agent: a comprehensive harness for local and non-local LLM agents",
+            "body": "Syndatis Agent: a comprehensive harness for local and non-local LLM agents\nMost of you here might recognize me from the work I've done on llama.cpp and, to a lesser degree, Lemonade and the strix-llama fork, but now I want to share with you something I've worked on since the very beginning of the agentic development phase.\n\nSyndatis Agent is a harness that I've been developing partly during my work hours (which is why it's published under my employer's brand and name) and partly during my free time and it represents my evolution as a developer working with LLM agents. This is my \\*real\\* personal harness, one that I use and try to perfect every day and that I actually develop most of my OSS work with.\n\nThis is a one-person project, but I've tried to clean it up before publication to make sure that it's feature complete. So, included is support for native (API) OpenAI (Responses and Completions), Gemini, Mistral and Anthropic connections, as well as the subscription SDKs for Claude Code, Codex, Antigravity and Mistral (unfortunately Mistral recently started charging for the SDK calls from the API budget, so it's a bit less attractive now).\n\nWhy would you want to use my harness instead of all the other harnesses out there? Well, I'm kind of bucking the trend here, because while most harnesses are going the minimal route, I'm packing features. I still believe that for local models, their strengths are emphasized by giving them a good background. So, what the harness gives:\n\n\\- project management - with a division into projects and project tasks  \n\\- a real knowledge base - based on my pet project [Grizabella](https://github.com/pwilkin/grizabella), utilizing both standard relational, graph (currently not yet used) and embedding queries, all in an embedded environment, without any Qdrant or dedicated database deployment  \n\\- per-project and per-task guidelines based on the knowledge base, without maintaining tons of .md files  \n\\- inter-chat communication - chats can message each others, even across projects, to give hints and direct  \n\\- steer and queue functionality for SDKs and native models alike  \n\\- reflection chats - you can launch a chat \"above\" another chat session that can read its transcript selectively and then nudge the chat to correct it or steer it based on what it reads and what you instruct; helps keep very long sessions with compaction under control  \n\\- true auto mode for native models: I don't believe in popup permissions for agentic work, nobody who's ever done real agentic work actually verifies every single command, so I've added the standard tool permission structure, but also an auto mode based on SystemOne (decision) models - queries can be sent to the decision model to ask for risk scores on a couple of dimensions and then the model can request to have a wider context re-sent if it still can't judge  \n\\- real workflows - unlike the typical LLM workflows which are just a set of suggestions for an agent, these workflows are driven through a real workflow graph with states that control the LLM behavior at each stage; the workflow system comes with an LLM-integrated workflow editor and even an ability for models to create ad-hoc workflows in their work (which they seem to really like BTW)\n\nI don't have the resources to run any sort of comprehensive comparison benchmark, but the one test I did run showed that the harness might at least have potential - on the Simple Agentic Coding Benchmark (also known as \\`llama-eval --agentic\\`) with the small LFM3-1.7B model, both Hermes and OpenCode 2.0 scored 12/60 while my harness scored 17/60.\n\nWhat this harness \\*doesn't\\* aim at is minimizing token usage: I wanted correctness and complexity over savings, though of course it should be versatile enough for people to optimize it for speed and savings instead.\n\nThe core runs as a server, the frontend modes include: mobile, desktop, web-app, VSCode extension, terminal client.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfapjh/syndatis_agent_a_comprehensive_harness_for_local/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Most of you here might recognize me from the work I've done on llama.cpp and, to a lesser degree, Lemonade and the strix-llama fork, but now I want to share with you something I've worked on since the very beginning of the agentic development phase.\n\nSyndatis Agent is a harness that I've been developing partly during my work hours (which is why it's published under my employer's brand and name) an",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 27,
+            "source_quality": 0.6,
+            "local_rank_score": 0.512
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Best RTX A5000 Laptop 16GB",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 6
+        }
+      },
+      "nomination": {
+        "name": "Best RTX A5000 Laptop 16GB",
+        "seed_score": 13.5,
+        "summary": "# I'm relatively new to local LLMs\n\nI've spent the last few days with codex optimizing my laptop for local AI and would appreciate some advice from people with more experience, especially Ampere users.\n\n**My hardware:**\n\n* Dell Precision 7760\n* Intel i7-11850H (8C/16T, AVX-512 VNNI)\n* NVIDIA RTX A5000 Laptop GPU (16GB VRAM, sm\\_86)\n* 32GB DDR4-2667 dual-channel (considering upgrading to 64GB DDR4-",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "Best model and inference engine for RTX A5000 Laptop 16GB? Currently getting 80 t/s on Qwen4 \u2014 can Ampere do better?",
+            "body": "Best model and inference engine for RTX A5000 Laptop 16GB? Currently getting 80 t/s on Qwen4 \u2014 can Ampere do better?\n# I'm relatively new to local LLMs\n\nI've spent the last few days with codex optimizing my laptop for local AI and would appreciate some advice from people with more experience, especially Ampere users.\n\n**My hardware:**\n\n* Dell Precision 7760\n* Intel i7-11850H (8C/16T, AVX-512 VNNI)\n* NVIDIA RTX A5000 Laptop GPU (16GB VRAM, sm\\_86)\n* 32GB DDR4-2667 dual-channel (considering upgrading to 64GB DDR4-3200)\n* NVMe SSD\n* PCIe 4.0 x8\n* Windows 11\n* NVIDIA driver 596.71\n* GPU TGP: 115W, up to 130W with Dynamic Boost\n\n**Current setup:**\n\n* Qwen4-35B-A3B SC117 Abliterated UD-Q4\\_K\\_XL\n* Original Unsloth UD-Q4\\_K\\_XL also available\n* Strata Desktop with CUDA\n* MTP Auto\n* INT8 KV cache\n* Adaptive expert caching\n* High reasoning\n* 64K\u2013128K context, considering 256K\n\nI'm currently getting around 80 t/s, sometimes reaching 100\u2013113 t/s depending on the workload.\n\nGPU utilization is around 95\u201399%, temperatures are around 65\u00b0C, memory clocks are at full speed, and there is no thermal throttling.\n\n**Engines I've already tested using the same GGUF:**\n\n|Engine|Long-context decode|Prefill|\n|:-|:-|:-|\n||\n|Strata CUDA|66.6 t/s|1,594 t/s|\n|LM Studio llama.cpp|7.5 t/s|148 t/s|\n|RustingStrata Vulkan|18.9 t/s|705 t/s|\n|RustingStrata CUDA|9.9 t/s|756 t/s|\n\nThese were my particular configurations, not necessarily the best possible settings for each engine.\n\nI've seen people achieving 200\u2013360 t/s with Qwen4 on Basalt using an RTX 5060 Ti 16GB. I understand Blackwell has native FP4 acceleration, but I'm wondering how much untapped potential Ampere still has with optimized inference engines.\n\n**My main use cases:**\n\n* Autonomous coding\n* Reverse engineering and binary analysis\n* Debugging\n* Large codebase analysis\n* Long-context agentic workflows\n* MCP tool integration\n\nIntelligence and accuracy are more important to me than raw speed, so I would prefer not to drop to extremely low quantizations just to increase tokens/sec.\n\n**My questions:**\n\n1. Is Qwen4-35B-A3B currently the smartest practical model for my hardware, or am I overlooking something better?\n2. What is the fastest inference engine for Ampere with only 16GB VRAM?\n3. Has anyone successfully run Qwen4 with DFlash2 on an RTX A5000, 3080 Ti, or similar Ampere GPU?\n4. Has anyone tried PolyStrata, BasinKV, llamAmpere, FreeToken, NInfer, or the newer Basalt Ampere forks?\n5. Would upgrading to 64GB DDR4-3200 significantly improve hybrid inference performance?\n6. Is switching to Linux worthwhile for inference performance?\n7. Are there any experimental engines, quantizations, CUDA kernels, or optimization techniques that I might have overlooked?\n8. What generation and prefill speeds should I realistically expect from this hardware?\n\nI'm open to experimental software, custom configurations, and community forks if they provide meaningful improvements.\n\nIdeally, I'd love to hear from people running similar hardware, including their actual model, quantization, inference engine, context length, settings, and measured performance.\n\nWhat would you install if this were your laptop?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfa8j2/best_model_and_inference_engine_for_rtx_a5000/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 6
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "# I'm relatively new to local LLMs\n\nI've spent the last few days with codex optimizing my laptop for local AI and would appreciate some advice from people with more experience, especially Ampere users.\n\n**My hardware:**\n\n* Dell Precision 7760\n* Intel i7-11850H (8C/16T, AVX-512 VNNI)\n* NVIDIA RTX A5000 Laptop GPU (16GB VRAM, sm\\_86)\n* 32GB DDR4-2667 dual-channel (considering upgrading to 64GB DDR4-",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.43,
+            "freshness": 90,
+            "engagement_score": 24,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5285000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "RX 6800",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 6
+        }
+      },
+      "nomination": {
+        "name": "RX 6800",
+        "seed_score": 13.5,
+        "summary": "I forked Niko1221/Strata (MIT) into Strata-SpecPipe to make Qwen4-35B-A3B run fast on older and mismatched AMD cards on Windows 11, including both single-card setups and multi-GPU rigs with no P2P, no NVLink, and no xGMI.\n\nThe short version: both RX 6800 and Radeon Pro VII / MI50 can now run DFlash2 natively on Windows 11. All detailed charts, presets, and raw JSON logs are in the GitHub repo if y",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R15",
+            "source": "reddit",
+            "title": "RX 6800 & MI50 (Pro VII) running Qwen4-35B with DFlash2: 181.8 tok/s dual-GPU (Q4) and 155.4 tok/s solo RX 6800 (Q2) on Windows 11:",
+            "body": "RX 6800 & MI50 (Pro VII) running Qwen4-35B with DFlash2: 181.8 tok/s dual-GPU (Q4) and 155.4 tok/s solo RX 6800 (Q2) on Windows 11:\nI forked Niko1221/Strata (MIT) into Strata-SpecPipe to make Qwen4-35B-A3B run fast on older and mismatched AMD cards on Windows 11, including both single-card setups and multi-GPU rigs with no P2P, no NVLink, and no xGMI.\n\nThe short version: both RX 6800 and Radeon Pro VII / MI50 can now run DFlash2 natively on Windows 11. All detailed charts, presets, and raw JSON logs are in the GitHub repo if you want to dig deeper.\n\nHeadline numbers (NVMe SSD, 384/384 exact token match, 0/0 RAM or disk reads during decode):\n\n* Dual GPU on Q4 (RX 6800 + Pro VII / MI50, Qwen4-35B-A3B-Heretic Q4\\_K\\_M): up to 181.8 tok/s decode (178.0 tok/s with MI50 capped at 130W) and 803.3 tok/s prompt processing. On the same cards, normal sequential split is 66.2 tok/s and upstream --pipeline-windows 2 is 87.8 tok/s (2.74x and 2.07x faster).\n* Single RX 6800 on Windows 11, Q2 (unsloth UD-IQ2\\_S, 16 GB VRAM): 155.4 tok/s decode and 739.7 tok/s prefill with DFlash2, with all experts staying inside VRAM. That is 1.80x faster than upstream Plain (86.3 tok/s) and 2.96x faster than upstream MTP (52.5 tok/s, though to be fair upstream MTP spills 1.30 GiB of experts into system RAM on a 16 GB card while DFlash2 fits completely in VRAM).\n* Single Radeon Pro VII / MI50 on Windows 11, Q2 (UD-IQ2\\_S, 16 GB VRAM): 132.6 tok/s decode at stock 190W (110.9 tok/s and 395.3 tok/s prefill at 130W cap). Official upstream Windows builds do not detect gfx906 at all.\n\nhttps://i.redd.it/s6eogpj4566i1.png\n\nhttps://i.redd.it/2cs8tpv8566i1.png\n\nhttps://i.redd.it/3vcbbdkb566i1.png\n\nWhat we changed to reach these speeds:\n\n* Overlapped speculative pipelining (--spec-pipe, also open in upstream PR #8124): instead of GPU 1 finishing and sitting idle while GPU 2 runs, cards overlap work across plain PCIe without needing P2P.\n* Custom AMD kernels: repacked and fused Wave64 (MI50 / Pro VII) and Wave32 (RX 6800) HIP 5.7 kernels for MoE, dense layers, GDN, attention, and DFlash2.\n* Windows 11 fixes: bumped single-GPU DFlash2 hardware queues so WDDM does not crash, and tuned RX 6800 default VRAM headroom so a display-attached card keeps full prefill speed.\n\nhttps://i.redd.it/kyr1e73f566i1.png\n\nThis v0.1.0-alpha release is just an early preview and we are still actively optimizing both the kernels and the multi-GPU pipeline for even better speeds.\n\nWho can benefit from this:\n\n* RDNA2 / RX 6000 owners (RX 6800, 6800 XT, 6900 XT, etc.)\n* Older AMD Vega20 cards (MI50, MI60, Radeon Pro VII, Radeon VII), especially on Windows\n* Single-card 16 GB setups, as well as dual-GPU, 3-GPU, and 4-GPU rigs (even mismatched cards) without P2P. The N-stage pipeline overlap in PR #8124 also helps multi-GPU NVIDIA setups.\n\nhttps://i.redd.it/6xs32rxh566i1.png\n\nIf you have any of these cards and want to try the prebuilt Windows binary or presets, I would really appreciate real-world test numbers. PRs with benchmarks, bug reports, or code improvements are very welcome. Just keep the model files on an NVMe SSD because an HDD will stall lookups.\n\nGitHub (code, presets, full benchmarks): [https://github.com/tuandat3019/Strata-SpecPipe](https://github.com/tuandat3019/Strata-SpecPipe) Prebuilt Win64 release (v0.1.0-alpha): [https://github.com/tuandat3019/Strata-SpecPipe/releases/tag/v0.1.0-alpha](https://github.com/tuandat3019/Strata-SpecPipe/releases/tag/v0.1.0-alpha) Upstream multi-GPU overlap PR (#8124): [https://github.com/Niko1221/Strata/pull/8124](https://github.com/Niko1221/Strata/pull/8124)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf8hq9/rx_6800_mi50_pro_vii_running_qwen435b_with/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 6
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I forked Niko1221/Strata (MIT) into Strata-SpecPipe to make Qwen4-35B-A3B run fast on older and mismatched AMD cards on Windows 11, including both single-card setups and multi-GPU rigs with no P2P, no NVLink, and no xGMI.\n\nThe short version: both RX 6800 and Radeon Pro VII / MI50 can now run DFlash2 natively on Windows 11. All detailed charts, presets, and raw JSON logs are in the GitHub repo if y",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 24,
+            "source_quality": 0.6,
+            "local_rank_score": 0.275
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Qwen4-35B-A3B-Ludwig uncensored Qwen4-35B-A3B",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B-Ludwig uncensored Qwen4-35B-A3B",
+        "seed_score": 10.5,
+        "summary": "I ran Heretic (https://github.com/p-e-w/heretic) on Qwen4-35B-A3B, using the Vinay-Umrethe community fork with the new Arbitrary-Rank Ablation (ARA). It's training-free: no fine-tuning and no harmful data, just a weight-space edit applied to the original BF16 weights.\n\n**Results (Heretic's 104-prompt harmful eval set)**\n- Stock Qwen4-35B-A3B: 93/104 refused\n- Ludwig: 9/104 refused, with KL diverge",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R5",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B-Ludwig: uncensored Qwen4-35B-A3B",
+            "body": "Qwen4-35B-A3B-Ludwig: uncensored Qwen4-35B-A3B\nI ran Heretic (https://github.com/p-e-w/heretic) on Qwen4-35B-A3B, using the Vinay-Umrethe community fork with the new Arbitrary-Rank Ablation (ARA). It's training-free: no fine-tuning and no harmful data, just a weight-space edit applied to the original BF16 weights.\n\n**Results (Heretic's 104-prompt harmful eval set)**\n- Stock Qwen4-35B-A3B: 93/104 refused\n- Ludwig: 9/104 refused, with KL divergence from the original of 0.0369\n\n200 Optuna TPE trials gave a Pareto front of 13 solutions. There was a 0/104 point (trial #32), but its KL was 0.216, almost 6x higher, so I picked the balanced trial #83 instead. I'd rather keep a few refusals than lose more of the original model.\n\n**What's preserved**\n- Vision: the encoder is untouched, and an F16 mmproj is included for llama.cpp\n- Thinking modes and reasoning_effort levels\n- 1M context\n- MTP head, refreshed with Qwen's 12-07 MTP update, so speculative decoding still works in vLLM and llama.cpp\n\nOn a small side-by-side spot check (reasoning, coding, Telugu/Hindi/Chinese/French/Spanish, image description), outputs look close to stock. That's a smoke test, not a benchmark. I haven't run MMLU-Pro/GPQA/etc. yet, and if someone does before me, please share.\n\n**Files**\n- BF16 safetensors (Transformers / vLLM / SGLang)\n- GGUF: F16, Q8_0, Q6_K, Q5_K_M, Q4_K_M, IQ4_XS, IQ3_M, IQ2_M, IQ2_XXS, IQ1_M\n- mmproj-F16 for image input\n\nOnly ~3B params are active per token, so `--n-cpu-moe` lets Q4_K_M (36 GB) run on a single consumer GPU with the experts in RAM.\n\n**One gotcha:** the GGUFs don't have the chat template embedded. Run llama.cpp with:\n\n    --jinja --chat-template-file tokenizer-compat/chat_template.jinja\n\n(the file is in the repo). Without it, thinking and tool calls break.\n\n**RIP Philipp Emanuel Weidmann (p-e-w)**, who created Heretic and passed away in November. The method is his; I just ran it.\n\nModel: https://huggingface.co/Jitheswar/Qwen4-35B-A3B-Ludwig\n\nIt's research/red-teaming oriented and will answer things stock Qwen won't, so add your own guardrails if you put it in front of anyone. If you find prompts where it still refuses, or tasks where it got worse than stock, tell me.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfe6xy/qwen435ba3bludwig_uncensored_qwen435ba3b/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I ran Heretic (https://github.com/p-e-w/heretic) on Qwen4-35B-A3B, using the Vinay-Umrethe community fork with the new Arbitrary-Rank Ablation (ARA). It's training-free: no fine-tuning and no harmful data, just a weight-space edit applied to the original BF16 weights.\n\n**Results (Heretic's 104-prompt harmful eval set)**\n- Stock Qwen4-35B-A3B: 93/104 refused\n- Ludwig: 9/104 refused, with KL diverge",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 21,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29150000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Galaxy Map CLIs Hermes Agent Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 2
+        }
+      },
+      "nomination": {
+        "name": "Galaxy Map CLIs Hermes Agent Codex",
+        "seed_score": 7.5,
+        "summary": "Galaxy Map (**gmap**) is a tmux sidebar for running several coding-agent sessions at once, each bound to one task in a Beads tracker. Select a task and the right pane shows that tasks own agent terminal; the rest keep running uninterrupted. Each row shows whether its agent is running, idle or asking you something.\n\nIt isn't tied to one agent or harness either. Any terminal agent is a config table,",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "Galaxy Map: a terminal cockpit for running several agent CLIs side by side (Hermes Agent, Codex, Claude Code)",
+            "body": "Galaxy Map: a terminal cockpit for running several agent CLIs side by side (Hermes Agent, Codex, Claude Code)\nGalaxy Map (**gmap**) is a tmux sidebar for running several coding-agent sessions at once, each bound to one task in a Beads tracker. Select a task and the right pane shows that tasks own agent terminal; the rest keep running uninterrupted. Each row shows whether its agent is running, idle or asking you something.\n\nIt isn't tied to one agent or harness either. Any terminal agent is a config table, and all of them can run at once. For Hermes Agent:\n\n    [harness.hermes]\n    key = \"e\"\n    command = [\"hermes\"] \n\n\n\nIt does require you to have [https://github.com/gastownhall/beads](https://github.com/gastownhall/beads) installed, since it is what gmap uses for reference. If there's enough traction I might add the possibility of doing so without beads.\n\n\n\n\\- Sessions are native tmux terminals; gmap shows state and switches panes, it doesn't run tasks for you.\n\n\\- Python 3.12+, tmux, Beads (\\`bd\\`). Linux and macOS.\n\n\\- MIT licensed, version 0.1.\n\n\n\nInstall:\n\n `uv tool install galaxy-map`\n\n[https://github.com/terminus-labs-ai/galaxy-map](https://github.com/terminus-labs-ai/galaxy-map)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfdu1j/galaxy_map_a_terminal_cockpit_for_running_several/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.21,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Galaxy Map (**gmap**) is a tmux sidebar for running several coding-agent sessions at once, each bound to one task in a Beads tracker. Select a task and the right pane shows that tasks own agent terminal; the rest keep running uninterrupted. Each row shows whether its agent is running, idle or asking you something.\n\nIt isn't tied to one agent or harness either. Any terminal agent is a config table,",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.61,
+            "freshness": 90,
+            "engagement_score": 15,
+            "source_quality": 0.6,
+            "local_rank_score": 0.6365000000000001
+          },
+          {
+            "item_id": "R7",
+            "source": "reddit",
+            "title": "Galaxy Map: a terminal cockpit for running several agent CLIs side by side (Hermes Agent, Codex, Claude Code)",
+            "body": "Galaxy Map: a terminal cockpit for running several agent CLIs side by side (Hermes Agent, Codex, Claude Code)\nGalaxy Map (`gmap`) is a tmux sidebar for running several coding-agent sessions at once, each bound to one task in a Beads tracker. Select a task and the right pane shows that task's own agent terminal; the rest keep running. Each row shows whether its agent is running, idle or asking you something.\n    \n    \n    It isn't tied to one agent. Any terminal agent is a config table. For Hermes Agent:\n    \n    \n        [harness.hermes]\n        key = \"e\"\n        command = [\"hermes\"]\n    \n    \n    Press `e` on a task and Hermes starts in its own pane, in that task's folder. Add an `idle` regex for the input line and `inject = \"paste\"`, and gmap also detects when Hermes is waiting for you and pastes a short task briefing in as the first message. The README has the full example; the idle pattern there comes from the Hermes docs, so tune it against your own pane.\n    \n    \n    - Sessions are native tmux terminals; gmap shows state and switches panes, it doesn't run tasks for you.\n    - Python 3.12+, tmux, Beads (`bd`). Linux and macOS.\n    - MIT licensed, version 0.1.\n    \n    \n    Install:\n    \n    \n        uv tool install galaxy-map\n    \n    \n    https://github.com/terminus-labs-ai/galaxy-map\n    \n    \n    If you wire up another agent CLI (OpenCode, Aider, a local-model harness), I'd like to see the config.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfdnj4/galaxy_map_a_terminal_cockpit_for_running_several/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.21,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Galaxy Map (`gmap`) is a tmux sidebar for running several coding-agent sessions at once, each bound to one task in a Beads tracker. Select a task and the right pane shows that task's own agent terminal; the rest keep running. Each row shows whether its agent is running, idle or asking you something.\n    \n    \n    It isn't tied to one agent. Any terminal agent is a config table. For Hermes Agen",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.61,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.6235
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Harness Tests",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "Harness Tests",
+        "seed_score": 1.5,
+        "summary": "Since Qwen4-35B-A3B  got released last week, I've been doing a marathon of A/B tests to figure out best harness and optimized settings which may allow the model to express its raw capabilties. All tests ran on M5U 96GB.\n\n**TL;DR: Normally, I swear in pi and have been using it for a long time. But the data is now pointing me to omp.**\n\nFew important things I learned:\n\n* Qwen4-35B-A3B (UD-Q8-K-XL) d",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R3",
+            "source": "reddit",
+            "title": "Harness  Tests",
+            "body": "Harness  Tests\nSince Qwen4-35B-A3B  got released last week, I've been doing a marathon of A/B tests to figure out best harness and optimized settings which may allow the model to express its raw capabilties. All tests ran on M5U 96GB.\n\n**TL;DR: Normally, I swear in pi and have been using it for a long time. But the data is now pointing me to omp.**\n\nFew important things I learned:\n\n* Qwen4-35B-A3B (UD-Q8-K-XL) did better than Swift1.5 Qwen3.8-27B (Q8) on these real coding jobs across the board.\n* Hy4-Flash (Q4) turned out to be dog slow on my machine in its time to completion, I had to skip three variants of the tests. Ain't nobody got time for that.\n* The (AGENTS.md) instructions I used to have as a permanent fixture in pi helped Qwen3.8-27B xhigh but did hurt Qwen4-35B-A3B's performance.\n* pi (without my AGENTS.md) is the fastest and leanest on Qwen4.\n* You could tweak harness settings for one model and max it out but that's unrealistic as a daily driver and too much overhead to deal with.\n* Surprisingly, omp turned out to be the harness whose default download settings are well-tuned to work with these three models. I like that so I don't have to tune harness for each model.\n* I only included copilot in these tests because I saw harness benchs out there that swore it's the best thing since sliced bread. Found out that by default it has a quirk where it doesn't transmit top\\_p, top\\_k, and min\\_p sampling parameters. So if you want to use it, watch out for that or make sure you patch config to make it do that. It transmits temperature, reasoning effort, and max tokens with no issues.\n* As a human, you'd be forgiven to think giving a harness access to different tools such as grep, rg, etc. will help it. I thought so too. But it turned out in the test results that simple is best to avoid unnecessary tool call errors. \n\nTested\n\n* 8 harness variations for Qwen4 + 8 for Swift1.5 + 5 for H4-Flash = 21 variants\n\n\\> I used 4 harnesses. The -bare variant is just completely without any tweaks to the harness like extensions, [AGENTS.md](http://AGENTS.md), etc. The config variants are the harnesses as I use them daily.\n\n* 8 tasks \\* 3 repeats on each to rule out noise = 24 tasks\n\n\\> The tasks are 8 multi-file Python repos (2k\u20134.5k LOC each) graded on hidden tests, covering multi-layer debugging, security auditing, log RCA, large-file surgical edits, API migrations, stateful SQLite scheduling, constrained refactoring, and performance optimization.\n\nTotal becomes 21 variants \\* 24 tasks per variant = 504 tasks adding up to 23.2 hours\n\n* Qwen4 35B-A3B (8 harnesses): 5.4h (192 tasks)\n* Swift 1.5 27B (8 harnesses): 10.4h (192 tasks)\n* Hy4-Flash 220B (5 harnesses): 7.4h (120 tasks)\n\nThen follow-up A/B variations for curiosity such as what if I disable this extension or that with pi or omp & some 5\u00d7 confirmations took me another 448 tasks: 8.8 hours \n\nGrand total of testing time became **\\~32 hours (952 tasks)**\n\nI find focusing on time to completion of actual tasks a more important metric than shiny decode and prefill numbers.\n\nhttps://i.redd.it/cpb3m0qph76i1.png\n\nA bunch of the decode speed per test and tokens used data is sitting on my machine. But for those who are curious: Qwen4 decodes around 230tok/s with splash, Swift1.5 27B around 150tok/s with splash, and Hy4-Flash Q4 around \\~120tok/2 with sushi.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfgcwb/harness_tests/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Since Qwen4-35B-A3B  got released last week, I've been doing a marathon of A/B tests to figure out best harness and optimized settings which may allow the model to express its raw capabilties. All tests ran on M5U 96GB.\n\n**TL;DR: Normally, I swear in pi and have been using it for a long time. But the data is now pointing me to omp.**\n\nFew important things I learned:\n\n* Qwen4-35B-A3B (UD-Q8-K-XL) d",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2725
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "LLM",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "LLM",
+        "seed_score": 1.5,
+        "summary": "Hi Everyone,\n\nLike many others, after discovering nanoGPT/nanochat from Karpathy, I was fully submerged into llm training world. After reading Sebastian Raschka's LLMs from Scratch book and training a few tiny models, I decided to create a local and visual LLM training lab that runs on your own hardware, the kind of lab I wish I had when I started learning.\n\nEach lesson in the lab has interactive",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R16",
+            "source": "reddit",
+            "title": "I built a local LLM training lab to help people learn how to train models on their own hardware",
+            "body": "I built a local LLM training lab to help people learn how to train models on their own hardware\nHi Everyone,\n\nLike many others, after discovering nanoGPT/nanochat from Karpathy, I was fully submerged into llm training world. After reading Sebastian Raschka's LLMs from Scratch book and training a few tiny models, I decided to create a local and visual LLM training lab that runs on your own hardware, the kind of lab I wish I had when I started learning.\n\nEach lesson in the lab has interactive visuals and PyTorch scripts that run in the same local dashboard, so you can run example code directly on your hardware (GPU, M-series Macs, CPU-only machines) and what your loss curves and outputs live. I believe we learn way better by breaking thins and tweaking configs than just by reading.\n\nAs of today, there are 7 lessons, covering the training loop, stability, attention and optimizers, with lessons on modern llm patters coming shortly. I\u2019ve also written a guide for your agent, if you prefer to learn with ai.\n\nFor those interested to try: [https://github.com/petrenk0n/stepzero](https://github.com/petrenk0n/stepzero)\n\nPS: If you have Tailscale or a similar tool, you can run the lab on your server and learn/experiment on your laptop/phone.\n\nHope everyone gives it a try and all feedback is welcome.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf7ee2/i_built_a_local_llm_training_lab_to_help_people/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hi Everyone,\n\nLike many others, after discovering nanoGPT/nanochat from Karpathy, I was fully submerged into llm training world. After reading Sebastian Raschka's LLMs from Scratch book and training a few tiny models, I decided to create a local and visual LLM training lab that runs on your own hardware, the kind of lab I wish I had when I started learning.\n\nEach lesson in the lab has interactive",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.42200000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-16",
+      "heuristic_name": "OS1E OS1 Emulator Full Windows 11",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "OS1E OS1 Emulator Full Windows 11",
+        "seed_score": 1.5,
+        "summary": "OS1E is a native Windows 11 voice assistant written in C++ (Win32, Direct2D, DWM). It runs entirely on your PC: Silero VAD, CUDA Whisper for speech recognition, a local Qwen3 4b GGUF model for replies, and Kokoro TTS for speech. Optional camera vision and built-in tools (weather, web search, memory and tasks) work offline-first. Requires an NVIDIA GPU with 8 GB VRAM or more.\n\n  \n[https://github.co",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R1",
+            "source": "reddit",
+            "title": "OS1E (OS1 Emulator) Full local english voice assistant for Windows 11",
+            "body": "OS1E (OS1 Emulator) Full local english voice assistant for Windows 11\nOS1E is a native Windows 11 voice assistant written in C++ (Win32, Direct2D, DWM). It runs entirely on your PC: Silero VAD, CUDA Whisper for speech recognition, a local Qwen3 4b GGUF model for replies, and Kokoro TTS for speech. Optional camera vision and built-in tools (weather, web search, memory and tasks) work offline-first. Requires an NVIDIA GPU with 8 GB VRAM or more.\n\n  \n[https://github.com/feckom/OS1E](https://github.com/feckom/OS1E)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfi2qg/os1e_os1_emulator_full_local_english_voice/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "OS1E is a native Windows 11 voice assistant written in C++ (Win32, Direct2D, DWM). It runs entirely on your PC: Silero VAD, CUDA Whisper for speech recognition, a local Qwen3 4b GGUF model for replies, and Kokoro TTS for speech. Optional camera vision and built-in tools (weather, web search, memory and tasks) work offline-first. Requires an NVIDIA GPU with 8 GB VRAM or more.\n\n  \n[https://github.co",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.227
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Python pure-Rust AI office 111 PDF/DOCX/XLSX",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "Python pure-Rust AI office 111 PDF/DOCX/XLSX",
+        "seed_score": 1.5,
+        "summary": "[removed]",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R4",
+            "source": "reddit",
+            "title": "I ripped out Python and built a pure-Rust AI office (111 tools, PDF/DOCX/XLSX, voice) on a Dual-Xeon + Tesla P40 + 2x M60 \u2014 uniting local Qwen 35B, Claude Code, Codex, and humans in one browser tab",
+            "body": "I ripped out Python and built a pure-Rust AI office (111 tools, PDF/DOCX/XLSX, voice) on a Dual-Xeon + Tesla P40 + 2x M60 \u2014 uniting local Qwen 35B, Claude Code, Codex, and humans in one browser tab\n[removed]",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfej10/i_ripped_out_python_and_built_a_purerust_ai/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.5,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.5,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.6,
+            "local_rank_score": 0.55
+          }
+        ]
+      }
+    }
+  ]
+}

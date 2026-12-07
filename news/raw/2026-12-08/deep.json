@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-08",
+ "runs": [
+  {
+   "started_at": "2026-12-07T23:57:50+00:00",
+   "seconds": 1.1,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 7,
+   "articles_ok": 4,
+   "articles_error": 0,
+   "articles_skipped": 2,
+   "hn_ok": 3,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "4/6 bài gốc ok (2 bỏ qua), 3/3 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.1s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "article": {
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "status": "ok",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost - The GitHub Blog",
+    "chars": 10851,
+    "text": "Copilot Fusion: #1 among coding agents, at one-third the cost\nCopilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nGitHub Staff (@github)\nDecember 7, 2026|9 minutes\nShare:\nAn hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every call to an efficient model and the hard ones may fail. The engineering problem is telling them apart, turn by turn, without the decision costing more than it saves.\nThat's the problem GitHub Copilot Fusion is built to solve. On the independent Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first, at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max). On Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate, 5.4 percentage points ahead of leading frontier models Opus 5.5 and Fable 5.2, while costing 88% less than Fable 5.2 and 57% less than Opus 5.5.\nCopilot Fusion grew out of Project HydraFusion, our research preview, and is now generally available on all Copilot plans. You pick an effort level (Standard, High, or Max). For every turn, Copilot Fusion decides which models to use, how they work together, and how hard each one should think.\nWhich level should you choose? Use Fusion Standard for everyday edits, questions, and quick fixes. Use Fusion High for most feature work and debugging. Save Fusion Max for long, multi-step work such as large refactors, migrations, or hard terminal tasks, where getting it right matters more than cost. Whichever level you pick, Copilot Fusion still adapts turn by turn, so easy steps stay cheap.\nOne workflow per turn\nWith agentic coding, the best answer to your problem may involve more than one model. Instead of picking a single model for each prompt, Copilot Fusion picks a plan: a workflow pattern, plus a model and a reasoning effort for each role in it.\nSingle: one model handles the turn. Most turns end here.\nCascade: an efficient model attempts the task, then a read-only judge scores the result from 1 to 5. A score of 3 or more accepts the draft. Anything lower sends the work to a stronger model to repair.\nCritique: one model drafts, up to three critics from a different model family review the draft, and the original model revises.\nCounting models and reasoning efforts per role, there are tens of thousands of possible plans. Effort levels make that space tractable. Each level is a cost weight plus a set of allowed plans: Fusion Standard allows a handful of efficient plans, Fusion High is a good middle ground, while Fusion Max opens up more than 150, including the strongest models at their highest reasoning effort. Within a level, Copilot Fusion scores the turn's requirements and walks an ordered decision table to pick the plan.\nFigure 1. How Copilot Fusion works: routing scores what the turn needs, and the effort level's decision table picks the workflow, models, and reasoning effort for each role.\nSwitching models has a price\nProviders cache each model's processed conversation and bill cached reads at about a tenth of the fresh price. Moving a long session to a different model re-bills its entire history.\nThe hidden cost in multi-model systems is the prompt cache. Our early telemetry showed that only about one in 10 same-model turns for one model family started with a full cache hit, against nearly nine in 10 when that model ran on its own. This was caused by the conversation prefix changing as work moved between roles. That made cache stability a design constraint:\nOne root model owns the conversation. Judges and critics read the work and return feedback. They don't take over the main context.\nKeep by default. For a follow-up turn, Copilot Fusion prefers the…"
+   }
+  },
+  {
+   "url": "https://cursor.com/changelog/multiplayer-slack",
+   "article": {
+    "url": "https://cursor.com/changelog/multiplayer-slack",
+    "status": "ok",
+    "title": "Multiplayer Agents Everywhere you Work · Cursor",
+    "chars": 2949,
+    "text": "Dec 7, 2026 · Changelog\nChangelog\nMultiplayer Agents Everywhere you Work\nCloud Agents are now built for multiplayer teamwork and steering by default. Mention @Build in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n#Faster, cleaner collaboration\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\nMultiplayer steering: Teammates can add context or steer a running agent in the thread instead of interrupting it.\nInstant replies and live progress: @Build confirms what it's working on right away and posts live status updates as it goes.\nConcise replies and better channel etiquette: Responses are shorter and easier to parse. Agents only wake on relevant messages.\nIn-thread permissions: When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n#Running as team-owned service accounts\nAgents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default.\nNote that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account.\n#Per-user auth, attribution, and billing\nAgents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository.\n#Behavior changes to keep in mind\nCheck that shared follow-ups are turned on under Team Followups in Cloud Agents settings, or ask a team admin to enable them.\nMultiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration.\nAgents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users.\n#Get started\nMention @Build in a channel or thread to try it out, or review your settings in the Cloud Agents dashboard. Learn more in the Cloud Agents docs, Slack integration docs, and Team Followups settings docs."
+   }
+  },
+  {
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9yel/qwen4_35b3b_was_trained_for_4bit_kv_cache_yeahhhhh/",
+   "article": {
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9yel/qwen4_35b3b_was_trained_for_4bit_kv_cache_yeahhhhh/",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "article": {
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "status": "ok",
+    "title": "",
+    "chars": 9526,
+    "text": "# Chrome DevTools for agents\n[](https://npmjs.org/package/chrome-devtools-mcp)\nChrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)\ncontrol and inspect a live Chrome browser. It is available as a\nModel-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI\ncoding assistant access to the full power of Chrome DevTools for reliable\nautomation, in-depth debugging, and performance analysis.\n[Tool reference][tool-reference] | [CLI][cli] | [Skills][skills] | [Changelog][changelog] | [Contributing][contributing] | [Troubleshooting][troubleshooting] | [Design Principles][design-principles]\n## Key features\n- **Get performance insights**: Uses [Chrome\nDevTools](https://github.com/ChromeDevTools/devtools-frontend) to record\ntraces and extract actionable performance insights.\n- **Advanced browser debugging**: Analyze network requests, take screenshots and\ncheck browser console messages (with source-mapped stack traces).\n- **Reliable automation**. Uses\n[puppeteer](https://github.com/puppeteer/puppeteer) to automate actions in\nChrome and automatically wait for action results.\n## Disclaimers\n`chrome-devtools-mcp` exposes content of the browser instance to the MCP clients\nallowing them to inspect, debug, and modify any data in the browser or DevTools.\nAvoid sharing sensitive or personal information that you don't want to share with\nMCP clients.\n`chrome-devtools-mcp` officially supports Google Chrome and [Chrome for Testing](https://developer.chrome.com/blog/chrome-for-testing/) only.\nOther Chromium-based browsers may work, but this is not guaranteed, and you may encounter unexpected behavior. Use at your own discretion.\nWe are committed to providing fixes and support for the latest version of [Extended Stable Chrome](https://chromiumdash.appspot.com/schedule).\nPerformance tools may send trace URLs to the Google CrUX API to fetch real-user\nexperience data. This helps provide a holistic performance picture by\npresenting field data alongside lab data. This data is collected by the [Chrome\nUser Experience Report (CrUX)](https://developer.chrome.com/docs/crux). To disable\nthis, run with the `--no-performance-crux` flag.\n## **Usage statistics**\nGoogle collects usage statistics (such as tool invocation success rates, latency, and environment information) to improve the reliability and performance of Chrome DevTools MCP.\nData collection is **enabled by default**. You can opt-out by passing the `--no-usage-statistics` flag when starting the server:\n```json\n\"args\": [\"-y\", \"chrome-devtools-mcp@latest\", \"--no-usage-statistics\"]\n```\nGoogle handles this data in accordance with the [Google Privacy Policy](https://policies.google.com/privacy).\nGoogle's collection of usage statistics for Chrome DevTools MCP is independent from the Chrome browser's usage statistics. Opting out of Chrome metrics does not automatically opt you out of this tool, and vice-versa.\nCollection is disabled if `CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS` or `CI` env variables are set.\n## Update checks\nBy default, the server periodically checks the npm registry for updates and logs a notification when a newer version is available.\nYou can disable these update checks by setting the `CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS` environment variable.\n## Requirements\n- [Node.js](https://nodejs.org/) [LTS](https://github.com/nodejs/Release#release-schedule) version.\n- [Chrome](https://www.google.com/chrome/) current stable version or newer.\n- [npm](https://www.npmjs.com/)\n## Getting started\nAdd the following config to your MCP client:\n```json\n{\n\"mcpServers\": {\n\"chrome-devtools\": {\n\"command\": \"npx\",\n\"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]\n}\n}\n}\n```\n> [!NOTE]\n> Using `chrome-devtools-mcp@latest` ensures that your MCP client will always use the latest version of the Chrome DevTools MCP server.\n### MCP Client configuration\nFor setup instructions specific to your editor or agent (e.g. Antigravity, Claude Code, Cursor,…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50784882",
+   "hn_url": "https://news.ycombinator.com/item?id=50784882",
+   "hn": {
+    "title": "",
+    "points": null,
+    "comments": null,
+    "text": "Lesson: always check your AI output."
+   },
+   "comments": []
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50788769",
+   "hn_url": "https://news.ycombinator.com/item?id=50788769",
+   "hn": {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "points": 572,
+    "comments": 162
+   },
+   "comments": [
+    {
+     "author": "surround",
+     "replies": 15,
+     "text": "Reading this tweet, I thought that Claude would just randomly prepare bug reports for Anthropic. But it turns out this only happens if you run the /feedback command.\nEdit: Nevermind, the docs say Claude will call the tool automatically in any of these cases:\n- A tool or command keeps failing\n- It can’t help with something you asked for\n- You point out a mistake it made, or it notices one\n- You ask it to file feedback\nYou can disable it by setting Claude-drafted feedback to off in…"
+    },
+    {
+     "author": "crazygringo",
+     "replies": 6,
+     "text": "This is a tiny number of tokens, it's not exactly worth tracking.\nIf Anthropic makes a change that increases your token usage by 50% then that's obviously worth worrying about.\nPreparing a small text bug report within your session, not worth getting worked up about. Claude constantly makes thousands of decisions of how many tokens to use for what as you use it, and trying to micro-manage one of those decisions is a fool's errand."
+    },
+    {
+     "author": "alex43578",
+     "replies": 7,
+     "text": "Man, I really want to use Claude for the best models, but between the apparent sabotage of ML tasks, stuff like this, and such an annoying attitude towards things like reverse engineering your own TV, I just can’t get into it."
+    },
+    {
+     "author": "klodolph",
+     "replies": 2,
+     "text": "I have made bug reports and the amount of tokens it spends preparing them seems, like, not worth tracking. It’s also exactly how I would expect it to work.\nYou want your bug fixed? Spend some effort making a good bug report. That comes with a cost."
+    },
+    {
+     "author": "1659447091",
+     "replies": 0,
+     "text": "The feedback drafting was added in August.\nhttps://code.claude.com/docs/en/tools-reference#sendfeedback..."
+    }
+   ],
+   "article": {
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "status": "skipped",
+    "reason": "twitter.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "hn_url": "https://news.ycombinator.com/item?id=50792816",
+   "hn": {
+    "title": "So all software is free as in money now?",
+    "points": 472,
+    "comments": 390
+   },
+   "comments": [
+    {
+     "author": "Jgrubb",
+     "replies": 16,
+     "text": "> I increasingly think the way we think about moats and barriers in software was always wrong. I think the actual moat was the goodwill built up over decades, the trust that these were professional tools and the people behind them wanted the best for you.\nThis is really what the article is about, how Adobe and most others completely misunderstood and therefore destroyed what their customers saw as their brand."
+    },
+    {
+     "author": "flysonic10",
+     "replies": 0,
+     "text": "I thought LightCraft was cool until I tried masking. It was really bad. Maybe it'll get better, maybe not. But it made me realize the moat, at least for now, may be in the proprietary, non-Gen AI, image manipulation algos. That difference alone makes LightCraft feel like a toy / erodes trust in the product for me to ever use for something serious. Maybe I should have updated, though."
+    },
+    {
+     "author": "lubujackson",
+     "replies": 3,
+     "text": "The moat is service. I realized this when Red Hat went public, though the code was open source. We still think of code as a static good while in reality it is a very much a living organism that needs to respond to the world around it - security patches, features, integrations - not to mention documentation, customer service, config help, etc.\nThis is why SaaS isn't going anywhere, as SaaS has always been more about the second S than the first S, and that will only be exacerbated by the speed of…"
+    },
+    {
+     "author": "bensyverson",
+     "replies": 5,
+     "text": "There is only one moat, and it is difficulty. For a long time, making software was difficult, so if you had your own custom/proprietary software, you had some degree of a moat.\nThat particular moat has gotten much smaller, though it's still difficult to replicate a lot of software.\nBut these days, accumulating a large number of users is difficult, because vibe coding has vastly increased supply. So people talk a lot about \"distribution.\" Having existing customers becomes a competitive…"
+    },
+    {
+     "author": "YuechenLi",
+     "replies": 3,
+     "text": "So, I would like to discuss this with an example of what I call the GNU Octave problem.\nOctave is pretty much a precursor to the whole open source cloning commercial software before AI, they even treated any Matlab incompatibilities as a bug, with extra features added. This ran into two problems: 1. Octave cannot break compatibility with Matlab, so they were forced to replicate all of Matlab's idiosyncrasy and edge case behavior while not being allowed to fix any of them and 2. Octave was…"
+    }
+   ],
+   "article": {
+    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "status": "ok",
+    "title": "",
+    "chars": 13759,
+    "text": "So all software is free as in money now?\nNovember 13, 2026\n10 min read\nin AI\nA few weeks ago I was up late in my kitchen. I've always been a bad sleeper, starting from when I was 10 and would spend whole nights reading books and watching the clock slowly wind it way to when I had to get up and go to school. Like most things, I hoped it would go away when I was older and instead has now become something I've just gotten used to. My friends all know this about me, so I'm typically who you call if you also can't sleep or have a sick baby and want to speak to another adult. It's whatever the opposite of a superpower is.\nIt was during this period I got a text message from a friend with the line \"someone has made the Adobe Suite with AI and it's free\". Without any additional thought I proclaimed to my empty kitchen with its too-small European refrigerator \"that's the stupidest fucking thing I've ever heard\". There is frankly nothing worse than the endless cycle in tech of \"we've cracked a hard problem in an easy low effort way\". Every single time there is always a giant asterisks, something it doesn't do, something where the illusion falls away. Obviously I hadn't yet actually tried the software before I uttered this confident proclamation to my picture of a corgi as a dictator that I keep hanging on my kitchen wall.\nThere was no way you could recreate what Adobe had made, right?\nThe Font Mines\nWhen I graduated from college in 2008 and I watched in horror as my friends all moved back in with their parents, I decided I'd rather freeze to death in Chicago than suffer that fate. So I got a job that my childhood spent in local PC repair stores and college IT department helpdesks didn't really prepare me for by basically acting confidently. I was a corporate Mac IT contractor who wandered from skyscraper to skyscraper with my Manhattan Portage Messenger bag that had cost way too much money and hurt my shoulder with all the tools and spare 3.5 in hard drives I had to carry.\nThe primary market for Macs at that time was college students and creative departments. Frankly, nobody else wanted them or had the budget for them. Creative departments inside of large corporations are a strange place to work. Often I would get escorted by security past rows and rows of cubicles (god remember when we thought cubicles were dehumanizing? We hadn't seen the unending horror of the open office plan yet). The creative department was usually the only place where even an attempt had been made to make the place less depressing. They often had like real books on shelves, art on the walls and the only employees in the entire place you would describe as \"fashionable\".\nThe spaces were dominated by giant printers that would produce the full-size examples of \"wraps\" for buses or other large-scale advertisements. There were often a bank of color-calibrated monitors with hoods on them in a special area, which was always a thankless job. Color calibration was me attempting to prove with my little device that we were exactly on target with the Pantone colors on these specific monitors while the creative director would wander by, dressed like a college professor and confidently explain to me that \"it's closer to Classic Green not Poison Green\". They'd go get the Pantone color cards out of their office.\nFrom my perspective it seemed like a lot of people arguing a lot over whether to move rectangles in InDesign. There was no question that the tools they were using were Adobe tools. Nobody ever even asked if they really needed Adobe, in the same way that nobody ever asks \"is water pressure actually important\".\nThe most reliable work I got was from a design studio in River North run by a woman named Donna. Donna was a life-long Chicagoan who seemed to liked me as an employee exclusively based on my willingness to walk and talk with her as she endlessly patrolled the upper level walkway. The pit area were all the designers and the upper ring was the senior staff. They did a…"
+   }
+  }
+ ]
+}

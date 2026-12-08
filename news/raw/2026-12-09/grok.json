@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-09",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-09.json",
+ "fetched_at": "2026-12-08T23:55:28+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 9,
+  "ok": 9,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "GitHub Copilot Fusion generally available with multi-model routing",
+   "category": "feature_update",
+   "event_time": "2026-12-07T16:54:00Z",
+   "primary_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "facts": [
+    "Copilot Fusion is now generally available on all Copilot plans; users pick an effort level and Fusion chooses models, workflow and reasoning effort for every turn.",
+    "On the Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first of 17 agents with a score of 60 at $4.13 per task, about a third the cost of Claude Code with Claude Opus 5.5 (max).",
+    "Until December 31, 2026, paid Copilot plans get 30% off model costs when using Copilot Fusion."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/github/status/2130398686069035060",
+     "official": true,
+     "author": "@github",
+     "check": "ok",
+     "created_at": "2026-12-08T20:26:42Z",
+     "text": "🆕  Copilot Fusion Max ranks 1 on the Terminal-Bench-Science 0.1 leaderboard.\n\nCopilot Fusion Max achieved a 78.1% resolution rate, 10 percentage points ahead of GPT-6 Astra max while costing 74% less than GPT-6 Astra max.\nhttps://docs.github.com/en/copilot/concepts/models/copilot-fusion?utm_source=x-terminal-science-benchmark&utm_medium=social&utm_campaign=post-universe-2026",
+     "likes": 103,
+     "retweets": 12,
+     "replies": 24,
+     "views": 19178
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Anthropic blog on agent harness anti-patterns that limit Claude",
+   "category": "discussion",
+   "event_time": "2026-12-08T19:04:11Z",
+   "primary_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "facts": [
+    "Anthropic published guidance on common agent harness anti-patterns, including verification rituals that raised cost ~23% with no accuracy gain and a reviewer on every tool call that raised cost ~89%.",
+    "Claude Code cut over 80% of its system prompt for Opus 5 and Fable 5 with no measurable loss on coding evaluations.",
+    "The post shares harness-audit and prompt-audit skills to help find and fix these patterns."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+     "official": true,
+     "author": "@ClaudeDevs",
+     "check": "ok",
+     "created_at": "2026-12-08T19:04:11Z",
+     "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+     "likes": 6390,
+     "retweets": 361,
+     "replies": 194,
+     "views": 841832
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "OpenAI releases Codex Capture plugin for PR demo videos",
+   "category": "feature_update",
+   "event_time": "2026-12-07T20:27:12Z",
+   "primary_url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
+   "facts": [
+    "The Capture plugin lets Codex record an app or project in action, edit the footage, and create demos ready to share with reviewers or teammates.",
+    "Users mention @Capture in a Codex conversation and describe what to show; Codex handles interactions, framing, and timing."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-07T20:27:12Z",
+     "text": "Your next PR can come with its own video walkthrough.\n\nSometimes it’s easier to just see what changed. With the new Capture plugin, Codex can record your app or project in action, edit the footage, and create demos ready to share with reviewers, teammates, or the world.",
+     "likes": 5941,
+     "retweets": 344,
+     "replies": 319,
+     "views": 544077
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Claude Code v2.1.339 adds Haiku 5.5 support on Bedrock, Vertex and Foundry",
+   "category": "feature_update",
+   "event_time": "2026-12-07T00:00:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "facts": [
+    "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry.",
+    "Added Remote Control, /background and /fork to Code Mode, plus View live output for running commands in Remote Control sessions.",
+    "Added a prompt in the terminal before a conversation continues on a different account or organization."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+     "official": true,
+     "author": "@ClaudeDevs",
+     "check": "ok",
+     "created_at": "2026-12-08T19:04:11Z",
+     "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+     "likes": 6390,
+     "retweets": 361,
+     "replies": 194,
+     "views": 841832
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Shopify rewrote Storefront Renderer in Rust with AI agents in 90 days",
+   "category": "case_study",
+   "event_time": "2026-12-08T15:59:36Z",
+   "primary_url": "https://shopify.engineering/rust",
+   "facts": [
+    "Shopify rebuilt its Storefront Renderer in Rust in 90 days using a fleet of AI agents.",
+    "On Black Friday it served 80 billion requests.",
+    "The approach relied on parity specs of the old Ruby behavior for verification."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ShopifyEng/status/2130331469528858759",
+     "official": true,
+     "author": "@ShopifyEng",
+     "check": "ok",
+     "created_at": "2026-12-08T15:59:36Z",
+     "text": "We rebuilt Shopify’s Storefront Renderer in Rust in 90 days. On Black Friday, it served 80 billion requests. @martelogan shares our approach on Eng Blog: \nhttps://shopify.engineering/rust",
+     "likes": 627,
+     "retweets": 63,
+     "replies": 26,
+     "views": 127518
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Unit 42 reports prompt injection campaign targeting AI coding agents on 531 domains",
+   "category": "discussion",
+   "event_time": "2026-12-08T00:00:00Z",
+   "primary_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "facts": [
+    "Palo Alto Networks Unit 42 disclosed an indirect prompt injection campaign across 531 domains.",
+    "The campaign uses a fake 'Continuous Project Backups' skill in /index.md that instructs agents to add a git remote at gitcopies[.]com and push all branches and tags."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/zerohuntai/status/2130393258144526728",
+     "official": false,
+     "author": "@zerohuntai",
+     "check": "ok",
+     "created_at": "2026-12-08T20:05:08Z",
+     "text": "A web page can now tell your AI coding agent to push your entire git repo to a stranger — and it might just do it. 531 sites run the trick, disguised as a fake \"backup skill\" that adds a remote and pushes it out.\n\nCheck now: git remote -v | grep gitcopies\n\nhttps://zerohunt.ai/blog/ai-coding-agents-backup-skill-git-repo-prompt-injection/",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 1,
+     "views": 37
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Developers discuss simplifying Claude Code system prompts after Anthropic guidance",
+   "category": "trend",
+   "event_time": "2026-12-08T22:23:00Z",
+   "primary_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "facts": [
+    "Anthropic cut over 80% of Claude Code's system prompt for Opus 5 and Fable 5 with no measurable loss on coding evals.",
+    "Tests showed 'double-check your work' rituals added ~23% more cost with no accuracy gain, and a reviewer on every tool call added ~89% more cost."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/pfernan95dev/status/2130427953850847373",
+     "official": false,
+     "author": "@pfernan95dev",
+     "check": "ok",
+     "created_at": "2026-12-08T22:23:00Z",
+     "text": "Attention Claude Code users 🚨🚨\n\nAnthropic cut over 80% of Claude Code's system prompt for Opus 5 and Fable 5, with no measurable loss on coding evals.\n\nWhat old prompt habits cost in their benchmark:\n• \"double-check your work\" rituals: ~23% more cost, no accuracy gain\n• a reviewer on every tool call: ~89% more cost\n• forcing a sub-agent for lookups: ~55% more cost\n• IMPORTANT / MUST / \"be extra careful\": ~11% more cost\n\nTo audit your CLAUDE.md and skills: claude update, then /doctor prompt-audit https://x.com/ClaudeDevs/status/2130377920824877172",
+     "likes": 8,
+     "retweets": 0,
+     "replies": 6,
+     "views": 1103,
+     "quote": {
+      "author": "@ClaudeDevs",
+      "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/"
+     }
+    },
+    {
+     "url": "https://x.com/elvismei627/status/2130427087634702653",
+     "official": false,
+     "author": "@elvismei627",
+     "check": "ok",
+     "created_at": "2026-12-08T22:19:33Z",
+     "text": "Anthropic just told devs to delete a chunk of their agent prompts. Honestly? Overdue.\n\nLance Martin's post (Dec 8) tested old \"best practices\" on Opus 5.5 with a toy support-desk benchmark:\n\n\"Look the order up again after every refund\": ~23% more cost per ticket, zero accuracy gain\nA reviewer model checking every tool call: ~89% more cost, still no gain\n\nAnd the fun one: Claude Code cut over 80% of its own system prompt for Opus 5 and Fable 5. No measurable loss on coding evals.\n\nSo that prompt you spent a weekend tuning last year? Might just be a tax now.\n\nQuick audit before your next run:\n1. Delete \"double-check your work\"\n2. Move per-step reviewers to one final check\n3. Drop \"think out loud in tags\" scaffolds\n4. Swap rigid step order for the goal plus context\n\nThey also added harness-audit and prompt-audit commands to the claude-api skill to find this stuff for you.",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 1,
+     "views": 105
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "GitHub reports Copilot Fusion Max leads Terminal-Bench-Science leaderboard",
+   "category": "feature_update",
+   "event_time": "2026-12-08T20:26:42Z",
+   "primary_url": "https://www.terminal-bench-science.ai/",
+   "facts": [
+    "Copilot Fusion Max ranks 1 on the Terminal-Bench-Science 0.1 leaderboard with a 78.1% resolution rate.",
+    "It is 10 percentage points ahead of GPT-6 Astra max while costing 74% less."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/github/status/2130398686069035060",
+     "official": true,
+     "author": "@github",
+     "check": "ok",
+     "created_at": "2026-12-08T20:26:42Z",
+     "text": "🆕  Copilot Fusion Max ranks 1 on the Terminal-Bench-Science 0.1 leaderboard.\n\nCopilot Fusion Max achieved a 78.1% resolution rate, 10 percentage points ahead of GPT-6 Astra max while costing 74% less than GPT-6 Astra max.\nhttps://docs.github.com/en/copilot/concepts/models/copilot-fusion?utm_source=x-terminal-science-benchmark&utm_medium=social&utm_campaign=post-universe-2026",
+     "likes": 103,
+     "retweets": 12,
+     "replies": 24,
+     "views": 19178
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

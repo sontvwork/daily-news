@@ -1,0 +1,799 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "371325d2bc62678b",
+  "generated_at": "2026-12-08T23:55:47.975016Z",
+  "from_date": "2026-12-07",
+  "to_date": "2026-12-08",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-08T23:55:47.896431Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-08T23:55:47.896438Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 3,
+      "attempted": true,
+      "at": "2026-12-08T23:55:47.793376Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 58,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-08T23:55:47.896249Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Security Update Regarding HashiCorp CI Systems",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 324,
+          "points": 745
+        }
+      },
+      "nomination": {
+        "name": "Security Update Regarding HashiCorp CI Systems",
+        "seed_score": 1603.5,
+        "summary": "Security Update Regarding HashiCorp CI Systems",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50807594",
+            "source": "hackernews",
+            "title": "Security Update Regarding HashiCorp CI Systems",
+            "body": "Security Update Regarding HashiCorp CI Systems",
+            "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+            "author": "Arqu",
+            "container": "Hacker News",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 745,
+              "comments": 324
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Security Update Regarding HashiCorp CI Systems",
+            "snippet": "Security Update Regarding HashiCorp CI Systems",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50807594",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 87,
+            "source_quality": 0.8,
+            "local_rank_score": 0.35100000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "all software is free as in",
+      "heuristic_junk": true,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 498,
+          "points": 650
+        }
+      },
+      "nomination": {
+        "name": "all software is free as in",
+        "seed_score": 1217.6379,
+        "summary": "So all software is free as in money now?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50792816",
+            "source": "hackernews",
+            "title": "So all software is free as in money now?",
+            "body": "So all software is free as in money now?",
+            "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+            "author": "self",
+            "container": "Hacker News",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 650,
+              "comments": 498
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about So all software is free as in money now?",
+            "snippet": "So all software is free as in money now?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50792816",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1705
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Local LLM development is here",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 242,
+          "points": 214
+        }
+      },
+      "nomination": {
+        "name": "Local LLM development is here",
+        "seed_score": 684.0,
+        "summary": "Local LLM development is here?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50806994",
+            "source": "hackernews",
+            "title": "Local LLM development is here?",
+            "body": "Local LLM development is here?",
+            "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+            "author": "mpweiher",
+            "container": "Hacker News",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 214,
+              "comments": 242
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Local LLM development is here?",
+            "snippet": "Local LLM development is here?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50806994",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.277
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "AI agents",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 47
+        }
+      },
+      "nomination": {
+        "name": "AI agents",
+        "seed_score": 76.5,
+        "summary": "I can see a clear split in incident support. Agents seem useful for the repetitive, checkable work: summarizing long logs, building a timeline from scattered updates, and drafting a handover that a person then edits. That saves time without deciding anything important.\n\n\n\nWhere I get nervous is root-cause calls. A confident explanation can sound convincing even when it has skipped the one detail t",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R40",
+            "source": "reddit",
+            "title": "Where do AI agents help vs hurt in incident support?",
+            "body": "Where do AI agents help vs hurt in incident support?\nI can see a clear split in incident support. Agents seem useful for the repetitive, checkable work: summarizing long logs, building a timeline from scattered updates, and drafting a handover that a person then edits. That saves time without deciding anything important.\n\n\n\nWhere I get nervous is root-cause calls. A confident explanation can sound convincing even when it has skipped the one detail that changes the answer, and during an incident people may act on it before checking.\n\n\n\nSo where do you draw the line? What guardrails do you actually use \u2014 human approval before actions, citations back to raw logs, read-only access, something else? I'm especially interested in what has failed in practice, not just what sounds safe in theory.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg0lpg/where_do_ai_agents_help_vs_hurt_in_incident/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 47
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I can see a clear split in incident support. Agents seem useful for the repetitive, checkable work: summarizing long logs, building a timeline from scattered updates, and drafting a handover that a person then edits. That saves time without deciding anything important.\n\n\n\nWhere I get nervous is root-cause calls. A confident explanation can sound convincing even when it has skipped the one detail t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 83,
+            "source_quality": 0.6,
+            "local_rank_score": 0.438
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "AI",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 29
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 63.0,
+        "summary": "I want to set my Grok Bot loose on Quickbooks to do all of the mundane bookkeeping work like categorization, detailed memos, journal entries, reconciliation, etc. but not sure if I can fully trust it. \n\nThere's no direct MCP provided by Intuit with full write capabilities and the self-hosted MCP server on Github might be an option. If anything, I would just have Grok Bot use it's browser to access",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R39",
+            "source": "reddit",
+            "title": "Do you trust your AI agent to do your bookkeeping?",
+            "body": "Do you trust your AI agent to do your bookkeeping?\nI want to set my Grok Bot loose on Quickbooks to do all of the mundane bookkeeping work like categorization, detailed memos, journal entries, reconciliation, etc. but not sure if I can fully trust it. \n\nThere's no direct MCP provided by Intuit with full write capabilities and the self-hosted MCP server on Github might be an option. If anything, I would just have Grok Bot use it's browser to access my Quickbooks Online web app to get stuff done. \n\nAnd I would need to setup something like the Rewind app for Quickbooks in the event that Grok Bot messed up something, so I can revert changes if so. \n\nKick is the second best option for me at the moment since it is AI native and has a builtin full access MCP, but unfortunately, it won't let me do retro bookkeeping for past years I need to catch up on. So only until I can get caught up on Quickbooks, then I can consider migrating to Kick.\n\nHave you had any success with your AI agent doing your bookkeeping? How do you ensure it stays accurate and on track without needing to manually review all of its work?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg0mhz/do_you_trust_your_ai_agent_to_do_your_bookkeeping/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 13,
+              "num_comments": 29
+            },
+            "relevance_hint": 0.21,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I want to set my Grok Bot loose on Quickbooks to do all of the mundane bookkeeping work like categorization, detailed memos, journal entries, reconciliation, etc. but not sure if I can fully trust it. \n\nThere's no direct MCP provided by Intuit with full write capabilities and the self-hosted MCP server on Github might be an option. If anything, I would just have Grok Bot use it's browser to access",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 99,
+            "source_quality": 0.6,
+            "local_rank_score": 0.44099999999999995
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "AI actually",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 32
+        }
+      },
+      "nomination": {
+        "name": "AI actually",
+        "seed_score": 61.5,
+        "summary": "Hey everyone,  \nI\u2019m currently building an AI agent that can interact with applications, browse websites, and complete tasks directly on a computer.  \nInstead of testing it only on tasks I\u2019ve come up with myself, I\u2019d love to see what other people would actually want an AI agent to do.  \nIt could be a tedious everyday task, a complicated workflow, or something that seems almost impossible to automat",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R28",
+            "source": "reddit",
+            "title": "What would you make an AI agent do if it could control your computer?",
+            "body": "What would you make an AI agent do if it could control your computer?\nHey everyone,  \nI\u2019m currently building an AI agent that can interact with applications, browse websites, and complete tasks directly on a computer.  \nInstead of testing it only on tasks I\u2019ve come up with myself, I\u2019d love to see what other people would actually want an AI agent to do.  \nIt could be a tedious everyday task, a complicated workflow, or something that seems almost impossible to automate.  \nDrop your ideas in the comments. I\u2019ll pick some, have my agent attempt them, and share recordings of the results \u2014 including the failures.  \nI\u2019m genuinely curious to see where it succeeds and where it breaks.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg3nww/what_would_you_make_an_ai_agent_do_if_it_could/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 9,
+              "num_comments": 32
+            },
+            "relevance_hint": 0.18,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey everyone,  \nI\u2019m currently building an AI agent that can interact with applications, browse websites, and complete tasks directly on a computer.  \nInstead of testing it only on tasks I\u2019ve come up with myself, I\u2019d love to see what other people would actually want an AI agent to do.  \nIt could be a tedious everyday task, a complicated workflow, or something that seems almost impossible to automat",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 93,
+            "source_quality": 0.6,
+            "local_rank_score": 0.448
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "SHADOW Omni 36 MB CPU",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "SHADOW Omni 36 MB CPU",
+        "seed_score": 54.0,
+        "summary": "It's been a while since my last post. Since then I've trained two models and written a paper: **Embeddings Are Overpriced? A Frozen 16 MB Vocabulary for Small and Ternary Language Models** ([https://arxiv.org/abs/2610.22428](https://arxiv.org/abs/2610.22428)). Today I'm releasing the experimental one, SHADOW Omni, together with all of its training data.  \n**What it is**  \nA 78M parameter model wit",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R48",
+            "source": "reddit",
+            "title": "SHADOW Omni: an experimental 36 MB model that sees, watches and hears on a laptop CPU, with its full 1.13 TB training set[p]",
+            "body": "SHADOW Omni: an experimental 36 MB model that sees, watches and hears on a laptop CPU, with its full 1.13 TB training set[p]\nIt's been a while since my last post. Since then I've trained two models and written a paper: **Embeddings Are Overpriced? A Frozen 16 MB Vocabulary for Small and Ternary Language Models** ([https://arxiv.org/abs/2610.22428](https://arxiv.org/abs/2610.22428)). Today I'm releasing the experimental one, SHADOW Omni, together with all of its training data.  \n**What it is**  \nA 78M parameter model with 2-bit weights, one 36 MB file. It looks at photos, watches videos (8 frames plus sound) and listens to sounds. It does two jobs:\n\n* **Captions and answers:** describes what it sees and hears, and answers simple questions.\n* **Embeddings:** turns every photo, video and sound into a search vector, so you can search all of them by typing.\n\n**How it works**\n\n* **Frozen word table:** the words it writes come from a frozen 1-bit table that is never trained (the paper above).\n* **Walsh-Hadamard front ends:** pictures and sound enter through tiny WHT front ends instead of a big vision or audio encoder.\n* **One space for everything:** I used Google's EmbeddingGemma 2 as the teacher. Photos, videos, sounds and text all land in the same space, so one model does both search and captioning.\n\n**Speed** (laptop CPU, Xeon W-11955M, no GPU)\n\n* **Photos:** about 650 a minute to search vectors (76 ms each), about 380 captions a minute\n* **Video:** about 290 eight-second clips a minute to search vectors (about 39 minutes of video per minute)\n* **Sound:** about 1,500 ten-second clips a minute to search vectors (about 250 minutes of sound per minute)\n* **Memory:** 72 to 145 MB of RAM\n\n**Benchmarks** (test sets it never trained on)\n\n* **Images:** ImageNet zero-shot 27.6, Flickr30k text to image R@1 58.0, NoCaps CIDEr 57.1\n* **Video:** UCF-101 zero-shot 51.2, MSR-VTT text to video R@1 23.9\n* **Audio:** ESC-50 zero-shot 34.0, Clotho captions CIDEr 29.5\n* **Embeddings:** MIEB lite 40.0, MAEB 39.0, MMEB v2 image 31.2\n\nIt's an experiment: big models are far better. The point is what fits in 36 MB on a CPU.  \n**Why I'm releasing the dataset**  \n14.2M photos, videos and speech clips (1.13 TB, WebDataset), each with its caption and the EmbeddingGemma 2 teacher vectors already computed. Computing those vectors took a lot of GPU time. With them done, anyone can train their own small vision or audio model without running a big teacher.   \n**Why non-commercial**  \nSome of the source datasets only allow non-commercial use, so the model and data are released for non-commercial research too (CC BY-NC 4.0, plus each source's own licence).  \n**Credits**  \nThanks to CloudRift for the GPU credits, Google for EmbeddingGemma 2 (the teacher), QuIP# for the 2-bit idea, and the authors of every dataset used.\n\n* Demo (CPU only): [https://huggingface.co/spaces/QLNI/SHADOW-Omni](https://huggingface.co/spaces/QLNI/SHADOW-Omni)\n* Model, code and data: [https://huggingface.co/datasets/QLNI/SHADOW-Omni](https://huggingface.co/datasets/QLNI/SHADOW-Omni)\n\n**A personal note**  \nI know it makes plenty of mistakes. A model this small only gets as good as the data it sees and it saw far less than the big ones. But it gets surprisingly close for 36 MB.  \nIf you want to make it useful, try fine-tuning it on your own small task, like a doorbell camera that tells a delivery from a visitor or a baby monitor that knows crying from babbling. The fine-tuning and export steps are in CODE.md.  \nAnd if your task needs words it doesn't know, you don't have to retrain anything: the paper shows how to add new words to the frozen word table",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1yfv523/shadow_omni_an_experimental_36_mb_model_that_sees/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 28,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "It's been a while since my last post. Since then I've trained two models and written a paper: **Embeddings Are Overpriced? A Frozen 16 MB Vocabulary for Small and Ternary Language Models** ([https://arxiv.org/abs/2610.22428](https://arxiv.org/abs/2610.22428)). Today I'm releasing the experimental one, SHADOW Omni, together with all of its training data.  \n**What it is**  \nA 78M parameter model wit",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 96,
+            "source_quality": 0.6,
+            "local_rank_score": 0.334
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Claude Code Codex LangGraph Real",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "Claude Code Codex LangGraph Real",
+        "seed_score": 45.0,
+        "summary": "For people building or using agents (Claude Code, Codex, LangGraph, custom harnesses, etc.):\n\n\\- What keeps breaking or slowing you down that no tool has fixed yet?\n\n\\- How often does it hit you, and what does it cost you (time, money, failed runs)?\n\n\\- What have you tried, and why didn't it work?\n\n\\- If one tool could fix it, what would it do \u2014 and would you or your team pay for it?\n\nReal example",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R31",
+            "source": "reddit",
+            "title": "What problems in current agents / agent harnesses are still unsolved for you?",
+            "body": "What problems in current agents / agent harnesses are still unsolved for you?\nFor people building or using agents (Claude Code, Codex, LangGraph, custom harnesses, etc.):\n\n\\- What keeps breaking or slowing you down that no tool has fixed yet?\n\n\\- How often does it hit you, and what does it cost you (time, money, failed runs)?\n\n\\- What have you tried, and why didn't it work?\n\n\\- If one tool could fix it, what would it do \u2014 and would you or your team pay for it?\n\nReal examples > opinions. I'll compile the answers and share a summary of the biggest unsolved ones here.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg2mni/what_problems_in_current_agents_agent_harnesses/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 13,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "For people building or using agents (Claude Code, Codex, LangGraph, custom harnesses, etc.):\n\n\\- What keeps breaking or slowing you down that no tool has fixed yet?\n\n\\- How often does it hit you, and what does it cost you (time, money, failed runs)?\n\n\\- What have you tried, and why didn't it work?\n\n\\- If one tool could fix it, what would it do \u2014 and would you or your team pay for it?\n\nReal example",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 91,
+            "source_quality": 0.6,
+            "local_rank_score": 0.36150000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Curious Anything LangSmith",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "Curious Anything LangSmith",
+        "seed_score": 42.0,
+        "summary": "I'll go first: my agent kept \"succeeding\" at tasks it had actually half-done, and I only caught it by manually reading logs. Still no clean fix.\n\nCurious what everyone else is duct-taping right now:\n\n\\- What failed that never showed up in testing?\n\n\\- What script/workaround are you maintaining that you wish was a real tool?\n\n\\- Anything you tried (LangSmith, evals, etc.) that didn't solve it?\n\n\\-",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R35",
+            "source": "reddit",
+            "title": "What broke when your agent hit real users and what hacky fix are you still running?",
+            "body": "What broke when your agent hit real users and what hacky fix are you still running?\nI'll go first: my agent kept \"succeeding\" at tasks it had actually half-done, and I only caught it by manually reading logs. Still no clean fix.\n\nCurious what everyone else is duct-taping right now:\n\n\\- What failed that never showed up in testing?\n\n\\- What script/workaround are you maintaining that you wish was a real tool?\n\n\\- Anything you tried (LangSmith, evals, etc.) that didn't solve it?\n\n\\- And what do u think are agents still and at \n\nI'll compile every answer into a summary of the most common pain points and post it back here for everyone.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg212w/what_broke_when_your_agent_hit_real_users_and/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 13,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'll go first: my agent kept \"succeeding\" at tasks it had actually half-done, and I only caught it by manually reading logs. Still no clean fix.\n\nCurious what everyone else is duct-taping right now:\n\n\\- What failed that never showed up in testing?\n\n\\- What script/workaround are you maintaining that you wish was a real tool?\n\n\\- Anything you tried (LangSmith, evals, etc.) that didn't solve it?\n\n\\-",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 89,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3725
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "agents memory suggestions and opinions",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 21
+        }
+      },
+      "nomination": {
+        "name": "agents memory suggestions and opinions",
+        "seed_score": 40.5,
+        "summary": "want to know your opinions about establishing agents memory , does it really add huge value?\n\nfor example building ai agents system\n\n\\-front end agent with memory\n\n\\-backend agent with memory \n\n\\-tester agent with memory\n\nand overall project memory\n\ndoes these add value or just a tokens waste ? \n\nalso the agents drifts and hallucinates sometime , would abstracting concepts from books like **A Phil",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R15",
+            "source": "reddit",
+            "title": "agents memory suggestions and opinions ?",
+            "body": "agents memory suggestions and opinions ?\nwant to know your opinions about establishing agents memory , does it really add huge value?\n\nfor example building ai agents system\n\n\\-front end agent with memory\n\n\\-backend agent with memory \n\n\\-tester agent with memory\n\nand overall project memory\n\ndoes these add value or just a tokens waste ? \n\nalso the agents drifts and hallucinates sometime , would abstracting concepts from books like **A Philosophy of Software Design or Unit Testing Principles, Practices, and Patterns** abstracting and adding them in tester agent memory add value ? \n\niam talking here about fronteir agents like opus or astra",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg5xfn/agents_memory_suggestions_and_opinions/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 21
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "want to know your opinions about establishing agents memory , does it really add huge value?\n\nfor example building ai agents system\n\n\\-front end agent with memory\n\n\\-backend agent with memory \n\n\\-tester agent with memory\n\nand overall project memory\n\ndoes these add value or just a tokens waste ? \n\nalso the agents drifts and hallucinates sometime , would abstracting concepts from books like **A Phil",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.31,
+            "freshness": 90,
+            "engagement_score": 79,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5055000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "If you are an experienced reviewer/author",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 18
+        }
+      },
+      "nomination": {
+        "name": "If you are an experienced reviewer/author",
+        "seed_score": 39.2444,
+        "summary": "I have heard novelty can be on applied level too. But if I am applying existing things often reviewer questions the novelty. But I see many papers have novelty on applied level too. I have done proper analysis on why something is not working and then what we are solving it. But lets say if I use distillation or kl divergence or mapped the features through a projector; its often gets rejected. \n\nI",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R52",
+            "source": "reddit",
+            "title": "If you are an experienced reviewer/author in top venues what make you appreciate the novelty? [R]",
+            "body": "If you are an experienced reviewer/author in top venues what make you appreciate the novelty? [R]\nI have heard novelty can be on applied level too. But if I am applying existing things often reviewer questions the novelty. But I see many papers have novelty on applied level too. I have done proper analysis on why something is not working and then what we are solving it. But lets say if I use distillation or kl divergence or mapped the features through a projector; its often gets rejected. \n\nI am also having this problem in critically judging a paper. Often i think the novelty is only on applied level but they get really great reviews. Like how do even people come up with kl like losses every other day. People dont.\n\nTl;dr ; confused about perceived novelty in a paper. How do you frame a paper of collective of known methods even the applied novelty is there.",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1yffga0/if_you_are_an_experienced_reviewerauthor_in_top/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 19,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I have heard novelty can be on applied level too. But if I am applying existing things often reviewer questions the novelty. But I see many papers have novelty on applied level too. I have done proper analysis on why something is not working and then what we are solving it. But lets say if I use distillation or kl divergence or mapped the features through a projector; its often gets rejected. \n\nI",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.125
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "AI agents actually",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "AI agents actually",
+        "seed_score": 34.5,
+        "summary": "I'm trying to understand how much flexibility no code AI agents platforms actually offer.\n\nLindy seems interesting for getting business automations running quickly, while Flowise and relevance AI look worth exploring for more customized setups.\n\nI'm mainly interested in there things:\n\n* Setting up an agent using ready made templates.\n* Customizing workflows tools and AI Models without coding.\n* Co",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R27",
+            "source": "reddit",
+            "title": "How far can you go  with AI agents builders without knowing how to code?",
+            "body": "How far can you go  with AI agents builders without knowing how to code?\nI'm trying to understand how much flexibility no code AI agents platforms actually offer.\n\nLindy seems interesting for getting business automations running quickly, while Flowise and relevance AI look worth exploring for more customized setups.\n\nI'm mainly interested in there things:\n\n* Setting up an agent using ready made templates.\n* Customizing workflows tools and AI Models without coding.\n* Connecting multiple agents to handle more complex tasks.\n\nFor those building agents without a programming background where did you start? Did you eventually outgrow your first platform, or was it flexible enough as your workflows become more complex?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg3q8p/how_far_can_you_go_with_ai_agents_builders/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 11,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.29,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm trying to understand how much flexibility no code AI agents platforms actually offer.\n\nLindy seems interesting for getting business automations running quickly, while Flowise and relevance AI look worth exploring for more customized setups.\n\nI'm mainly interested in there things:\n\n* Setting up an agent using ready made templates.\n* Customizing workflows tools and AI Models without coding.\n* Co",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 83,
+            "source_quality": 0.6,
+            "local_rank_score": 0.464
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Meta D Moderation Feedback Wanted Spam-Detection",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "Meta D Moderation Feedback Wanted Spam-Detection",
+        "seed_score": 32.8805,
+        "summary": "Hello community,  \n\nI've been moderating r/machinelearning for about 9-10 months or so, and most of my time has been spent dealing with comment bots (and hosting three AMAs).  \nAfter hinting at it about 3 weeks ago in the thread here  \n\nhttps://reddit.com/r/MachineLearning/comments/1xxvby6/serious_spaces_d/  \n\nAnd yesterday's discussion here  \n\nhttps://reddit.com/r/MachineLearning/comments/1ye77n",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R53",
+            "source": "reddit",
+            "title": "[Meta] [D] Moderation Feedback Wanted, Spam-Detection, & Mod-Mail Assholery",
+            "body": "[Meta] [D] Moderation Feedback Wanted, Spam-Detection, & Mod-Mail Assholery\nHello community,  \n\nI've been moderating r/machinelearning for about 9-10 months or so, and most of my time has been spent dealing with comment bots (and hosting three AMAs).  \nAfter hinting at it about 3 weeks ago in the thread here  \n\nhttps://reddit.com/r/MachineLearning/comments/1xxvby6/serious_spaces_d/  \n\nAnd yesterday's discussion here  \n\nhttps://reddit.com/r/MachineLearning/comments/1ye77n2/  this_sub_feels_quite_dead_why_d/   \n\nI figured it would be time to collect user feedback about the current state of the sub and how we could best incorporate changes, if changes are desired.  \nIncluded with this I'll outline how I went about banning comment bots & the current state of botting on here since I do hope that readers & commenters do feel like this place is \"organic\" in the sense of no noticable, user-facing bot activity.  \n\nBut first, if you're not interested in comment bots on reddit please feel free to comment your impressions of the sub and suggestions for the improvement thereof. I'll work on implementing these with the mod team as soon as possible.  \n \n1. The State of Arr Slash ML  \n\nThere seem to be a lot of users that are dissatisfied with the relatively large number of threads revolving around conference drama, controversies, and meta-discussions about research and the field as such.  \nI have tried, after initial feedback, to contain this a bit with conference-related megathreads but I agree that threads that get heavily downvoted and garner no useful discussion can be removed. What is your opinion on this? These threads generate a ton of engagement and traffic, but the actual conversion rates to active community members from this exposure seems limited.  \n\nSelf-promo: Are current rules too permissive, too restrictive or about right? (Also please don't report AMA threads for self-promo, thank you.)  \n\nLLM-generated content: Where should we draw the line here? Initially, I have been quite strict and handed out a couple of bans for vibe research but I think we're not going to be able to force users to adhere to a strict code of ethics regarding disclosure of LLM-based tools.  \nThere is, of course, also a large difference between using machine translation and copy-pasting full pages of Claudish.  \n\nModeration transparency: Would people appreciate more regular mod updates (side note: I'll probably be toning down my activity on here from next April onward, relocating & new job 'n all 'at.)  \n\nPlease share your thoughts.  \n\n2. Dealing with comment spam  \n\nMy initial goal was to purge bots from the comment section because I noticed the same style of comment & account in a ton of tech related communitites.  \nI'm not going to go into too much detail here about how I tried to automate this but I wanted to keep everything as simple as possible.  \nI manually banned around 150 of these accounts and scraped their comment histories from the arctic shift api. Then I trained a very simple classifier on this data against a set of a couple hundred \"human enough\" accounts, meaning I did not captcha test the owners of these accounts but they seemed organic at a first glance so I selected them.\nI then used a script to tag accounts that were classified as \"BOT\" with RES-tags & banned them manually after review. This totaled about 800 such accounts from ~ March to mid September.  \nAs of right now, I no longer use any automated method to ban spam accounts, as the actor that deployed their fleet of bots to farm karma in our sub seems to have run out of accounts old enough to pass automod filters, meaning that comments made by these bots in most cases never get seen by regular users and are super easy to sus out.  \nShould you stumble upon a comment that looks LLM-generated feel free to report them. Also make sure to enable 2FA for your account since there have been a handful of cases of hacked accounts that began posting spam comments.  \nI have banned over 1100 such accounts in the time I've been modding and there have been less than 10 false positives (meaning people that reached out asking why they were banned and passed additional review). \nAs an aside, the bots have received an update around September which means they are no longer \"curious\" (iykyk) about things but ask mundane questions and sometimes can only be discerned as bots from their account history.  \nI am now just bookmarking these accounts for bulk submission to bot-bouncer once or twice per week since the paranoid in me believes that the current wave of bots targets our sub to test their prompting and make their accounts more human-like. Maybe it is the bot-bouncer team taking the piss, I don't know.  \n\n3. General moderation philosophy   \n\nMy general approach is to leave threads up that generate substantial discussion and engagement, even when I personally find the content questionable.  \nI think it is healthier for users to have a say in which posts and discussion stay up, so please engage in discussion & do feel free to contact us via mod mail should your posts get removed by automod, we might reinstate them if they are interesting.  \nA point I'd like to highlight here is that we do not remove content simply for being generated by an LLM. General SNR & community feedback is taken into account first, except for the most egregious cases.  \n\nThank you for reading & please share your opinions. I will read all replies tomorrow at lunch (1PM EST)  \n\nCheers",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1yfet3a/meta_d_moderation_feedback_wanted_spamdetection/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 20,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hello community,  \n\nI've been moderating r/machinelearning for about 9-10 months or so, and most of my time has been spent dealing with comment bots (and hosting three AMAs).  \nAfter hinting at it about 3 weeks ago in the thread here  \n\nhttps://reddit.com/r/MachineLearning/comments/1xxvby6/serious_spaces_d/  \n\nAnd yesterday's discussion here  \n\nhttps://reddit.com/r/MachineLearning/comments/1ye77n",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 94,
+            "source_quality": 0.6,
+            "local_rank_score": 0.1515
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Installed a memory provider what now",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "Installed a memory provider what now",
+        "seed_score": 31.5,
+        "summary": "Hey guys, I saw a reply on one of my posts, about memory issues, and installed a free memory provider called \"Basic Memory\". I also decided to totally reset my Muse because I think I may not have established the rules very well, we started to work right away.\n\nI am about a week in with this new Muse, if not less. It's still not listening to any of it.\n\nI have it in about five places: the SOUL.md f",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R34",
+            "source": "reddit",
+            "title": "Installed a memory provider, what now?",
+            "body": "Installed a memory provider, what now?\nHey guys, I saw a reply on one of my posts, about memory issues, and installed a free memory provider called \"Basic Memory\". I also decided to totally reset my Muse because I think I may not have established the rules very well, we started to work right away.\n\nI am about a week in with this new Muse, if not less. It's still not listening to any of it.\n\nI have it in about five places: the SOUL.md file, the memory file which isn't very long, AGENTS.md, Basic Memory, and individual task files it has. It's reading it at every task automatically, perfectly, but it still cannot follow it.\n\nOne of the rules I have, is the \"try three\" rule\u2014before calling anything done, it must at least have three routes in mind in case there's a block, and it must try all three first. It never listens to this, no matter what I tell it.\n\nIt also cannot follow the use common sense rule. I told it to \"sign in with my Google account\" to look at my Elevenlabs subscription, when the subscription emails were in my inbox it also had access to. It should've known that that was an easier way that would still give me the answers, but it took everything so literally and sent a browser subagent to sign in wasting time.\n\nI'm super busy, I cannot just attach random files in every prompt or type long things and keep nudging it, it really needs to follow rules. I can't work with it if it can't. \n\nAny suggestions?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg23gj/installed_a_memory_provider_what_now/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey guys, I saw a reply on one of my posts, about memory issues, and installed a free memory provider called \"Basic Memory\". I also decided to totally reset my Muse because I think I may not have established the rules very well, we started to work right away.\n\nI am about a week in with this new Muse, if not less. It's still not listening to any of it.\n\nI have it in about five places: the SOUL.md f",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 68,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3515
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Making ai agents",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Making ai agents",
+        "seed_score": 27.0,
+        "summary": "I am just a beginner in this ai agent and stuff I tried to make several ai agents personal use and automation and stuff but it did not work apparently on several trials I researched and I got to know that my architecture related to my ai was not gud but i really wanted a advise on  how to actually build it I just want to figure how to make all this.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R20",
+            "source": "reddit",
+            "title": "Making ai agents",
+            "body": "Making ai agents\nI am just a beginner in this ai agent and stuff I tried to make several ai agents personal use and automation and stuff but it did not work apparently on several trials I researched and I got to know that my architecture related to my ai was not gud but i really wanted a advise on  how to actually build it I just want to figure how to make all this.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yg4mwe/making_ai_agents/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.32,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I am just a beginner in this ai agent and stuff I tried to make several ai agents personal use and automation and stuff but it did not work apparently on several trials I researched and I got to know that my architecture related to my ai was not gud but i really wanted a advise on  how to actually build it I just want to figure how to make all this.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 71,
+            "source_quality": 0.6,
+            "local_rank_score": 0.426
+          }
+        ]
+      }
+    }
+  ]
+}

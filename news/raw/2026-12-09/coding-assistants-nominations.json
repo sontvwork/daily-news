@@ -1,0 +1,793 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "008345f599358d85",
+  "generated_at": "2026-12-08T23:55:49.569147Z",
+  "from_date": "2026-12-07",
+  "to_date": "2026-12-08",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-08T23:55:49.551847Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-08T23:55:49.551853Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 1,
+      "attempted": true,
+      "at": "2026-12-08T23:55:49.524388Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 36,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-08T23:55:49.551766Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Donald Knuth lecture Claude Art",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 452,
+          "points": 600
+        }
+      },
+      "nomination": {
+        "name": "Donald Knuth lecture Claude Art",
+        "seed_score": 1578.0,
+        "summary": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50809071",
+            "source": "hackernews",
+            "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+            "body": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+            "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+            "author": "encyclopedism",
+            "container": "Hacker News",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 600,
+              "comments": 452
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Pr",
+            "snippet": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50809071",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 50,
+            "source_quality": 0.8,
+            "local_rank_score": 0.327
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Anthropic Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 82
+        }
+      },
+      "nomination": {
+        "name": "Anthropic Claude",
+        "seed_score": 363.0,
+        "summary": "[https://claude.com/changelog/cyber-safeguards-cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R37",
+            "source": "reddit",
+            "title": "Anthropic has updated their usage policy: '...prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.'",
+            "body": "Anthropic has updated their usage policy: '...prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.'\n[https://claude.com/changelog/cyber-safeguards-cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)",
+            "url": "https://www.reddit.com/r/singularity/comments/1yg38a3/anthropic_has_updated_their_usage_policy_prohibit/",
+            "container": "singularity",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 160,
+              "num_comments": 82
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[https://claude.com/changelog/cyber-safeguards-cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.37050000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "AI",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 39
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 45.6084,
+        "summary": "I build small tools with AI help and it is fine at the start. After a few changes it starts repeating code and touching files it should not. Right now I give it one small task at a time and check everything myself. What works for you?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R22",
+            "source": "reddit",
+            "title": "How do you stop AI coding tools from making a mess in small projects?",
+            "body": "How do you stop AI coding tools from making a mess in small projects?\nI build small tools with AI help and it is fine at the start. After a few changes it starts repeating code and touching files it should not. Right now I give it one small task at a time and check everything myself. What works for you?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yepujh/how_do_you_stop_ai_coding_tools_from_making_a/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 39
+            },
+            "relevance_hint": 0.35,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I build small tools with AI help and it is fine at the start. After a few changes it starts repeating code and touching files it should not. Right now I give it one small task at a time and check everything myself. What works for you?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.331
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "10x developers before AI 10x AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 38
+        }
+      },
+      "nomination": {
+        "name": "10x developers before AI 10x AI",
+        "seed_score": 43.4871,
+        "summary": "What separates a good developer from a bad one nowadays? Anyone is confident they can code it because of AI, no matter how complex the logic or the UI is. So the gap from good developers to OK developers is levelled because of AI now? Or like juniors vs seniors skill gap between juniors and seniors now closer than before? What\u2019s your take on this?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R48",
+            "source": "reddit",
+            "title": "10x developers before AI are still 10x after AI or just all in the same level now Sr or Jr?",
+            "body": "10x developers before AI are still 10x after AI or just all in the same level now Sr or Jr?\nWhat separates a good developer from a bad one nowadays? Anyone is confident they can code it because of AI, no matter how complex the logic or the UI is. So the gap from good developers to OK developers is levelled because of AI now? Or like juniors vs seniors skill gap between juniors and seniors now closer than before? What\u2019s your take on this?",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yez36a/10x_developers_before_ai_are_still_10x_after_ai/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 38
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "What separates a good developer from a bad one nowadays? Anyone is confident they can code it because of AI, no matter how complex the logic or the UI is. So the gap from good developers to OK developers is levelled because of AI now? Or like juniors vs seniors skill gap between juniors and seniors now closer than before? What\u2019s your take on this?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 10,
+            "engagement_score": 43,
+            "source_quality": 0.6,
+            "local_rank_score": 0.263
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Weekly Self Promotion Thread",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "Weekly Self Promotion Thread",
+        "seed_score": 35.0018,
+        "summary": "Welcome to this week's self promotion thread!\n\nIf you're building something related to AI assisted coding, this is the place to share it.\n\nWe're using a weekly thread to keep the subreddit organized while still giving builders a place to share their work. Promotional posts outside this thread may be removed.\n\nIf you're sharing something, we'd appreciate it if you included a little context instead",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R16",
+            "source": "reddit",
+            "title": "Weekly Self Promotion Thread",
+            "body": "Weekly Self Promotion Thread\nWelcome to this week's self promotion thread!\n\nIf you're building something related to AI assisted coding, this is the place to share it.\n\nWe're using a weekly thread to keep the subreddit organized while still giving builders a place to share their work. Promotional posts outside this thread may be removed.\n\nIf you're sharing something, we'd appreciate it if you included a little context instead of just dropping a link. Tell us:\n\n* What you built?\n* What problem it solves?\n* Which AI models or tools it uses?\n* Who it's for?\n* What kind of feedback you're looking for?\n\nDisclose your affilitation.\n\nPlease avoid posting the same project every week unless you've made meaningful updates. Affiliate links, referral links, scams, and low effort promotions will be removed.\n\nTake some time to check out what others have shared too. If you try someone's project or have feedback, leave a comment. Helping each other improve is what we want this community to be about.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yexj8q/weekly_self_promotion_thread/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Welcome to this week's self promotion thread!\n\nIf you're building something related to AI assisted coding, this is the place to share it.\n\nWe're using a weekly thread to keep the subreddit organized while still giving builders a place to share their work. Promotional posts outside this thread may be removed.\n\nIf you're sharing something, we'd appreciate it if you included a little context instead",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28550000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Website prompt engineering",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 20
+        }
+      },
+      "nomination": {
+        "name": "Website prompt engineering",
+        "seed_score": 29.6985,
+        "summary": "Does anyonee have some good prompts to make websites with AI? For instance, I'm using claude code and have figma, playwright, impeccable, kowalski, humanizer, and some other skills and mcps. But my websites still look lowkey vibecoded.\n\n  \nPlease share some prompts or a way to make them better please!",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "Website prompt engineering",
+            "body": "Website prompt engineering\nDoes anyonee have some good prompts to make websites with AI? For instance, I'm using claude code and have figma, playwright, impeccable, kowalski, humanizer, and some other skills and mcps. But my websites still look lowkey vibecoded.\n\n  \nPlease share some prompts or a way to make them better please!",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yeys8v/website_prompt_engineering/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 20
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Does anyonee have some good prompts to make websites with AI? For instance, I'm using claude code and have figma, playwright, impeccable, kowalski, humanizer, and some other skills and mcps. But my websites still look lowkey vibecoded.\n\n  \nPlease share some prompts or a way to make them better please!",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 48,
+            "source_quality": 0.6,
+            "local_rank_score": 0.333
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Most 1 Pace 2 Directness 3",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "Most 1 Pace 2 Directness 3",
+        "seed_score": 25.5,
+        "summary": "Most system prompts I see define the *task* in detail and the *behavior* in one line. But a financial planner and a fitness coach shouldn't sound alike, even on the same model.\n\nSo for each agent I now spell out five things:\n\n1. **Pace.** Does it get to the point fast or walk through its reasoning?\n2. **Directness.** Does it give a straight recommendation or lay out options?\n3. **Detail level.** H",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R41",
+            "source": "reddit",
+            "title": "I stopped writing \"You are a helpful assistant\" and started giving each agent a role personality. Here's the template I use.",
+            "body": "I stopped writing \"You are a helpful assistant\" and started giving each agent a role personality. Here's the template I use.\nMost system prompts I see define the *task* in detail and the *behavior* in one line. But a financial planner and a fitness coach shouldn't sound alike, even on the same model.\n\nSo for each agent I now spell out five things:\n\n1. **Pace.** Does it get to the point fast or walk through its reasoning?\n2. **Directness.** Does it give a straight recommendation or lay out options?\n3. **Detail level.** Headline first, or the full breakdown?\n4. **Pushback.** When should it challenge me instead of going along?\n5. **Tone under pressure.** Calm and steady, or energetic and motivating?\n\nExample:\n\n- **Financial planner:** measured pace, options before a recommendation, high detail, pushes back on impulsive moves, calm.\n- **Fitness coach:** fast, direct, low detail, pushes back on excuses, energetic.\n\nPaste that block above your task instructions and the difference is obvious within a few replies.\n\nFull disclosure: I work on [aipersonality.io](https://aipersonality.io), which packages 13 of these for ChatGPT, Claude and other agents (3 are free). The template above works fine on its own, though. What traits do you all define beyond the task itself?",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yg02um/i_stopped_writing_you_are_a_helpful_assistant_and/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 13,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Most system prompts I see define the *task* in detail and the *behavior* in one line. But a financial planner and a fitness coach shouldn't sound alike, even on the same model.\n\nSo for each agent I now spell out five things:\n\n1. **Pace.** Does it get to the point fast or walk through its reasoning?\n2. **Directness.** Does it give a straight recommendation or lay out options?\n3. **Detail level.** H",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 41,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3115
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "ChatGPT",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "ChatGPT",
+        "seed_score": 24.0,
+        "summary": "I think I've finally figured out why ChatGPT often seems so incompetent: it's so intelligent that it becomes counterproductive.\n\nA good example is code auditing. When I ask Claude or Neon for an audit, they deliver realistic assessments with relevant issues and actual bugs. ChatGPT, on the other hand, turns a simple audit into a master's thesis, running tests and simulations for extremely unlikely",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R3",
+            "source": "reddit",
+            "title": "I've noticed this after two months of using ChatGPT. Am I hallucinating?",
+            "body": "I've noticed this after two months of using ChatGPT. Am I hallucinating?\nI think I've finally figured out why ChatGPT often seems so incompetent: it's so intelligent that it becomes counterproductive.\n\nA good example is code auditing. When I ask Claude or Neon for an audit, they deliver realistic assessments with relevant issues and actual bugs. ChatGPT, on the other hand, turns a simple audit into a master's thesis, running tests and simulations for extremely unlikely scenarios and flagging issues that don't matter in practice.\n\nI'm not building NASA's infrastructure. I need solutions that are proportional to the reality of my project.\n\nThe worst part is that if you take every ChatGPT recommendation seriously, you'll end up in an endless cycle of fixes because nothing will ever be secure enough.\n\nIt lacks the judgment to distinguish what's technically possible from what actually matters.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yg8gl7/ive_noticed_this_after_two_months_of_using/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I think I've finally figured out why ChatGPT often seems so incompetent: it's so intelligent that it becomes counterproductive.\n\nA good example is code auditing. When I ask Claude or Neon for an audit, they deliver realistic assessments with relevant issues and actual bugs. ChatGPT, on the other hand, turns a simple audit into a master's thesis, running tests and simulations for extremely unlikely",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 39,
+            "source_quality": 0.6,
+            "local_rank_score": 0.34199999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Weekly Project Feedback thread",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Weekly Project Feedback thread",
+        "seed_score": 23.3345,
+        "summary": "Building something with AI coding tools? Share it here, get feedback, and meet other builders. Comment with what it is, a link, and what feedback you want. If you're looking for testers or collaborators, say so.\n\n* Free projects only. Paid products go in the Weekly Self Promotion thread.\n* No pricing, signups, launch votes or referral links.\n* Stay and reply to people who comment on your project.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R13",
+            "source": "reddit",
+            "title": "Weekly Project Feedback thread",
+            "body": "Weekly Project Feedback thread\nBuilding something with AI coding tools? Share it here, get feedback, and meet other builders. Comment with what it is, a link, and what feedback you want. If you're looking for testers or collaborators, say so.\n\n* Free projects only. Paid products go in the Weekly Self Promotion thread.\n* No pricing, signups, launch votes or referral links.\n* Stay and reply to people who comment on your project. If you just want to post a link and leave, use the Weekly Self Promotion thread.\n\nWant a standalone post later? Read the [project posts guide](https://www.reddit.com/r/ChatGPTCoding/wiki/promotion/) and message the mods.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yezds2/weekly_project_feedback_thread/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 10,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Building something with AI coding tools? Share it here, get feedback, and meet other builders. Comment with what it is, a link, and what feedback you want. If you're looking for testers or collaborators, say so.\n\n* Free projects only. Paid products go in the Weekly Self Promotion thread.\n* No pricing, signups, launch votes or referral links.\n* Stay and reply to people who comment on your project.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28550000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "JetBrains November Kotlin Benchmark](https://kotlinlang.org/benchmark/methodolog",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "JetBrains November Kotlin Benchmark](https://kotlinlang.org/benchmark/methodolog",
+        "seed_score": 19.0919,
+        "summary": "Has anyone else read [JetBrains' November update to its Kotlin Benchmark](https://kotlinlang.org/benchmark/methodology/)? they split 100 engineering tasks across 70 tasks from 25 public GitHub repos and 30 from private JetBrains repos.\n\nThat gets pretty close to real day-to-day engineering, but there are still clear caveats. the public and private tasks aren't necessarily equal in difficulty, and",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "Should more teams be testing coding agents on their own private repos?",
+            "body": "Should more teams be testing coding agents on their own private repos?\nHas anyone else read [JetBrains' November update to its Kotlin Benchmark](https://kotlinlang.org/benchmark/methodology/)? they split 100 engineering tasks across 70 tasks from 25 public GitHub repos and 30 from private JetBrains repos.\n\nThat gets pretty close to real day-to-day engineering, but there are still clear caveats. the public and private tasks aren't necessarily equal in difficulty, and benchmark sandboxes never fully match production work.\n\nStill it makes a good case for skipping public leaderboards and keeping a small test set from your own repo. just grab a few past bugs or refactors and run different agents on them. you'll see pretty fast how much babysitting they need, whether the code fits your stack, and what each run costs.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yf3t2i/should_more_teams_be_testing_coding_agents_on/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 9,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Has anyone else read [JetBrains' November update to its Kotlin Benchmark](https://kotlinlang.org/benchmark/methodology/)? they split 100 engineering tasks across 70 tasks from 25 public GitHub repos and 30 from private JetBrains repos.\n\nThat gets pretty close to real day-to-day engineering, but there are still clear caveats. the public and private tasks aren't necessarily equal in difficulty, and",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 10,
+            "engagement_score": 43,
+            "source_quality": 0.6,
+            "local_rank_score": 0.14600000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Ai buliding",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Ai buliding",
+        "seed_score": 12.7279,
+        "summary": "That is my question",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R15",
+            "source": "reddit",
+            "title": "If Ai write the entire project code so we should use or not in buliding project ??",
+            "body": "If Ai write the entire project code so we should use or not in buliding project ??\nThat is my question",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yey5pz/if_ai_write_the_entire_project_code_so_we_should/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.32,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "That is my question",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.32,
+            "freshness": 10,
+            "engagement_score": 14,
+            "source_quality": 0.6,
+            "local_rank_score": 0.24700000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "ChatGPT Plus Claude",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "ChatGPT Plus Claude",
+        "seed_score": 8.4853,
+        "summary": "I have a Codex subscription, ChatGPT Plus, and a Claude subscription. I want them to work together. I want ChatGPT only for generating assets (icons, images, backgrounds), and Claude only for code.\n\n  \nHow do I set this up? Does anyone run a workflow like this?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R8",
+            "source": "reddit",
+            "title": "How do I use ChatGPT Plus for assets and Claude for code in one workflow?",
+            "body": "How do I use ChatGPT Plus for assets and Claude for code in one workflow?\nI have a Codex subscription, ChatGPT Plus, and a Claude subscription. I want them to work together. I want ChatGPT only for generating assets (icons, images, backgrounds), and Claude only for code.\n\n  \nHow do I set this up? Does anyone run a workflow like this?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yfhnh3/how_do_i_use_chatgpt_plus_for_assets_and_claude/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.14,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I have a Codex subscription, ChatGPT Plus, and a Claude subscription. I want them to work together. I want ChatGPT only for generating assets (icons, images, backgrounds), and Claude only for code.\n\n  \nHow do I set this up? Does anyone run a workflow like this?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.21,
+            "freshness": 10,
+            "engagement_score": 27,
+            "source_quality": 0.6,
+            "local_rank_score": 0.1885
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Students AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "Students AI",
+        "seed_score": 7.4246,
+        "summary": "Most posts here are about getting better output from a model. The part I see students struggle with comes after that: reading the code the model wrote, finding what's wrong with it, and fitting it into a real codebase.\n\nA bit about me, so you know where this is coming from. I started at CodePath, a nonprofit that runs free tech courses for college students, by taking TIP101, their intro technical",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R43",
+            "source": "reddit",
+            "title": "Students: how do you decide whether to trust code an AI wrote for you? (plus a free spring course on that)",
+            "body": "Students: how do you decide whether to trust code an AI wrote for you? (plus a free spring course on that)\nMost posts here are about getting better output from a model. The part I see students struggle with comes after that: reading the code the model wrote, finding what's wrong with it, and fitting it into a real codebase.\n\nA bit about me, so you know where this is coming from. I started at CodePath, a nonprofit that runs free tech courses for college students, by taking TIP101, their intro technical interview prep course. Now I'm a Tech Fellow there, teaching college students data structures and algorithms so they're ready for technical interviews. Interviews are where this problem shows up most clearly. Students who leaned on AI to write their code freeze when they have to explain a solution or trace it by hand. CodePath's Applied AI Engineering pathway is built around using AI without losing that understanding, and it's free for college students:\n\n* **AI110, Foundations:** programming fundamentals in an AI-assisted workflow\n* **AI201, Applications:** designing and building full applications\n* **AI301, Capstone:** contributing to real open-source projects\n\nIt's 10 weeks, virtual and instructor-led, at 4-6 hours a week. Students get free access to Claude and Claude Code. There's also mentorship, interview practice and resume support. If interviews are your bigger worry, the Technical Interview Prep pathway I came through is free too.\n\nApplications close January 31, and they're reviewed on a rolling basis. [Apply to CodePath here](https://apply.codepath.org/organizations/codepathorg/application/oneapp-funnel/versions/general/requirements?ref=Xyw8l9Yv).\n\nBack to the question: when an AI tool hands you a chunk of code, what do you check before you trust it? Tests, reading it line by line, asking the model to explain it, something else? I'm curious what people here actually do.",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yfialq/students_how_do_you_decide_whether_to_trust_code/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.3,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Most posts here are about getting better output from a model. The part I see students struggle with comes after that: reading the code the model wrote, finding what's wrong with it, and fitting it into a real codebase.\n\nA bit about me, so you know where this is coming from. I started at CodePath, a nonprofit that runs free tech courses for college students, by taking TIP101, their intro technical",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 24,
+            "source_quality": 0.6,
+            "local_rank_score": 0.30900000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Muse",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 2
+        }
+      },
+      "nomination": {
+        "name": "Muse",
+        "seed_score": 5.3033,
+        "summary": "I've been playing with Muse's Spaces and ended up with one long prompt that makes Muse build a small room for your avatar.\n\nI wrote it in Japanese and this is the English translation. It started as about 1,500 Japanese characters and grew to about 20,000 (about 9,000 words in English). I had Muse build the room, then had Claude (Fable 5.2) cross-check the prompt against what came out, and repeated",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R46",
+            "source": "reddit",
+            "title": "I made a free prompt that gets Muse to build a little room where your avatar lives (it walks around, chats, and works as a home-screen widget)",
+            "body": "I made a free prompt that gets Muse to build a little room where your avatar lives (it walks around, chats, and works as a home-screen widget)\nI've been playing with Muse's Spaces and ended up with one long prompt that makes Muse build a small room for your avatar.\n\nI wrote it in Japanese and this is the English translation. It started as about 1,500 Japanese characters and grew to about 20,000 (about 9,000 words in English). I had Muse build the room, then had Claude (Fable 5.2) cross-check the prompt against what came out, and repeated that many times. Most of the length is rules I added after things broke: characters floating above furniture, the widget freezing, news answers with made-up numbers, and so on.\n\n\\- It walks around the room and changes what it's doing by time of day (breakfast, work, nap, bedtime)  \n  \n\\- Tap the floor and it walks there  \n  \n\\- You can chat with it in the room, and it answers news questions from real headlines  \n  \n\\- It works as a home-screen widget (room, clock, weather)  \n  \nYou fill in a short list at the top (character, room theme, furniture, region) and paste the whole thing. Attach the layout image that comes with it and the UI comes out much more consistently.  \n  \nThings to know before you try:\n\n\\- The Japanese version is the one I tested a lot. It got over 800 bookmarks on X in a day, so I translated it. I have only done one test build of the English version so far  \n  \n\\- It is a general-purpose prompt, so please handle the small fixes by talking to Muse yourself. Every build comes out a bit different, and the furniture placement will almost certainly need adjusting\n\n\\- It is a big build and uses a lot of Muse usage\n\n\\- If the English version misbehaves, the Japanese original is the tested one. You can paste that and tell Muse to build it in English\n\n\\- The widget refreshes every few minutes, not every minute\n\nIf you try it, please tell me what breaks.\n\nFree, MIT license: [https://github.com/ikasumi-774/ikasumi-muse-room-prompt/blob/main/README.en.md](https://github.com/ikasumi-774/ikasumi-muse-room-prompt/blob/main/README.en.md)\n\nMy other free tools are here: [https://ikasumiworks.com/en/](https://ikasumiworks.com/en/)\n\nThere is a screenshot of my English test build on the GitHub page.\n\n(Translated with AI. I'm a Japanese speaker and my English is not good, so my replies may be slow.)",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yf6o8o/i_made_a_free_prompt_that_gets_muse_to_build_a/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-07",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've been playing with Muse's Spaces and ended up with one long prompt that makes Muse build a small room for your avatar.\n\nI wrote it in Japanese and this is the English translation. It started as about 1,500 Japanese characters and grew to about 20,000 (about 9,000 words in English). I had Muse build the room, then had Claude (Fable 5.2) cross-check the prompt against what came out, and repeated",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 19,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2585
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-16",
+      "heuristic_name": "ChatGPT adding",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 2
+        }
+      },
+      "nomination": {
+        "name": "ChatGPT adding",
+        "seed_score": 4.5,
+        "summary": "i paste a rejected invoice note into ChatGPT and ask it to explain the likely reason for the rejection. when the note is short it sometimes names a specific code and a rule that sounds right, but when i check the code list the rule is not there. i tried adding a line that says to say unknown if the note does not contain the reason. it helps a little but the answer still leans toward a confident gu",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R38",
+            "source": "reddit",
+            "title": "How do you stop a model from filling in a billing code it does not know?",
+            "body": "How do you stop a model from filling in a billing code it does not know?\ni paste a rejected invoice note into ChatGPT and ask it to explain the likely reason for the rejection. when the note is short it sometimes names a specific code and a rule that sounds right, but when i check the code list the rule is not there. i tried adding a line that says to say unknown if the note does not contain the reason. it helps a little but the answer still leans toward a confident guess. is there a way to word the request so it separates what the note says from what it assumes? i only want a short list of possible reasons that i then check by hand.",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yg668f/how_do_you_stop_a_model_from_filling_in_a_billing/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-08",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "i paste a rejected invoice note into ChatGPT and ask it to explain the likely reason for the rejection. when the note is short it sometimes names a specific code and a rule that sounds right, but when i check the code list the rule is not there. i tried adding a line that says to say unknown if the note does not contain the reason. it helps a little but the answer still leans toward a confident gu",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 10,
+            "source_quality": 0.6,
+            "local_rank_score": 0.261
+          }
+        ]
+      }
+    }
+  ]
+}

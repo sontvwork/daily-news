@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-10",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-10.json",
+ "fetched_at": "2026-12-09T23:55:31+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 7,
+  "posts": 9,
+  "ok": 9,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Codex CLI 0.175.0 adds scriptable Cloud tasks and worktree-wide /diff",
+   "category": "feature_update",
+   "event_time": "2026-12-09T01:53:00Z",
+   "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "facts": [
+    "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON.",
+    "/diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory.",
+    "Removed the legacy codex cloud and codex apply commands. Use codex exec --cloud for non-interactive Cloud runs."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/rustaceans_rs/status/2130757066201428339",
+     "official": false,
+     "author": "@rustaceans_rs",
+     "check": "ok",
+     "created_at": "2026-12-09T20:10:46Z",
+     "text": "codex 0.175.0 is out!\n\n-Cloud tasks now run from scripts via codex exec --cloud with JSON streaming\n-/diff shows full worktree changes (staged + unstaged) from any subdirectory\n-Agent plugins got first-class hook support in plugin.json\nhttps://github.com/openai/codex/releases/tag/rust-v0.175.0",
+     "likes": 10,
+     "retweets": 0,
+     "replies": 0,
+     "views": 714
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Claude Code 2.1.341 restricts sandbox credential access and fixes session startup",
+   "category": "feature_update",
+   "event_time": "2026-12-09T20:25:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+   "facts": [
+    "Changed sandboxed commands to no longer read saved SSH, cloud and similar logins by default; allow one with sandbox.filesystem.allowRead, or all with sandbox.credentials.preset set to \"none\".",
+    "Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode.",
+    "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/claude_news/status/2130788340794327487",
+     "official": false,
+     "author": "@claude_news",
+     "check": "ok",
+     "created_at": "2026-12-09T22:15:03Z",
+     "text": "Commands Claude Code runs in its sandbox can no longer read your saved SSH and cloud logins by default. In version 2.1.341, you have to allow them yourself.\n\nHave you ever let an AI agent use your logins or passwords?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 14
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Anthropic launches async tools so Claude keeps working while tools finish",
+   "category": "feature_update",
+   "event_time": "2026-12-09T00:00:00Z",
+   "primary_url": "https://claude.com/resources/articles/async-tools",
+   "facts": [
+    "Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta.",
+    "With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.",
+    "Async tools are available on Claude Opus 4.8 and newer models."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+     "official": true,
+     "author": "@ClaudeDevs",
+     "check": "ok",
+     "created_at": "2026-12-09T20:38:01Z",
+     "text": "We're launching async tools on the Messages API and Claude Managed Agents.\n\nClaude can now keep working instead of waiting for tools to finish. Use async tools for work that takes minutes, like test suites, data ingestion jobs, and complex searches.",
+     "likes": 2008,
+     "retweets": 98,
+     "replies": 64,
+     "views": 143737
+    },
+    {
+     "url": "https://x.com/iCleanAI/status/2130788271009726697",
+     "official": false,
+     "author": "@iCleanAI",
+     "check": "ok",
+     "created_at": "2026-12-09T22:14:46Z",
+     "text": "Async tools are now generally available in the Claude Messages API: Claude keeps working while a slow tool call, like a 20-minute test suite, finishes, then picks up the result.\n\nThey work on Claude Opus 4.8 and newer, and in Managed Agents.\n\n#Claude https://claude.com/resources/articles/async-tools",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 10
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "JetBrains opens early access for Kite AI agent in Slack",
+   "category": "tool_launch",
+   "event_time": "2026-12-09T00:00:00Z",
+   "primary_url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+   "facts": [
+    "Today we’re opening the Early Access Program for Kite, an AI agent in Slack for software teams.",
+    "1 in 5 merged PRs in its repository are Kite’s work from start to finish.",
+    "Kite works on its own computer in the cloud using the harness you picked in Air: Junie, Claude Code, or Codex."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/thenewstack/status/2130754447844192589",
+     "official": false,
+     "author": "@thenewstack",
+     "check": "ok",
+     "created_at": "2026-12-09T20:00:22Z",
+     "text": "Kite runs Claude Code, Codex, or Junie, opens pull requests, and learns how your team works. All without a whiff of an IDE. https://thenewstack.io/jetbrains-kite-slack-agent/?taid=6b19b356b96b090001b83c9c&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 297
+    },
+    {
+     "url": "https://x.com/f3rn4ndoluiz/status/2130785820273422371",
+     "official": false,
+     "author": "@f3rn4ndoluiz",
+     "check": "ok",
+     "created_at": "2026-12-09T22:05:02Z",
+     "text": "A JetBrains abriu o acesso antecipado ao Kite, agente de IA que trabalha no Slack para equipes de software. Ele investiga bugs e abre pull requests; na JetBrains, já assina 20% dos PRs mesclados.\nFonte: https://blog.jetbrains.com/air/2026/12/air-kite-agent/\n#IA #Programacao #JetBrains",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 10
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "FossID launches Agentic SCA for VS Code to check licenses and vulnerabilities with AI agents",
+   "category": "tool_launch",
+   "event_time": "2026-12-09T08:09:00Z",
+   "primary_url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/fossid-brings-agentic-sca-to-developers-in-the-ide-with-fossid-for-vs-c-1261146",
+   "facts": [
+    "Developers and their AI coding agents can now check open source licenses and known vulnerabilities in the IDE as code is created, before it reaches a pull request, build, or audit.",
+    "Through FossID MCP, assistants such as GitHub Copilot, Claude Code, and Cursor can scan code, check license compatibility, and generate an SBOM on request.",
+    "FossID for VS Code runs in Visual Studio Code and Cursor and includes its own scanner, with nothing else to install."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/AccesswireNews/status/2130663980469276798",
+     "official": false,
+     "author": "@AccesswireNews",
+     "check": "ok",
+     "created_at": "2026-12-09T14:00:53Z",
+     "text": "FossID Brings Agentic SCA to Developers in the IDE with FossID for VS Code https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/fossid-brings-agentic-sca-to-developers-in-the-ide-with-fossid-fo-1261146",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 109
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Microsoft reports ClickFix campaign abusing OpenCode AI coding agent to steal data",
+   "category": "discussion",
+   "event_time": "2026-12-08T00:00:00Z",
+   "primary_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "facts": [
+    "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that installs a malicious browser extension and abuses OpenCode, a legitimate AI coding agent.",
+    "The AI agent component in the attack operates on the local computer running attacker-controlled prompts on the local device on a periodic basis, giving the attacker the ability to run malicious local device operations.",
+    "A shared maintenance task refreshes both the browser implant and the AI task runner."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/roemsgaard/status/2130762904748351917",
+     "official": false,
+     "author": "@roemsgaard",
+     "check": "ok",
+     "created_at": "2026-12-09T20:33:58Z",
+     "text": "Hackers are using an AI coding agent to steal data. Microsoft found a campaign against crypto users that installs OpenCode and feeds it plain-English prompts to collect cookies and system info. An hourly scheduled task reinstalls it if it's removed. https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 15
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Entire available in VS Code Marketplace to show agent conversations alongside diffs",
+   "category": "feature_update",
+   "event_time": "2026-12-09T21:53:26Z",
+   "primary_url": "https://entire.com/blog/entire-is-now-available-in-your-ide",
+   "facts": [
+    "Entire is now in the VS Code Marketplace. Open a commit with an Entire checkpoint to see the file diff and the agent conversation behind it, side by side."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/GoEntire/status/2130782902908785145",
+     "official": true,
+     "author": "@GoEntire",
+     "check": "ok",
+     "created_at": "2026-12-09T21:53:26Z",
+     "text": "Entire is now in the VS @code Marketplace. Open a commit with an Entire checkpoint to see the file diff and the agent conversation behind it, side by side.\n\nhttps://entire.com/blog/entire-is-now-available-in-your-ide",
+     "likes": 6,
+     "retweets": 0,
+     "replies": 0,
+     "views": 379
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

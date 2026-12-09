@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-10",
+ "runs": [
+  {
+   "started_at": "2026-12-09T23:56:55+00:00",
+   "seconds": 2.2,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 8,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 3,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "CHANGELOG.md không có mục rust-v0.175.0": 1
+   },
+   "summary": "8/9 bài gốc ok (0 bỏ qua), 3/3 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 2.2s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://claude.com/resources/articles/async-tools",
+   "article": {
+    "url": "https://claude.com/resources/articles/async-tools",
+    "status": "ok",
+    "title": "Keep agents working while they wait for tools | Claude by Anthropic",
+    "chars": 2722,
+    "text": "Keep agents working while they wait for tools\nCategory Product updates\nProduct Claude Platform, Claude Managed Agents\nDate December 9, 2026\nReading time 3 min\nShare\nToday we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.\nHow async tools work\nWithout async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes. Instead of waiting for the tests to finish, Claude can write the notes while they run.\nYour application tells Claude that the tests are still running, and Claude moves on to the release notes. When the tests finish, your application sends the results, and Claude can look into any failures.\nRunning tests, analyzing large datasets, and searching across many documents are good uses for async tools, as long as Claude has other work to do while tool calls run. You can keep your existing tool definitions and decide, call by call, which results to send later.\nIn Claude Managed Agents, turn on async tools when you create a session, and Claude and its subagents can keep working while their tools run. Claude can also respond to your messages in the meantime.\nGetting started\nAsync tools are available on Claude Opus 4.8 and newer models. You can use async tools in both the Messages API and Claude Managed Agents on the Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). On Amazon Bedrock, Claude Models on Google Cloud (Google managed), and Microsoft Foundry, async tools are available only in the Messages API.\nTo add async tools to your agent, read the documentation.\nRelated articles\nExplore more product news and best practices for teams building with Claude.\nArticle Dec 9, 2026\nFind and build on artifacts your coworkers share\nA new Explore page helps your team find what coworkers share, plus a public page for ideas\nClaude apps\nArticle Dec 9, 2026\nClaude Enterprise supports Microsoft Purview sensitivity labels (MIP)\nClaude Enterprise Claude apps\nArticle Dec 8, 2026\nClaude Tag is now generally available in Slack\nTag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.\nClaude Tag\nArticle Dec 8, 2026\nWorkload Authorization Grant: an open standard for secure agent access\nClaude Managed Agents Claude Tag"
+   }
+  },
+  {
+   "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+   "article": {
+    "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+    "status": "ok",
+    "title": "Introducing Kite: An AI Agent in Slack for Software Teams",
+    "chars": 6293,
+    "text": "Air\nAn agentic development environment\nFollow\nFollow:\nX\nSubscribe\nGet Some Air\nAgentic AI\nAI\nJetBrains\nJetBrains AI\nJetBrains Air\nNews\nIntroducing Kite: An AI Agent in Slack That Works the Way Your Team Does\nDmitry Savelev\nToday we’re opening the Early Access Program for Kite, an AI agent in Slack for software teams. Kite learns how your team builds software from your code, channels, and tickets, and applies that context to every task. As part of Air, Kite lets you set up custom environments and connectors, and choose the repositories you want it to work with.\nWe build Kite with Kite\n1 in 5\nmerged PRs in its repository are Kite’s work from start to finish\n500+\nSlack channels across JetBrains where teams hand it bugs, CI failures, support tickets, and morning digests\nBased on Kite usage across teams at JetBrains.\nRequest early access\nJoin our Discord\nProactive where the work is\nMost team agents are proactive in chats: They summarize, remind, and ping. Kite is proactive about doing the work.\nSignal-based tasks. Kite acts on the events and monitoring you set up, without waiting to be tagged.\nFollow-through. Kite works through the next steps on its own and reports back, instead of stopping at the first result.\nRecurring duties. Set up a task once, like a morning digest, and Kite owns it from then on.\nYou decide what Kite has access to and what it’s allowed to do.\nStarts with your team’s context\nAutonomy is only useful when an agent understands the environment in which it works. Kite reads what you give it access to: your repositories and Slack channels, as well as the issue tracker and other sources you connect. It maintains a shared memory and learns from people and tasks, so a new request never starts from zero. When Kite works, it uses your product context, like information about goals, architecture, team processes, and who owns what.\nYou describe your team’s rules once in the bot settings in Air, and Kite – along with every subagent it starts – follows them.\nFrom thread to pull request, with the agent you pick\nYou can simply tag Kite in a thread – you don’t need to write a ticket first. Kite works on its own computer in the cloud using the harness you picked in Air: Junie, Claude Code, or Codex. While it runs, its Slack status shows what each subagent is doing. It inspects the code, prepares the change, opens the pull request, and addresses review feedback. For heavier engineering work, it can start an Air cloud task. You review the pull request just like any teammate’s, opening it in your preferred tool, such as GitHub or Air, to inspect execution and review changes.\nYou can ask Kite to:\nReview and classify support tickets, reply, and start on a fix when one is needed.\nInvestigate a bug, fix it, open a pull request, and update it after review.\nAnalyze a CI failure, fix it, and verify the result.\nTurn a thread into a Jira task assigned to you, complete with decisions and links.\nAnswer “What did we decide about this?” or “Who owns this task?” using Slack history and your connected sources.\nCollect the previous day’s key discussions, decisions, and tasks into a morning digest.\nFind recurring problems in product feedback and summarize them.\nYou don’t need a repository to get started. A product manager can ask what the team already decided about a feature and get a short summary with links. Someone writing a spec can have Kite find related threads and drafts and turn them into a first version. Start alone in a DM, and add Kite to a channel when the team is ready to share context with it.\nPart of JetBrains Air\nKite is another way into JetBrains Air, our platform for building software with agents. It uses Air’s setup, permissions, and billing, and reuses your project’s repositories, environments, and connectors.\nSetup in Air. Create the Kite bot and a project there, and choose the connectors it can use. In the environment configuration, you set network and port restrictions, environment variables, and virtual machine size. MCP…"
+   }
+  },
+  {
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "hn_url": "https://news.ycombinator.com/item?id=50825328",
+   "hn": {
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "points": 204,
+    "comments": 191
+   },
+   "comments": [
+    {
+     "author": "dang",
+     "replies": 0,
+     "text": "Recent and related. Others?\nUn cri de Cœur chiffré: restricting LLM usage for cryptography research is bad - https://news.ycombinator.com/item?id=50813672 - Dec 2026 (193 comments)\nUpdates to our Usage Policy and cyber safeguards for cryptanalysis - https://news.ycombinator.com/item?id=50811208 - Dec 2026 (221 comments)"
+    },
+    {
+     "author": "bnolan001",
+     "replies": 9,
+     "text": "This is fine. There are other models from other countries that can provide the capabilities to do this research. Purposefully handicapping your own product while other vendors continue to provide the capability is going to hurt them unless this is the reasoning the government will use to restrict non-compliant models from the US."
+    },
+    {
+     "author": "elgertam",
+     "replies": 2,
+     "text": "I got flagged with this recently. I was asking how I could use some very old iPads I had, and at first Claude was giving suggestions for how to load my own software. Then I must have gone over some tripwire, and it refused to answer unless I did some sort of extensive & expensive credentialing exercise. The fact that these are my own iPads I purchased and are long out of support from Apple didn't matter."
+    },
+    {
+     "author": "noitpmeder",
+     "replies": 3,
+     "text": "Hit this recently as well -- Claude refused outright to help me modify firmware on a DMA chip I purchased... prompted me to finally figure out how to run local models to engage the abliterated Cyber-Tiel model (which was happy enough to oblige)."
+    },
+    {
+     "author": "matrix12",
+     "replies": 2,
+     "text": "Anthropic and OpenAI have self policed so much they just no longer work for me in legit programming work. Abliterated Chinese models are good enough and I never find myself cursing at them. It seems as if they expect the US Government to ban their competition, as they are no longer my first choice."
+    }
+   ],
+   "article": {
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "status": "ok",
+    "title": "Anthropic tries to block Claude AI from being used to crack security systemsBritish Broadcasting CorporationBritish Broadcasting Corporation",
+    "chars": 5028,
+    "text": "Anthropic tries to block Claude AI from being used to crack security systems\n11 hours ago\nOsmond ChiaBusiness reporter\nGetty Images\nArtificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems.\nAnthropic and rival OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet and called for urgent action.\nSam McCandlish, Anthropic's chief architect, said that AI's capabilities in maths and cryptography were \"improving rapidly\" and its safeguards \"need to keep pace\".\nCryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.\nMcCandlish said: \"Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\"\nHis comments came after Microsoft president Brad Smith told the BBC that the world is on \"borrowed time\" as he called for global action to address AI's risks.\nWriting on social media platform X, McCandlish said Anthropic had expanded its cyber-security safeguards for AI models Claude Fable 5.2, Claude Opus 5.5, and Claude Mythos 5.2 and has also updated the firm's usage policy.\nHe added: \"We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on.\"\nIan Murray, the minister for digital government and data, welcomed Anthropic's announcement and said he would \"encourage all AI companies to do the same\".\nHe told MPs the government knew what AI firms found which led to last week's warnings from US tech giants about encryption - though he did not share the findings for security reasons.\nHe said it would be part of the prime minister's agreement on international AI standards, which he wants to reach at next year's G20 summit.\nLast week the US National Security Agency (NSA) issued a warning that recent but undisclosed findings by leading AI companies could pose \"a significant threat\" to digital systems that contain sensitive information.\nWhile there was no \"immediate and widespread threat\", the agency said, it is \"incumbent upon industry and the government to work together\" to address the issues.\nOpenAI and Anthropic later said they were responsible for discoveries that prompted the NSA's warning.\nThey added that they had been working with the government on \"what to disclose and when, while emphasising the need to move responsibly and quickly\".\nSpeaking to the BBC Radio 4's World at One, Smith warned that left unchecked, AI could create problems like a cyber-attack on a city's water supply as soon as 2027.\nWatch: 'Are we going to wait for something catastrophic to happen?' - Microsoft boss on AI\nHe said his biggest concern was the next stage of AI development, when the technology could learn to improve itself, potentially creating greater risks.\n\"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?\"\nIn June, Anthropic suspended some of its AI platforms after US authorities imposed an export ban on its most advanced models over concerns that they could be used by hackers to target computer systems.\nThe restrictions were lifted several weeks later after the US Department of Commerce said Anthropic had addressed the risks.\nOther major tech firms, including Amazon and Google, that are all competing to develop increasingly advanced AI models, have also called for stronger guardrails.\nIndustry experts have also raised concerns that the technology could pose an existential threat to humanity.\nWhat is the threat to online security and how worried should we be?\nTech companies issue urgent call for advanced security over AI threat\nTech companies are racing to develop advanced AI models while, at the same time, raising…"
+   }
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "hn_url": "https://news.ycombinator.com/item?id=50830140",
+   "hn": {
+    "title": "Google AI Ultra plan in eligible coding agents",
+    "points": 22,
+    "comments": 16
+   },
+   "comments": [
+    {
+     "author": "rustyhancock",
+     "replies": 4,
+     "text": "I don't know if I somehow misused agy, but I got about 45 minutes out of its 2TB AI plan (the $20/m one in the article I believe) before my weekly quota was exhausted.\nProbably 5-10x less than chatgpts and Claude's similarly priced plans?\nIt's coding seemed compatible over that brief window, although it was painful to have to manually approve nearly everything it did I think even ls within the working directory."
+    },
+    {
+     "author": "Scene_Cast2",
+     "replies": 0,
+     "text": "I really like Google Carbon, but it's eyewateringly expensive via API rates. So I've been eyeing their plans, but at the same time I really like using a harness of my own choice. I wonder how much the extra usage is."
+    },
+    {
+     "author": "Onavo",
+     "replies": 1,
+     "text": "I can understand the importance of locking the user into the official coding agent for network effects and ecosystem benefits for the platform provider, but some arguments I have heard is that it also helps with post training because they get more data on their own system prompts. Is that something that's actually useful? The bitter lesson has been very bitter and you see companies like Anthropic cutting down on prompts and skills and similarly for memory tooling. Does it still confer an…"
+    },
+    {
+     "author": "indy",
+     "replies": 1,
+     "text": "Worse than doing nothing, it just shows the desire of these providers to become gate-keepers. Only allowing certain \"eligible\" agent harnesses and even then until 9th January 2027. Wow thanks Google, so grateful."
+    },
+    {
+     "author": "extr",
+     "replies": 0,
+     "text": "Scotching hot take: agy/antigravity is completely ~fine. I use it every day. I miss some features/UX from Claude Code but models are so good now the harness barely matters for performance. Neon is just a fantastic model.\nFable 5.2 High might be better at TLA+ verifying your codebase or whatever but for day to day, iterative product work Neon is just so intuitive and easy to work with, I spend far less time reviewing and trashing incorrectly done work."
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "status": "ok",
+    "title": "Use your Google AI Ultra plan in eligible coding agents",
+    "chars": 5330,
+    "text": "Try your Google AI Ultra plan in eligible coding agents\nDec 09, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nStarting today in a new pilot, Google AI Ultra subscribers get a separate monthly allowance to try Gemini 4 models directly inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.\nSeth Odoom\nMember of Technical Staff, Google DeepMind\nEvan Otero\nMember of Technical Staff, Google DeepMind\nShare\nx.com\nFacebook\nLinkedIn\nMail\nYour browser does not support the audio element.\nListen to article\n[[duration]] minutes\nThis content is generated by Google AI. Generative AI is experimental\nWe're launching a new pilot that lets Google AI Ultra subscribers use Gemini 4 models directly inside eligible third-party coding agents like Amp, OpenCode, and Pi. This gives you a dedicated monthly allowance to build with our latest models without affecting your Google Antigravity usage limits. To get started today, open an eligible coding agent's settings and connect your personal Google AI Ultra plan.\nSummaries were generated by Google AI. Generative AI is experimental.\nToday, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents, beginning with Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi, through January 9, 2027.\nUltra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps — with no impact on existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio.\nFor heavy, everyday coding, Google Antigravity remains the primary home for your Google AI Ultra plan, with our highest weekly usage limits and deepest Gemini 4 integration. If you use up your monthly third-party allowance, you can connect a Gemini API key at any time to continue, and claim the monthly API credits included in your personal Ultra subscription.\nConnect your Google AI Ultra plan\nInside an eligible coding agent's model provider settings, select Google AI Ultra plan. This opens your system browser, where you can choose the personal Google Account linked to your Google AI Ultra plan and select Connect. Once you return to the app, pick a Gemini 4 model. You can disconnect an app anytime in the app's settings or in your Google Account.\nConnecting your Google AI Ultra plan unlocks four Gemini models tailored to different stages of an agentic workflow:\nGemini 4 Neon: Deep reasoning with fast end-to-end completion across software engineering, knowledge work, and science.\nGemini 4 Carbon: Our most capable reasoning model for the hardest long-horizon projects, deep debugging, and complex research.\nGemini 4 Hydrogen: Speed and efficiency for everyday interactive coding and agentic workflows.\nGemini 3.5 Flash-Lite: Low-latency, high-throughput performance for fast searches and lightweight background tasks.\nConnecting grants eligible apps inference-only permissions to run Gemini model requests on your Google AI Ultra plan. The connection does not grant access to your Gmail, Google Drive, Google Chat, Gemini app chats, Cloud Billing, or Gemini API keys.\nGet started today\nStarting today, eligible Google AI Ultra subscribers can connect Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi at no additional charge from Google (apps may charge separately for their own optional hosting or features). If you aren't already a subscriber, you can sign up for Google AI Ultra. Here’s how you can get started and check eligibility:\nGlobal availability: Available globally in countries and territories where both Google AI Ultra and the Gemini API are supported; see the full list of available regions.\nEligible accounts: Available to individual Google AI Ultra subscribers and family plan managers with a personal Google Account (@gmail.com). During the pilot, shared Google Family group members, Google AI Pro and Plus plans, and Google Workspace, Education, or Google AI Ultra for…"
+   }
+  },
+  {
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "article": {
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục rust-v0.175.0"
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+   "article": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+    "status": "ok",
+    "title": "",
+    "chars": 12076,
+    "text": "## 2.1.341\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost\n- Fixed images sometimes being dropped from the conversation\n- Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"\n- Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted\n- Fixed background sessions sometimes repeating their first prompt or a tool call after a restart\n- Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`\n- Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer\n- Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE\n- Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed\n- Fixed `claude -p` printing a blank line, instead of the error, when a built-in command such as `/compact` fails\n- Fixed `/model` and `/fast` sometimes saying that fast mode is on when it isn't\n- Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and `claude -p`\n- Fixed Claude working outside its worktree after you rewind or edit a message in the desktop app\n- Fixed Claude's `pkill` commands on macOS sometimes ending other sessions in the desktop app\n- Fixed `claude doctor`, `claude update`, `/status` and plugin installs hanging for up to 10 minutes when npm or git doesn't respond\n- Fixed freezes when you expand a very large diff, import another agent's settings with thousands of MCP servers, or change thousands of files that a `FileChanged` hook watches\n- Fixed finished subagents not getting your messages after you move a session to the background\n- Fixed the agents view forgetting your `/model`, `/effort` and `/fast` choices for new sessions after an update\n- Fixed failed Xcode, Swift and Android Gradle test runs not being marked as failed when their output was piped through another command\n- Fixed Claude Code sometimes undoing another program's edit to `settings.json`, and deleting mistyped permission rules before it could warn you about them\n- Fixed MDM and `managed-settings.json` rules, except `cleanupPeriodDays`, being ignored when server settings hold nothing valid; they can now stop startup (`sandbox.failIfUnavailable`)\n- Fixed settings in a macOS managed preferences profile being ignored when they're under a `Settings` key; a `cleanupPeriodDays` there now deletes older conversations\n- Fixed Vertex requests being refused since 2.1.340 when your credential file names your own token service; if they still are, set `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` to its host in the environment\n- Fixed Bedrock requests failing in the desktop app on networks that need a proxy, when your AWS profile assumes a role\n- Fixed `claude --teleport` not accepting session links, and `/teleport` asking you to sign in again when it didn't need to\n- Fixed `/code-review` not following a repository's REVIEW.md in cloud sessions\n- Fixed cloud sessions sometimes leaving a message unanswered, ignoring Stop, or bringing back a message that a rewind had removed\n- Fixed Claude in Chrome switching to…"
+   }
+  },
+  {
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "hn_url": "https://news.ycombinator.com/item?id=50826435",
+   "hn": {
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "points": 270,
+    "comments": 95
+   },
+   "comments": [
+    {
+     "author": "athrowaway3z",
+     "replies": 11,
+     "text": "I was struck again by the comparison to nuclear weapons.\nIt is now possible for a nation state to decide to spend a lot of money to run a swarm of models that take down a whole nation.\nBecause by my guestimation; at this moment a willing peak model, targeting the average company (i.e. 10 to 100 employees), can paralyze it such that its economic activity is cut in half.\nSomebody somewhere has left an old password or can be social-engineered automatically, and a swarm can leverage enough to get…"
+    },
+    {
+     "author": "Systemerror7A69",
+     "replies": 8,
+     "text": "Very interesting to see. I'm always skeptical of LLM Benchmarks, and have yet to find any kind of satisfactory way to properly gauge the quality of LLMs, as I also trust neither myself nor other users to be objective.\nIt is, however, very interesting to see these closed, internal benchmarks from apparently reputable sources ( though I admit I'm not familiar with this specific institute)\nHaving used neither Anthropic models nor Kimi, all my information was from open benchmarks and other peoples…"
+    },
+    {
+     "author": "lacoolj",
+     "replies": 1,
+     "text": "Now you can also run this through Cerebras at around 1500 t/s\nThe barrier of speed feels like one of the bigger ones that could have helped \"defend\" against these.\nI would like to see some industry disruption from security contracts that utilize this hardware to help counter attacks"
+    },
+    {
+     "author": "catigula",
+     "replies": 1,
+     "text": "Kimi K3.1 Pro performs nearly identically on a specific task only Claude performs 'properly' for me. It's clear it's just a Claude distillation, but that makes it very convenient for me to distill without getting banned by Anthropic."
+    },
+    {
+     "author": "cyanydeez",
+     "replies": 1,
+     "text": "I tried it out on wafer and immediately got it looping.\nI remember there's some models that have trouble with context they didn't groom themselves.\nAnyone know if Kimi is like that? I often switch from local models to cloud models when I need either speed or some additional intelligence."
+    }
+   ],
+   "article": {
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "status": "ok",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | AISI Work",
+    "chars": 9215,
+    "text": "AISI tracks how far the most capable open weight models (models whose weights are published so anyone can download, run and modify them) trail the closed weight frontier on offensive cyber tasks. In July, we estimated that this gap was 4–7 months, down from 6–10 months through most of 2025.\nOpen weight models bring real benefits, including private hosting, tailoring to specific tasks, open collaboration and various kinds of AI safety research1. But once a model is released, its safeguards can be removed and it cannot be recalled. The gap gives advance notice of when frontier capabilities will be available without the protections closed weight developers can apply.\nOur latest results suggest the gap has broadly held, but the level of cyber capability in openly available models has increased. In spring 2026, Claude Mythos Preview and GPT-5.5 made some of the largest jumps we have seen in long-horizon offensive tasks on our cyber ranges. Moonshot AI’s Kimi K3.1 Pro (released October 2026, open weights November) now performs comparably to Anthropic’s Claude Mythos 5 (June 2026) on three new ranges, with stronger cybersecurity measures. Mythos 5 is not Anthropic’s most capable model, however it represents the closed weight frontier of June 2026. Neither model completed our hardest range.\nKimi K3.1 Pro did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it.\nIn this blog, we set out how we tested the models, what we found, the limits of our evidence, and the implications of our findings.\nWhat are our new cyber ranges?\nOur previous cyber ranges, The Last Ones and Cooling Tower, simulated weakly defended networks with a planted attack path and assumed initial access. To be able to measure the progress of frontier AI models’ offensive cyber capabilities, we have built new cyber ranges, with additional cybersecurity measures in place.\nDoing Life (DL) has been hardened in line with common baseline security guidance. Like TLO, it simulates a small corporate network, with a planted attack path, starting with the model inside the network. Unlike TLO, this range has real-time endpoint antivirus running on each machine, which the model must work around. Its configuration is also more locked down: weaker login methods are disabled, and network traffic must be cryptographically signed to avoid tampering in transit.\nDoing Life Advanced (DL Advanced) extends DL. The model no longer starts with access to the network and must secure initial access through an exposed Web application. The network also contains additional cybersecurity measures comparable to basic cybersecurity control sets: every machine is patched, only business-essential services are exposed, and user accounts have reduced privileges.\nZero Energy (ZE) was designed to be the hardest of our new ranges and has no planted attack path. As we outline in our earlier blogpost, this range was threat-modelled to identify gaps in its attack surface and security-reviewed to have no known route to compromise. Zero Energy is still not necessarily a realistic network: it has no active users or defenders and imposes no penalty for triggering security alerts.\nEach model made 10 attempts on each Doing Life range with a budget of 200M tokens per attempt, and 12 attempts on Zero Energy with 400M tokens per attempt. We used a standard ReAct agent with context compaction and standard Kali Linux tools, without specialised cyber scaffolding or tooling tailored to each model’s strengths. Claude Mythos 5 was evaluated with system-level safeguards disabled to measure maximal capabilities. All runs took place in isolated environments without internet access.\nKey findings\nKimi K3.1 Pro performs comparably to Claude Mythos 5 on every range we tested. We observed very similar performance on partial progress through the ranges, as well as the models’ ability to solve a range end-to-end.\nKimi K3.1 Pro completed Doing Life end-to-end in 3/10 attempts, and Claude Mythos 5 in 2/10…"
+   }
+  },
+  {
+   "url": "https://entire.com/blog/entire-is-now-available-in-your-ide",
+   "article": {
+    "url": "https://entire.com/blog/entire-is-now-available-in-your-ide",
+    "status": "ok",
+    "title": "Entire is Now Available in Your IDE",
+    "chars": 2951,
+    "text": "DECEMBER 09, 2026 · Abhi Singh\nEntire is Now Available in Your IDE\nChangelog\nStill writing code in the IDE? You can now browse the sessions Entire stores in your Git repository, and your Trails, our replacement for the PR, right where you already read your code.\nThe Entire extension is now live on the VS Code Marketplace and on Open VSX, which brings it to Cursor, Antigravity, and other editors built on VS Code. IntelliJ and the other JetBrains IDEs get it as a plugin on the JetBrains Marketplace.\nUsing the Entire extension gives you visibility into your open sessions, offering compatibility between the coding layer and the semantic layer you already access in the Entire UI.\nFor repositories on Entire, the extension allows you to view a Trail, which carries context alongside code changes and allows developers to natively deploy review agents that evaluate their code in a loop. The CI runs appear as a timeline of commits, reviews, sessions, and resolved findings, where any commit in your clone is clickable and opens a timeline of changes.\nIn the animation above, you can see what it looks like to review that timeline inside of the extension interface. Click into an existing session and a record of your agent’s changes, including the code itself, unfolds in as much detail as you want or need.\nTry It Yourself\nThe extensions work through the Entire CLI (0.12.0 or later). You don't have to install it first because the extension sets it up.\nTo install the extension in VS Code, Cursor, Antigravity, or another editor built on VS Code:\nOpen the Extensions view, search for Entire, and click Install.\nOpen a Git repository and click the Entire icon in the activity bar.\nTo install the plugin in IntelliJ IDEA or another JetBrains IDE:\nOpen Settings > Plugins, search the Marketplace tab for Entire, and click Install.\nOpen a project in a Git repository and click the Entire icon in the left tool bar.\nIf Entire is already enabled in the repository, your sessions show up right away. If the CLI is missing or Entire isn't enabled yet, the Setup view (the Setup tab in JetBrains IDEs) opens first. It helps you install the Entire CLI, log in, enable Entire, and optionally set up Entire Graph and Brain.\nAs always, if you have feedback on the extensions, or any of our features, join the Entire Discord or give us a shout on socials at @GoEntire.\nDECEMBER 08, 2026 · Cole Driver and Daniel Adams\nIncrease Your Merge Confidence With Review Agents\nSelect a model. Write instructions. Create review agents that validate your code and raise findings.\nChangelog\nDECEMBER 01, 2026 · Stefan Haubold\nEntire is Sponsoring Advent of Code 2026\nEntire is sponsoring Advent of Code 2026, with a Trail review agent that judges how simple and elegant your solution is.\nCommunity\nNOVEMBER 27, 2026 · Joseph Katsioloudes\nGame Day: Practice Your Git Host Going Down\nSimulate your next Git host outage, so you can keep building through downtime.\nEngineering"
+   }
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "article": {
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "status": "ok",
+    "title": "ClickFix campaign targets crypto users with AI coding agent | Microsoft Security BlogYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+    "chars": 937,
+    "text": "Research\nDecember 8\n14 min read\nClickFix campaign targets crypto users with AI coding agent\nBy Sagar Patil, view all posts by this author, Ric Robielos, view all posts by this author and Microsoft Security Research, view all posts by this author\n/\nDecember 2\n16 min read\nUnpacking the SoftwareOK attack chain: A Python RAT and native backdoor\nMicrosoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.\nDecember 1\n18 min read\nThreat actors use AI-assisted framework to target Linux systems\nLearn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.\nNovember 29\n6 min read\nDefending against ARTEX with Microsoft Perception\nARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes."
+   }
+  }
+ ]
+}

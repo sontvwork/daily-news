@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-11",
+ "runs": [
+  {
+   "started_at": "2026-12-10T23:57:50+00:00",
+   "seconds": 1.4,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 7,
+   "articles_ok": 6,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 2,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 403 Forbidden — Just a moment... <meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-PHt4FBdLyPoMCOdn1iwBtU&#39; &#39;unsafe-eval&#39;…": 1
+   },
+   "summary": "6/7 bài gốc ok (0 bỏ qua), 2/2 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.4s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/goose-copilot-cli-claude-code-tested-on-1026-websites",
+   "article": {
+    "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/goose-copilot-cli-claude-code-tested-on-1026-websites",
+    "status": "error",
+    "reason": "HTTP 403 Forbidden — Just a moment... <meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-PHt4FBdLyPoMCOdn1iwBtU&#39; &#39;unsafe-eval&#39;…"
+   }
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "article": {
+    "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+    "status": "ok",
+    "title": "Severity filters for GitHub Copilot code review - GitHub Changelog",
+    "chars": 1995,
+    "text": "Back to changelog\nImprovement\nDecember 9, 2026•1 minute read\nSeverity filters for GitHub Copilot code review\nYou can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.\nIf minor suggestions make it hard for your team to spot higher-priority feedback, you can now leave those suggestions out without turning off Copilot code review.\nShow all comments (default): Copilot continues to post comments at every severity. You don't need to change anything to keep this behavior.\nShow medium and high: Copilot skips low-severity comments and posts medium-severity and high-severity comments.\nShow high only: Copilot posts only high-severity comments.\nTo choose a filter, open your repository's settings, select Copilot, then select Code review. You need administrator access to the repository to change this setting.\nThe setting is now generally available on github.com for repositories where Copilot code review is available, including with Copilot Pro, Copilot Pro+, Copilot Max, Copilot Business, and Copilot Enterprise.\nFor more information, see how to customize Copilot code review for a repository.\nRelated Posts\nDEC.10Release\nProgrammatic tool calling in GitHub Copilot\nCopilot\nCLI\nDEC.10Release\nImage generation in GitHub Copilot is generally available\nCopilot\nDEC.9Release\nWork with Word, Excel and PowerPoint files in the GitHub Copilot app\nCopilot\nDEC.7Release\nGitHub Copilot in Visual Studio — November update\nCopilot\nDEC.4Improvement\nCopilot usage metrics API adds user pull request activity\nCopilot\nEnterprise Management Tools\nAccount Management\nDEC.4Release\nGitHub Copilot in VS Code, November 2026 releases\nCopilot\nDEC.3Improvement\nGitHub Copilot server-to-server authentication is now generally available\nCopilot\nDEC.3Release\nCopilot code review: Dependency vulnerability and license compliance scans\nCopilot\nSupply Chain Security\nDEC.3Improvement\nConnect Azure DevOps, Trello, Cypress, and more to Copilot\nCopilot"
+   }
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "article": {
+    "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+    "status": "ok",
+    "title": "Programmatic tool calling in GitHub Copilot - GitHub Changelog",
+    "chars": 2678,
+    "text": "Back to changelog\nRelease\nDecember 10, 2026•1 minute read\nProgrammatic tool calling in GitHub Copilot\nYou can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.\nInstead of returning to the model after every individual tool call, the model can write a short JavaScript program that Copilot runs through the run_program tool to chain dependent calls, loop over items, filter large outputs, and return only the final result. Fewer model round trips mean faster multi-step tasks, less noise in your context window, and lower token spend on predictable workflows.\nHow it works\nPrograms run locally in a restricted JavaScript environment built into the Copilot runtime, with no direct access to your filesystem, network, or shell outside Copilot's existing tools. Every program and every tool call it invokes still goes through your normal permission prompts, hooks, and sandbox settings.\nOpt in\nProgrammatic tool calling is off by default during public preview:\nGitHub Copilot CLI (v1.0.123+): Run /settings programmaticToolCalling on (or toggle programmaticToolCalling under Behavior in /settings), then restart Copilot CLI.\nGitHub Copilot app (v1.7.0+): Enable Programmatic tool calling under Settings → Experimental (applies to new sessions).\nVisual Studio Code (v1.150.0+): Enable chat.copilot.programmaticToolCalling.enabled in Settings (applies to new and resumed sessions).\nCopilot SDK (v2.0.11+): Set tools.programmaticToolCalling.enabled to true in your session options.\nAvailability\nProgrammatic tool calling is available in public preview for all GitHub Copilot plans, off by default. On Copilot Business and Copilot Enterprise, access follows your organization's existing Copilot policies.\nGet started in the Copilot SDK documentation.\nRelated Posts\nDEC.10Release\nImage generation in GitHub Copilot is generally available\nCopilot\nDEC.9Release\nWork with Word, Excel and PowerPoint files in the GitHub Copilot app\nCopilot\nDEC.9Improvement\nSeverity filters for GitHub Copilot code review\nCopilot\nDEC.7Release\nGitHub Copilot in Visual Studio — November update\nCopilot\nDEC.4Improvement\nCopilot usage metrics API adds user pull request activity\nCopilot\nEnterprise Management Tools\nAccount Management\nDEC.4Release\nGitHub Copilot in VS Code, November 2026 releases\nCopilot\nDEC.3Improvement\nGitHub Copilot server-to-server authentication is now generally available\nCopilot\nDEC.3Release\nCopilot code review: Dependency vulnerability and license compliance scans\nCopilot\nSupply Chain Security\nDEC.3Improvement\nConnect Azure DevOps, Trello, Cypress, and more to Copilot\nCopilot"
+   }
+  },
+  {
+   "url": "https://code.claude.com/docs/en/changelog",
+   "article": {
+    "url": "https://code.claude.com/docs/en/changelog",
+    "status": "ok",
+    "title": "Claude Code changelog - Claude Code Docs",
+    "chars": 1197224,
+    "text": "Getting started\nClaude Code changelog\nRelease notes for Claude Code, including new features, improvements, and bug fixes by version.\nThis page is generated from the CHANGELOG.md on GitHub. Longer releases are grouped by type of change, with long lists of improvements and bug fixes collapsed.\nRun claude --version to check your installed version.\nDecember 10, 2026\nAdded\nAdded a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don’t run again\nAdded Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\nAdded a notice for subscribers that fast mode draws from usage credits: at startup when it’s on, and in /fast\nAdded automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5\nAdded Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to /login, for organizations managed in Anthropic’s Enterprise Admin Console; it replaces gcloud or az\nAdded permissions.webFetchAllowRulesSkipAsk to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others\nAdded the managed setting sandbox.allowManagedExcludedCommandsOnly: with it, only admins can exclude commands from the sandbox\nAdded model and context_window.context_window_size to what tool, permission and Stop hooks receive\nAdded to OpenTelemetry: canonical_model, which names a model the same way on every provider, each request’s cost and context window size, and an event for plugins that don’t load\nAdded warnings on Bedrock and Vertex when your region settings don’t fit your model, or when only some of your model settings have [1m]\nSelf-hosted runner: Added log lines and metrics on how long each step of a session’s start takes, and on tool calls that a failing PreToolUse hook didn’t check\nSelf-hosted runner: Added warnings when Anthropic stops trying to start a runner for a session, and when --exec-path names a file that can’t be run\n[VSCode] Added tools that let Claude see your recent terminal commands with their output, and list your open tabs; permission rules can make each ask, or turn it off\n[Claude Code on the web] Added a message box to a running subagent’s panel in most new cloud and Remote Control sessions (Remote Control needs Claude Code v2.1.339 or later)\n[Claude Code on the web] Added a “Retry on any runner” option for admins when a queued session in a self-hosted environment is being kept off runners that already failed it\n[Remote Control] Added the Fast mode switch to the model menu at claude.ai/code, shown in sessions where fast mode is available (requires Claude Code v2.1.340 or later)\nChanged\nChanged plan mode: Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the right approach is unclear\nChanged what happens after Claude asks you a question: other actions that it had planned in the same reply no longer run, and Claude decides again with your answer\nChanged auto memory: Claude can again act on a go-ahead that you asked it to remember, such as “always push after you commit”, without asking each time\nChanged /release-notes to /changelog, which shows what’s new since your last update and can be searched; the old name still works\nChanged claude login and claude logout to point you to claude auth login and claude auth logout, instead of starting a session\nChanged auto mode to ignore approvals from hooks of skills, commands and agents; hooks in your settings and plugins can still approve\nChanged auto mode to check sandboxed Bash commands like any other: sandbox.autoAllowBashIfSandboxed no longer approves them, and an ask rule on all of Bash asks for them too\nChanged /model on Bedrock and Vertex to also list versions older than one pinned with a setting such as ANTHROPIC_DEFAULT_OPUS_MODEL; use modelPicker to set your own…"
+   }
+  },
+  {
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "article": {
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "status": "ok",
+    "title": "Claude Duet is out of research preview | Claude by Anthropic",
+    "chars": 2497,
+    "text": "Claude Duet is out of research preview, with no waitlist. It's available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland, where we are working to add support. On Team plans, it turns on December 17, 2026, and owners can turn it on sooner or keep it off.\nWhat we learned shaped the version of Claude Duet rolling out today in four ways: it finishes more of the work, interrupts you less often, integrates more deeply with other Claude products, and shows you more of what it's doing.\nIt’s built to check with you before taking important actions, like sending an email or making a purchase, but it won’t always ask first, for example when it runs a task you’ve scheduled.\nDec 9, 2026\nUnified Claude now works with your own encryption keys\nUnified Claude now works with customer-managed encryption keys (CMEK).\nGenerally availableSecurity and complianceClaude\nDec 9, 2026\nAsync tools let Claude keep working while tools run\nYour app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.\nGenerally availableClaude PlatformClaude Managed Agents\nDec 9, 2026\nAuto mode for custom tools in Claude Managed Agents\nCustom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.\nBetaSecurity and complianceClaude Platform\nDec 9, 2026\nIP Allowlist API is now available in beta\nClaude Enterprise and Claude Console organizations can now manage their IP allowlist with the Admin API, in beta.\nBetaAdmin controlsSecurity and compliance\nDec 9, 2026\nExplore is now in beta\nFind and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.\nBetaArtifactsClaude\nDec 9, 2026\nManage connector requests through the APIs\nIn beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.\nBetaPluginsAdmin controls\nDec 9, 2026\nSecurity Center is now generally available\nSecurity Center is now generally available, so Claude Enterprise Owners and members they choose can review chat, Cowork, and Claude Code security settings.\nGenerally availableSecurity and complianceAdmin controls\nDec 9, 2026\nCompliance API now shows Microsoft Purview sensitivity labels in beta\nIn beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.\nBetaSecurity and complianceClaude"
+   }
+  },
+  {
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "hn_url": "https://news.ycombinator.com/item?id=50842707",
+   "hn": {
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "points": 325,
+    "comments": 191
+   },
+   "comments": [
+    {
+     "author": "r721",
+     "replies": 3,
+     "text": ">maccus.fr\nThis is a marketing agency which does AI summaries among other things - from the front page footer:\n>Cumulative marketing agency\n>Services\n>Local & technical SEO\n>Influencer marketing\n>Organic marketing"
+    },
+    {
+     "author": "blackoil",
+     "replies": 5,
+     "text": "Deepseek flash model is value for money at token pricing without any subscription. I really liked its asthetics compared to OpenAI models. Also, deepseek harness is really good at giving working apps from BRD in 1-2 shot."
+    },
+    {
+     "author": "m_ke",
+     "replies": 4,
+     "text": "The walmart of inference will win the AI race. Winning on price per task gets you the volume to make it up."
+    },
+    {
+     "author": "barbariangrunge",
+     "replies": 0,
+     "text": "Is it safe to invest in china? It seems like a future international conflict (eg, taiwan, ai, trade, who knows what else) could mean your shares get seized, or at least become inaccessible in some way for a while, no?"
+    },
+    {
+     "author": "jrflo",
+     "replies": 4,
+     "text": "Off the top of my head, Anthropic had a ~1.5T valuation on ~60B in annualized revenue? Last I saw deepseek had 0.5B in revenue and wants a $250B valuation? That’s kind of a crazy multiple considering their users don’t even have to pay them for inference."
+    }
+   ],
+   "article": {
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "status": "ok",
+    "title": "DeepSeek reportedly seeks a $250 billion valuation in a Shanghai IPO - MACCUS",
+    "chars": 9614,
+    "text": "NewsTech business\nDeepSeek reportedly seeks a $250 billion valuation in a Shanghai IPO\nTwo people cited by Reuters say DeepSeek wants nearly triple its October valuation and aims to file by February 6.\nMarc Winer\nPublished December 10, 2026, 12:33 PM7 min read\nDecember 10, 2026 by Marc Winer\nOn December 10, 2026, at 09:11 UTC, Reuters published an exclusive about DeepSeek, the Hangzhou-based Chinese AI company whose R1 model shook global markets in January 2025. Two people with knowledge of the matter told the news agency that DeepSeek is seeking a valuation of around $250 billion in an initial public offering (IPO), its first sale of shares on a stock exchange.\nThe same two people said the company aims to file its listing application in Shanghai by February 6, 2027, and to start trading around mid-2027. DeepSeek did not respond to Reuters’ request for comment. The report lands three weeks after American AI company Anthropic went public on Nasdaq.\nThe plan the two people describe\nThe people told Reuters that DeepSeek has discussed the valuation target internally in recent days. A valuation is what a company would be worth on paper at a given share price. This one is a target: as of December 10, no share price had been set and no IPO document filed.\nThe February 6 date the people gave coincides with the start of the Lunar New Year, China’s biggest annual holiday. They expect the application to go through a faster regulatory review that would keep DeepSeek on track for a debut around mid-2027. Reuters does not say what the review would be faster than, or why.\nThe listing the people describe would be on the STAR Market, the technology board of the Shanghai Stock Exchange, which Reuters calls “Nasdaq-style.” It would take place in mainland China rather than New York or Hong Kong.\nThe people added a caveat: the timetable and the valuation “have not been finalised and could still change, depending on market conditions.”\nA reported target nearly three times October’s valuation\nReuters compares the target with the valuation from DeepSeek’s latest funding round, a private sale of new shares to investors. According to one of the two people and two other people with knowledge of the matter, that round concluded in October 2026, raised over 100 billion yuan and valued the company at over 600 billion yuan ($90 billion).\nIf achieved, the $250 billion valuation would be “a nearly threefold jump from just a couple of months ago,” Reuters wrote. The agency describes DeepSeek as backed by “a clutch of state and private investors.”\nIn June 2026, DeepSeek’s first outside funding round raised $7.4 billion and valued the company at 350.88 billion yuan, or around $52 billion, according to July filings by two of its Chinese investors cited by Reuters. By our arithmetic on Reuters’ figures, the reported target is nearly five times that June valuation, six months later.\nDeepSeek’s valuation in its June and October 2026 funding rounds and the IPO target two people described to Reuters, in billions of US dollars. Data: Reuters, December 10, 2026\nReuters wrote that “it was not immediately clear how the company was aiming to achieve the surge in valuation, and its financial details are not known.”\nA price-hike expectation and DeepSeek’s posted prices\nOne of the two people told Reuters that the company expects its revenue growth to receive “a big boost from price hikes and growth in institutional adoption of its models,” meaning use by companies and public bodies.\nThat is one source’s expectation. As of December 10, DeepSeek had announced no new price increase. Its pricing page says “product prices may vary and DeepSeek reserves the right to adjust them.”\nIn August, Reuters notes, DeepSeek formally released V4 Pro, its flagship model, and priced it several times higher than V4 Flash, its lighter model. DeepSeek’s own change log dates that general release to August 13, 2026.\nThe same change log entry said that from August 16, DeepSeek would “update and…"
+   }
+  },
+  {
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "hn_url": "https://news.ycombinator.com/item?id=50826435",
+   "hn": {
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "points": 449,
+    "comments": 153
+   },
+   "comments": [
+    {
+     "author": "athrowaway3z",
+     "replies": 22,
+     "text": "I was struck again by the comparison to nuclear weapons.\nIt is now possible for a nation state to decide to spend a lot of money to run a swarm of models that take down a whole nation.\nBecause by my guestimation; at this moment a willing peak model, targeting the average company (i.e. 10 to 100 employees), can paralyze it such that its economic activity is cut in half.\nSomebody somewhere has left an old password or can be social-engineered automatically, and a swarm can leverage enough to get…"
+    },
+    {
+     "author": "Systemerror7A69",
+     "replies": 9,
+     "text": "Very interesting to see. I'm always skeptical of LLM Benchmarks, and have yet to find any kind of satisfactory way to properly gauge the quality of LLMs, as I also trust neither myself nor other users to be objective.\nIt is, however, very interesting to see these closed, internal benchmarks from apparently reputable sources ( though I admit I'm not familiar with this specific institute)\nHaving used neither Anthropic models nor Kimi, all my information was from open benchmarks and other peoples…"
+    },
+    {
+     "author": "impossiblefork",
+     "replies": 0,
+     "text": "I've always believed in Kimi K3.1's architecture. It's obviously not without problems (compute optimal size of Delta-style models is probably much bigger than for transformers, so it isn't obvious that mixing them will be compute optimal) but the delta layers ensure that the latest thing you've written can in fact be read back, and it's cheap at long context lengths, so the Kimi people can actually afford to train it and it's probably a fair bit more RNN-like in what sort of inductive bias it…"
+    },
+    {
+     "author": "RomanKornev",
+     "replies": 0,
+     "text": "Interesting they equate jailbreaking to engineering effort:\n> Kimi K3.1 Pro did not refuse any of our tasks. We did not have to allocate any time to jailbreaking, and we used the model as released, accessed via API, without abliteration or any other modification to its weights.\n> ... our evaluation set up did not pursue specific elicitation or expert uplift experiments\nAlso this:\n> On our ranges, an open weight model can now autonomously attack small, simulated networks with baseline security…"
+    },
+    {
+     "author": "lacoolj",
+     "replies": 4,
+     "text": "Now you can also run this through Cerebras at around 1500 t/s\nThe barrier of speed feels like one of the bigger ones that could have helped \"defend\" against these.\nI would like to see some industry disruption from security contracts that utilize this hardware to help counter attacks"
+    }
+   ],
+   "article": {
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "status": "ok",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | AISI Work",
+    "chars": 9215,
+    "text": "AISI tracks how far the most capable open weight models (models whose weights are published so anyone can download, run and modify them) trail the closed weight frontier on offensive cyber tasks. In July, we estimated that this gap was 4–7 months, down from 6–10 months through most of 2025.\nOpen weight models bring real benefits, including private hosting, tailoring to specific tasks, open collaboration and various kinds of AI safety research1. But once a model is released, its safeguards can be removed and it cannot be recalled. The gap gives advance notice of when frontier capabilities will be available without the protections closed weight developers can apply.\nOur latest results suggest the gap has broadly held, but the level of cyber capability in openly available models has increased. In spring 2026, Claude Mythos Preview and GPT-5.5 made some of the largest jumps we have seen in long-horizon offensive tasks on our cyber ranges. Moonshot AI’s Kimi K3.1 Pro (released October 2026, open weights November) now performs comparably to Anthropic’s Claude Mythos 5 (June 2026) on three new ranges, with stronger cybersecurity measures. Mythos 5 is not Anthropic’s most capable model, however it represents the closed weight frontier of June 2026. Neither model completed our hardest range.\nKimi K3.1 Pro did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it.\nIn this blog, we set out how we tested the models, what we found, the limits of our evidence, and the implications of our findings.\nWhat are our new cyber ranges?\nOur previous cyber ranges, The Last Ones and Cooling Tower, simulated weakly defended networks with a planted attack path and assumed initial access. To be able to measure the progress of frontier AI models’ offensive cyber capabilities, we have built new cyber ranges, with additional cybersecurity measures in place.\nDoing Life (DL) has been hardened in line with common baseline security guidance. Like TLO, it simulates a small corporate network, with a planted attack path, starting with the model inside the network. Unlike TLO, this range has real-time endpoint antivirus running on each machine, which the model must work around. Its configuration is also more locked down: weaker login methods are disabled, and network traffic must be cryptographically signed to avoid tampering in transit.\nDoing Life Advanced (DL Advanced) extends DL. The model no longer starts with access to the network and must secure initial access through an exposed Web application. The network also contains additional cybersecurity measures comparable to basic cybersecurity control sets: every machine is patched, only business-essential services are exposed, and user accounts have reduced privileges.\nZero Energy (ZE) was designed to be the hardest of our new ranges and has no planted attack path. As we outline in our earlier blogpost, this range was threat-modelled to identify gaps in its attack surface and security-reviewed to have no known route to compromise. Zero Energy is still not necessarily a realistic network: it has no active users or defenders and imposes no penalty for triggering security alerts.\nEach model made 10 attempts on each Doing Life range with a budget of 200M tokens per attempt, and 12 attempts on Zero Energy with 400M tokens per attempt. We used a standard ReAct agent with context compaction and standard Kali Linux tools, without specialised cyber scaffolding or tooling tailored to each model’s strengths. Claude Mythos 5 was evaluated with system-level safeguards disabled to measure maximal capabilities. All runs took place in isolated environments without internet access.\nKey findings\nKimi K3.1 Pro performs comparably to Claude Mythos 5 on every range we tested. We observed very similar performance on partial progress through the ranges, as well as the models’ ability to solve a range end-to-end.\nKimi K3.1 Pro completed Doing Life end-to-end in 3/10 attempts, and Claude Mythos 5 in 2/10…"
+   }
+  }
+ ]
+}

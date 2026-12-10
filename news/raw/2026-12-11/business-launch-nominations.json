@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "4073fb9ea673abb5",
+  "generated_at": "2026-12-10T23:55:48.736474Z",
+  "from_date": "2026-12-09",
+  "to_date": "2026-12-10",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-10T23:55:48.735748Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-10T23:55:48.735752Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 1,
+      "attempted": true,
+      "at": "2026-12-10T23:55:48.735608Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-10T23:55:48.735676Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Anthropic Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 204,
+          "points": 235
+        }
+      },
+      "nomination": {
+        "name": "Anthropic Claude",
+        "seed_score": 465.6298,
+        "summary": "Anthropic tries to block Claude from being used to crack security systems",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50825328",
+            "source": "hackernews",
+            "title": "Anthropic tries to block Claude from being used to crack security systems",
+            "body": "Anthropic tries to block Claude from being used to crack security systems",
+            "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+            "author": "geox",
+            "container": "Hacker News",
+            "published_at": "2026-12-09",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 235,
+              "comments": 204
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Anthropic tries to block Claude from being used to crack sec",
+            "snippet": "Anthropic tries to block Claude from being used to crack security systems",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50825328",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 50,
+            "source_quality": 0.8,
+            "local_rank_score": 0.10750000000000001
+          }
+        ]
+      }
+    }
+  ]
+}

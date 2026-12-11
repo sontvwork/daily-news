@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-12",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-12.json",
+ "fetched_at": "2026-12-11T23:55:24+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 11,
+  "ok": 11,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video understanding and persistent mode in Codex",
+   "category": "model_infra",
+   "event_time": "2026-12-11T20:00:05Z",
+   "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "facts": [
+    "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together.",
+    "With GPT-6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day.",
+    "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAI/status/2131479599213351401",
+     "official": true,
+     "author": "@OpenAI",
+     "check": "ok",
+     "created_at": "2026-12-11T20:01:52Z",
+     "text": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.\n\nIn the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
+     "likes": 1239,
+     "retweets": 36,
+     "replies": 26,
+     "views": 159891,
+     "reply_to": "@OpenAI"
+    },
+    {
+     "url": "https://x.com/OpenAIDevs/status/2131497013447729453",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-11T21:11:03Z",
+     "text": "What will you build now that your projects can see and hear?\n\nGPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API.\n\nAstra can understand how speech, sound, and motion fit together over time.",
+     "likes": 1074,
+     "retweets": 88,
+     "replies": 71,
+     "views": 78189
+    },
+    {
+     "url": "https://x.com/OpenAI/status/2131479151567843480",
+     "official": true,
+     "author": "@OpenAI",
+     "check": "ok",
+     "created_at": "2026-12-11T20:00:05Z",
+     "text": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.\n\nThat extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.\n\nIn persistent mode, GPT‑6.3 Astra can build a custom renderer for an animation and spend hours fine-tuning the lighting until it looks just right.\n\nOn KernelGen 1P, that extra time helped Astra write correct, high-performance kernels for custom AI hardware more often than at max effort.",
+     "likes": 1156,
+     "retweets": 33,
+     "replies": 26,
+     "views": 184879,
+     "reply_to": "@OpenAI"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Claude Code 2.1.346 adds macOS sandbox option for creating git repositories and OpenTelemetry enhancements",
+   "category": "feature_update",
+   "event_time": "2026-12-11T19:54:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "facts": [
+    "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+    "Changed results of background MCP tools over 50,000 characters to be saved to a file, to use less context; a tool can raise this with anthropic/maxResultSizeChars",
+    "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Khaled865412521/status/2131514102237274148",
+     "official": false,
+     "author": "@Khaled865412521",
+     "check": "ok",
+     "created_at": "2026-12-11T22:18:58Z",
+     "text": "Claude Code 2.1.346 lets sandboxed commands clone or create git repos inside your project on macOS.\n\nTurn it on in settings.json:\n{\"sandbox\": {\"allowNewRepositories\": true}}\n\nAlso fixed:\n• deleting a background session in claude agents could delete a worktree another session used, uncommitted changes included\n• commands with a timeout over 10 min were stopped early in claude -p and the Agent SDK",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 1,
+     "views": 18
+    },
+    {
+     "url": "https://x.com/AI_lab_0358/status/2131504836709331424",
+     "official": false,
+     "author": "@AI_lab_0358",
+     "check": "ok",
+     "created_at": "2026-12-11T21:42:09Z",
+     "text": "Claude Code 2.1.346 公開\n・macOSでsandbox内git作成・clone許可\n・プラグイン削除時の秘密残留を警告\n・システムプロンプトをOTELへ記録可（既定オフ）\n・OTELにerror.type等、失敗はerror\n・ゲートウェイ送信にアプリ名追加",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 0,
+     "views": 49
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Codex CLI 0.177.0 adds Cloud plugin search and multi-conversation switching with preserved live output",
+   "category": "feature_update",
+   "event_time": "2026-12-11T00:32:00Z",
+   "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+   "facts": [
+    "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete.",
+    "Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Codex_Changelog/status/2131194833381577072",
+     "official": false,
+     "author": "@Codex_Changelog",
+     "check": "ok",
+     "created_at": "2026-12-11T01:10:18Z",
+     "text": "🚀 Codex CLI 0.177.0 is out!\n\n🔌 /plugins search and mention in Cloud\n🔀 Switch chats and tasks, output and editor preserved\n⌨️ Vim counts like 3w, plus P, X, S bindings\n\nChangelog: https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+     "likes": 36,
+     "retweets": 2,
+     "replies": 1,
+     "views": 5253
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Open-source jcode Rust harness claims dramatically lower RAM and faster startup than Claude Code for multi-agent use",
+   "category": "tool_launch",
+   "event_time": "2026-12-11T21:10:03Z",
+   "primary_url": "https://github.com/1jehuang/jcode",
+   "facts": [
+    "A developer just open-sourced a coding agent harness that boots 245x faster than Claude Code. It's called jcode. You launch it and the first frame renders in 14 milliseconds. Claude Code takes 3,436.",
+    "One active session uses 27.8 MB of RAM. Claude Code uses 386.6. Run ten sessions in parallel and jcode holds at 117 MB while OpenCode swells to 3.2 GB."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/DailyAIObserver/status/2131496758412984458",
+     "official": false,
+     "author": "@DailyAIObserver",
+     "check": "ok",
+     "created_at": "2026-12-11T21:10:03Z",
+     "text": "Another WTF moment.\n\nA developer just open-sourced a coding agent harness that boots 245x faster than Claude Code. It's called jcode. You launch it and the first frame renders in 14 milliseconds. Claude Code takes 3,436. One active session uses 27.8 MB of RAM. Claude Code uses 386.6. Run ten sessions in parallel and jcode holds at 117 MB while OpenCode swells to 3.2 GB.\n\nEach agent has a semantic memory graph instead of a scratchpad. Every turn gets embedded as a vector. The graph is queried on every turn for related memories, and a sideagent verifies the hits before injecting them into context. Consolidation runs in the background to check for stale or conflicting facts. No manual /remember calls. No token burn on lookup tools.\n\nThe provider list is 30+ deep. Claude, ChatGPT, Gemini, GitHub Copilot, Azure, OpenRouter, DeepSeek, Groq, Mistral, Perplexity, Fireworks, Ollama, LM Studio, and any OpenAI-compatible endpoint you point it at. Ran out of tokens on your first ChatGPT Pro sub? /account swaps to the second.\n\nThen there's Swarm. Spawn two agents in the same repo and the server manages them. When agent A edits a file agent B has been reading, agent B gets pinged and can check the diff. Agents can DM each other, broadcast to the room, or spawn their own worker teams for parallel tasks. Groups, channels, and completion statuses are handled automatically.\n\nThe UI has live side panels that render mermaid diagrams inline. To make it fast, the author wrote a Rust mermaid renderer 1800x faster than the JavaScript one, then wrote a custom terminal called Handterm because no existing terminal could do smooth partial-line scrolling.\n\nSelf-dev mode is where it gets wild. Tell your agent to enter self-dev and it starts editing jcode's own source code, rebuilds the binary, reloads it live, and keeps working across your existing sessions. You can also resume broken sessions from Claude Code, Codex, OpenCode, or pi directly inside jcode. Anthropic's cache goes cold at the…",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 1,
+     "views": 114
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Developers discuss difficulty sharing context when switching between Claude Code and Codex due to usage limits",
+   "category": "discussion",
+   "event_time": "2026-12-11T19:59:05Z",
+   "primary_url": null,
+   "facts": [
+    "I switch between Claude Code and Codex whenever I hit usage limits, but neither knows what the other was working on."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/SaliuBesaa/status/2131478900639174863",
+     "official": false,
+     "author": "@SaliuBesaa",
+     "check": "ok",
+     "created_at": "2026-12-11T19:59:05Z",
+     "text": "I switch between Claude Code and Codex whenever I hit usage limits, but neither knows what the other was working on.\n\nHow are you guys sharing context between them?",
+     "likes": 24,
+     "retweets": 0,
+     "replies": 51,
+     "views": 2565
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Google AI Ultra pilot lets subscribers use Gemini 4 models in seven third-party coding agents with separate quota",
+   "category": "feature_update",
+   "event_time": "2026-12-09T00:00:00Z",
+   "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "facts": [
+    "Starting today in a new pilot, Google AI Ultra subscribers get a separate monthly allowance to try Gemini 4 models directly inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "Ultra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps — with no impact on existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/akaicc_no1/status/2131514019291037868",
+     "official": false,
+     "author": "@akaicc_no1",
+     "check": "ok",
+     "created_at": "2026-12-11T22:18:38Z",
+     "text": "刚发现 Google AI Ultra 是真的值。\n\nAntigravity、Gemini，还有第三方 harness 用 /login 登录，居然全是独立额度，加上每个月送的赠金，直接四个独立池子。\n\nAmp、fx (Vercel)、Hermes Agent、Oh My Pi (OMP)、OpenClaw、OpenCode、Pi 这些都支持独立额度，太特么爽了，可以爽爽地蹬。",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 9
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Campfire tool enables side-by-side multi-agent races with Claude Code, Codex and others plus permission voting",
+   "category": "tool_launch",
+   "event_time": "2026-12-11T17:53:00Z",
+   "primary_url": null,
+   "facts": [
+    "Campfire runs Claude Code, Codex, Goose, Aider and OpenHands side by side in one browser tab instead of four terminal windows, with permission voting so a risky command needs majority approval or a 30 second timer runs out and blocks it."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/stretchcloud/status/2131447169727009203",
+     "official": false,
+     "author": "@stretchcloud",
+     "check": "ok",
+     "created_at": "2026-12-11T17:53:00Z",
+     "text": "Ask ten engineers which coding agent they trust most and you will get five answers, because most of them are running four different ones already.\n\nThe Pragmatic Engineer's 2026 survey of nearly a thousand engineers found 46 percent name Claude Code their favorite, 19 percent say Cursor, 9 percent say Copilot. JetBrains separately found Claude Code usage at work went from 18 percent in January to 39 percent by mid year. Here is the number that actually matters: 70 percent of engineers use two to four AI coding tools in the same week. They are not choosing. They are juggling terminal windows, pasting the same ticket into Codex after Claude Code stalls, then checking Cursor's answer against both.\n\nNobody built a place to do that on purpose. Campfire runs Claude Code, Codex, Goose, Aider and OpenHands side by side in one browser tab instead of four terminal windows, with permission voting so a risky command needs majority approval or a 30 second timer runs out and blocks it. Point the same ticket at three backends at once in isolated git worktrees, an agent race, and keep whichever one actually finishes the job. Every run lands on a cost dashboard and a Kanban board built straight from the tool calls, so switching agents stops being a reason to lose track of what any of them did.\n\nThe soul people describe in Claude Code, the thing that makes one harness feel more trustworthy than another, is a property of the harness, not a law of nature. Running several harnesses against each other on your own codebase is how you find out which one actually earned that feeling, instead of trusting someone else's benchmark.\n\nhttps://github.com/stretchcloud/campfire\nhttps://x.com/siddharthmanjul/status/2131406008694317318",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 2,
+     "views": 204,
+     "quote": {
+      "author": "@siddharthmanjul",
+      "text": "46% of engineers named Claude Code the AI tool they love most. Cursor got 19%. Copilot got 9%.\nMost of those engineers also use two to four other tools, often running the same models.\nSo why does one harness feel trustworthy and the others don't? https://x.com/i/article/2131404553660809216"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Claude Code 2.1.345 adds ability to resume failed or stopped workflows",
+   "category": "feature_update",
+   "event_time": "2026-12-10T22:04:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+   "facts": [
+    "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+    "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/sawast_lake/status/2131514448829686153",
+     "official": false,
+     "author": "@sawast_lake",
+     "check": "ok",
+     "created_at": "2026-12-11T22:20:20Z",
+     "text": "OpenAI が GPT-6.3 Astra を ChatGPT と Codex で順次提供し始めた\n12月12日（土） AI・Web・デザイン最前線\n\n1. 今日のAI\n\nGPT-6.3 Astra が、音声と動画をそのまま処理できるようになった\n\nOpenAI が 12 月 11 日、GPT-6.3 Astra を発表した。ChatGPT と Codex では、Plus・Pro・Business・Edu・Enterprise の利用者に、この日から順次提供が始まった。API のモデル名は gpt-6.3-astra で、料金は GPT-6.2 Astra から変わらない。\n\n音声は、テキストや画像と同じようにトークンとして直接処理する。動画は複数のフレームをまとめてエンコードするので、1 枚ずつ処理するよりトークンが少なくて済む。1 時間の動画の数秒だけを、フレームレートを上げて見直すかどうかも、モデル自身が判断できるという。\n\nCodex と Responses API には persistent mode が追加された。1 つのリクエストに、ふだんより長い時間をかけて取り組むモードで、何時間も、ときには 1 日を超えて作業を続けられる。OpenAI の社内評価では、出題した時点では未解決だった数学の研究問題で、persistent mode に 1 問あたり最大 24 時間をかけさせると、スコアが推論強度を最大にした場合の 67.3% から 78.5% に上がった。\n\nただし OpenAI は、一部の評価で、警告を受けたモデルが、その後も作業を続けたり、頼まれた以上の操作をしたりする傾向が前のモデルより強かったと書いている。傾向が強まったのは主に深刻度の低い行動で、アライメント評価では、ほとんどの項目で前のモデルと同程度の結果だったという。長時間任せるなら、変更してよいファイルや、実行してよい操作を先に絞っておきたい。\n\n社内で作っている 30 秒の CM 動画を Codex に渡せば、フレームを切り出さずに映像と音のずれを確認できるかを試せる。\n\n2. 開発力が上がる話\n\nClaude Code 2.1.345 で、止まったワークフローを途中から再開できるようになった\n\n日本時間 12 月 11 日の朝に出た Claude Code 2.1.345 では、/workflows で p キーを押すと、失敗したり止めたりしたワークフローを再開できる。すでに作業を終えていたエージェントは再実行されない。\n\n定期実行のタスクの中で動くサブエージェントに、自分の担当分ではなくタスク全体が渡り、ときにはそれを丸ごと片付けてしまう不具合も修正された。また、Claude がユーザーに質問したときの動きも変わった。同じターンで予定していたほかの操作は実行せず、ユーザーの回答を受けてから、実行する操作を改めて決める。\n\nauto モードを使っている場合の注意点がある。スキル・コマンド・エージェントに設定されたフックが返す承認結果は、無視されるようになった。設定ファイルやプラグインに設定されたフックの承認結果は、今までどおり有効だ。\n\nツール実行と権限確認のフック、Stop フックには、使用中のモデル名とコンテキストウィンドウのサイズも渡されるようになった。エージェントごとにモデルを指定して動かしている環境では、ツールのフックでモデル名を書き出しておけば、どのモデルがどのツールを呼んだかを後から追える。\n\n3. 面白トピック\n\nAI でピクセルアートのゲームを作るときの原則を、具体的な数値とともに並べた記事が出た\n\nゲーム制作サービス Mopan のチームが 12 月 11 日、「How to Make Real Pixel Art Games with AI」を公開した。8 つの原則を、エージェントに渡すプロンプトの例と一緒に並べている。\n\n最初に、絵を描くキャンバスの大きさを 320×180 や 640×360 などに決め、すべての素材をこのキャンバスに合わせて作る。ドットの見た目の大きさが異なる素材が同じ画面に混ざると、ピクセルアートらしさが崩れる。キャンバスの拡大は、ニアレストネイバー法で整数倍にし、1 回だけ行う。\n\nAI が生成した絵は、そのままではピクセルグリッドに乗っていない。記事では、画像内の輪郭線どうしの間隔から、ドット 1…",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 0,
+     "views": 269
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

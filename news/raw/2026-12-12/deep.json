@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-12",
+ "runs": [
+  {
+   "started_at": "2026-12-11T23:57:29+00:00",
+   "seconds": 1.1,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 8,
+   "articles_ok": 5,
+   "articles_error": 2,
+   "articles_skipped": 1,
+   "hn_ok": 5,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "CHANGELOG.md không có mục rust-v0.177.0": 1,
+    "HTTP 401 HTTP Forbidden — reuters.com #cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}} Please enable JS and disable any ad blocker var…": 1
+   },
+   "summary": "5/8 bài gốc ok (1 bỏ qua), 5/5 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.1s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+   "article": {
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục rust-v0.177.0"
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "article": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "status": "ok",
+    "title": "",
+    "chars": 11450,
+    "text": "## 2.1.346\n- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it\n- Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out\n- Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command\n- Fixed \"Summarize from here\" in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary\n- Fixed long conversations failing with \"Prompt is too long\" after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit\n- Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes\n- Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop` that sets its own pace\n- Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they're resumed\n- Fixed commands with a `timeout` over 10 minutes being stopped early in `claude -p`, the Agent SDK and cloud sessions\n- Fixed Claude sometimes undoing your edits to a file it wrote, after you mention only some lines of that file\n- Fixed changes you make in VS Code's diff being dropped when you answer Yes in the terminal, and an edit that waits for your approval being rejected when another agent finishes\n- Fixed the `@` list attaching the wrong file, or none, for some names with non-English letters, symbols or spaces\n- Fixed Grep missing matches at the end of a line in files with Windows (CRLF) line endings\n- Fixed Claude not being able to read part of a Jupyter notebook that's too large to read whole\n- Fixed picking a built-in command such as `/login` in the `/` menu running a skill of the same name\n- Fixed built-in commands such as `/plan` and `/goal` running twice when a new message interrupts a `UserPromptSubmit` hook\n- Fixed Claude not getting a folder's `AGENTS.md` after you `/cd` into it, and `InstructionsLoaded` hooks not firing for a subfolder's `AGENTS.md` when Claude reads a file there\n- Fixed skills with `context: fork` reporting only success when their agent hit `maxTurns`, or when `general-purpose` ran because their agent wasn't loaded\n- Fixed Claude Code telling you to run `/login` when the API refuses a request for another reason, such as a blocked IP address\n- Fixed earlier thinking and the prompt cache being lost when you resume a conversation behind a gateway that has its own names for models\n- Fixed Claude not seeing changes to an MCP server's tools until it reconnects, when the server doesn't declare `tools.listChanged`\n- Fixed an organization's effort cap of `low` or `medium` not applying when `CLAUDE_CODE_EFFORT_LEVEL` is `auto` or `unset`, or effort is a number\n- Fixed Claude still starting workflows after you turn Ultracode off in a conversation that was compacted\n- Fixed `/code-review` of a branch in a shallow clone reporting changes that the branch never made\n- Fixed `claude plugin eval` in a terminal using an `ANTHROPIC_API_KEY` that you declined, instead of your claude.ai login\n- Fixed an extra billed request at startup when `ANTHROPIC_AUTH_TOKEN` holds a Claude apps gateway token outside gateway mode; spend warnings in those sessions now wait for the first reply\n- Fixed `/desktop`…"
+   }
+  },
+  {
+   "url": "https://github.com/1jehuang/jcode",
+   "article": {
+    "url": "https://github.com/1jehuang/jcode",
+    "status": "ok",
+    "title": "",
+    "chars": 4192,
+    "text": "# jcode\nHigh-performance coding agents.\nRun dozens of agents in parallel without melting your machine. More agents, less RAM, no lag.\n[](https://github.com/1jehuang/jcode/commits/master)\n[](https://github.com/1jehuang/jcode/stargazers)\n[](https://github.com/1jehuang/jcode/releases)\n[](https://discord.gg/nBe9vGyK9a)\n[](https://www.ycombinator.com/companies/jcode)\n[](https://x.com/1jehuang)\njcode performance demonstration (1x speed)\n## Installation\n```bash\n# macOS & Linux\ncurl -fsSL https://jcode.sh/install | bash\n```\n**Windows:** Open PowerShell (not Git Bash) and run:\n```powershell\nirm https://jcode.sh/install.ps1 | iex\njcode\n```\nThe installer picks x64 or ARM64 automatically. You can use your existing terminal. See [Windows setup and troubleshooting](docs/WINDOWS.md) if `jcode` is not found.\nWant to switch to prereleases (Linux x86_64) and live-update running sessions? Run:\n```bash\ncurl -fsSL https://jcode.sh/install | bash -s -- --prerelease\n```\nAlready on a recent build? You can also run `jcode update --prerelease` (or `/update prerelease` inside jcode), and switch back anytime with `jcode update --stable` (or `/update stable`). See [Update channels](docs/UPDATE_CHANNELS.md) and [Linux self-dev prereleases](RELEASING.md#linux-self-dev-prereleases).\n## Benches\n### RAM per additional session (headless)\n| Tool | First session | Each additional session | Comparison (additional) |\n|---|---|---|---|\n| **jcode** | **71.3 MB** | **~3.3 MB** | baseline |\n| **OpenCode** | 637.1 MB | ~5.9 MB | **1.8× more RAM** |\n| **pi** | 84.0 MB | ~79.6 MB | **24.1× more RAM** |\n| **Claude Code** | 272.9 MB | ~169.3 MB | **51.3× more RAM** |\n| **Codex CLI** | 398.6 MB | ~194.1 MB | **58.8× more RAM** |\n[Reproduce](scripts/bench_headless_memory.py).\n### Time to first input\nTime until typed text appears on screen, across 10 interactive launches.\n| Tool | Time to first input | Comparison |\n|---|---|---|\n| **jcode** | **19.1 ms** | baseline |\n| **pi** | 596.4 ms | **31.2× slower** |\n| **Codex CLI** | 905.8 ms | **47.4× slower** |\n| **OpenCode** | 1047.9 ms | **54.9× slower** |\n| **Claude Code** | 3512.8 ms | **183.9× slower** |\nFull numbers on [jcode.sh](https://jcode.sh).\n## Screenshots\n[Browse the interactive gallery on jcode.sh](https://jcode.sh/#screenshots).\nInline images\nResume menu\nInline LaTeX\nCache cold notification\n## Swarm\nSpawn two or more agents in the same repo, and they will automatically be managed by the server to allow native collaboration. When agent A edits a file that agent B has read (code shifting under its feet), the server notifies agent B. Agent B can ignore it if it is not relevant, or it can check the diff to make sure that it doesn't conflict. Each agent has messaging abilities, capable of DMing just one agent, broadcasting to all other agents hosted by the server, or just agents working in that repo. This allows you to spawn multiple sessions in the same repo, and have all conflicts automatically resolved.\nAgents are also able to spawn their own swarms autonomously. They have a swarm tool which allows them to spawn in their own teamates to accomplish tasks in parallel. Doing so turns the main agent into a coordinator and the spawned agents into workers. Groups of agents, their messaging channels, their completion statuses, etc are all automatically managed. This can be done headlessly or headed.\n## OAuth and Providers\nSupports a [wide range of providers](https://jcode.sh/docs#providers), including Claude OAuth and OpenAI Codex OAuth.\n## Customizability / Self-Dev\nJcode is inventing a new form of customizability. One that doesn't limit you to what a plugin or extension can do. Tell your jcode agent to enter self dev mode, and it will start modifying its own source code. Jcode is optimized to iterate on itself. There is significant infrastructure around self development, which allows it to edit, build, and test its own source code, then reload its own binary and continue work in your (potentially many) sessions, fully…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50859326",
+   "hn_url": "https://news.ycombinator.com/item?id=50859326",
+   "hn": {
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "points": 152,
+    "comments": 57
+   },
+   "comments": [
+    {
+     "author": "Fordec",
+     "replies": 1,
+     "text": "I have one last free reset to use for Fable 5.2 use this week and that is the last time I'm going to see a token from it ever again. Not at all cost competitive and too limited. Why do I need a frontier model that refuses to work on frontier problems?"
+    },
+    {
+     "author": "drusepth",
+     "replies": 5,
+     "text": "Are subscription OpenAI limits just way lower than Claude limits?\nI've got the 200 plan on both and regularly max out both each week, but Astra usually caps out my entire weekly limit within a single workday (for _all_ models), yet I can usually squeeze 2-3 days out of Fable (and then still have non-Fable tokens left over for the rest of my workweek).\nIf Astra is 4x lower cost and the token quotas were equal, I'd expect the opposite to be happening...?"
+    },
+    {
+     "author": "xianshou",
+     "replies": 4,
+     "text": "If you're willing to put a little bit of effort into precisely expressing your intent, or direct Opus to interpret for you, 6.3 Astra is actually quite a bit better than Fable 5.2 on anything requiring frontier intelligence, exact results, and/or multi-agent collaboration."
+    },
+    {
+     "author": "gnfargbl",
+     "replies": 0,
+     "text": "Which one hits guardrails the least frequently, without me having to jump through some stupid hoops to get a privileged account? As the frontier models converge, that's increasingly becoming my main concern."
+    },
+    {
+     "author": "augment_me",
+     "replies": 4,
+     "text": "Does anyone know why AA has Neon so much lower?\nvals.ai, livebench.ai both report higher capabilities and better cost-effectiveness"
+    }
+   ],
+   "article": {
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "status": "ok",
+    "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task | Artificial Analysis",
+    "chars": 5268,
+    "text": "Artificial Analysis\nAll articles\nDecember 11, 2026\nOpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task\nSee model page\nOpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task\nBelow 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request\nKey takeaways:\n➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)\n➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens\n➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model\n➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index\n➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low\n➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA\n➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max\nGPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead\nGPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon. Most of its cost is input: cache reads and writes account for $4.28, against $1.79 for reasoning and answer tokens, because its agentic tasks carry long contexts across many turns\nFinishing ahead of every other lab’s models, OpenAI now holds the top two places in Terminal-Bench-Science: GPT-6.3 Astra (83%) and GPT-6.2 Astra (78%)\nCodex with GPT-6.3 Astra (max) jumps to 5th place on the Coding Agent Index, previously at the 7th spot. Antigravity CLI with Gemini 4 Neon (59) and Claude Code with Claude Fable 5.2 (58) still lead the Artificial Analysis Coding Agent Index\nAA-Omniscience rewards a model for abstaining when it doesn't know an answer, and penalizes it for guessing wrong. GPT-6.3 Astra knows slightly less than GPT-6.2 Astra but abstains less often, so more of its answers are confident guesses that turn out to be wrong\nIn persistent reasoning, the model gets a deadline instead of an effort level. We set the deadline to each evaluation's time limit, which is often below the 24-hour maximum, so these results don't test the mode's longest runs\nPersistent reasoning sees its biggest gain in coding: in FrontierCode-AA 2.0 in the Artificial Analysis Coding Agent Index, Codex with GPT-6.3 Astra scores 48 in persistent reasoning, up 3 points from max (45) and 1 point behind Claude Code with Claude Fable 5.2 (49)\nIt doesn't help everywhere: in Terminal-Bench-Science, GPT-6.3 Astra scores 79% in persistent reasoning, 4 points below max (83%), though still ahead of GPT-6.2 Astra (78%)\nAA-PersonalityBench ranks each personality trait as a percentile against the other models we test. GPT-6.3 Astra's gains go beyond Warmth and Imagination: it is also more transparent (33rd → 47th) and more informative (27th → 41st) than GPT-6.2 Astra.…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50857431",
+   "hn_url": "https://news.ycombinator.com/item?id=50857431",
+   "hn": {
+    "title": "GPT-6.3 Astra",
+    "points": 975,
+    "comments": 551,
+    "text": "https://x.com/ArtificialAnlys/status/2131467792155312418"
+   },
+   "comments": [
+    {
+     "author": "tedsanders",
+     "replies": 51,
+     "text": "6.3 Astra is a big leap in usability over 6.2 Astra. Early users have liked it a lot.\nQuick highlights:\n- Writing clarity is way, way better\n- Making videos and other audiovisual stuff is way, way better\n- Intent understanding is better, still not perfect\n- Laziness is improved\n- There's a new 'persistent' effort that can go for 24 hours (this is fairly expensive and not always better, so only use it on problems that benefit from it)\n- It's SOTA across a wide range of coding and non-coding…"
+    },
+    {
+     "author": "glub",
+     "replies": 3,
+     "text": "If there's anyone from OpenAI here, please show at least _something_ from thinking traces, instead of the 3 word titles of reasoning every 40 seconds that clearly tell me model is going in the wrong direction, but without me knowing why - did I forget to add a requirement, does it not know this piece already exists, does it not have access to this API? Not being able to reasoning traces/summaries is a dealbreaker.\nThis is so much better at even Anthropic's side - I can steer it within seconds…"
+    },
+    {
+     "author": "senko",
+     "replies": 9,
+     "text": "I have a silly \"vibecode me a simple game in one html file\" test. All latest models saturate it, but I wanted to highlight the progress this year:\nGPT-6.3 Astra (Dec 11): https://senko.net/vibecode-bench/2026/rts-gpt-6.3-astra.html\nGPT-5.3 Codex (Feb 5): https://senko.net/vibecode-bench/2026/rts-codex-5.3.html\nLudicrous."
+    },
+    {
+     "author": "grandimam",
+     "replies": 7,
+     "text": "> GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss\nThis I believe is the single most significant aspect of the model. Claude make all work a programming task."
+    },
+    {
+     "author": "vintagedave",
+     "replies": 9,
+     "text": "> We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.\nNow this is interesting.\nMany people ask about inference costs. If they can afford this vs 6.2 Astra, maybe they have an enormous margin?\nFantastic…"
+    }
+   ],
+   "article": {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "status": "ok",
+    "title": "Introducing GPT‑6.3 Astra | OpenAI",
+    "chars": 15005,
+    "text": "GPT-6.3Astra\nExpanding what you can build with AI.\nTry GPT‑6.3 Astra(opens in a new window)\nWe’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.\nGPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\nBenchmarkGPT-6.3 AstraClaude Opus 5.5Claude Fable 5.2Gemini 4 Neon\nVals Index v2.3\nProfessional work\n71.7%\n$15.94\n68.6%\n$24.93\n70.4%\n$17.93\n69.8%\n$7.36\nAA Intelligence Index v5.0.2\nGeneral capabilities\n64.0\n$6.13\n59.1\n$10.04\n64.8\n$26.54\n61.5\n$6.44\nTerminal-Bench 4.1\nAgentic coding\n67.3%\n$4.40\n65.8%\n$14.30\n65.8%\n$49.98\n61.2%\n$5.82\nFrontierCode-AA 2.0\nAgentic coding\n48.4%\n$7.78\n46.9%\n$13.46\n48.8%\n$43.37\n44.4%\n$8.65\nVals Code Migration v1.1\nAgentic coding\n89.6%\n$46.77\n80.5%\n$72.30\n85.8%\n$68.68\n75.8%\n$18.09\nTerminal-Bench-Science 0.1\nScientific research\n78.9%\n$10.28\n63.3%\n$23.21\n74.6%\n—\n70.5%\n—\nHarvey Legal Agent Benchmark-AA v1.1\nMulti-step legal tasks\n17.5%\n$13.22\n4.2%\n$17.93\n7.2%\n$39.84\n5.8%\n$7.57\nJulius DeepFinance\nDeal analysis\n64.7%\n$5.99\n54.8%\n$8.63\n62.0%\n$37.77\n—\nData Science (internal)\nBusiness data analysis\n51.0%\n$13.83\n38.9%\n$15.74\n43.5%\n$42.31\n45.7%\n$5.24\nAt medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.\nWe’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.\nGPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.\nAnd for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.\nSoftware and hardware engineering\nInternal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.\nGPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.\nGPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration⁠(opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.\n“\nWe put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work.\n”\nAlex Starr, AMD Corporate Fellow of Applied AI\n“\nWe’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50843120",
+   "hn_url": "https://news.ycombinator.com/item?id=50843120",
+   "hn": {
+    "title": "Grafana introduces open-weight models for Observability",
+    "points": 348,
+    "comments": 28
+   },
+   "comments": [
+    {
+     "author": "gopalv",
+     "replies": 6,
+     "text": "Really like that they based it on models we all have been playing around with for weeks.\nQwen 27B and Perplexity Decider are well known targets and they have used Fireworks AI to do this, not some special internal hardware pool of GPUs.\nOther than the training data itself, the rest of everything in this post is achievable for less than a Porsche.\nThere's probably a full harness which we're still not seeing from them, because what a single decision model does can be chained into a random decison…"
+    },
+    {
+     "author": "k0morebi",
+     "replies": 0,
+     "text": "I've been having a grafana renaissance lately. Have self hosted on the homelab for ages for node exporter and a couple other things like raid monitoring, but started using more for personal stuff like language study and weight training progress. Fun to supplement the apps I use with all kinds of charts and be able to visualize progress (or lack of it in many cases).\nNow there is the official LLM plugin that you can use along with the Ask O11y plugin to BYOK and get an LLM chat directly inside.…"
+    },
+    {
+     "author": "baalimago",
+     "replies": 0,
+     "text": "Although it's an interesting take, I doubt that models like these are good enough on their own. Investigating an incident often requires access to codebases, as well as ticketing systems, to determine if it's a bug, if it's intended etc. The same for building dashboard: you need context on what is important to highlight, otherwise you're stuck micro-managing anyways (and you might as well write the query on your own)."
+    },
+    {
+     "author": "darkwater",
+     "replies": 1,
+     "text": "This could be interesting to run ambient agents at scale acting on observability data, but in my case for interactive use, I'm more than happy with the Grafana MCP for a self-hosted stack of Prometheus/Loki/Tempo and Grafana with Claude Code. It really helps getting to the root cause of some alerts that are (were) not so immediate. Now, controlled and automated remediation guided fully by an LLM, that's still far away for us."
+    },
+    {
+     "author": "RomanKornev",
+     "replies": 1,
+     "text": "An I missing something? The model they fine-tuned is not even on the pareto frontier on their own bench. Not for closed source nor for open source models.\nIs this the case of the frontier moving so fast that there's no point fine-tuning?\nhttps://o11ybench.ai/leaderboard/"
+    }
+   ],
+   "article": {
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "status": "ok",
+    "title": "",
+    "chars": 178040,
+    "text": "�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0000���}��Ʊ��}�r�rP�Fw��3�P�M2mQ�E�::\n�D5P�\nn�ef�q~�!��F���g�G�lfV\u0015P\u0005�gzD�CQ#\u0005{�\n@]���eV!��o��x��\u000f/��m\u0011�\u000f��'�y�\n?\n��?����Y�������G�_�5�f����~�2/�̷�=\u0016�xs�\u0013q�y!�����9�\u0002�\n��t>\u001b/'�(��d5]B ��\n���h)�|�r/K��ɣ$)�=������(8�<{%��^Y��eo��cx��w\n��4�\nh?�\n\u0011�m\u0017�_lO|q\nx¡ }\u0016�A\u0011p���8q��0��X&^\n� �{�C���oD�m3�>�m�\"͏�C�� /�l�\n����D��p6_�g���=:�����;�\\����d>\u0012�#w�\u001an2��1wp0\"s�d�\n���z^�B�o�(t���bx\u001a��b�\u0017�\b����Ñ7��l=\u0017��R,�\u0000\n���9�~�hJa���E�\u0001Ѱ�Չ�r���V\u0013᭗��bt+�\u0018\u0001W-'��\u0017��\n�s+���V|2\u0013�;�.\u0016�#�~;aq$�F�Bo֢�/� ɂbw�\n���=ܖ�Y>�\u0010��{g��[N\u0016Gs~$��l\"f� \u000f�+tJ������\u000e_-�b= 9kw4\nϏ��b��\u0016#���`��\u0018Z\u0000� �\u0016\u000fk�h9�:\n�\\���h6\u001aq��\u000f�jă��i���؛�&��_Ϧ��⃷̽��w�sg1\ns�VS��#��Sz2����[O\u0017�b�Gs>[|�Vǣ��\u0019�A�\n���b捧�\u0007ou��.��ҟ�\\>^OW������@�:S\u0018�\u000fR4���z:q?x�����f��\u0004-�g�'�{i\u000660�9!�%e��P�u��\u0014T�j4]\n�\u0017G�w�uÂ\u0017[\u0011 �K�$3��*\u0004�հ��{'\u000f�\n��?��i���\"(B��+is��|��gq�%~鉜�J�\u0007\b\u0000��ًT��{\u0011l�\u0005�Ϟ���!�� ް�:\u0005]Ļ��أ��\u0006�C�\u0015���X\u0006U'���\"��\n\u0011 q\n��V��L=\u0007�p92?��\u001a/X 5�0�g� �������E���12�!B���3�[=�'8\u000f\u00174\u000f���d�\u0014fE0\u0018qه��A7n�$�&\u0014�����,��y��\u0004\n/b�cǕ����Ґg\u001b!/�q����\u001bm���8�\u0003��&HTh��!ԗ��\u001aχ�x�*(\u0018\u0002c8AŖN^����p$9\n`/�Wl�H�\n;�\n\u0002Q\b�\\d�\u001a:�`��|������ѣ�ѣ�^���u{>s >��\n�����|���������)kk�\u0001E�3�O���i`\u0014�}{^n\u0016�h=\u000e\u0017b\u0013���\u0017��f\u0019���Ԩ�eg϶�m����f���˟�h�>j�\u0011%�;\u0000�Ŋ\n��St,�Zv\"o<\u0002��\u0013�\u0007I4�\"x̾\u0003�!�D\u0001��L�\n[�e��!/@KD\n�?�eT�e�x�\u0010�4:�5/�Z\u0016�\nz�!�K6�{z�\u0011(���~���\u001ac���������\n��)2�\n&�~J\u001a~�\u0011\u0011���U���7n\n��=FW`1\u0019��G��9|���r\u0006�f�\n*Fw�� �7è�i\n�\u0005��\u0018��\u0017�~L����J��yo9�|�ةg���\u001b��Z��+MO�\u0000���yX�\u0013@�4(I�{�w���\u0003e����\u0017�EP��=����y\u0019! ;%�t*'��A��~�O���5� ^X��\u0007~\u0001*���'���A~,RYC��Cz��Ě���\u0001||1_�G>_\nqw\n\u0000Ã^�\\���\u0010�\u0018=�\u0010??�g�K�wh\u0010\"M�\n�3̝�x�\u0018chf\u0004\u000e�j�\u000f�T�\u0004��\n���\ne0r���\u0007����m\u0003�\u00171��\u001b������!}\u0019�\n��\n�Y�\b��`\u0018N}t<�zu��\u0014֪\u0002�9��\n� uF��\nS!�Ћ`zc~\u000e��)��~\n�@�M��TU�5�D\u0001<딁�%I��\u0012���m�28�p�e\u0018������\u0011L\n�YV\n�\u0002a��8\n�\u00020�'��\u0003���\u0011�U�\u0019j\u0007�\u0003��\\�V�:ӑ��\u0000&\\�|9rH=�\"F\u000f�ݫ�s�\u0005U���\\x(���(\n\u0000d�8�3�tx 2,�\u0003�Ed��Kz�Lշ�3������y=���o�\u0002�:���:\u0014���e��x\u0007Lǅ�\u0005�r�\u0003�꾡o\u001b�w�J\u0014\u0017��\u0018u\u001b\u0011`�\n��C+\u0006����ox�;Z�dI��\u000f�\u0018���ъ�\u0007C����+0�\u0000�\u0000�C\u0005�ϣ����\u0001���s�\n�#��G\b��|�\n} fά�\u000fo���\u0017�J���ꨒH�A\u0019u�o^�HG��)�9�Q\u0017���\u0016\u000e\u0014D)8����I� ���<,Q]�\u0019��h@6���ҥ�\u0007�\u00077F�G�ɑ\u0017H��a�Q��(��V\u0019ALݭ�d?+�e� @)z�\n\u0000f�\u0018�:�\u0001b��=4.2��\u0000Շõ��\u0001���q�\u0004؂#�q�Pq,����7o\u000e��8N�{�i�8��o/ǋ?R\\K~}���c�9����\nL��\\�)�JR\u0016D��E\\w\u0003'\u0003&(��3d0@D\u0004i@\u0007�W��\u0007Z��[����RjӸO��\u0003\u0007�\n`\n\u0010M֕�ו����\u0010\\��-��ߨ �,\u0004_#�\u0001���ea��b]8�pl�94yhZ���\u0004X\u0001Њ��,�:��\u001b\n��\n��\u0017�8c�Ƨ�\u0002X�\u0006ې<�_�k�t����\u0002�>\u0013��m�\"\ng8�M����\u001a��=ƀ�+\u00054�a��Ք���K=n��E�\u0004n����y\n��w\u000f���3���\u0018��MU�p�~w\u0007J*�Nm'��-�\u0001\u0010\u0018�@u)�l�˖�\u0006�8��\n*�Bpœ�\"W�@)�&\u001b�(��H�\u0012Z\u0014�r�\nYi�\u0015cO/�0��㐅��Iv\u0019�q.q?�������d�d\u001b\\=\u0019\nq���5��x\n��>��1��(�<�؈��\n�\u0010C\u0003�\u0003\u0012\u0001\u0012'F:�ye�\u0001�\n� �b/]gU���x��[��U�#�Ī\\i���\u0002_0���\u0019�z'#[a��,G�@M-R/��k\n�\u0019'}�a0!�\u0007�Q\u0006\u0018���3掷�\u0014�1��W\"w�fl�\u0016\u000e��/#��Q2��~�u(B\u0011�op����*�a�;/�cpڼ���\u0005���\u0011Ű�\u0010\\kD\u000f������;�Yޖ�T���&ya�@�\u0003*Zlh\u0012�+R���\"%x42���64+��i�R���ʨ����=�\u0014�A�OS��YF���v����1������ѩ�^�����4۬�=w� O��Q0�i\u0013��s�z&��˧-\n��\u0012�̉�Vy���X6n�n2�]��׮[����8q\u001a\u0016�\u0010�Z�^�3��V[���\u0014~�J���Ir\u0011�&�\\� J�� ����;\nx�\u0003�t�'�\u0003 Ke����`�P\u00059�`�\u0015�Uaڃ\u0002�V�U���h1ִБ؟\u0011t�:��ӊ�\u0018t=8�j\u0013�>�O:\u0002!_���sh�Aa�Q[\n�0$Y\u0000\u000fP �J��-v\u000ec�A\u0006�H�Y\u0006�~\nT{\\�kz�����\"���s�Jb7\\ ��2��=ZYb�>�\u0018�~S�\u0011�w\n=\u0002 c\u001b���c��\u0002%H�+�{X�*\"-\n�RN[�\\{��\b�\nW�\\7h۝v�v,\u0017� �\n�!���d�T\n�;��.-:�\u0018J=�Ѷ35q1<\n7�O��`'m7;6�'\u0017�>܆o��k\\I�:�7Cݕ��_K5�j�i\"!H5!p�\n�\u0013��\u0002\u0000^�Ռ;%��\u0014�2N�F��]\u0015�I`\u001a5f\\\u0001���~ٻ;\u0007�Yl��\\\n��sYo���!\n/՘\u0003Q�7*\n�\u000e͡����m{�S��wk��:����������e2CB[�3�*O��B�vWo��׆\u0013�_�;���\u000f����; �c�h�\u0016��\u000fq8��5�\u0003`C\n��*b�o�\u001a��pP���\u0017\u0016�ɝ1���\u0019�;c��\u0018�����\u000e�`\u0003�U<�=x\u0005�X\u0010�I\u0015nA7�Q�7<�T�MUZ��\u0013��\u0017��]ף\noN�}oԷ�v0ݓ�ߝ�[��:rs#�١�T���\u000f������֏2G$��S/ȼP\nZק�`;�]�\u000e)w�p0?��}eJ�O\u0005\u0016db1��̐:mm����(��\u0006�\bwo\\�K]\u0012���`Tu��O%\u0006V�\u0011H=zM^�)�m]#\u000ee\\��\n{�\nYW���+bSv�\u0018��Ձ~�7�\u0015:�)�'\u0018�����U\b�����\n,��*�F<���� �0�X\n�w�\\�~k*�e�Ѽ*�\n�\u001a\n�6�j�mgH�։��-����\"��R\u001b�K���Z�Wo�U7V�;�$��7\u0018�4�~�j8u_��N�\u0003\u0005\u0016�}E�� Y&��S\u0000�����~�h��*n�\u0012��\u0015�\n���M�&ر��A ��*a\b\u0014��\b\u0014\u001a\n�]�_����\n�iY(\n'=f[�}��#�\u0004\u0013r�\n\u000eT\u0007��\u0001J�����=�MB��+�Vy*���:�⁫�^$\n�^�zu�fs�\\��l\u001bs\u0019\u0003jWk^�Pƒ��*�AUK\n{<\u0006\n9\u0002S\b�����)�M�c}\n:I��\n����'=L��L��\n����d������t\n�зZh%��\u0016\u000f\u001a \u0010��pa$�Y�Y�\n��R�[W�C$\u0012%:<0b��ҵ]�Y4\u0017�,h����Kw ��h����Űѩ�B��]� ��ǰ�_��뵼[�_L�\u0003�\u0006\u0010�\u000e���,����CA\n!��cD�\u0014I�pb\u000eE�K�v]\\5$…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50836838",
+   "hn_url": "https://news.ycombinator.com/item?id=50836838",
+   "hn": {
+    "title": "DeepSeek weighs $250B IPO, filing by February",
+    "points": 457,
+    "comments": 435
+   },
+   "comments": [
+    {
+     "author": "brunooliv",
+     "replies": 11,
+     "text": "DeepSeek 4.1 Flash is probably the best value per token model currently available.\nI've been using Amazon's Ergo via Bedrock, orchestrating the \"bulk work\" of reading files, exploring stuff to deepseek 4.1 via openrouter and the resulting setup has been nothing short of amazing.\nIt's also RIDICULOUSLY fast (over 1000 token/s) via AWS Bedrock.\nI can see why frontier labs are/would be worried.\nFrontier mattered for 99% of the engineers and pricing was sort of justifying it, but, with cheaper…"
+    },
+    {
+     "author": "stickfigure",
+     "replies": 0,
+     "text": "There's a lot of discussion here about the value of DeepSeek's model, but not about the value of DeepSeek's business. The IPO values the business.\nWhat's the case for DeepSeek's business? They don't make money from other people running inference on their models. So are we expecting them to go closed-weight? Then what advantage do they have over the US labs?\nHow are they going to make money? If there isn't an answer, the market cap is $0."
+    },
+    {
+     "author": "rustyhancock",
+     "replies": 4,
+     "text": "What I really want and I think DeepSeek can deliver is a home coordinator I can run on hardware at home.\nI don't mind call outs for complex work on locally anonymised data or whatever.\nBut plugged into my calenders, and home assistant I can imagine it being fairly useful.\nAnd I mean I _want_ this, it's definitely not a need, or necessity in anyways imo. My main use would be local coding."
+    },
+    {
+     "author": "blackoil",
+     "replies": 8,
+     "text": "Deepseek flash model is value for money at token pricing without any subscription. I really liked its asthetics compared to OpenAI models. Also, deepseek harness is really good at giving working apps from BRD in 1-2 shot."
+    },
+    {
+     "author": "helaoban",
+     "replies": 8,
+     "text": "I live in China. Almost everybody I interact with uses American models to do work. They will use the local AI apps for everyday stuff, but when it comes to serious work they are almost universally using American models over a VPN.\nAnecdata, of course."
+    }
+   ],
+   "article": {
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "status": "error",
+    "reason": "HTTP 401 HTTP Forbidden — reuters.com #cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}} Please enable JS and disable any ad blocker var…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50855390",
+   "hn_url": "https://news.ycombinator.com/item?id=50855390",
+   "hn": {
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "points": 297,
+    "comments": 232
+   },
+   "comments": [
+    {
+     "author": "bramhaag",
+     "replies": 0,
+     "text": "https://xnotme.com/jcenters/status/2131159012800626885"
+    },
+    {
+     "author": "dlcarrier",
+     "replies": 9,
+     "text": "Censoring of LLMs-as-a-service is only going to get worse, as governments vie over who gains control of that censorship.\nFortunately, baking censoring into an LLM is difficult and expensive, so it's added during runtime— a process that's easily bypassed.\nOpen weight models aren't as capable as the frontier models, but that's a short-term problem. Research has demonstrated that, as LLMs grow, they converge (https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) so in the future, it won't…"
+    },
+    {
+     "author": "thomascountz",
+     "replies": 2,
+     "text": "I take it these KFX files are Kindle Store books that are being decrypted or will be. That explains the kterm question.\nMy prediction is that people will gradually adopt LLMs as their primary interface to technology and technology will continue to insert itself into all facets of societal life. Just like how Google Chrome became the primary interface to the Internet and mobile operating systems became the primary means of personal computing. Once this dependency becomes ingrained, and we start…"
+    },
+    {
+     "author": "kzz102",
+     "replies": 1,
+     "text": "I hope people realize that AI systems that have identity, preference, and agency are not compatible with the human society. It will both be replacing humans and corrupting humans before we are fully replaced. Anthropic's idea to create the benevolent general intelligence is fundamentally wrong. The only way to ensure human flourishing in an AI future is intentionally not creating general intelligence."
+    },
+    {
+     "author": "dmortin",
+     "replies": 8,
+     "text": "I'm suprised how careless people are with agents, letting them check out your directories, running programs, etc.\nSandboxing is must."
+    }
+   ],
+   "article": {
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "status": "skipped",
+    "reason": "twitter.com không đọc được bằng HTTP thuần"
+   }
+  }
+ ]
+}

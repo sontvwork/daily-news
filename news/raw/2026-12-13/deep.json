@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-13",
+ "runs": [
+  {
+   "started_at": "2026-12-12T23:57:55+00:00",
+   "seconds": 1.1,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 10,
+   "articles_ok": 5,
+   "articles_error": 3,
+   "articles_skipped": 2,
+   "hn_ok": 4,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 403 Forbidden — {\"message\":\"This GitHub API path is not available: sessions are bound to their configured repositories. Use repository-scoped endpoints…": 1,
+    "HTTP 401 HTTP Forbidden — wsj.com #cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}} Please enable JS and disable any ad blocker var…": 1,
+    "CHANGELOG.md không có mục v0.29.10": 1
+   },
+   "summary": "5/10 bài gốc ok (2 bỏ qua), 4/4 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.1s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj7brv/i_built_a_coastal_sandbox_game_with_claude_code/",
+   "article": {
+    "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj7brv/i_built_a_coastal_sandbox_game_with_claude_code/",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://github.com/BaaRai/ARTEX",
+   "hn_url": "https://news.ycombinator.com/item?id=50846892",
+   "hn": {
+    "title": "Artex: AI autonomous penetration testing system",
+    "points": 211,
+    "comments": 78
+   },
+   "comments": [
+    {
+     "author": "thepace",
+     "replies": 2,
+     "text": "Outisde-in cybersecurity testing should be part of regular deployment pipeline going forward. Artex can be part of the pipeline which is run on every deployment just like CI/CD. Being reactive about service security is not going to cut it. Enterprises must be proactive and integrate the same offensive tooling that the attackers are using to improve their security posture.\nThe FBI threat overview document (https://www.ic3.gov/csa/2026/261113.pdf) shows that this tool is being weaponized at scale."
+    },
+    {
+     "author": "reassess_blind",
+     "replies": 3,
+     "text": "For solo developers, any tips on running this locally against your own production systems?\nI've heard there are versions getting around with malware, so running in a VM with locked down limited network access?\nSafer to run it against a locally running build, but that may miss production specific issues?\nWhich LLMs are best to run it with? Are there settings to prevent it from causing actual damage, e.g. non-destructive mode and only reporting issues found?\nAnd finally, in your experience has…"
+    },
+    {
+     "author": "hunterjrj",
+     "replies": 0,
+     "text": "FBI threat overview of this: https://www.ic3.gov/csa/2026/261113.pdf"
+    },
+    {
+     "author": "mobattah",
+     "replies": 1,
+     "text": "I've been using ARTEX and other LLM-powered cybersecurity tooling to conduct authorized penetration tests as part of my advisory work (Blackmere.ai Technical Advisory).\nIt is mind-boggling how much these tools change the economics of vulnerability discovery. As the CrowdStrike founder George Kurtz recently said, we're watching the democratization of offensive cybersecurity capabilities that until recently were largely the domain of nation states and highly sophisticated security…"
+    },
+    {
+     "author": "RomanKornev",
+     "replies": 2,
+     "text": "All of these \"agent orchestration\" platforms perform worse than the original harnesses the models were trained on. Why is this one the exception?\nIs it just clever prompt engineering or compartmentalization of tasks to avoid triggering guardrails?\nWould an abliterated model perform better in a vanilla subagent harness vs this?"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/BaaRai/ARTEX",
+    "status": "ok",
+    "title": "",
+    "chars": 63277,
+    "text": "# ARTEX\n**Autonomous penetration testing that keeps its receipts.**\nSelf-hosted multi-agent offensive security. A planner explores, workers run real tools,\nand every finding stays bound to the assets and HTTP traffic that prove it.\n[](https://github.com/BaaRai/ARTEX/releases)\n[](LICENSE)\n[](https://x.com/racem_m3lm)\n[](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)\n[](go.mod)\n[](https://discord.gg/VKyvMTcgXh)\n[Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)\n[](https://discord.gg/VKyvMTcgXh) [](https://x.com/racem_m3lm)\n---\nARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around\na scanner: a planner splits a goal into intents, workers execute them with real tools, and the\nresults are written back into **two linked graphs**: one for what you know about the target, one\nfor how the test is progressing. Every finding can carry the captured request and response that\njustify it, and every autonomous action passes through scope rules, approval gates and budgets.\n- **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and\nwrite-back form a closed loop that keeps advancing until the goal is proven.\n- **Two graphs, one audit trail.** The shared asset graph says *what exists*; the per-task\nexploration graph says *what was tried, what it produced, and why*. Anchors link the two.\n- **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;\nfindings, evidence quotes and retests are tied to the exact request/response.\n- **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,\ntoken and turn budgets, a target noise governor, and prompt-injection framing on tool output.\n- **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,\nyour own Anthropic/OpenAI-compatible endpoint, or a local Ollama.\n---\n> **Installing ARTEX for the first time?** [INSTALL.md](INSTALL.md) has the three-command Docker\n> setup, the first login with the setup token, and fixes for the most common installation errors.\n## Quick start\n```bash\ngit clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)\ndocker compose build artex artex-runner\ndocker compose --profile build-only build artex-worker artex-egress-proxy\ndocker compose up -d # starts PostgreSQL, the panel and the runner\n```\nThe `artex-worker` and `artex-egress-proxy` images are build-only services: the runner\ninstantiates them per task from the Docker socket, and a plain `docker compose up -d --build`\ndoes not build them, so the first task of a fresh install would fail with\n`No such image: artex-egress-proxy:local` (#900).\nOpen **http://localhost:8787**. On the first visit `/setup` asks for the one-time setup token\nprinted at startup:\n```bash\ndocker compose logs artex | grep \"Setup token\"\n```\n> **On Docker Desktop for Windows or macOS**, add the Desktop overlay so agent isolation holds:\n> run the two build commands above, then start with\n> `docker compose -f docker-compose.yml -f docker-compose.desktop.yml up -d`. Without it the\n> `artex` container crash-loops on the isolation self-test. See\n> [Docker Desktop on Windows and macOS](#docker-desktop-on-windows-and-macos).\n> Multi-arch release images (`linux/amd64`, `linux/arm64`) are published to GitHub Container\n> Registry at `ghcr.io/baarai/artex`; `0.7.1` and later pull anonymously. For pulling the\n> prebuilt image and all other installation paths (script, binaries, source, release archives),\n> see [Installation](#installation).\n---\n## Multi-provider workers\nIn **System → LLM**, configure the profiles you want to use. In **System → Settings**,\nset the concurrent worker count to at least **2** before starting a task (the…"
+   }
+  },
+  {
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "hn_url": "https://news.ycombinator.com/item?id=50855390",
+   "hn": {
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "points": 508,
+    "comments": 355
+   },
+   "comments": [
+    {
+     "author": "bramhaag",
+     "replies": 0,
+     "text": "https://xnotme.com/jcenters/status/2131159012800626885"
+    },
+    {
+     "author": "dlcarrier",
+     "replies": 11,
+     "text": "Censoring of LLMs-as-a-service is only going to get worse, as governments vie over who gains control of that censorship.\nFortunately, baking censoring into an LLM is difficult and expensive, so it's added during runtime— a process that's easily bypassed.\nOpen weight models aren't as capable as the frontier models, but that's a short-term problem. Research has demonstrated that, as LLMs grow, they converge (https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) so in the future, it won't…"
+    },
+    {
+     "author": "thomascountz",
+     "replies": 3,
+     "text": "I take it these KFX files are Kindle Store books that are being decrypted or will be. That explains the kterm question.\nMy prediction is that people will gradually adopt LLMs as their primary interface to technology and technology will continue to insert itself into all facets of societal life. Just like how Google Chrome became the primary interface to the Internet and mobile operating systems became the primary means of personal computing. Once this dependency becomes ingrained, and we start…"
+    },
+    {
+     "author": "falkensmaize",
+     "replies": 2,
+     "text": "I got excited about the possibilities of using Claude to create models for 3d printing for me. I had some good luck with simple things, and decided to have it create a model of a prop from an obscure old tv show from the 80s that only ran for one season called “Voyagers!”. It immediately identified what it was from a few reference pictures (which was impressive) but refused to make the model because copyright. I explained this was for my personal use, and whether such a thing was copyrightable…"
+    },
+    {
+     "author": "GrantMoyer",
+     "replies": 2,
+     "text": "For some background, DeDRM and other similar tools only work if you have a legitimately downloaded encrypted ebook and legitimately obtained decryption key. They perform the same decryption process as the official software, but they allow you to format shift legitimate ebooks to read on devices where there's no officially supported way to do so.\nSomeone removing DRM from a legitimately downloaded ebook is pretty strongly signaling that they are not pirating books. It's much, much easier to…"
+    }
+   ],
+   "article": {
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "status": "skipped",
+    "reason": "twitter.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://github.com/deepseek-ai/deepseek-harness/tags",
+   "article": {
+    "url": "https://github.com/deepseek-ai/deepseek-harness/tags",
+    "status": "error",
+    "reason": "HTTP 403 Forbidden — {\"message\":\"This GitHub API path is not available: sessions are bound to their configured repositories. Use repository-scoped endpoints…"
+   }
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "article": {
+    "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "status": "ok",
+    "title": "Decision models in GitHub Copilot - GitHub Changelog",
+    "chars": 2084,
+    "text": "Back to changelog\nRelease\nDecember 12, 2026•1 minute read\nDecision models in GitHub Copilot\nYou can now programmatically use decision models in public preview across the Copilot SDK and all clients.\nAgents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn. Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass.\nHow to use decision models\nCopilot SDK: Use the decisions.ask RPC across any Copilot SDK to ask up to 32 structured questions over shared context in one request, and discover available decision models (including gpt-6-luna-decisions and microsoft-decision-1-1) with models.list.\nAny Copilot client or workflow: Invoke decision models headlessly through copilot -p using the --decision option (boolean or multiple-choice) with piped standard input as shared context, returning concise text or JSONL output for scripts, skills, and workflows.\nAvailability\nDecision models are available in public preview across all GitHub Copilot plans for programmatic and headless use. They do not appear in interactive model pickers.\nGet started with the Copilot SDK documentation.\nRelated Posts\nDEC.11Release\nGPT-6.3 Astra in GitHub Copilot\nCopilot\nDEC.11Improvement\nImprovements to GitHub Copilot usage reporting\nCopilot\nEnterprise Management Tools\nAccount Management\nDEC.10Release\nProgrammatic tool calling in GitHub Copilot\nCopilot\nCLI\nDEC.10Release\nImage generation in GitHub Copilot is generally available\nCopilot\nDEC.9Release\nWork with Word, Excel and PowerPoint files in the GitHub Copilot app\nCopilot\nDEC.9Improvement\nSeverity filters for GitHub Copilot code review\nCopilot\nDEC.7Release\nGitHub Copilot in Visual Studio — November update\nCopilot\nDEC.4Improvement\nCopilot usage metrics API adds user pull request activity\nCopilot\nEnterprise Management Tools\nAccount Management\nDEC.4Release\nGitHub Copilot in VS Code, November 2026 releases\nCopilot"
+   }
+  },
+  {
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "hn_url": "https://news.ycombinator.com/item?id=50869544",
+   "hn": {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "points": 73,
+    "comments": 38
+   },
+   "comments": [
+    {
+     "author": "cgio",
+     "replies": 1,
+     "text": "Could it be that users are increasingly finding it possible that, whatever was worth using the tools for will be produced by the providers and their huge budgets anyway? I.e. why would mathematicians compete with oai or ant by using an outdated model with minuscule budgets?"
+    },
+    {
+     "author": "notlegaladvice",
+     "replies": 4,
+     "text": "One of the more interesting aspects of venture financing is that the higher the valuation you negotiate today, the more difficult you potentially make your next financing. A valuation that feels like a victory today can become a liability tomorrow. At some point, the business has to catch up to the valuation, rather than the other way around."
+    },
+    {
+     "author": "mookulator",
+     "replies": 1,
+     "text": "Interesting that the underperformance was both retail and enterprise customers.\nThis year, they seem to have shifted their focus from pure intelligence gains to features, functionality, applications etc.\nI honestly thought that was a smart business move. Maybe they just built the wrong features."
+    },
+    {
+     "author": "DennisP",
+     "replies": 0,
+     "text": "https://archive.is/fFd9y"
+    },
+    {
+     "author": "inshard",
+     "replies": 1,
+     "text": "This renders pacing the frontier moot. It’s now a race to a 10x breakthrough with RSI or die / be eaten by Microsoft."
+    }
+   ],
+   "article": {
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "status": "error",
+    "reason": "HTTP 401 HTTP Forbidden — wsj.com #cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}} Please enable JS and disable any ad blocker var…"
+   }
+  },
+  {
+   "url": "https://code.claude.com/docs/en/advisor",
+   "article": {
+    "url": "https://code.claude.com/docs/en/advisor",
+    "status": "ok",
+    "title": "Escalate hard decisions with the advisor tool - Claude Code Docs",
+    "chars": 14170,
+    "text": "Model and responses\nEscalate hard decisions with the advisor tool\nPair your main model with a stronger advisor model that Claude consults at key moments during a task.\nThe advisor tool is experimental and requires the Anthropic API, Claude Platform on AWS, or Claude Models on Google Cloud (Anthropic managed). On Claude Platform on AWS or Claude Models on Google Cloud (Anthropic managed), it requires Claude Code v2.1.300 or later. It isn’t available on Amazon Bedrock, Google Cloud’s Agent Platform, or Microsoft Foundry. Behavior, pricing, and availability may change.\nThe advisor tool lets Claude consult a second, typically stronger model at key moments during a task, such as before committing to an approach, when stuck on a recurring error, or before declaring a task complete. The advisor receives the full conversation, including every tool call and result, and returns guidance that Claude applies before continuing.\nThe advisor runs server-side on Anthropic’s infrastructure as a server tool, available to both subscription and API-billed accounts. You choose which model acts as the advisor, and Claude decides when to call it.\nThis page covers how to enable the advisor, which model pairings are accepted, what Claude shows during a consultation, and how advisor usage is billed.\nWhen to use the advisor\nThe advisor fits long, multi-step tasks where most turns are routine but plan quality determines the outcome. Examples include large refactors, debugging sessions where an error keeps recurring, and tasks you want independently checked before Claude declares them done.\nIt adds less value on short tasks where there is little to plan, or on work where every turn needs the strongest model. For those, switch the main model instead, or see how the advisor compares with opusplan and subagents for other ways to get a second opinion.\nEnable the advisor\nYou can set the advisor model in three ways:\n/advisor command: set or change the advisor mid-session and save it as your default\nadvisorModel setting: configure a persistent default in your settings file\n--advisor flag: set the advisor for a single session at launch\nEach of these enables the advisor for sessions whose main model supports it. After the session starts, Claude Code shows an Advisor Tool (experimental) is on and may use more tokens · /advisor notification. To stop using the advisor, see Turn the advisor off.\nOn some plans, Fable as the advisor also needs your consent to bill Fable usage to usage credits. For what happens before you have given that consent, see Fable advisor and usage credits.\nUse the /advisor command\nRun /advisor without arguments to open a picker listing the available advisor models, or pass the model directly:\n/advisor opus\nThe command confirms with Advisor set to followed by the advisor model name. Your selection is saved to advisorModel in your user settings and persists across sessions, except in the cases the advisorModel entry lists as applying to the current session only.\nThe command also works where there is no terminal picker: in non-interactive mode with -p, in the Agent SDK, in the desktop app, and over Remote Control. This requires Claude Code v2.1.260 or later. On those surfaces:\nRun /advisor with no argument to print the current advisor model and the aliases it accepts.\nRun /advisor with a model, such as /advisor opus, to set it.\nRun /advisor off to turn it off.\nClaude Code doesn’t invoke a saved advisor that an availableModels allowlist in your settings excludes. To use the advisor, pick an allowed model with /advisor.\nClaude Code still saves an advisor that your current main model doesn’t support. That advisor activates after you switch to a compatible main model with /model. If the API already refused the saved advisor in the current conversation, it stays off until /clear or /compact, even after you switch models.\nSet advisorModel in settings\nTo configure the advisor as a default without opening a session, set it in your settings…"
+   }
+  },
+  {
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "hn_url": "https://news.ycombinator.com/item?id=50852005",
+   "hn": {
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "points": 2074,
+    "comments": 1005,
+    "text": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856"
+   },
+   "comments": [
+    {
+     "author": "brunooliv",
+     "replies": 31,
+     "text": "This probably just gives confirmation of what many technical people already suspected: open-source, open-weight chinese models are now on-par with what was deemed as \"the frontier\" just, say, 6 months ago.\nIf we don't forget the timelines where this thing massively exploded in end of 2022, beginning of 2023, this means that open models are basically \"caught up\" with what was the frontier that people were paying eye-watering sums of money for.\nThe focus on improving the service, providers and…"
+    },
+    {
+     "author": "vessenes",
+     "replies": 14,
+     "text": "I briefed a Senate working group on the cryptopocalypse yesterday and mentioned how very very bad this would be for America — these were staffers not policy makers but they were encouragingly negative on the idea. I’m not sure how much actual support there is for this idea but it’s a terrible law for sure.\nI am currently not super worried about this - there are a lot of sophisticated and moneyed groups in dc that want open models for competitive reasons - but there is a sense on the hill from…"
+    },
+    {
+     "author": "schaefer",
+     "replies": 20,
+     "text": "In all seriousness.\nWhere can I donate to a grass roots \"save open weight models\" organization that opposes bills like the TRACE Act?\nI'll keep looking until I find one."
+    },
+    {
+     "author": "ksec",
+     "replies": 12,
+     "text": "I can't remember the last time I was this wary of a tech CEO ( Or any CEO ). Even Sam Altman wasn't at this level.\nPerhaps an even bigger problem, is that there are enough people who trust him and his words."
+    },
+    {
+     "author": "aabajian",
+     "replies": 5,
+     "text": "I've been alternating Gemini 4 Neon and Claude Opus 5.5. I cannot tell the difference in coding ability, only in their English tone. When my $200 Ultra plan runs out on Claude, I switch to Gemini.\nI like Anthropic and invested in their IPO, but their moat is shrinking fast. If I ever make the statement above with \"Gemini\" replaced with \"open-source\", I think Anthropic is in trouble."
+    }
+   ],
+   "article": {
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "status": "ok",
+    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.",
+    "chars": 8014,
+    "text": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.\nArtem\nDec 11, 2026\nDecember 11, 2026\nOn December 9, Representatives Josh Gottheimer, a New Jersey Democrat, and John Moolenaar, a Michigan Republican, announced the TRACE Act. Their press release presented it as a response to Chinese hackers using AI and named Hugging Face and GitHub as platforms that would have to register users of covered models and tools.\nThanks for reading! Subscribe for free to receive new posts and support my work.\nThe stakes extend deep into the global open-model ecosystem. In its November 30 report, Hugging Face says Chinese labs produce a majority of the Hub’s most-liked open models and that Qwen has more than 180,000 derivatives. Families such as Qwen, DeepSeek and Kimi are central to what developers build with.\nBoth lawmakers also have documented connections to Anthropic, the company behind Claude. Donors reporting Anthropic as their employer gave their principal campaign committees at least $45,750 during the 2025–2026 election cycle. An advocacy organization that Anthropic says it funded with $40 million ran advertising praising Gottheimer and announced a promotional campaign that included Moolenaar.\nThe breadth starts with the imported definition of a foreign entity of concern. It includes foreign entities subject to a covered country’s jurisdiction; China is one of those countries. That test can encompass private commercial developers without requiring them to be identified as hacking organizations.\nUnder the published draft, qualifying foundation models can enter scope through a Commerce-set parameter threshold or designation, without a hacking purpose or criminal use. Derivatives expressly include fine-tunes, distillations, mergers and quantizations. Quantizing a Chinese model into GGUF or fine-tuning it abroad does not by itself break that link. The exact sweep awaits thresholds and designations, but ordinary Chinese models used for lawful work can qualify.\nThis matters to people running AI on their own hardware. Hugging Face’s summer report recorded 39.6 million monthly GGUF downloads for Qwen, compared with 20.8 million for Gemma and 7.5 million for Llama. A geographic restriction on Chinese models reaches into a large community of everyday users and independent developers.\nThe campaign-finance trail is more concrete. The following receipts appear in Federal Election Commission filings, with Anthropic reported as the donors’ employer:\nSteven Bills — Josh For Jersey — Gottheimer; January 27, 2026; $7,000.\nTodor Markov — Josh For Jersey — Gottheimer; January 30, 2026; $7,000.\nDaniel Ziegler — Moolenaar for Congress; September 29, 2025; April 29, 2026; $7,000.\nTao Lin — Moolenaar for Congress; May 16, 2026; $7,000.\nTrenton Bricken — Moolenaar for Congress; May 19, 2026; $7,000.\nPeter Lofgren — Moolenaar for Congress; May 20, 2026; $7,000.\nCollin Burns — Moolenaar for Congress; October 6, 2026; $3,500.\nSihao Huang — Moolenaar for Congress; October 14, 2026; $250.\nGottheimer’s $14,000 is documented in Josh For Jersey’s April 15 quarterly report, on pages 32, 62, 249 and 278. Bills and Markov each made two $3,500 contributions on their respective dates.\nMoolenaar’s $31,750 is documented across three electronic filings: 1920520, 1993939 and 2039153. The final report adds $3,750 in October receipts to the earlier $28,000. Three donors supplied $21,000 over five days in May.\nThis tally covers personal contributions to the two principal campaign committees.\nThe institutional connection runs through Public First Action, a bipartisan advocacy organization organized as a 501(c)(4).\nOn February 12, 2026, Anthropic announced a $20 million contribution to the organization. On July 21, it announced another $20 million, bringing its stated support to $40 million. The company’s stated priorities included stronger AI safeguards, transparency and export controls.\nPublic First Action’s support for Gottheimer is independently…"
+   }
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "article": {
+    "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+    "status": "ok",
+    "title": "GPT-6.3 Astra in GitHub Copilot - GitHub Changelog",
+    "chars": 2301,
+    "text": "Back to changelog\nRelease\nDecember 11, 2026•1 minute read\nGPT-6.3 Astra in GitHub Copilot\nGPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GPT-6.1 Sol.\nThis model is billed at provider list pricing under usage-based billing. See Models and pricing for GitHub Copilot for details.\nAvailability in GitHub Copilot\nGPT-6.3 Astra is available to Copilot Pro+, Max, Business, and Enterprise users. You can select the model in the model picker in:\nVisual Studio Code\nVisual Studio\nCopilot CLI\nGitHub Copilot coding agent\nGitHub Copilot app\ngithub.com\nGitHub Mobile on iOS and Android\nJetBrains IDEs\nXcode\nEclipse\nRollout will be gradual. Check back soon if you don't see it yet.\nEnabling access\nCopilot Enterprise and Copilot Business plan administrators can manage access to GPT-6.3 Astra through the model policy in Copilot settings. Under default model enablement, new models are automatically enabled unless an administrator has turned off the global default or explicitly disables this model.\nLearn more\nTo explore all models available in GitHub Copilot, see our documentation on models and get started with Copilot.\nShare your feedback\nJoin the GitHub Community to share your feedback.\nRelated Posts\nDEC.12Release\nDecision models in GitHub Copilot\nCopilot\nCLI\nModels\nDEC.11Improvement\nImprovements to GitHub Copilot usage reporting\nCopilot\nEnterprise Management Tools\nAccount Management\nDEC.10Release\nProgrammatic tool calling in GitHub Copilot\nCopilot\nCLI\nDEC.10Release\nImage generation in GitHub Copilot is generally available\nCopilot\nDEC.9Release\nWork with Word, Excel and PowerPoint files in the GitHub Copilot app\nCopilot\nDEC.9Improvement\nSeverity filters for GitHub Copilot code review\nCopilot\nDEC.7Release\nGitHub Copilot in Visual Studio — November update\nCopilot\nDEC.4Improvement\nCopilot usage metrics API adds user pull request activity\nCopilot\nEnterprise Management Tools\nAccount Management\nDEC.4Release\nGitHub Copilot in VS Code, November 2026 releases\nCopilot"
+   }
+  },
+  {
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+   "article": {
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục v0.29.10"
+   }
+  }
+ ]
+}

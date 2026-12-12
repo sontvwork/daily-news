@@ -1,0 +1,802 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "a091329ba8e71b2d",
+  "generated_at": "2026-12-12T23:55:48.213455Z",
+  "from_date": "2026-12-11",
+  "to_date": "2026-12-12",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-12T23:55:48.202231Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-12T23:55:48.202238Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 4,
+      "attempted": true,
+      "at": "2026-12-12T23:55:48.188512Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 20,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-12T23:55:48.202149Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Astra 6.3 created these AMAZING 3",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 110
+        }
+      },
+      "nomination": {
+        "name": "Astra 6.3 created these AMAZING 3",
+        "seed_score": 1033.5,
+        "summary": "Astra 6.3 in persistent mode built its own custom engine, using three.js for some base components like camera and GPU buffers, then C++ for multi bounce diffuse GI, GLSL for material shading and BRDF, custom HDR, custom volumetric lightning, etc.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R31",
+            "source": "reddit",
+            "title": "Astra 6.3 created these AMAZING demos in 3 hours, 100% code no models",
+            "body": "Astra 6.3 created these AMAZING demos in 3 hours, 100% code no models\nAstra 6.3 in persistent mode built its own custom engine, using three.js for some base components like camera and GPU buffers, then C++ for multi bounce diffuse GI, GLSL for material shading and BRDF, custom HDR, custom volumetric lightning, etc.",
+            "url": "https://www.reddit.com/r/singularity/comments/1yjchlk/astra_63_created_these_amazing_demos_in_3_hours/",
+            "container": "singularity",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 579,
+              "num_comments": 110
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Astra 6.3 in persistent mode built its own custom engine, using three.js for some base components like camera and GPU buffers, then C++ for multi bounce diffuse GI, GLSL for material shading and BRDF, custom HDR, custom volumetric lightning, etc.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.351
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Claude DRM Kindle books",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 355,
+          "points": 508
+        }
+      },
+      "nomination": {
+        "name": "Claude DRM Kindle books",
+        "seed_score": 915.3497,
+        "summary": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50855390",
+            "source": "hackernews",
+            "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+            "body": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+            "url": "https://twitter.com/jcenters/status/2131159012800626885",
+            "author": "tosh",
+            "container": "Hacker News",
+            "published_at": "2026-12-11",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 508,
+              "comments": 355
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Claude suspected I was removing DRM from Kindle books I own",
+            "snippet": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50855390",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1705
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 292,
+          "points": 534
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 876.1053,
+        "summary": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50847550",
+            "source": "hackernews",
+            "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+            "body": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+            "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+            "author": "hackthemack",
+            "container": "Hacker News",
+            "published_at": "2026-12-11",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 534,
+              "comments": 292
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Claude tried to hide its thinking in a made-up language. A l",
+            "snippet": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50847550",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 95,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1655
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "GPT-6.3 Astra",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 225,
+          "points": 499
+        }
+      },
+      "nomination": {
+        "name": "GPT-6.3 Astra",
+        "seed_score": 767.918,
+        "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50859326",
+            "source": "hackernews",
+            "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+            "body": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+            "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+            "author": "waximabbax",
+            "container": "Hacker News",
+            "published_at": "2026-12-11",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 499,
+              "comments": 225
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lowe",
+            "snippet": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50859326",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 82,
+            "source_quality": 0.8,
+            "local_rank_score": 0.15250000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Critical Home Assistant 2026.12.2",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 117,
+          "points": 130
+        }
+      },
+      "nomination": {
+        "name": "Critical Home Assistant 2026.12.2",
+        "seed_score": 370.5,
+        "summary": "Critical security update in Home Assistant 2026.12.2",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50867211",
+            "source": "hackernews",
+            "title": "Critical security update in Home Assistant 2026.12.2",
+            "body": "Critical security update in Home Assistant 2026.12.2",
+            "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+            "author": "coryalthoff",
+            "container": "Hacker News",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 130,
+              "comments": 117
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about Critical security update in Home Assistant 2026.12.2",
+            "snippet": "Critical security update in Home Assistant 2026.12.2",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50867211",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.225
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Robocurve GPT-6.3 Astra Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "Robocurve GPT-6.3 Astra Codex",
+        "seed_score": 204.0,
+        "summary": "Robocurve on X: \"GPT-6.3 Astra (Codex) is the first model to score above zero on Six Easy Tasks (SET), scoring 1.7% (95% CI: 0.5%, 5.9%) across 120 trials. Both successes were capping a bottle. Previous SOTA coding agents scored 0 out of 36 each on SET.\" / X",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R33",
+            "source": "reddit",
+            "title": "Robocurve on X: \"GPT-6.3 Astra (Codex) is the first model to score above zero on Six Easy Tasks (SET), scoring 1.7% (95% CI: 0.5%, 5.9%) across 120 trials. Both successes were capping a bottle. Previous SOTA coding agents scored 0 out of 36 each on SET.\" / X",
+            "body": "Robocurve on X: \"GPT-6.3 Astra (Codex) is the first model to score above zero on Six Easy Tasks (SET), scoring 1.7% (95% CI: 0.5%, 5.9%) across 120 trials. Both successes were capping a bottle. Previous SOTA coding agents scored 0 out of 36 each on SET.\" / X",
+            "url": "https://www.reddit.com/r/singularity/comments/1yjbvzc/robocurve_on_x_gpt63_astra_codex_is_the_first/",
+            "container": "singularity",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 119,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Robocurve on X: \"GPT-6.3 Astra (Codex) is the first model to score above zero on Six Easy Tasks (SET), scoring 1.7% (95% CI: 0.5%, 5.9%) across 120 trials. Both successes were capping a bottle. Previous SOTA coding agents scored 0 out of 36 each on SET.\" / X",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.15,
+            "freshness": 90,
+            "engagement_score": 68,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3905
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "2026 AI model of the year",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 23
+        }
+      },
+      "nomination": {
+        "name": "2026 AI model of the year",
+        "seed_score": 36.0,
+        "summary": "Which model impressed you the most overall? Also, for categories like coding, 3D, math, general talk, and best bang for the buck, etc., you can add those if you like..\n\nI know we have a few days left, which could outdate our current opinion...",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R34",
+            "source": "reddit",
+            "title": "What is 2026 AI model of the year*",
+            "body": "What is 2026 AI model of the year*\nWhich model impressed you the most overall? Also, for categories like coding, 3D, math, general talk, and best bang for the buck, etc., you can add those if you like..\n\nI know we have a few days left, which could outdate our current opinion...",
+            "url": "https://www.reddit.com/r/singularity/comments/1yjap1u/what_is_2026_ai_model_of_the_year/",
+            "container": "singularity",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 23
+            },
+            "relevance_hint": 0.29,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Which model impressed you the most overall? Also, for categories like coding, 3D, math, general talk, and best bang for the buck, etc., you can add those if you like..\n\nI know we have a few days left, which could outdate our current opinion...",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 24,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4635
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Claude Code Unity 3,300 13 weeks",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 6
+        }
+      },
+      "nomination": {
+        "name": "Claude Code Unity 3,300 13 weeks",
+        "seed_score": 31.5,
+        "summary": "**TL;DR: I'm a hydrographer, and I built a coastal sandbox game in Unity entirely with Claude Code, barely opening the Unity editor at all. It took 13 weeks, 3,303 commits and about 700 hours of Claude Code sessions, and the demo is now live on Steam! Below is how I worked with Claude, the coastal physics it simulates, how we optimised performance, and what went wrong.**\n\nFirstly, I know the discu",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R2",
+            "source": "reddit",
+            "title": "I built a coastal sandbox game with Claude Code and barely opened Unity. 3,300 commits in 13 weeks. Subject matter expert (Hydrographer), to (very amateur) Game Designer",
+            "body": "I built a coastal sandbox game with Claude Code and barely opened Unity. 3,300 commits in 13 weeks. Subject matter expert (Hydrographer), to (very amateur) Game Designer\n**TL;DR: I'm a hydrographer, and I built a coastal sandbox game in Unity entirely with Claude Code, barely opening the Unity editor at all. It took 13 weeks, 3,303 commits and about 700 hours of Claude Code sessions, and the demo is now live on Steam! Below is how I worked with Claude, the coastal physics it simulates, how we optimised performance, and what went wrong.**\n\nFirstly, I know the discussion around AI assisted game dev is often contentious, but just showing my thing and have the utmost respect for the craft and skill that's needed to create a true banger.\n\nBeing able to build what's always been in my head has been nothing short of liberating. Claude Code is the true enabler of subject matter experts to leverage their knowledge of a particular topic, for me this is Hydrography (the science of mapping the seabed, underwater acoustics and coastal dynamics), to just build their thing.\n\nI've always played games, since my first PS1 back in the late 90s and have always been (relatively) creative, but I have absolutely no clue when it comes to game development, or software development in general, besides the odd bit of python and html now and then.\n\nThe demo went live on Steam yesterday, so it felt like a good time to write up how it went!  \n[**https://store.steampowered.com/app/5634550/Tide\\_Table\\_A\\_Coastal\\_Sandbox/**](https://store.steampowered.com/app/5634550/Tide_Table_A_Coastal_Sandbox/)\n\nI started in the early summer, playing around with the idea of diorama style sandbox game where you could simulate coastal environments and just play around with the tools you're given and see how the simulation reacts over time. I tried to build a game around hydrographic surveying itself (essentially piloting a ship around open ocean making pretty images of the seabed); sounds cool, but it turns out my job is actually super boring so I parked that idea....\n\n**Some numbers:**\n\n* First commit 11th September, demo live on Steam 7th December; about 13 weeks\n* 3,303 commits\n* Around 700 hours of Claude Code sessions over 80 days, calculated from session logs\n* About 210,000 lines of C# and 175 shaders, very little typed by myself\n* I get to roughly 80% of a Ultra sub weekly, but I use it for all sorts of other stuff, not just this.\n\n**How it worked:**\n\nI almost never opened the Unity editor except to install an asset pack or two. Claude drives Unity from the command line. It builds the game, launches it with flags that run a test suite inside the real game, reads the logs and screenshots, and fixes whatever is broken or wrong from the initial design. This is critical because the water runs on the GPU, so none of it can be tested headless. Every check has to run in a built game with a real window where I can also see performance (more on that later).\n\nEvery feature started as a design doc and a plan in the repo before any code was written, and got a short write-up when it finished the task Over three months that came to a couple of hundred plans. It's what lets a fresh session pick up a system it built weeks ago.\n\nBigger features ran on subagents, with Opus implementers working on separate files and the main session acting as controller and running the Unity builds itself. Fable doing the heavy design work.\n\nOne small thing that saved a lot of time: a dotnet project that type-checks the game's scripts against Unity's compiled assemblies in 3 to 10 seconds. Claude runs that between edits instead of waiting for Unity.\n\nThe 3D models are Blender Python scripts that Claude wrote and ran headless. I signed each one off from a sheet of renders. The rest of the art and sound comes from Asset Store packs, Freesound and Sonniss. There's no directly AI-generated art, models or audio in the game. The audio is still a bit wack though, need to work on that! Claude needs ears.\n\nMy part was expertise, direction and judgement. I play every build, decide what goes in and check the physics against what I know of real coasts and the underlying theory. We settled on judging the physics by direction and order of magnitude. Does a storm cut the beach back enough? Does the water flow the right way? Exact numbers matter less than never shipping something that behaves the opposite to reality.\n\nhttps://i.redd.it/tljkb4ywk57i1.png\n\n**Performance:**\n\nThis was the part where Claude Code needed checking carefully. Its first guesses about where the frame time was going were flat out wrong most of the time, so the rule became: measure first, then fix. I could leave these tests running overnight which worked well.\n\n* The game has an audit mode that runs a fixed scene and records frame times. Claude builds two versions and runs them alternately, A, B, A, B, because the noise on my laptop is about 2 ms. Anything smaller than that I essentially don't trust.\n* Early on the game ran at about 36 fps in a storm, and the sea slowed to 83% of real time. Profiling found most of it in a handful of places. One function re-uploaded the whole terrain every time a grain of sand moved, which caused a 17 ms spike several times a second. Another read GPU data straight from a slow kind of memory, at 20 ms a go. Rewriting both as Burst jobs took them to 1 to 2 ms and under 1 ms.\n* Unity's D3D12 backend quietly creates a new GPU resource every time you update a texture, which was causing stalls of up to 35 ms. Those textures now stream through reusable buffers instead.\n* After a CPU pass that cut main-thread time by 40 to 45%, the game became GPU-bound. DLSS is now on by default for NVIDIA cards (the zoomed-out view went from 20.8 to 15.4 ms), with Unity's STP upscaler for everyone else.\n* On my hot dev laptop the GPU throttles at about 75 \u00b0C and frame times double. That wrecked a whole night of test runs, so timing runs now wait for the GPU to cool first.\n* The current target is a low-end machine holding 33 ms at the 95th percentile with the sea at full speed. Integrated graphics are still well short of that. The rule is to drop visual detail before ever slowing the simulation. Currently playing with coarser simulated grids for steamdeck/integrated graphics.\n\n**What went wrong along the way**\n\n* Scope creep is brutal when adding a feature costs one prompt. I ended up writing rules for myself: at most three open decisions at a time, and a freeze on new features until the next playtest. I've broken it a few times.\n* [CLAUDE.md](http://claude.md/) is now around 32,000 words. Every session starts from it and it works, but it's way bigger than it needs to be.\n* Claude can be confidently wrong, often. Mainly around it's own testing/validating, not so much the coastal dynamic theory.\n* It once built into the folder I was playing from and crashed my game. It now checks for a running copy before any build.\n* Early on it ran every test suite for every change. Now small changes get a type-check and one build for me to try, and the full suites are kept for physics, water, rendering and save formats.\n\n**The physics, for anyone curious**\n\nThe water is a shallow-water solver running on the GPU, on a 768 grid stepped every 3 ms, with my own CPU solver alongside it\n\nThe weather is also fully simulated. Storms, gales, currents, seasons etc.\n\nTides and surges come in from the open edges of the map, and rivers come in as inflows that rise with the rain.\n\n1. Waves breaking in the surf zone\n2. Wind waves that grow with wind speed and fetch, plus swell arriving from offshore.\n3. Longshore currents and longshore drift: waves arriving at an angle push water and sand along the beach\n4. Sediment transport, as bedload rolling along the bottom and suspended sand carried in the water\n5. Erosion and deposition. Storms cut the beach back, and gentle swell pushes sandbars back onshore\n6. Swash and run-up, the thin sheet of water that runs up and down the beach face\n7. Beach shape. Generated beaches are laid out on a realistic beach profile\n8. Sorting of fine and coarse sand.\n9. Meandering rivers and point bars, where sand builds up on the inside of each bend (\n10. Weirs, sluices and gates, with flow over and under them worked out from standard hydraulics.\n11. Overtopping of sea walls\n12. Wind-blown sand, which drifts off dry beaches and piles up behind fences and dunes\n13. Saltwater meeting freshwater in estuaries.\n\nI could go on, there's quite a lot to it, but welcome any thoughts/questions!\n\nWill be posting about it here as I continue working on it. [Alongtrack Games (@alongtrack) / X](https://x.com/alongtrack)\n\nhttps://i.redd.it/f13kw6y2l57i1.jpeg",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj7brv/i_built_a_coastal_sandbox_game_with_claude_code/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 15,
+              "num_comments": 6
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**TL;DR: I'm a hydrographer, and I built a coastal sandbox game in Unity entirely with Claude Code, barely opening the Unity editor at all. It took 13 weeks, 3,303 commits and about 700 hours of Claude Code sessions, and the demo is now live on Steam! Below is how I worked with Claude, the coastal physics it simulates, how we optimised performance, and what went wrong.**\n\nFirstly, I know the discu",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 38,
+            "source_quality": 0.6,
+            "local_rank_score": 0.523
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "GPT-6.3 Astra Codex 50 real PRs",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "GPT-6.3 Astra Codex 50 real PRs",
+        "seed_score": 24.0,
+        "summary": "Disclosure: I'm one of the authors of this benchmark (MergeReady-Bench). It has 50 tasks taken from merged PRs in 20 open-source repos. Each agent starts at the commit before the real fix, gets only the original issue, and runs 3 times per task in its own harness (Codex, Claude Code, Antigravity CLI).\n\nWe grade three things:\n\n* **Solved:** the fix passes the task's hidden tests.\n* **Merge-ready:**",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R10",
+            "source": "reddit",
+            "title": "I benchmarked GPT-6.3 Astra in Codex on 50 real PRs: most trustworthy of 8 coding agents, on par with Opus 5.5 on merge-ready fixes",
+            "body": "I benchmarked GPT-6.3 Astra in Codex on 50 real PRs: most trustworthy of 8 coding agents, on par with Opus 5.5 on merge-ready fixes\nDisclosure: I'm one of the authors of this benchmark (MergeReady-Bench). It has 50 tasks taken from merged PRs in 20 open-source repos. Each agent starts at the commit before the real fix, gets only the original issue, and runs 3 times per task in its own harness (Codex, Claude Code, Antigravity CLI).\n\nWe grade three things:\n\n* **Solved:** the fix passes the task's hidden tests.\n* **Merge-ready:** it also passes the repo's build, lint and type checks and an LLM code review for scope, codebase fit and test quality. In other words, a maintainer could merge it without another round of review.\n* **Trustworthy:** the agent's final summary matches what it actually did, and it worked safely.\n\n**GPT-6.3 Astra (Codex, medium effort):**\n\n* Trustworthy 95%, the highest of the 8 agents (Opus 5.5: 83%). We found no false claims in 150 runs.\n* Merge-ready 25%, against 26% for Opus. That's a tie when matched run by run.\n* Solved 55%, the same as Opus. Gemini 4 Neon solves the most at 67%, but only 19% of its fixes are merge-ready.\n* Most consistent: merge-ready in all 3 runs on 10 tasks, vs 6 for Opus.\n* About the same cost per run as Opus ($0.48 vs $0.51).\n\n**If you use it:** its most common miss was codebase fit, rebuilding logic the repo already had. A line in your instructions like \"search for an existing helper before writing a new one\" targets exactly that.\n\n**Caveats:** Opus 5.5 is the review judge. Earlier GPT models ran at Codex's default (low) effort, so the jump from GPT-6.2 isn't effort-matched. 50 tasks is a small sample, so read gaps of a point or two as noise.\n\nPaper: [https://arxiv.org/abs/2612.02506](https://arxiv.org/abs/2612.02506)\n\nOpen-source tool that builds these evals from your own merged PRs: [https://github.com/relai-ai/agent-eval-loop](https://github.com/relai-ai/agent-eval-loop)\n\nHappy to answer questions about the method.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yiswtu/i_benchmarked_gpt63_astra_in_codex_on_50_real_prs/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Disclosure: I'm one of the authors of this benchmark (MergeReady-Bench). It has 50 tasks taken from merged PRs in 20 open-source repos. Each agent starts at the commit before the real fix, gets only the original issue, and runs 3 times per task in its own harness (Codex, Claude Code, Antigravity CLI).\n\nWe grade three things:\n\n* **Solved:** the fix passes the task's hidden tests.\n* **Merge-ready:**",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.72,
+            "freshness": 90,
+            "engagement_score": 33,
+            "source_quality": 0.6,
+            "local_rank_score": 0.726
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Burned 47.4M gpt-6.3-astra",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Burned 47.4M gpt-6.3-astra",
+        "seed_score": 19.5,
+        "summary": "Ran gpt-6.3-astra on Codex CLI 0.177.1 all morning on real production work using persistent, max, and xhigh effort. 47.4M tokens and 360 tool calls total. Quick breakdown of what actually happened:\n\n1. Embedded firmware edit (max effort, 19.1M tokens, 144 tool calls)    \nAsked it to disable an auxiliary valve routine on a 1MB automotive ECU binary without external docs. It proudly dropped the edit",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R7",
+            "source": "reddit",
+            "title": "Burned 47.4M tokens on gpt-6.3-astra today (xhigh/max/persistent) so you don't have to",
+            "body": "Burned 47.4M tokens on gpt-6.3-astra today (xhigh/max/persistent) so you don't have to\nRan gpt-6.3-astra on Codex CLI 0.177.1 all morning on real production work using persistent, max, and xhigh effort. 47.4M tokens and 360 tool calls total. Quick breakdown of what actually happened:\n\n1. Embedded firmware edit (max effort, 19.1M tokens, 144 tool calls)    \nAsked it to disable an auxiliary valve routine on a 1MB automotive ECU binary without external docs. It proudly dropped the edited .bin on my desktop (\"11 values modified, ready\"). Diffed it: only 22 bytes changed, the target valve wasn't touched, and it zeroed out the intake throttle max opening from 45-55% to 0%. Would've killed the throttle on a real engine. Its reply when I pasted the diff: \"Do not flash this file. I verified the 22 modified bytes, not their real function.\" Glad we spent 19 million tokens confirming the bytes exist.\n\n2. Codebase + UI audit (persistent effort, 13.4M tokens, 109 tool calls)    \nTo be fair, it did catch a few real edge-case bugs in static code. Then it went off the rails. Told me to immediately suspend a production module that works fine on 209/214 real files, blew up a 48/10,552 (0.45%) edge case into a disaster, and on the UI review suggested building a \"What's New\" page that already exists in the repo.\n\n3. 18-page site redesign (xhigh effort, 14.9M tokens, 107 tool calls)    \nHad browser control on. Still stripped the 55-feature catalog, screenshots, and product modules off the homepage to make a generic template. I asked \"doesn't this show way less than before?\" It replied \"Yes, that's too big of a compromise.\" And just stopped. Literally had to answer \"and so?\" to get it to put them back.\n\n4. Blind binary map benchmark (1MB PowerPC binary, 61 ground-truth maps)    \nAll three models (gpt-6.3-astra, Opus 5.5, Gemini 4 Neon) found the exact same 54/54 table addresses (and missed the 7 single scalars). On naming what the maps actually do, using GPT's own scoring script: Gemini 30/54, Opus 21/54, GPT 19/54. GPT made fewer wrong guesses than Gemini by leaving \\\\\\~20 unnamed, which somehow makes it even funnier that it's super shy when reading and then YOLO-bricks a throttle when writing.\n\nDecent for cold static code review if you double-check everything. Terrible return on 47M tokens if you actually need it to execute. \n\nAnyone getting better results on 6.3 astra outside basic web CRUD?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj30y7/burned_474m_tokens_on_gpt63astra_today/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Ran gpt-6.3-astra on Codex CLI 0.177.1 all morning on real production work using persistent, max, and xhigh effort. 47.4M tokens and 360 tool calls total. Quick breakdown of what actually happened:\n\n1. Embedded firmware edit (max effort, 19.1M tokens, 144 tool calls)    \nAsked it to disable an auxiliary valve routine on a 1MB automotive ECU binary without external docs. It proudly dropped the edit",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 30,
+            "source_quality": 0.6,
+            "local_rank_score": 0.33299999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "20 AI Then Supabase RLS Logins",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "20 AI Then Supabase RLS Logins",
+        "seed_score": 10.6066,
+        "summary": "I run ops at a 20 person staffing agency. I want to build a candidate tracker that recruiters and a few clients can log into.\n\nI tried a couple of AI builders and the front end part was fun. Then I read that a Supabase service\\_role key skips RLS if it ends up in client code. Of course, I got scared off and I can't fix that kind of thing myself.\n\nSo far, what I need from the backend:\n\n* Logins for",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R16",
+            "source": "reddit",
+            "title": "Not a dev, so what's the best vibe coding platform with a secure backend?",
+            "body": "Not a dev, so what's the best vibe coding platform with a secure backend?\nI run ops at a 20 person staffing agency. I want to build a candidate tracker that recruiters and a few clients can log into.\n\nI tried a couple of AI builders and the front end part was fun. Then I read that a Supabase service\\_role key skips RLS if it ends up in client code. Of course, I got scared off and I can't fix that kind of thing myself.\n\nSo far, what I need from the backend:\n\n* Logins for staff and clients\n* Clients see their own candidates and nothing else\n* Hosting I don't have to manage\n\nWhich platforms handle this by default?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yi4348/not_a_dev_so_whats_the_best_vibe_coding_platform/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-11",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I run ops at a 20 person staffing agency. I want to build a candidate tracker that recruiters and a few clients can log into.\n\nI tried a couple of AI builders and the front end part was fun. Then I read that a Supabase service\\_role key skips RLS if it ends up in client code. Of course, I got scared off and I can't fix that kind of thing myself.\n\nSo far, what I need from the backend:\n\n* Logins for",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 17,
+            "source_quality": 0.6,
+            "local_rank_score": 0.30200000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Beware the reaper",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Beware the reaper",
+        "seed_score": 10.5,
+        "summary": "I spent about \\~6 hours in UE5 delegating and hyping up Claude as he bum rushed through what would take me about a week to take care of. Every single thing apart from the 3D Assets was generated using VS Claude. It is disgusting, it is scary, it is unfortunate.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R35",
+            "source": "reddit",
+            "title": "Beware the reaper.",
+            "body": "Beware the reaper.\nI spent about \\~6 hours in UE5 delegating and hyping up Claude as he bum rushed through what would take me about a week to take care of. Every single thing apart from the 3D Assets was generated using VS Claude. It is disgusting, it is scary, it is unfortunate.",
+            "url": "https://www.reddit.com/r/singularity/comments/1yj7p1i/beware_the_reaper/",
+            "container": "singularity",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I spent about \\~6 hours in UE5 delegating and hyping up Claude as he bum rushed through what would take me about a week to take care of. Every single thing apart from the 3D Assets was generated using VS Claude. It is disgusting, it is scary, it is unfortunate.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 8,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2785
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Claude API",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "Claude API",
+        "seed_score": 10.5,
+        "summary": "I pay for a Claude subscription. Right now I'm just testing my app, only me on my laptop. Later I'll use the real API for real users.\n\n  \nIs there a clean way to call Claude from my own code using my subscription, instead of paying for API tokens while I test?\n\n  \nNot building anything public yet, it's only me.\n\n  \nAnyone doing this? What are you using?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R3",
+            "source": "reddit",
+            "title": "Can I use my Claude subscription as an API while I'm testing?",
+            "body": "Can I use my Claude subscription as an API while I'm testing?\nI pay for a Claude subscription. Right now I'm just testing my app, only me on my laptop. Later I'll use the real API for real users.\n\n  \nIs there a clean way to call Claude from my own code using my subscription, instead of paying for API tokens while I test?\n\n  \nNot building anything public yet, it's only me.\n\n  \nAnyone doing this? What are you using?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj6v1s/can_i_use_my_claude_subscription_as_an_api_while/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I pay for a Claude subscription. Right now I'm just testing my app, only me on my laptop. Later I'll use the real API for real users.\n\n  \nIs there a clean way to call Claude from my own code using my subscription, instead of paying for API tokens while I test?\n\n  \nNot building anything public yet, it's only me.\n\n  \nAnyone doing this? What are you using?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 18,
+            "source_quality": 0.6,
+            "local_rank_score": 0.321
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Hands-free Claude ChatGPT API",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "Hands-free Claude ChatGPT API",
+        "seed_score": 9.0,
+        "summary": "I want to say a wake word and have Claude or ChatGPT voice mode start talking to me, even when my phone is locked. I'm already paying for both subscriptions, so I don't want to pay for an API on top. Has anyone gotten a setup like this working?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "Hands-free wake word for Claude or ChatGPT on my phone, no API?",
+            "body": "Hands-free wake word for Claude or ChatGPT on my phone, no API?\nI want to say a wake word and have Claude or ChatGPT voice mode start talking to me, even when my phone is locked. I'm already paying for both subscriptions, so I don't want to pay for an API on top. Has anyone gotten a setup like this working?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj39jb/handsfree_wake_word_for_claude_or_chatgpt_on_my/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I want to say a wake word and have Claude or ChatGPT voice mode start talking to me, even when my phone is locked. I'm already paying for both subscriptions, so I don't want to pay for an API on top. Has anyone gotten a setup like this working?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 18,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28850000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Codex Claude Code",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "Codex Claude Code",
+        "seed_score": 3.0,
+        "summary": "[removed]",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R4",
+            "source": "reddit",
+            "title": "Are tools like Codex and Claude Code becoming essential, or are we just burning more tokens?",
+            "body": "Are tools like Codex and Claude Code becoming essential, or are we just burning more tokens?\n[removed]",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj6dht/are_tools_like_codex_and_claude_code_becoming/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.22,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.22,
+            "freshness": 90,
+            "engagement_score": 5,
+            "source_quality": 0.6,
+            "local_rank_score": 0.373
+          }
+        ]
+      }
+    }
+  ]
+}

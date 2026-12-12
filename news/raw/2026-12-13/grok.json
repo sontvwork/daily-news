@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-13",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-13.json",
+ "fetched_at": "2026-12-12T23:55:30+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 7,
+  "posts": 7,
+  "ok": 7,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "OpenAI launches GPT-6.3 Astra with persistent mode in Codex",
+   "category": "model_infra",
+   "event_time": "2026-12-11T19:11:38Z",
+   "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "facts": [
+    "GPT-6.3 Astra is rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise users, and in the API as gpt-6.3-astra.",
+    "With GPT-6.3 Astra, persistent mode in Codex and the Responses API gives Astra more time to work on a single request, even for more than a day.",
+    "On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAI/status/2131479599213351401",
+     "official": true,
+     "author": "@OpenAI",
+     "check": "ok",
+     "created_at": "2026-12-11T20:01:52Z",
+     "text": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.\n\nIn the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
+     "likes": 2166,
+     "retweets": 73,
+     "replies": 44,
+     "views": 321058,
+     "reply_to": "@OpenAI"
+    },
+    {
+     "url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-11T19:14:53Z",
+     "text": "GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today.",
+     "likes": 11483,
+     "retweets": 1080,
+     "replies": 353,
+     "views": 2158038
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "GPT-6.3 Astra generally available in GitHub Copilot",
+   "category": "feature_update",
+   "event_time": "2026-12-11T00:00:00Z",
+   "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "facts": [
+    "GPT-6.3 Astra is now generally available in GitHub Copilot for Pro+, Max, Business, and Enterprise users.",
+    "In early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps.",
+    "In code review, it caught nearly twice as many real issues as GPT-6.1 Sol."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/github/status/2131552150849536035",
+     "official": true,
+     "author": "@github",
+     "check": "ok",
+     "created_at": "2026-12-12T00:50:09Z",
+     "text": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀\n\nIn early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GPT-6.1 Sol.\n\nTry it for agentic coding, long-running tasks, and terminal work. Now available in the Copilot app, CLI, and @code.\nhttps://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+     "likes": 613,
+     "retweets": 66,
+     "replies": 72,
+     "views": 76346
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "GitHub Copilot adds decision models in public preview",
+   "category": "feature_update",
+   "event_time": "2026-12-12T00:00:00Z",
+   "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "facts": [
+    "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.",
+    "Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass.",
+    "In the Copilot SDK, use the decisions.ask RPC to ask up to 32 structured questions over shared context in one request."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Khaled865412521/status/2131876983181124075",
+     "official": false,
+     "author": "@Khaled865412521",
+     "check": "ok",
+     "created_at": "2026-12-12T22:20:55Z",
+     "text": "GitHub Copilot can now answer your agent's yes/no calls without a full chat turn.\n\nDecision models are in public preview on every Copilot plan. One shared context in, yes/no, multiple-choice or score answers out, each with a probability, in one pass.\n\n• SDK: one call asks up to 32 questions\n• Headless: pipe context into copilot -p with --decision, get text or JSONL\n\nWhich routing call in your agent would you move to this first?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 5
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "DeepSeek Harness 0.3.0-rc.1 adds IM plugins and code review page",
+   "category": "tool_launch",
+   "event_time": "2026-12-12T00:00:00Z",
+   "primary_url": "https://github.com/deepseek-ai/deepseek-harness/tags",
+   "facts": [
+    "DeepSeek Harness 0.3.0-rc.1 is the first release candidate of the 0.3.0 series.",
+    "A new code review page gathers related pull requests in one place for agent collaboration.",
+    "An experimental IM plugin supports starting tasks through bots in QQ, Telegram, Feishu and Lark chats."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/2logics/status/2131868318659145915",
+     "official": false,
+     "author": "@2logics",
+     "check": "ok",
+     "created_at": "2026-12-12T21:46:30Z",
+     "text": "Want to hand your AI agent a task straight from a Telegram group chat? DeepSeek's open-source agent app just got that, plus a full code review page.\n\nDeepSeek (@deepseek_ai) said on Saturday that it has released DeepSeek Harness 0.3.0-rc.1, the first release candidate of the 0.3.0 series of its plugin-based agent app, which has nearly 294,000 stars on GitHub.\n\nKey details:\n• A new code review page gathers your related pull requests in one place, where you can open a conversation with the agent to review them\n• New MCP and CLI connector management adds official connectors for Linear, Notion, Feishu, DingTalk and more, and can import MCP servers from Codex and Claude Code\n• An experimental IM plugin lets you start tasks and exchange messages with the agent through bots in QQ, Telegram, Feishu and Lark chats\n• Other additions include web remote connections with QR codes and device pairing, importing chats from your DeepSeek account, and an experimental side-conversation command, /side\n\nWhy it matters: Agent apps are turning into full workspaces that sit inside the tools teams already use. DeepSeek's \"everything is a plugin\" approach lets developers extend Harness however they like, from chat apps to code review. #DeepSeek #AI\n\nSources: DeepSeek Harness release notes on GitHub (Dec 12, 2026)\nImage: DeepSeek",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 43
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Developers share Claude Code multi-model advisor workflows",
+   "category": "discussion",
+   "event_time": "2026-12-12T21:54:58Z",
+   "primary_url": "https://code.claude.com/docs/en/advisor",
+   "facts": [
+    "You can set the advisor model with the /advisor command, advisorModel setting, or --advisor flag.",
+    "Sonnet main with Opus advisor is a common pairing where Sonnet handles routine work and escalates key decisions."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/xsmryze/status/2131870450107973841",
+     "official": false,
+     "author": "@xsmryze",
+     "check": "ok",
+     "created_at": "2026-12-12T21:54:58Z",
+     "text": "THIS IS ACTUAL F*CKING GOLD\n\nAnthropic just shared one of the best tricks for Claude Code.\n\nThe idea: run Sonnet, Haiku and Opus 5.5 together, each one doing only the job it's best at.\n\nOpus-level judgment on every big call, without paying Opus rates for every routine turn.\n\nYou just launch Claude Code like this:\n\nclaude --model sonnet --advisor opus\n\nhere's the split:\n\n→ Sonnet 5.5 runs the session and writes the code\n→ Haiku 5.5 explores files and docs in parallel\n→ Opus 5.5 stays on call as advisor for the big calls\n→ you stop spending Opus on work that doesn't need it\n\nOpus only steps in at three moments:\n\n→ before a plan locks\n→ when the same error shows up twice\n→ before calling it done\n\nSonnet builds. Haiku explores. Opus reviews.\n\nJEV engineering is the same move one layer down: the forks that need no thinker (which file, which tool, retry or stop) go to JEV in milliseconds, and the big models only see the ones that split\n\nthe full tree\n> Sonnet 5.5 runs the main session and edits code\n> search maps the repo on Haiku 5.5\n> grep finds call sites on Haiku 5.5\n> docs pulls the API reference on Haiku 5.5\n> Opus 5.5 on call as advisor, reads the whole transcript when consulted\n> JEV routes micro-forks in milliseconds\n\npaste the tree and this prompt into Claude Code ↓\n\n\"Rebuild my Claude Code setup around this tree:\n1. Run the main session on Sonnet 5.5 with Opus 5.5 as advisor.\n2. Create three read-only Haiku 5.5 subagents: search (maps the repo), grep (finds call sites), docs (pulls the API reference).\n3. Add one rule to CLAUDE.md: consult the advisor before locking a plan, after the same error twice, and before calling a task done.\n4. Route fast deterministic forks (tool choice, path selection, retries) through JEV.\nShow me every change as a diff first. No edits until I say go.\"\n\n↳http://code.claude.com/docs/en/advisor\n\nsave it, you'll use this every single day",
+     "likes": 33,
+     "retweets": 1,
+     "replies": 4,
+     "views": 2688,
+     "quote": {
+      "author": "@N01ennn",
+      "text": "people still don't f*cking get this\n\ni didn't give my AI employee a task. i gave him a security engineer's job\n\n40 minutes later: 5 pull requests, a threat model, and one word i didn't expect. \"safer\", not \"safe\"\n\n0 merged. the button is mine https://x.com/i/article/2131509050340777984"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Qwen Code v0.29.10 released with Web Shell PR prioritization",
+   "category": "feature_update",
+   "event_time": "2026-12-12T05:17:00Z",
+   "primary_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+   "facts": [
+    "Web Shell now lists active pull requests before merged or closed ones and promotes the newest active PR in summary badges.",
+    "Workspace extension declarations can now include non-sensitive defaults, applied on first load and kept on reinstall."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Community reports GPT-6.3 Astra performance on coding tasks",
+   "category": "discussion",
+   "event_time": "2026-12-12T22:24:15Z",
+   "primary_url": null,
+   "facts": [
+    "Users report using GPT-6.3 Astra for coding and design work after its release."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ItsDupinder/status/2131877821333315636",
+     "official": false,
+     "author": "@ItsDupinder",
+     "check": "ok",
+     "created_at": "2026-12-12T22:24:15Z",
+     "text": "I was stuck on the work and rest logic in Shiftline, my app for transport operators.\n\nI tried GPT-6.3 Astra and 90 minutes later it was working. Wooowww. Easily one of the best coding models I’ve used.\n\nYou smashed it @OpenAI @sama @thsottiaux @gdb @OpenAIDevs 🙌",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 17
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

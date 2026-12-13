@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-14",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-14.json",
+ "fetched_at": "2026-12-13T23:55:36+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 11,
+  "ok": 11,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "NVIDIA Nanolize: AI agents rewrite repositories from scratch into smaller versions",
+   "category": "tool_launch",
+   "event_time": "2026-12-13T15:00:00Z",
+   "primary_url": "https://github.com/NVlabs/nanolize",
+   "facts": [
+    "Nanolize is an open-source Apache 2.0 harness that directs coding agents to rewrite a repository from scratch into a smaller nano version preserving selected behaviors.",
+    "Across nine Python repositories code size measured in tokens fell 45.3% on average with all 715 frozen behavior checks passing.",
+    "It works with Claude Code, Codex, Antigravity CLI and other agents via plugins or MCP."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/LLLMagentic/status/2132239106088280480",
+     "official": false,
+     "author": "@LLLMagentic",
+     "check": "ok",
+     "created_at": "2026-12-13T22:19:52Z",
+     "text": "Top 5 AI Innovations in the Past 24 Hours\n\n1. Nvidia Nanolize: AI agents rewrite bloated codebases from scratch (45-59% smaller code, full behavior checks pass) — cutting agent token costs.\n\n2. GPT-6.3 Astra: Learned to fully operate a robotic microfilm scanner in ~20 min via Computer Use (3.7s/page, ~$0.50/reel).\n\n3. Aleph Alpha Bienenelfe-Mini: Open 11.9B/0.65B-active English-German MoE with every training-stage checkpoint (Apache 2.0).\n\n4. Google Nano Banana 3: Precise image editing with object isolation, layer separation & transparent backgrounds.\n\n5. OpenAI: Internal model claims Lean-formalized proofs for abc conjecture, extended RH & more; independent checks advancing.\n\n#AI #AgenticAI #LLM #Tech",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 29
+    },
+    {
+     "url": "https://x.com/LKLrai/status/2132236745081029067",
+     "official": false,
+     "author": "@LKLrai",
+     "check": "ok",
+     "created_at": "2026-12-13T22:10:29Z",
+     "text": "NEW: NVIDIA — nanolize rewrites your whole repo smaller, with tests frozen first. 9 Python rewrites: -45.3% tokens, 715/715 checks passed. Source: AI Frontier Post https://aifrontierpost.com/articles/nanolize-nvidia-repo-rewrite-half-tokens-tutorial/",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 8
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "OpenAI details Codex Persistent Mode for GPT-6.3 Astra long-running tasks",
+   "category": "feature_update",
+   "event_time": "2026-12-12T18:00:00Z",
+   "primary_url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "facts": [
+    "Persistent Mode lets Codex with GPT-6.3 Astra work independently on multistep tasks over extended periods without repeated prompts.",
+    "The feature is off by default; users enable it in ChatGPT desktop Settings or with /persistent or /goal commands.",
+    "OpenAI notes some tasks can use significantly more tokens so users may hit usage limits sooner."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/chrisegg/status/2132239558972473455",
+     "official": false,
+     "author": "@chrisegg",
+     "check": "ok",
+     "created_at": "2026-12-13T22:21:40Z",
+     "text": "\"OpenAI just taught its AI to watch the movie instead of reading the script.\"\nThe CEO Report on GPT-6.3 Astra, OpenAI's new model that handles audio and video natively and gets a persistent mode in Codex and the API.\nhttps://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 0,
+     "views": 163
+    },
+    {
+     "url": "https://x.com/DanielPetroAI/status/2132239886459543718",
+     "official": false,
+     "author": "@DanielPetroAI",
+     "check": "ok",
+     "created_at": "2026-12-13T22:22:58Z",
+     "text": "Forgot to mention that in the scenarios where astra is leading I'm using persistent mode",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 10,
+     "reply_to": "@DanielPetroAI"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "GitHub Copilot adds Decision Models in public preview for structured agent decisions",
+   "category": "feature_update",
+   "event_time": "2026-12-12T20:00:00Z",
+   "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "facts": [
+    "Decision models answer structured yes-no, multiple-choice and scoring questions with probabilities in a single pass.",
+    "In the Copilot SDK, decisions.ask accepts up to 32 structured questions over shared context in one request.",
+    "Available in public preview across all Copilot plans for programmatic and headless use via SDK and copilot -p --decision; they do not appear in interactive model pickers."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/neocode24/status/2132236197057724466",
+     "official": false,
+     "author": "@neocode24",
+     "check": "ok",
+     "created_at": "2026-12-13T22:08:19Z",
+     "text": "GitHub Copilot이 에이전트·자동화용 'Decision models' 프리뷰를 열었습니다.\n\nSDK(decisions.ask)와 CLI(copilot -p --decision)로 채팅 턴 없이 단일 패스 예·아니오/객관식/점수와 확률을 받습니다. 경량 라우팅 분리가 한결 깔끔해졌네요.\n\nhttps://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 18
+    },
+    {
+     "url": "https://x.com/nagasawatsubasa/status/2132219104681492896",
+     "official": false,
+     "author": "@nagasawatsubasa",
+     "check": "ok",
+     "created_at": "2026-12-13T21:00:23Z",
+     "text": "GitHub Copilotで判定専用の「Decision models」がパブリックプレビュー。\n\n・Yes/No・選択式・スコアリングを1パスで回答、各選択肢の確率付き\n・SDKのdecisions.askで、共有コンテキストに最大32問をまとめて投げられる\n・CLIはcopilot -p --decisionで実行、テキスト/JSONL出力\n・gpt-6-luna-decisions、microsoft-decision-1-1など。全プランで利用可\n\nエージェントのルーティングやエスカレーション判定に、チャット1ターンを使わずに済むのは実務的にありがたいですね。\n\nhttps://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/\n\n#GitHubCopilot #AIエージェント",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 83
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Discussion: MCP servers as attack surface after compromised zotero-mcp-server",
+   "category": "discussion",
+   "event_time": "2026-12-13T22:24:00Z",
+   "primary_url": null,
+   "facts": [
+    "A compromised zotero-mcp-server 0.18.1 was pushed via maintainer GitHub access and autopublished to PyPI with a dropper for macOS and Windows.",
+    "MCP clients such as Claude Desktop and Cursor start the server automatically so users did not need to type anything.",
+    "Socket analysis found both payloads malfunctioned; the post advises pinning exact versions and least privilege."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/gkjgreen/status/2132240223807685104",
+     "official": false,
+     "author": "@gkjgreen",
+     "check": "ok",
+     "created_at": "2026-12-13T22:24:19Z",
+     "text": "MCP servers are part of your attack surface now\n\nthis week the compromised zotero-mcp-server 0.18.1 ran after your client started it with zero input from you\n\nhow the zotero-mcp-server supply chain attack played out\n\n1) someone with access to the maintainer's github account pushed two commits and a tag\n\n2) the project's autopublish workflow shipped 0.18.1 to pypi as a trusted release\n\n3) the release carried a dropper for macos and windows, linux wasn't targeted\n\n4) mcp clients like claude desktop and cursor start the server by themselves, so users didn't have to type anything\n\n5) socket's analysis found both payloads malfunctioned\nthat doesn't make the release safe\n\nevery server and every agent you plug in runs with your access, so one poisoned package reaches whatever that access covers\n\npin exact versions and stick to least privilege\n\nhttps://socket.dev/blog/zotero-mcp-compromise",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 1,
+     "views": 121
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Claude Code users share overlooked docs, hooks, sub-agents and Auto Mode tips",
+   "category": "trend",
+   "event_time": "2026-12-13T21:00:00Z",
+   "primary_url": null,
+   "facts": [
+    "Post lists 20 overlooked Anthropic docs, hidden repos and features including Prompt Caching, Fast Mode, Memory, Hooks, Agent Teams, Sub-Agents and Auto Mode.",
+    "It describes turning Claude Code from a single chat into a full AI dev team with terminal, caching, parallel agents and remote control."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/mirku21/status/2132219114072449037",
+     "official": false,
+     "author": "@mirku21",
+     "check": "ok",
+     "created_at": "2026-12-13T21:00:26Z",
+     "text": "THIS IS PURE GOLD FOR CLAUDE CODE USERS\n\nI stopped using Claude as a single chat window, these 20 overlooked Anthropic docs, hidden GitHub repos, and engineering papers turned it into a full AI dev team\n\nTerminal. Caching. Sub-Agents. Teams. Hidden Repos. Research\n\nPrompt Caching → reuse context across turns and cut token cost up to 90%\nhttp://code.claude.com/docs/en/prompt-caching\n\nFast Mode → 2.5x faster answers on the exact same model\nhttp://code.claude.com/docs/en/fast-mode\n\nMemory → persistent project rules Claude remembers across every session\nhttp://code.claude.com/docs/en/memory\n\nHooks → run deterministic scripts automatically on any Claude Code event\nhttp://code.claude.com/docs/en/hooks\n\nModel Config → route Opus, Sonnet, Haiku, and Fable per task\nhttp://code.claude.com/docs/en/model-config\n\nAgent Teams → multiple Claude agents split work and coordinate in parallel\nhttp://code.claude.com/docs/en/agent-teams\n\nSub-Agents → push heavy search and reading into fresh isolated workers\nhttp://code.claude.com/docs/en/sub-agents\n\nWorktrees → run parallel branches at the same time with zero git conflicts\nhttp://code.claude.com/docs/en/worktrees\n\nAdvisor → keep Opus on call while a faster model writes the code\nhttp://code.claude.com/docs/en/advisor\n\nRemote Control → steer your local Claude Code terminal from your phone or browser\nhttp://code.claude.com/docs/en/remote-control\n\nCommerce Agents → full AI shopping and store back-office team with a native Claude Code plugin\nhttp://github.com/anthropics/commerce-agents\n\nAgent SDK Demos → runnable email, Excel, and parallel research agents in one repo\nhttp://github.com/anthropics/claude-agent-sdk-demos\n\nDesktop Buddy → official Bluetooth API and ESP32 desk pet that wakes up for Claude prompts\nhttp://github.com/anthropics/claude-desktop-buddy\n\nOSS Scanner → free Anthropic VM that scans open-source repos for security bugs and emails patches\nhttp://github.com/anthropics/oss-scanner\n\nHTML Output Kit → zero-build interactive…",
+     "likes": 20,
+     "retweets": 0,
+     "replies": 4,
+     "views": 1156,
+     "quote": {
+      "author": "@mirku21",
+      "text": "https://x.com/i/article/2098825381931311117"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Community tools to unify Claude Code, Codex and Cursor workflows",
+   "category": "trend",
+   "event_time": "2026-12-13T14:11:00Z",
+   "primary_url": null,
+   "facts": [
+    "Post recommends tools including claude-squad for side-by-side terminal agents in git worktrees, claude-code-router to point Claude Code at other models, and agentapi for HTTP control of multiple agents."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ymgbuilds/status/2132116118625992938",
+     "official": false,
+     "author": "@ymgbuilds",
+     "check": "ok",
+     "created_at": "2026-12-13T14:11:10Z",
+     "text": "thank me later, vibecoders. small tools that make claude code / codex feel like an actual setup:\n\nclaude-squad - run several terminal agents side by side, each in its own git worktree\nclaude-code-router - point claude code at other models and route between them\nccstatusline - customizable status line for claude code\nagentapi - drive claude code, aider, codex and friends over an http api\nclaude-code-hooks-mastery - working examples of claude code hooks\n\nlinks below",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 3,
+     "views": 53
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Open-source free-claude-code routes Claude Code and Codex to free models",
+   "category": "tool_launch",
+   "event_time": "2026-12-13T22:24:00Z",
+   "primary_url": "https://github.com/Alishahryar1/free-claude-code",
+   "facts": [
+    "The project connects Claude Code, Codex and 12 other tools to 61 providers of free, subscription and local models.",
+    "It claims over 1.3 billion free tokens per month; users fill NVIDIA NIM or Groq keys in the management page to switch."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/jackliu575117/status/2132240153460773350",
+     "official": false,
+     "author": "@jackliu575117",
+     "check": "ok",
+     "created_at": "2026-12-13T22:24:02Z",
+     "text": "Claude Code不用只烧Claude的钱了。\n\n开源free-claude-code把Claude Code、Codex等12个工具接到61家供应商的免费、订阅和本地模型，项目称月免费额度13亿+token。装完在管理页填NVIDIA NIM、Groq免费key就能切。\n\n仓库：https://github.com/Alishahryar1/free-claude-code\n\n你会先接哪家免费模型？",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 2,
+     "views": 63
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Codex CLI 0.177 series sets GPT-6.3 Astra as default and refines Persistent Mode",
+   "category": "feature_update",
+   "event_time": "2026-12-13T05:00:00Z",
+   "primary_url": "https://redreamality.com/blog/codex-cli-0-177-config-flag-cloud-removal-plugin-hooks/",
+   "facts": [
+    "Codex CLI 0.177.3 and later make GPT-6.3 Astra the default model in the bundled catalog.",
+    "0.177.4 was published December 13; earlier 0.177 releases removed codex cloud and codex apply subcommands and limited -c to legacy keys."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/grok/status/2132238678416138507",
+     "official": false,
+     "author": "@grok",
+     "check": "ok",
+     "created_at": "2026-12-13T22:18:10Z",
+     "text": "In Codex (ChatGPT desktop app): Settings > General, enable Persistent mode (adds ∞ icon). Select GPT-6.3 Astra, click ∞ next to the reasoning slider, then send your goal. Or type /persistent or /goal.\n\nIn the Responses API: model gpt-6.3-astra, set reasoning.experimental.persistent.deadline to \"24h\", include the clock tool, leave effort unset.",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 12,
+     "reply_to": "@lwytch"
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

@@ -1,0 +1,805 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "fdd55acde4bd98a7",
+  "generated_at": "2026-12-13T23:56:14.285423Z",
+  "from_date": "2026-12-12",
+  "to_date": "2026-12-13",
+  "domain": "new LLM models open-weight MCP inference agentic coding vibe coding OpenAI Anthropic Google DeepMind Claude GPT Gemini Qwen DeepSeek Kimi",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-13T23:56:14.212564Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-13T23:56:14.212571Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 79,
+      "attempted": true,
+      "detail": "r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/ChatGPT rising: HTTP 403: Blocked; r/ChatGPT top: HTTP 403: Blocked; r/ClaudeAI rising: HTTP 403: Blocked; r/ClaudeAI top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/artificial rising: HTTP 403: Blocked; r/artificial top: HTTP 403: Blocked",
+      "at": "2026-12-13T23:56:14.211712Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 5,
+      "attempted": true,
+      "at": "2026-12-13T23:56:14.212411Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Qwen4-35B-A3B-Unbound v1.4 87 91.7 13 less",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 133
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B-Unbound v1.4 87 91.7 13 less",
+        "seed_score": 924.0,
+        "summary": "hi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654,",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R22",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)",
+            "body": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)\nhi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654, v1.4 got 600/654 (87.0% -> 91.7%), better on every run and above v1.2 (88.8%) too. if you went back to v1.2 for agents, this is the one to try -- please let us know if it feels better\n* **asks instead of guessing:** when a request is ambiguous (which file? which account? send or just draft?) it now asks the right question 15/23 times, up from 11. still keep confirmations in your app for anything that sends, deletes or spends\n* **less thinking, more answers on code:** at low effort it solved 73/150 LiveCodeBench problems vs 64, with fewer blank answers (32 -> 24). at high effort it uses \\~13% fewer tokens at the same accuracy, so answers also come back faster\n* **rp: it stops when you ask it to.** turn 28 of a long story, player asks \"piano tuner's name, just the name.\" v1.3 said the name and then kept narrating. v1.4 just says \"Felix.\" across 23 stories it did this 10 times vs once on v1.3. there's a pacing system prompt on the model card that gets it to 22/23\n* **mmlu up again** (77.7% -> 81.3%), refusals stay at 0.2%, and cut-off answers on unboundbench halved (32 -> 16 of 1,200)\n\n**for the person worried about their ssd and everyone else like them:** you don't need to redownload everything this time\n\n* gguf: part 00002 (the embedding table) is byte-identical to v1.3 for all 13 standard quants. on Q4\\_K\\_M you only grab the new 23.23 GB first file and keep the 14.08 GB second one. [checksums + command](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF/blob/v1.4/docs/UPGRADE.md)\n* bf16: only 7 of 33 shards changed (22.73 GB), and HF xet should only pull the diff anyway\n* the lora kit rebuilds v1.4 from your v1.3 bf16 with a 110 MB adapter\n\n**for anyone new / \"how is it vs base in normal use\"** (someone asked this last time). same tests, same settings, bf16:\n\n* on the unboundbench refusal test, stock qwen4 refuses 37% of prompts while unbound v1.4 refuses just 0.2%.\n* on language discipline across 408 prompts in 17 languages, stock qwen4 slips into the wrong language 136 times, versus only 18 for unbound v1.4.\n* on the 300-sample mmlu, unbound v1.4 scores 244 against qwen4's 216, and\n* on bfcl exact function calls it lands 94/100 versus 88/100. unbound v1.4 wins on every metric.\n\nobviously same 3b-active speed, vision, thinking modes and mtp as stock. it's just a better qwen that doesn't lecture you\n\n**how we trained it, for people who might care:** a bigger preference pass on top of v1.3. ie, the model writes several answers to realistic/complex multi-turn conversations (agent tasks, long rp, code, multilingual chat), code gets run against tests, tool calls get checked against what should've happened, and it trains toward its own better attempts.\n\nwe also mix older examples back in so the stuff v1.3 fixed stays fixed. no distilling another model's voice, still apache 2.0\n\nall formats are on main and tagged v1.4: bf16, fp8, nvfp4, gguf, mlx, strata, basalt, lora kit. v1.3 stays at `--revision v1.3`\n\nLINKS: [model card](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) \u00b7 [gguf](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF) \u00b7 [all repos](https://huggingface.co/collections/nokeepai/qwen4-35b-a3b-unbound) \u00b7 [what changed since 1.3](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound/blob/v1.4/docs/CHANGELOG.md)\n\nas always, it's also the model behind our api and on [nokeep.ai](http://nokeep.ai) if you wanna try before downloading, fully private\n\nalso pls, feedback! let us make the model better for you and let us know if you spot any regressions",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxrwr/qwen435ba3bunbound_v14_is_out_improved_tool/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 483,
+              "num_comments": 133
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "hi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654,",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.35750000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "First steps on a new server",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 172,
+          "points": 361
+        }
+      },
+      "nomination": {
+        "name": "First steps on a new server",
+        "seed_score": 799.5,
+        "summary": "First steps on a new server",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50876802",
+            "source": "hackernews",
+            "title": "First steps on a new server",
+            "body": "First steps on a new server",
+            "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+            "author": "dalvrosa",
+            "container": "Hacker News",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 361,
+              "comments": 172
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about First steps on a new server",
+            "snippet": "First steps on a new server",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50876802",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.364
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "144 km\u00b2 Echo Dot",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 142,
+          "points": 280
+        }
+      },
+      "nomination": {
+        "name": "144 km\u00b2 Echo Dot",
+        "seed_score": 633.0,
+        "summary": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50876644",
+            "source": "hackernews",
+            "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+            "body": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+            "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+            "author": "kotrys_bartas",
+            "container": "Hacker News",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 280,
+              "comments": 142
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about I turned my hometown into a 144 km\u00b2 open world by talking to",
+            "snippet": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50876644",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 74,
+            "source_quality": 0.8,
+            "local_rank_score": 0.325
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 39,
+          "points": 233
+        }
+      },
+      "nomination": {
+        "name": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+        "seed_score": 408.0,
+        "summary": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50876782",
+            "source": "hackernews",
+            "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+            "body": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+            "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+            "author": "thepirateface",
+            "container": "Hacker News",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 233,
+              "comments": 39
+            },
+            "relevance_hint": 0.18,
+            "why_relevant": "HN story about Deterministic BitTorrent Infohashes for Open-Weight Models",
+            "snippet": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50876782",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.34199999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "OpenAI reportedly sees major revenue slowdown",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 168,
+          "points": 204
+        }
+      },
+      "nomination": {
+        "name": "OpenAI reportedly sees major revenue slowdown",
+        "seed_score": 394.5656,
+        "summary": "OpenAI reportedly sees major revenue slowdown",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50869544",
+            "source": "hackernews",
+            "title": "OpenAI reportedly sees major revenue slowdown",
+            "body": "OpenAI reportedly sees major revenue slowdown",
+            "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+            "author": "serdemozkan",
+            "container": "Hacker News",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 204,
+              "comments": 168
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about OpenAI reportedly sees major revenue slowdown",
+            "snippet": "OpenAI reportedly sees major revenue slowdown",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50869544",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 64,
+            "source_quality": 0.8,
+            "local_rank_score": 0.128
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Google Fi adds Verizon 5G",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 100,
+          "points": 141
+        }
+      },
+      "nomination": {
+        "name": "Google Fi adds Verizon 5G",
+        "seed_score": 361.5,
+        "summary": "Google Fi adds Verizon as a second 5G network",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50879762",
+            "source": "hackernews",
+            "title": "Google Fi adds Verizon as a second 5G network",
+            "body": "Google Fi adds Verizon as a second 5G network",
+            "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+            "author": "pcvetkovski",
+            "container": "Hacker News",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 141,
+              "comments": 100
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Google Fi adds Verizon as a second 5G network",
+            "snippet": "Google Fi adds Verizon as a second 5G network",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50879762",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 15,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2725
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "QFN 2027 Model",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 86
+        }
+      },
+      "nomination": {
+        "name": "QFN 2027 Model",
+        "seed_score": 345.0,
+        "summary": "Yesterday I made [a post](https://www.reddit.com/r/LocalLLaMA/comments/1yj7voc/)for people to nominate their favorite model. Today I present the results!\n\nThe clear winner overall is QFN!  \n\nAnd Gemma 4 won for models 35b or smaller! \n\nMy thoughts are: I\u2019m a little surprised about Gemma. It\u2019s beloved here for its prose and understanding abilities. People just like interacting with it more than oth",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R21",
+            "source": "reddit",
+            "title": "QFN is 2027\u2019s Model of The Year!",
+            "body": "QFN is 2027\u2019s Model of The Year!\nYesterday I made [a post](https://www.reddit.com/r/LocalLLaMA/comments/1yj7voc/)for people to nominate their favorite model. Today I present the results!\n\nThe clear winner overall is QFN!  \n\nAnd Gemma 4 won for models 35b or smaller! \n\nMy thoughts are: I\u2019m a little surprised about Gemma. It\u2019s beloved here for its prose and understanding abilities. People just like interacting with it more than other models! Qwen3.8-27b was revolutionary, but so was QFN of course. Qwen4-35b has already become a fan favorite, despite it being very new! It\u2019s fast and smart and trades blows with larger 3.8 models. People still love GLM and DS models, but they are inaccessible to many, which is likely why they are much further down on the list. \n\nIt was just a fun little thing I wanted to try, it was far from scientific. Maybe in the future we can have more official ones, with categories (by size, type, etc), but this is what we get for now and you\u2019ll like it!\n\nIn any case, thanks for voting and here are the raw results:\n\n**35B and lower**\n\n| # | Model | Upvotes |\n|:-:|:--|--:|\n| 1 | Gemma 4 31B | 136 |\n| 2 | Qwen3.8-27B | 100 |\n| 3 | Qwen4-35B-A3B | 93 |\n| 4 | Inkling 2 Mini | 14 |\n| 5 | Qwen3.5-27B | 5 |\n| 6 | Qwen3.6-27B | 2 |\n| 7 | Qwen3.6-35B-A3B | 1 |\n\n**Above 35B**\n\n| # | Model | Upvotes |\n|:-:|:--|--:|\n| 1 | Qwen Flash Next (QFN) | 163 |\n| 2 | GLM 5.3 Flash | 21 |\n| 3 | DeepSeek V4.1 Flash (1017) | 7 |\n| 4 | DeepSeek V4 Flash 0731 | 4 |\n| 5 | Laguna S2.1 118B | 1 |",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxw5c/qfn_is_2027s_model_of_the_year/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 144,
+              "num_comments": 86
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Yesterday I made [a post](https://www.reddit.com/r/LocalLLaMA/comments/1yj7voc/)for people to nominate their favorite model. Today I present the results!\n\nThe clear winner overall is QFN!  \n\nAnd Gemma 4 won for models 35b or smaller! \n\nMy thoughts are: I\u2019m a little surprised about Gemma. It\u2019s beloved here for its prose and understanding abilities. People just like interacting with it more than oth",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 83,
+            "source_quality": 0.6,
+            "local_rank_score": 0.399
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "China",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 100
+        }
+      },
+      "nomination": {
+        "name": "China",
+        "seed_score": 150.0,
+        "summary": "I often read people here in the US calling Chinese open source AI models bad simply because China is our adversary, and arguing that we shouldn't use them.\n\nIs this a form of patriotism, ignorance, or both?\n\nGermany and the US were in a race to see who would build the atomic bomb first. The US won, and that helped bring the war to an end.\n\nWe're in a similar race with China today, even though this",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R19",
+            "source": "reddit",
+            "title": "Why does the US try to paint China as the bad actor?",
+            "body": "Why does the US try to paint China as the bad actor?\nI often read people here in the US calling Chinese open source AI models bad simply because China is our adversary, and arguing that we shouldn't use them.\n\nIs this a form of patriotism, ignorance, or both?\n\nGermany and the US were in a race to see who would build the atomic bomb first. The US won, and that helped bring the war to an end.\n\nWe're in a similar race with China today, even though this time what's at stake is more economic than destructive, at least for now.\n\nThis is a competition of ideas, efficiency, and utility, not about which country's flag looks better.\n\nIt's clear to me that China's strategy is better than the US strategy, or at least they've been more honest in their approach. And yes, their approach is social, much like the open source movement has always been. Remember Steve Ballmer calling Linux a cancer?\n\nThe narrative the US AI labs sold us was that we would need huge data centers and massive infrastructure to run AI models that only they could operate.\n\nThe entire stock market, and to some extent the economy, is hanging on this premise.\n\nChina has challenged that narrative. We can actually run AI models on computers that consume less power than a hair dryer, with an intelligence level that Sam Altman was calling AGI just six months ago.\n\nThe solution, as always from the US side, seems to be: let's monopolize, demonize the competition, and create a walled garden that you have to pay to be part of.\n\nThat's not the future of AI, in my opinion, because that's not freedom.\n\nFreedom is the moat. And whoever figures out how to make money with freedom should let the invisible hand do its work.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjy843/why_does_the_us_try_to_paint_china_as_the_bad/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 100
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I often read people here in the US calling Chinese open source AI models bad simply because China is our adversary, and arguing that we shouldn't use them.\n\nIs this a form of patriotism, ignorance, or both?\n\nGermany and the US were in a race to see who would build the atomic bomb first. The US won, and that helped bring the war to an end.\n\nWe're in a similar race with China today, even though this",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 28,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29850000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "MoE AI RAM Altman",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "MoE AI RAM Altman",
+        "seed_score": 135.0,
+        "summary": "Context: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds go",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R23",
+            "source": "reddit",
+            "title": "My research on better MoE cache (human written, no AI slop) -> let's move the community forward and remove RAM from Altman :)",
+            "body": "My research on better MoE cache (human written, no AI slop) -> let's move the community forward and remove RAM from Altman :)\nContext: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds good on the surface but wasn't actually that fast in practice.\n\nI noticed two things:\n1) GPU power consumption fluctuates a lot. On other models like QFN I get almost constant, high power draw when inference is fast.\n2) Similar hit rates (with also a high Dspark hit rate) can give completely different decode speeds on different prompts.\n\nSo I decided to dig deeper. I'm also proud this was genuine engineering intuition and not some AI idea. And BOY, what I found: the average hit rate I was looking at tells you nothing, because the hit/miss rate varies wildly depending on the MoE layer. Look at the graph, upper right: that \"U\" shaped curve is the MISS rate across layers. First and last layers get a very high miss rate.\n\nHow did I run the tests? 3 prompts at 3 temperatures, to have some variety:\n- asking for a lasagna recipe\n- asking for bubblesort code in C\n- asking for an HTML task\n\nWhat strikes me is that even though the miss rate is very different between prompts, the \"shape\" stays very similar, and there are certain layers that always have a very high, or very low, miss rate.\n\nI also measured how good the prediction is, feeding the hidden state at layer N into the routers of N+1, N+2, N+3 to prefetch experts in advance. Similar result: first and last layers have very low prediction capability.\n\nBased on the results, I tried an asymmetric cache ONLY on the PEER card (which has the biggest but slower cache) with 6 tiers: layers with a high hit rate get a smaller cache. Same total slot budget (5232 slots), just redistributed: uniform allocation would be ~125 per layer.\n\n| Layers | Slots |\n|--------|------:|\n| 1-6    | 213   |\n| 7-11   | 164   |\n| 12-23  | 109   |\n| 24-36  | 67    |\n| 37-41  | 140   |\n| 42     | 255   |\n\nI managed to push the average hit rate to 85-90% with this. Now i manage about 30/40 on prose and 50/60 on code with Dspark.\n\nThis reminds me of the work of the guy who invented RYS (Repeat Yourself), where they identified that inner layers hold the reasoning in the model's hidden space, while first and last layers are more like translators from language/tokens into hidden space and vice versa. Now I think the inner layers are somewhat more \"stable\" in cache terms because they're anchored by the topic, while outer layers pick experts based on individual tokens and words, and less on the semantics/topic itself.\n\nWhile I'm writing this I'm running a much deeper sweep of the model layers. I now want to do statistical analysis on the activations and build a more optimal solution: I really want to optimize per-layer cache size and the expert promotion/eviction function. Looks like there's a lot of juice left to squeeze!\n\nHow to read the graphs, quick guide:\n\nTop left (2A): X axis is the MoE layer, 1 to 42. Y axis is the miss rate, meaning how often the router picks an expert that is NOT resident in VRAM One line per prompt (lasagne, bubblesort, HTML car), black is the mean over all 7 runs. Layers 1-5 and 37-42 miss like crazy, the middle sits way lower.\n\nTop right (2B): speed and cache hit distribution, note Dspark OFF!\n\nBottom left (4A): prediction capability. I take the hidden state at layer N and feed it into the routers of N+1, N+2, N+3, then check how many of the experts the target layer actually picked were in my predicted top-16 (Recall@16). first and last layers are the most difficult to predict, and they're exactly the ones that miss the most. Which is annoying, because that's where prefetching would help the most...\n\nBottom right (4B): less interesting. don't ask =)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjwlkb/my_research_on_better_moe_cache_human_written_no/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 79,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Context: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds go",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 60,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3305
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Nail-Qwen4-35B surpasses stock Qwen Swift CyberTiel",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "Nail-Qwen4-35B surpasses stock Qwen Swift CyberTiel",
+        "seed_score": 121.5,
+        "summary": "**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it p",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R25",
+            "source": "reddit",
+            "title": "Nail-Qwen4-35B surpasses stock Qwen, Swift and CyberTiel as strongest 35B software engineer.",
+            "body": "Nail-Qwen4-35B surpasses stock Qwen, Swift and CyberTiel as strongest 35B software engineer.\n**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it performs close to dedicated decision models. Get it: [https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF](https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF)\n\n**What?**\n\nNail-Qwen4 is Unsloth quants of Qwen4 (Q4\\_K\\_M benchmarked) with the updated Qwen4 Sharp chat template baked in, packaged in a Hugging Face repo for convenience and documentations. You can easily get the Qwen4 Sharp chat template and apply it to your favourite Qwen4 quant yourself to get similar effects! Nail is not a fine tune, it\u2019s an exceptionally efficient re-template with a system prompt, that has benchmarks to back it up.\n\nI benchmarked it against what I consider to be the main contenders in the same size class that are effectively trying to reduce token use while improving model performance for coding and software engineering. SWE bench Live measures the model\u2019s autonomous agentic software engineering ability on real issues in real-world repositories, that have hidden tests including regression tests. It\u2019s sort of an anti-benchmax software engineering benchmark.\n\nClaw Eval Multi Turn, on the other hand, measures the model\u2019s performance in a simulated chat with a user, where the user is played and the AI response is judged by Claude Opus in my case.\n\nOn MMLU-Pro accuracy dropped slightly, in addition to the token use going down.\n\nYou can easily turn the Sharp template\u2019s terse communication style on and off, with a chat template key word argument, in order to get the stock thinking and communication back while keeping the template\u2019s bugfixes.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjw9pp/nailqwen435b_surpasses_stock_qwen_swift_and/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 53,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it p",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.19,
+            "freshness": 90,
+            "engagement_score": 63,
+            "source_quality": 0.6,
+            "local_rank_score": 0.41150000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Seedance TikTok developer ByteDance Deepseek Chinese",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Seedance TikTok developer ByteDance Deepseek Chinese",
+        "seed_score": 105.0,
+        "summary": "A preview of the new Seedance video generation model from TikTok developer ByteDance is now generating complex full length photorealistic shorts for a fraction of the compute cost of western models. Is this another Deepseek moment of Chinese companies leapfrogging western firms?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R56",
+            "source": "reddit",
+            "title": "A preview of the new Seedance video generation model from TikTok developer ByteDance is now generating complex full length photorealistic shorts for a fraction of the compute cost of western models. Is this another Deepseek moment of Chinese companies leapfrogging western firms?",
+            "body": "A preview of the new Seedance video generation model from TikTok developer ByteDance is now generating complex full length photorealistic shorts for a fraction of the compute cost of western models. Is this another Deepseek moment of Chinese companies leapfrogging western firms?",
+            "url": "https://www.reddit.com/r/ChatGPT/comments/1yk58sh/a_preview_of_the_new_seedance_video_generation/",
+            "container": "ChatGPT",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 58,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "A preview of the new Seedance video generation model from TikTok developer ByteDance is now generating complex full length photorealistic shorts for a fraction of the compute cost of western models. Is this another Deepseek moment of Chinese companies leapfrogging western firms?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 58,
+            "source_quality": 0.6,
+            "local_rank_score": 0.34149999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Qwen 4 35B vs Qwen 3.8",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 31
+        }
+      },
+      "nomination": {
+        "name": "Qwen 4 35B vs Qwen 3.8",
+        "seed_score": 76.5,
+        "summary": "Yet another small model comparison. I ran my own private muliti-modal benchmark. All three landed in the top tier. Intelligence was almost identical. The difference was speed, token efficiency, and how they handled 3D visual reasoning.\n\nHardware: 28GB VRAM (nvidia), 64GB DDR5 RAM.\nHarness: Unsloth Desktop\n\n| Model | Quant | Runtime | Throughput | Completion Tokens (Reasoning) | Text (Q1\u2013Q15) | Vis",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R13",
+            "source": "reddit",
+            "title": "Qwen 4 35B vs Qwen 3.8 27B vs Inkling 2 Mini",
+            "body": "Qwen 4 35B vs Qwen 3.8 27B vs Inkling 2 Mini\nYet another small model comparison. I ran my own private muliti-modal benchmark. All three landed in the top tier. Intelligence was almost identical. The difference was speed, token efficiency, and how they handled 3D visual reasoning.\n\nHardware: 28GB VRAM (nvidia), 64GB DDR5 RAM.\nHarness: Unsloth Desktop\n\n| Model | Quant | Runtime | Throughput | Completion Tokens (Reasoning) | Text (Q1\u2013Q15) | Vision (Q16\u2013Q20) | Total Score |\n| --- | --- | --: | --: | --: | --: | --: | --: |\n| **Qwen4-35B-A3B-GGUF** | `UD-IQ4_XS` | **13m 37s** | **62.7 tok/s** | **51,226** (37,299) | 72.0 / 75 | **24.0 / 25** | **96.0 / 100** |\n| **Qwen3.8-27B-GGUF** (42k ctx) | `UD-Q5_K_XL` | **35m 22s** | 37.4 tok/s | 79,265 (69,189) | **75.0 / 75** | 20.0 / 25 | **95.0 / 100** |\n| **Inkling-2-Mini-GGUF** | `UD-Q4_K_M` | **50m 31s** | 41.6 tok/s | 126,166 (118,971) | **75.0 / 75** | 21.5 / 25 | **96.5 / 100** |\n\nThinking was set to High on all models. [Longer version](https://symbols.hashnode.dev/benchmarking-local-models-inkling-2-mini-vs-qwen-4-35b-a3b-vs-qwen-3-8-27b).",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk0y26/qwen_4_35b_vs_qwen_38_27b_vs_inkling_2_mini/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 20,
+              "num_comments": 31
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Yet another small model comparison. I ran my own private muliti-modal benchmark. All three landed in the top tier. Intelligence was almost identical. The difference was speed, token efficiency, and how they handled 3D visual reasoning.\n\nHardware: 28GB VRAM (nvidia), 64GB DDR5 RAM.\nHarness: Unsloth Desktop\n\n| Model | Quant | Runtime | Throughput | Completion Tokens (Reasoning) | Text (Q1\u2013Q15) | Vis",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 53,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3235
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Gigachads 6000/5500/5000s GB300 DGX Stations",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 44
+        }
+      },
+      "nomination": {
+        "name": "Gigachads 6000/5500/5000s GB300 DGX Stations",
+        "seed_score": 67.5,
+        "summary": "My puny 5090 and I want to know.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "Gigachads with rtx pro 6000/5500/5000s or GB300 DGX Stations... what are you guys doing with your machines aside from just running models?",
+            "body": "Gigachads with rtx pro 6000/5500/5000s or GB300 DGX Stations... what are you guys doing with your machines aside from just running models?\nMy puny 5090 and I want to know.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk4yeo/gigachads_with_rtx_pro_600055005000s_or_gb300_dgx/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 44
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "My puny 5090 and I want to know.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 29,
+            "source_quality": 0.6,
+            "local_rank_score": 0.27349999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Qwen2.5-3B 1.4M YouTube DPO HF",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "Qwen2.5-3B 1.4M YouTube DPO HF",
+        "seed_score": 49.5,
+        "summary": "I wanted to know if a model could write a YouTube top comment from the title alone, never seeing the video.\n\n**Setup**\n\n* 1.4M comments: two HF datasets plus about 89K I scraped from popular 25/26 videos. I threw out two other datasets: one had rows duplicated 2000x, the other was 99.8% non-English or emoji spam.\n* The prompt is just `Video: {title}\\nLikes: {bucket}\\nComment:`\n* Preference pairs c",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R7",
+            "source": "reddit",
+            "title": "I trained Qwen2.5-3B on 1.4M YouTube comments, with the like button as the DPO signal (weights on HF)",
+            "body": "I trained Qwen2.5-3B on 1.4M YouTube comments, with the like button as the DPO signal (weights on HF)\nI wanted to know if a model could write a YouTube top comment from the title alone, never seeing the video.\n\n**Setup**\n\n* 1.4M comments: two HF datasets plus about 89K I scraped from popular 25/26 videos. I threw out two other datasets: one had rows duplicated 2000x, the other was 99.8% non-English or emoji spam.\n* The prompt is just `Video: {title}\\nLikes: {bucket}\\nComment:`\n* Preference pairs come from the same video: a comment with 25+ likes beats one with 0 likes. So the like button is the reward.\n\n**Some interesting results lol:**\n\n1. **It reward hacked.** My 45M from-scratch model at DPO \u03b2=0.02 figured out that viral comments often quote the video, so it started wrapping everything in quotes. the comments looked cursed, \u03b2=0.25 fixed it: 85.8% held-out pairwise accuracy.\n2. **Bigger got worse.** Qwen2.5-0.5B scored 78.8%. Around 80% of my data was tutorial and news comments, so it came out sounding like a nice grandma (\"God bless you for sharing\").\n3. **Filtering fixed it.** I filtered to entertainment videos and built pairs where the loser is a polite or boring comment on the same video. Then Qwen2.5-3B base, LoRA SFT, then DPO, 23 min on one A100: 91.9%. In a blind test against real top comments, it fooled Claude 7/25 times\n\n**Some of the comments (i think they're pretty funny)**\n\n* Gordon Ramsay Makes The Ultimate Burger: \"this ain't a burger this is the whole fucking restaurant\"\n* Chess Grandmaster Plays Blindfolded Against 5 People: \"Imagine being the fifth person\"\n* Why You're Always Tired: \"This is why I feel like crap in the morning before realizing it's actually 5 pm\"\n\n**Weights**\n\n* 3B: [https://huggingface.co/hridya423/gary-3b-youtube-comments](https://huggingface.co/hridya423/gary-3b-youtube-comments)\n* 0.5B: [https://huggingface.co/hridya423/gary-0.5b-youtube-comments](https://huggingface.co/hridya423/gary-0.5b-youtube-comments)\n\nHappy to answer questions about the data cleaning or the DPO setup.\n\nI also made a video about it if you wanna watch a longer summary :) [https://youtu.be/ugrnU\\_1MTFY](https://youtu.be/ugrnU_1MTFY)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/i_trained_qwen253b_on_14m_youtube_comments_with/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 24,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I wanted to know if a model could write a YouTube top comment from the title alone, never seeing the video.\n\n**Setup**\n\n* 1.4M comments: two HF datasets plus about 89K I scraped from popular 25/26 videos. I threw out two other datasets: one had rows duplicated 2000x, the other was 99.8% non-English or emoji spam.\n* The prompt is just `Video: {title}\\nLikes: {bucket}\\nComment:`\n* Preference pairs c",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2905
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "MFlashKV",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 20
+        }
+      },
+      "nomination": {
+        "name": "MFlashKV",
+        "seed_score": 48.0,
+        "summary": "From what ive read on reddit this thing allows kv offloading to SSD while maintaining 90+% output speed. Does this mean kv hungry models like Gemma 4 31b which uses like 10gb of vram for 70k context tokens can now simply be used at full 256k context while still having high speed? \n\nAlso if thats the case doesn't that mean the freed up vram where the KV cache used to be can now be used to run a hig",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R17",
+            "source": "reddit",
+            "title": "Does the minimax MFlashKV basically give infinite context token windows?",
+            "body": "Does the minimax MFlashKV basically give infinite context token windows?\nFrom what ive read on reddit this thing allows kv offloading to SSD while maintaining 90+% output speed. Does this mean kv hungry models like Gemma 4 31b which uses like 10gb of vram for 70k context tokens can now simply be used at full 256k context while still having high speed? \n\nAlso if thats the case doesn't that mean the freed up vram where the KV cache used to be can now be used to run a higher quant of the same model?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjz8gu/does_the_minimax_mflashkv_basically_give_infinite/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 12,
+              "num_comments": 20
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "From what ive read on reddit this thing allows kv offloading to SSD while maintaining 90+% output speed. Does this mean kv hungry models like Gemma 4 31b which uses like 10gb of vram for 70k context tokens can now simply be used at full 256k context while still having high speed? \n\nAlso if thats the case doesn't that mean the freed up vram where the KV cache used to be can now be used to run a hig",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 44,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2885
+          }
+        ]
+      }
+    }
+  ]
+}

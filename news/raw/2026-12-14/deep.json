@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-14",
+ "runs": [
+  {
+   "started_at": "2026-12-13T23:57:37+00:00",
+   "seconds": 1.0,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 6,
+   "articles_ok": 5,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 2,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 401 HTTP Forbidden — wsj.com #cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}} Please enable JS and disable any ad blocker var…": 1
+   },
+   "summary": "5/6 bài gốc ok (0 bỏ qua), 2/2 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.0s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://github.com/NVlabs/nanolize",
+   "article": {
+    "url": "https://github.com/NVlabs/nanolize",
+    "status": "ok",
+    "title": "",
+    "chars": 8250,
+    "text": "## 💡 TLDR: Rewrite any repo into a nano one. Half the tokens, and preserve all (selected) behaviors.\nAgents write more of our code every day, and codebases bloat. Bloat is cognitive load. Agents pay for it in tokens, every time they read, edit or run the code. *nanolize* rewrites the code so that every one of those tasks costs less. Install *nanolize* once, name a repository, and the coding agent you already use does the rewrite.\n🎬 Watch the *nanolize* video on **[YouTube](https://youtu.be/xcmsp6PqqwI)**.\n## Quick Start\n### Installation\n*nanolize* needs Python 3.11+, Git, and a logged-in coding agent. Claude Code and Gemini runners also need `bwrap` (bubblewrap).\n1. Install the runtime and put `nanolize` on the `PATH` your agent starts with:\n```bash\nuv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git\nnanolize --version\n```\nWithout uv (pipx or standard venv)\n```bash\n# With pipx\npipx install git+https://github.com/NVlabs/nanolize.git\n# Or with standard venv\npython3 -m venv ~/.local/share/nanolize/venv\n~/.local/share/nanolize/venv/bin/pip install git+https://github.com/NVlabs/nanolize.git\nmkdir -p ~/.local/bin && ln -sf ~/.local/share/nanolize/venv/bin/nanolize ~/.local/bin/nanolize\n```\n2. Add the plugin to your agent (or start the MCP server directly with `nanolize serve` in any other MCP client):\n```bash\n# Claude Code\nclaude plugin marketplace add https://github.com/NVlabs/nanolize.git\nclaude plugin install nanolize@nanolize\n# Codex\ncodex plugin marketplace add https://github.com/NVlabs/nanolize.git\ncodex plugin add nanolize@nanolize\n# Gemini (Antigravity CLI)\nagy plugin install https://github.com/NVlabs/nanolize.git\n```\n### *nanolize* your repo in one line\nStart a conversation next to a clean Git checkout and invoke *nanolize*:\n```text\n/nanolize:nanolize path/to/repo # Claude Code\n$nanolize path/to/repo # Codex\n/nanolize path/to/repo # Gemini (Antigravity CLI)\n```\nA local page opens where you choose the capabilities to keep and press **Submit**. Append `scope=all unattended=on` to run end-to-end without interaction.\nRuns never touch your checkout or branch: all work stays in `nanolize-runs//` on separate branches, with no merges or uploads unless requested. Run `nanolize stop` to shut down leftover background processes.\n## Examples\nRepresentative repositories rewritten by *nanolize* across domains and languages. All 23 nano repositories are published under [`github.com/nanolize`](https://github.com/nanolize), with side-by-side demos on the [project page](https://nvlabs.github.io/nanolize/).\n| Repository | Nano | Area | Language | Tokens | Checks | Scope |\n|---|---|---|---|---:|---:|---|\n| [facebookresearch/detectron2](https://github.com/facebookresearch/detectron2) | [detectron2-nano](https://github.com/nanolize/detectron2-nano) | Object detection | Python | −36.0% | 222/222 | All |\n| [huggingface/accelerate](https://github.com/huggingface/accelerate) | [accelerate-nano](https://github.com/nanolize/accelerate-nano) | Distributed training | Python | −42.5% | 153/153 | All |\n| [NVlabs/LongLive](https://github.com/NVlabs/LongLive) | [longlive-nano](https://github.com/nanolize/longlive-nano) | Video generation | Python | −72.3% | 36/36 | Selected |\n| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | [llama.cpp-nano](https://github.com/nanolize/llama.cpp-nano) | LLM inference | C++ | −94.8% | 104/104 | Selected |\n| [facebook/react](https://github.com/facebook/react) | [react-nano](https://github.com/nanolize/react-nano) | Web UI | JavaScript | −85.6% | 52/52 | Selected |\n| [lz4/lz4](https://github.com/lz4/lz4) | [lz4-nano](https://github.com/nanolize/lz4-nano) | Compression | C | −60.7% | 31/31 | Selected |\n| [seanmonstar/httparse](https://github.com/seanmonstar/httparse) | [httparse-nano](https://github.com/nanolize/httparse-nano) | HTTP parsing | Rust | −45.7% | 22/22 | All |\n| [google/uuid](https://github.com/google/uuid) | [uuid-nano](https://github.com/nanolize/uuid-nano) | Identifiers | Go |…"
+   }
+  },
+  {
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "article": {
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "status": "ok",
+    "title": "",
+    "chars": 27942,
+    "text": "[](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE)\n[](https://www.python.org/downloads/)\n[](https://github.com/astral-sh/uv)\n[](https://github.com/pytest-dev/pytest)\n[](https://github.com/pyrefly-org/pyrefly)\n[](https://github.com/astral-sh/ruff)\n[](https://github.com/Delgan/loguru)\n[Quick Start](#quick-start) · [Providers](#choose-a-provider) · [Integrations](#integrations) · [API](#use-the-api-directly) · [Phone](#use-from-your-phone) · [Manage](#manage-your-installation)\nIndependent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.\n## Features\n- Route any supported harness to models from any supported provider.\n- 12 supported harnesses: [Claude Code](https://code.claude.com/docs/en/overview), [Codex](https://github.com/openai/codex), [Pi](https://github.com/earendil-works/pi), [OpenCode](https://github.com/anomalyco/opencode), [Cline](https://github.com/cline/cline), [Hermes](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [Grok Build](https://github.com/xai-org/grok-build), [Muse Code](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2/), [Aider](https://aider.chat/), [Antigravity CLI](https://antigravity.google/docs/getting-started/), or [VS Code Chat](https://code.visualstudio.com/).\n- Preserved native streaming, tool use, and interleaved thinking for maximum performance.\n- For Claude Code, route [Fable](https://www.anthropic.com/claude/fable), [Opus](https://www.anthropic.com/claude/opus), [Sonnet](https://www.anthropic.com/claude/sonnet), and [Haiku](https://www.anthropic.com/claude/haiku) to supported models.\n- Use any model through any of four APIs: [Anthropic Messages](https://platform.claude.com/docs/en/api/messages) (`/v1/messages`), [OpenAI Chat Completions](https://platform.openai.com/docs/api-reference/chat/create) (`/v1/chat/completions`), [OpenAI Responses](https://platform.openai.com/docs/api-reference/responses/create) (`/v1/responses`), or [Gemini](https://ai.google.dev/api/generate-content) (`generateContent`). See [Use The API Directly](#use-the-api-directly).\n- 61 supported providers, including free, paid, subscription, and local providers.\n- 1.3B+ free tokens per month.\n- FCC follows provider TOS and removes integrations if they stop being allowed.\n- Use through the terminal, desktop apps ([Codex App](https://learn.chatgpt.com/docs/app), [Claude Desktop](https://claude.ai/download), and [DeepSeek Desktop](https://github.com/deepseek-ai/deepseek-harness)), IDE extensions ([VS Code](https://code.visualstudio.com/) and [JetBrains](https://www.jetbrains.com/)), [your phone](#use-from-your-phone) ([Discord](https://discord.com/) and [Telegram](https://telegram.org/)), or your browser through native Code sessions.\n- Voice notes supported for Discord and Telegram using local [Whisper](https://github.com/openai/whisper) or [NVIDIA NIM](https://docs.nvidia.com/nim/speech/latest/asr/deploy-asr-models/whisper.html).\n- Up to 90% lower token usage using [RTK](https://github.com/rtk-ai/rtk) and [Headroom](https://github.com/headroomlabs-ai/headroom).\n- State-of-the-art reliability features so you can keep coding through provider outages:\n- Automatic retries.\n- Configurable rate limits.\n- Configurable concurrency control.\n- Automatic model/provider fallback.\n- Automatic multi-API key fallback.\nFree-tier availability and limits are controlled by each provider and may change.\nClaude Code running with FCC.\nA native Codex session in FCC's browser UI.\n## Quick Start\n### 1. Install\nmacOS/Linux:\n```bash\ncurl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh\n```\nWindows PowerShell:\n```powershell\n& ([scriptblock]::Create((irm \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.ps1\")))\n```\nWhen prompted, choose at least one coding agent and optionally enable…"
+   }
+  },
+  {
+   "url": "https://redreamality.com/blog/codex-cli-0-177-config-flag-cloud-removal-plugin-hooks/",
+   "article": {
+    "url": "https://redreamality.com/blog/codex-cli-0-177-config-flag-cloud-removal-plugin-hooks/",
+    "status": "ok",
+    "title": "Codex CLI 0.177 hands-on: -c only accepts legacy keys, codex cloud",
+    "chars": 23725,
+    "text": "Part of the series Agent Harness Updates · Part 8 of 8\nCodex CLI 0.177 hands-on: -c only accepts legacy keys, codex cloud and apply are gone, plugin hooks are trusted by content hash\nPublished on December 13, 2026 by Remy\nTags:\n#ai-agents\n#agent-harness\n#ai-coding\n#security\n#developer-tools\nShort answer: going from Codex CLI 0.174.0 to 0.177.4 (the latest stable release, published December 13, 2026, Beijing time), two changes are most likely to break your scripts.[1][2][3] First, -c / --config now only accepts a frozen list of legacy configuration keys. Anything outside the list fails with unknown configuration field and exit code 1. That includes tui.max_conversation_width, which 0.175 itself added, sandbox_permissions, which 0.174’s own help text used as an example, and every typo. 0.174 silently accepted all of these. Second, codex cloud and codex apply are removed. The old commands now fail with unrecognized subcommand, the exit code changes from 1 to 2, and you submit Cloud tasks with codex exec --cloud --env <ID> instead. Plugins can also declare hooks in plugin.json now. Trust is pinned to hashes of the declaration and of the whole plugin bundle, so a plugin update stops the hook from running while the tool call still goes ahead. The release-note line “approval requests now go directly to you by default” changes nothing for people on stable releases. Only people who used an alpha in early December need to check their old threads.\nYour situationWhat to do\nYou want to upgradenpm i -g @openai/[email protected]. codex --version should print codex-cli 0.177.4\nScripts pass -c model=…, -c approval_policy=… or -c sandbox_mode=…These still work because they are on the legacy list. Where a dedicated flag exists, switch to it: -m, -s, and -a in the TUI\nScripts pass a key that is not on the listThe whole command fails after the upgrade. Put the key in config.toml or in a [profiles.<name>] table and select it with -p <name>. Use --enable / --disable for features\nYou want to know which -c calls will failRun the exact commands from your scripts on 0.177.4. The failing one prints the key name, and no model request is sent\nCI calls codex cloud exec --env X \"…\"Change it to codex exec --cloud --env X \"…\", and add --json for machine-readable output. There is no replacement for --attempts or --branch\nYou use codex apply / codex a to pull Cloud diffs locallyThe CLI has no replacement command. Check whether your scripts treat exit code 1 as “not signed in”. It is now 2\nYou used a 0.175 or 0.176 alpha between December 2 and December 8Threads created then saved auto_review, and 0.177.4 keeps using automatic review when it resumes them. Pass -c 'approvals_reviewer=\"user\"' on resume to switch back\nYou rely on --approve-for-meSince 0.175 it applies only to the conversation you start with. Conversations opened with /new go back to Ask for approval\nYou installed a plugin that ships hooksReview it in the “Hooks need review” prompt at startup, or press t in /hooks. After every plugin update you have to trust it again, or the hook does not run\nWhat changed from 0.175 to 0.177\nThe previous issue covered 0.174.0. The stable releases since then are 0.175.0 (December 9, Beijing time), 0.176.0 (early December 11), 0.176.1, 0.177.0 (December 11), 0.177.1, 0.177.3 (December 12) and 0.177.4 (December 13). The release notes for 0.176.1, 0.177.1 and 0.177.4 are empty, and 0.177.3 only makes GPT-6.3 Astra the default model in the bundled catalog.[1][2][3][4] These are the changes that affect how the harness behaves:\n-c is deprecated and limited to legacy keys (#65357). The help text now reads “Deprecated. Override a legacy configuration key”. The key must be on a frozen list, and anything else is rejected without --strict-config.[5]\ncodex cloud and codex apply are removed (#65173), and codex exec --cloud is added (#65586).[6][7]\nPlugins can declare hooks (#65316). An Agent Plugin’s plugin.json can point at a hook file through extensions.com.openai.hooks, and…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50869544",
+   "hn_url": "https://news.ycombinator.com/item?id=50869544",
+   "hn": {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "points": 204,
+    "comments": 168
+   },
+   "comments": [
+    {
+     "author": "notlegaladvice",
+     "replies": 7,
+     "text": "One of the more interesting aspects of venture financing is that the higher the valuation you negotiate today, the more difficult you potentially make your next financing. A valuation that feels like a victory today can become a liability tomorrow. At some point, the business has to catch up to the valuation, rather than the other way around."
+    },
+    {
+     "author": "bobjordan",
+     "replies": 7,
+     "text": "I've been using an instance of a gpt-6.3-astra in ultra mode all day long to mine our historical project manufacturing and DFM/quote data and publish updated case studies. It's delivering some amazing results and it's only used 3% of my weekly budget today. Previously, astra in ultra mode would melt my budget so I hardly used it. Love this update, if I had to choose today, I'd cancel claude and keep this. For example it wrote this by itself with very little direction from me:…"
+    },
+    {
+     "author": "sumedh",
+     "replies": 13,
+     "text": "I am surprised Sam Altman dropped the ball on this one, he went through YC then President of YC. If anyone should know which products/features win consumers and which win enterprises, it's him.\nInstead, OpenAI poured focus into Sora which had great demos, but it fell apart when you actually used it.\nWhen claude code was becoming popular Openai were still showing demos of coding on the website, they just didnt understand the power of Claude Code.\nMerging Codex App and ChatGpt was a disaster. I…"
+    },
+    {
+     "author": "cgio",
+     "replies": 2,
+     "text": "Could it be that users are increasingly finding it possible that, whatever was worth using the tools for will be produced by the providers and their huge budgets anyway? I.e. why would mathematicians compete with oai or ant by using an outdated model with minuscule budgets?"
+    },
+    {
+     "author": "fizx",
+     "replies": 1,
+     "text": "6.2 was horrific. It was pedantic and lazy and evaled worse than 6.1 in almost all cases.\n6.3 is a breath of fresh air. It's able to one-shot my test prompts impressively, and is more token-efficient, to the point where 6.3-astra is only about 20% more expensive than 6.1-sol in cost-per-task."
+    }
+   ],
+   "article": {
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "status": "error",
+    "reason": "HTTP 401 HTTP Forbidden — wsj.com #cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}} Please enable JS and disable any ad blocker var…"
+   }
+  },
+  {
+   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "article": {
+    "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+    "status": "ok",
+    "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+    "chars": 5875,
+    "text": "Matthias Bastian\nView the LinkedIn Profile of Matthias Bastian\nDec 12, 2026\nAI in practice\nOpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts\nNano Banana prompted by THE DECODER\nKey Points\nOpenAI's documentation details Persistent Mode, introduced in Codex with GPT-6.3 Astra. It is designed to let Codex work independently on multistep tasks over extended periods without repeated prompts.\nThe feature is off by default. Users can turn it on in the ChatGPT desktop app's settings and select it via an infinity icon, or activate it with /persistent or /goal.\nThe mode targets multiphase projects such as app migrations, 3D visual work, or longer tasks that involve feedback along the way. OpenAI warns that some tasks can use significantly more tokens.\nOpenAI explains how Codex's Persistent Mode is designed to handle multistep tasks without waiting for a new prompt at every step.\nPersistent Mode, introduced with the new Astra 6.3 model, is designed to let Codex work toward a goal on its own for extended periods. If it spots room for improvement, it keeps iterating instead of waiting for more input. The downside, OpenAI says, is that some tasks can use significantly more tokens, so users may hit their usage limits sooner.\nThe feature is off by default. To enable it, turn it on under Settings > General in the ChatGPT desktop app. That adds an infinity icon (∞) to the model picker. In a chat, choose GPT-6.3 Astra, click the infinity icon next to the reasoning slider, and describe the result you want. The picker then shows \"Persistent,\" and reasoning effort stays fixed while the mode is active.\nAd\nAd\nCodex handles multistep projects and waits without using tokens\nThe mode is built for multiphase tasks that users don't want to kick off one step at a time. OpenAI points to converting a React Native app into two native apps: Kotlin for Android and Swift for iOS. Codex can use the existing app as a reference and migrate it feature by feature, the company says.\nThe previous /goal workflow relied on reminders between turns. In Persistent Mode, OpenAI says, Codex can act on feedback about one feature and resume the rest of the migration in the same run. On supported models, /persistent and /goal both activate Persistent Mode, so there's no separate goal to manage. The usual permissions and approvals still apply.\nAd\nWhen Persistent Mode isn't available, /goal starts Goal Mode in the ChatGPT desktop app, the Codex command-line interface (CLI), or the IDE extension. The goal itself serves as both the opening prompt and the criterion for when the work is done.\nIf the desired outcome isn't clear yet, the documentation recommends starting with /plan. ChatGPT asks questions, clarifies constraints, and drafts a goal with measurable success criteria. Users can then start the task with /goal.\nAd\nPersistent Mode can also keep a task open while Codex waits for input. Users specify what to check, how to respond to changes, and when to stop. Between checks, Codex pauses in the \"Resting\" state, which OpenAI says uses no model tokens. Token use resumes only when Codex checks for changes or acts on them.\nAd\nFor example, while users review a page in ChatGPT Space, Codex can check for new comments, make edits, reply in the threads, and wait for the next round of feedback without another prompt.\nCodex tackles visual work and lets users steer mid-run\nOpenAI says Persistent Mode also helps with visual work. For a 3D scene, users can describe what they want to see and leave the design decisions to Codex. If a new camera angle exposes an area that lacks detail, Codex can inspect the image, adjust the geometry or lighting, and render the scene again.\nTwo comparison clips show how Codex handled the same request: animate a proof involving the Navier-Stokes equations. Codex worked for about 25 minutes in Persistent Mode, compared with seven minutes in Ultra Mode.\nIn longer conversations, Persistent Mode is meant to keep Codex…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50869724",
+   "hn_url": "https://news.ycombinator.com/item?id=50869724",
+   "hn": {
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "points": 358,
+    "comments": 110
+   },
+   "comments": [
+    {
+     "author": "neonihil",
+     "replies": 6,
+     "text": "Good. HDCP needs to go anyways. It had ZERO effect on stopping piracy.\nThe only thing it achieved is a lot of frustration for paying customers who wanted to play content legally.\nFor example: Have you tried to use netflix in 4K on linux? It was impossible in 2021 when I tried."
+    },
+    {
+     "author": "jsmith99",
+     "replies": 0,
+     "text": "This is a third party news site, the original is https://news.ycombinator.com/item?id=50846306"
+    },
+    {
+     "author": "maxrev17",
+     "replies": 3,
+     "text": "This is quality. Their dilemma shows just how stupid this tech is imo."
+    },
+    {
+     "author": "OsrsNeedsf2P",
+     "replies": 0,
+     "text": "Shoutout Xusheng Li and Vector 35. I love everyone who helps the effort to let people own their media."
+    },
+    {
+     "author": "aftbit",
+     "replies": 1,
+     "text": "Are HDCP strippers still a thing? For a long time, it was common to throw an HDMI switch or splitter into the path to end up with a decrypted video stream suitable for capture with an Elgato or whatever.\nI haven't kept up with this world in a decade. Did they ever figure out how to deal with that reliably?"
+    }
+   ],
+   "article": {
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "status": "ok",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors | MLQ.ai",
+    "chars": 4315,
+    "text": "TECH\nAI AGENTS\nBINARY NINJA\nCYBERSECURITY\nDRM\nHDCP\nHDMI\nAI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\nDec 12, 2026\n·\n12:49 PM\n·\nBy MLQ.ai Newsroom · Edited by Peter Foy\n·\n2 min read\nKey points\nVector 35 researcher Xusheng Li used an AI agent to analyze 814 monitor firmware files covering 303 models from Samsung, LG, Asus, Gigabyte, and others, recovering 12 HDCP 2.x private keys.\nThe AI agent rooted a used OnePlus 7 Pro in about 5.5 hours to recover the shared 16-byte LC128 secret (later also found in 627 firmware files) and spent over 24 hours writing an HDCP 2.x receiver onto an AMD/Xilinx ZCU104 FPGA board.\nAll 12 keys passed verification and decrypted protected 4K HDMI streams including Netflix in Safari, leaving licensing body DCP with a dilemma because revoking the keys could break 4K playback on up to 303 retail monitor models.\nA security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other major brands, according to research published on the Binary Ninja blog [1][2].\nXusheng Li of Vector 35 initially used ChatGPT to check whether desktop monitors phone home about on-screen content like smart TVs, before stumbling onto an exposed HDCP receiver key [2]. His AI agent went on to scan 814 public firmware images across 303 monitor models, uncovering 12 private keys and later spotting the shared 16-byte LC128 global secret inside 627 firmware files [1][2].\nAI-built FPGA decryptor passes 4K Netflix check\nBefore finding LC128 in monitor firmware, Li's AI agent rooted a used OnePlus 7 Pro in roughly 5.5 hours using a known bug to brute-force the 16-byte secret one byte at a time [2]. The agent then spent more than 24 hours writing an HDCP 2.x receiver from scratch onto an AMD/Xilinx ZCU104 FPGA development board [2].\nAll 12 extracted keys passed authentication, allowing the board to decrypt protected HDMI video, including Blender's Sintel in Chrome and 4K Netflix streams in Safari [2]. Live handshake tests with a MacBook confirmed that retail units of the Samsung U32J590 and Pixio PX278 Wave actively use the exposed firmware keys; Pixio confirmed the issue and pulled its firmware downloads [2].\nRevocation dilemma for up to 303 monitor models\nLi reported the leak to affected display makers and to Digital Content Protection (DCP), which licenses HDCP and can assess up to $1 million in damages against licensees that leak keys [2]. While DCP can blocklist compromised receiver IDs, its published HDCP 2.x revocation list currently contains zero entries because revoking shared keys could cut off legitimate owners of up to 303 monitor models from legal 4K playback [2]. Li withheld the raw keys from publication [1][2].\nMLQ Audited Model · AMD\nAMD fundamental model (Q3 2026)\n11 yrs quarterly segments, KPIs & forecast · 115 SEC filings linked per cell\nOpen model →\nMLQ Audited Model · NFLX\nNetflix fundamental model (Q3 2026)\n11 yrs quarterly segments, KPIs & forecast · 89 SEC filings linked per cell\nOpen model →\nCompanies mentioned\nAdvanced Micro Devices\nAMD\nNetflix\nNFLX\nSamsung Electronics\nPrivate\nPull AMD SEC statements, segments & 13F data programmatically\nTry AMD in MLQ API & MCP →\nFurther sources\n[1]\nBinary Ninja Blog (Xusheng Li): Breaking HDCP 2.x -- Part 1: Keys in the Firmwa…\n↗\n[2]\nTom's Hardware: AI agent cracks HDMI video encryption with private keys pulled …\n↗\nThis article was produced by MLQ.ai's AI newsroom and checked against primary sources such as company filings, official releases and court documents. Reports from a single outlet are attributed. Editor: Peter Foy. How we work · Spotted an error? Tell us.\nMore like this\nMicrosoft Azure hit by global storage outage after Host Agent memory corruption\nMSFT·Dec 13\nOrigin Energy's 1Bill unit takes systems offline after a cyber breach\nDec 13\nGravity Linux launches M4 Mac alpha with Vulkan 1.4 and 45 fps Elden…"
+   }
+  }
+ ]
+}

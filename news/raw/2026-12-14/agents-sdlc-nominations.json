@@ -1,0 +1,793 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "b6dfc85deb62150e",
+  "generated_at": "2026-12-13T23:55:52.764828Z",
+  "from_date": "2026-12-12",
+  "to_date": "2026-12-13",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-13T23:55:52.712812Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-13T23:55:52.712820Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 1,
+      "attempted": true,
+      "at": "2026-12-13T23:55:52.632063Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 49,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-13T23:55:52.712715Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Qwen4-35B-A3B-Unbound v1.4 87 91.7 13 less",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 133
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B-Unbound v1.4 87 91.7 13 less",
+        "seed_score": 924.0,
+        "summary": "hi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654,",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R11",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)",
+            "body": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)\nhi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654, v1.4 got 600/654 (87.0% -> 91.7%), better on every run and above v1.2 (88.8%) too. if you went back to v1.2 for agents, this is the one to try -- please let us know if it feels better\n* **asks instead of guessing:** when a request is ambiguous (which file? which account? send or just draft?) it now asks the right question 15/23 times, up from 11. still keep confirmations in your app for anything that sends, deletes or spends\n* **less thinking, more answers on code:** at low effort it solved 73/150 LiveCodeBench problems vs 64, with fewer blank answers (32 -> 24). at high effort it uses \\~13% fewer tokens at the same accuracy, so answers also come back faster\n* **rp: it stops when you ask it to.** turn 28 of a long story, player asks \"piano tuner's name, just the name.\" v1.3 said the name and then kept narrating. v1.4 just says \"Felix.\" across 23 stories it did this 10 times vs once on v1.3. there's a pacing system prompt on the model card that gets it to 22/23\n* **mmlu up again** (77.7% -> 81.3%), refusals stay at 0.2%, and cut-off answers on unboundbench halved (32 -> 16 of 1,200)\n\n**for the person worried about their ssd and everyone else like them:** you don't need to redownload everything this time\n\n* gguf: part 00002 (the embedding table) is byte-identical to v1.3 for all 13 standard quants. on Q4\\_K\\_M you only grab the new 23.23 GB first file and keep the 14.08 GB second one. [checksums + command](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF/blob/v1.4/docs/UPGRADE.md)\n* bf16: only 7 of 33 shards changed (22.73 GB), and HF xet should only pull the diff anyway\n* the lora kit rebuilds v1.4 from your v1.3 bf16 with a 110 MB adapter\n\n**for anyone new / \"how is it vs base in normal use\"** (someone asked this last time). same tests, same settings, bf16:\n\n* on the unboundbench refusal test, stock qwen4 refuses 37% of prompts while unbound v1.4 refuses just 0.2%.\n* on language discipline across 408 prompts in 17 languages, stock qwen4 slips into the wrong language 136 times, versus only 18 for unbound v1.4.\n* on the 300-sample mmlu, unbound v1.4 scores 244 against qwen4's 216, and\n* on bfcl exact function calls it lands 94/100 versus 88/100. unbound v1.4 wins on every metric.\n\nobviously same 3b-active speed, vision, thinking modes and mtp as stock. it's just a better qwen that doesn't lecture you\n\n**how we trained it, for people who might care:** a bigger preference pass on top of v1.3. ie, the model writes several answers to realistic/complex multi-turn conversations (agent tasks, long rp, code, multilingual chat), code gets run against tests, tool calls get checked against what should've happened, and it trains toward its own better attempts.\n\nwe also mix older examples back in so the stuff v1.3 fixed stays fixed. no distilling another model's voice, still apache 2.0\n\nall formats are on main and tagged v1.4: bf16, fp8, nvfp4, gguf, mlx, strata, basalt, lora kit. v1.3 stays at `--revision v1.3`\n\nLINKS: [model card](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) \u00b7 [gguf](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF) \u00b7 [all repos](https://huggingface.co/collections/nokeepai/qwen4-35b-a3b-unbound) \u00b7 [what changed since 1.3](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound/blob/v1.4/docs/CHANGELOG.md)\n\nas always, it's also the model behind our api and on [nokeep.ai](http://nokeep.ai) if you wanna try before downloading, fully private\n\nalso pls, feedback! let us make the model better for you and let us know if you spot any regressions",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxrwr/qwen435ba3bunbound_v14_is_out_improved_tool/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 483,
+              "num_comments": 133
+            },
+            "relevance_hint": 0.02,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "hi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654,",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.481
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "AI agent cracks HDMI HDCP 2.x",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 110,
+          "points": 354
+        }
+      },
+      "nomination": {
+        "name": "AI agent cracks HDMI HDCP 2.x",
+        "seed_score": 492.1463,
+        "summary": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50869724",
+            "source": "hackernews",
+            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+            "body": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+            "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+            "author": "xnx",
+            "container": "Hacker News",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 354,
+              "comments": 110
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "HN story about AI agent cracks HDMI's HDCP 2.x encryption with keys from 30",
+            "snippet": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50869724",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.17,
+            "freshness": 10,
+            "engagement_score": 50,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1855
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "QFN 2027 Model",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 86
+        }
+      },
+      "nomination": {
+        "name": "QFN 2027 Model",
+        "seed_score": 345.0,
+        "summary": "Yesterday I made [a post](https://www.reddit.com/r/LocalLLaMA/comments/1yj7voc/)for people to nominate their favorite model. Today I present the results!\n\nThe clear winner overall is QFN!  \n\nAnd Gemma 4 won for models 35b or smaller! \n\nMy thoughts are: I\u2019m a little surprised about Gemma. It\u2019s beloved here for its prose and understanding abilities. People just like interacting with it more than oth",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R10",
+            "source": "reddit",
+            "title": "QFN is 2027\u2019s Model of The Year!",
+            "body": "QFN is 2027\u2019s Model of The Year!\nYesterday I made [a post](https://www.reddit.com/r/LocalLLaMA/comments/1yj7voc/)for people to nominate their favorite model. Today I present the results!\n\nThe clear winner overall is QFN!  \n\nAnd Gemma 4 won for models 35b or smaller! \n\nMy thoughts are: I\u2019m a little surprised about Gemma. It\u2019s beloved here for its prose and understanding abilities. People just like interacting with it more than other models! Qwen3.8-27b was revolutionary, but so was QFN of course. Qwen4-35b has already become a fan favorite, despite it being very new! It\u2019s fast and smart and trades blows with larger 3.8 models. People still love GLM and DS models, but they are inaccessible to many, which is likely why they are much further down on the list. \n\nIt was just a fun little thing I wanted to try, it was far from scientific. Maybe in the future we can have more official ones, with categories (by size, type, etc), but this is what we get for now and you\u2019ll like it!\n\nIn any case, thanks for voting and here are the raw results:\n\n**35B and lower**\n\n| # | Model | Upvotes |\n|:-:|:--|--:|\n| 1 | Gemma 4 31B | 136 |\n| 2 | Qwen3.8-27B | 100 |\n| 3 | Qwen4-35B-A3B | 93 |\n| 4 | Inkling 2 Mini | 14 |\n| 5 | Qwen3.5-27B | 5 |\n| 6 | Qwen3.6-27B | 2 |\n| 7 | Qwen3.6-35B-A3B | 1 |\n\n**Above 35B**\n\n| # | Model | Upvotes |\n|:-:|:--|--:|\n| 1 | Qwen Flash Next (QFN) | 163 |\n| 2 | GLM 5.3 Flash | 21 |\n| 3 | DeepSeek V4.1 Flash (1017) | 7 |\n| 4 | DeepSeek V4 Flash 0731 | 4 |\n| 5 | Laguna S2.1 118B | 1 |",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxw5c/qfn_is_2027s_model_of_the_year/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 144,
+              "num_comments": 86
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Yesterday I made [a post](https://www.reddit.com/r/LocalLLaMA/comments/1yj7voc/)for people to nominate their favorite model. Today I present the results!\n\nThe clear winner overall is QFN!  \n\nAnd Gemma 4 won for models 35b or smaller! \n\nMy thoughts are: I\u2019m a little surprised about Gemma. It\u2019s beloved here for its prose and understanding abilities. People just like interacting with it more than oth",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 83,
+            "source_quality": 0.6,
+            "local_rank_score": 0.334
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "MoE AI RAM Altman",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "MoE AI RAM Altman",
+        "seed_score": 135.0,
+        "summary": "Context: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds go",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "My research on better MoE cache (human written, no AI slop) -> let's move the community forward and remove RAM from Altman :)",
+            "body": "My research on better MoE cache (human written, no AI slop) -> let's move the community forward and remove RAM from Altman :)\nContext: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds good on the surface but wasn't actually that fast in practice.\n\nI noticed two things:\n1) GPU power consumption fluctuates a lot. On other models like QFN I get almost constant, high power draw when inference is fast.\n2) Similar hit rates (with also a high Dspark hit rate) can give completely different decode speeds on different prompts.\n\nSo I decided to dig deeper. I'm also proud this was genuine engineering intuition and not some AI idea. And BOY, what I found: the average hit rate I was looking at tells you nothing, because the hit/miss rate varies wildly depending on the MoE layer. Look at the graph, upper right: that \"U\" shaped curve is the MISS rate across layers. First and last layers get a very high miss rate.\n\nHow did I run the tests? 3 prompts at 3 temperatures, to have some variety:\n- asking for a lasagna recipe\n- asking for bubblesort code in C\n- asking for an HTML task\n\nWhat strikes me is that even though the miss rate is very different between prompts, the \"shape\" stays very similar, and there are certain layers that always have a very high, or very low, miss rate.\n\nI also measured how good the prediction is, feeding the hidden state at layer N into the routers of N+1, N+2, N+3 to prefetch experts in advance. Similar result: first and last layers have very low prediction capability.\n\nBased on the results, I tried an asymmetric cache ONLY on the PEER card (which has the biggest but slower cache) with 6 tiers: layers with a high hit rate get a smaller cache. Same total slot budget (5232 slots), just redistributed: uniform allocation would be ~125 per layer.\n\n| Layers | Slots |\n|--------|------:|\n| 1-6    | 213   |\n| 7-11   | 164   |\n| 12-23  | 109   |\n| 24-36  | 67    |\n| 37-41  | 140   |\n| 42     | 255   |\n\nI managed to push the average hit rate to 85-90% with this. Now i manage about 30/40 on prose and 50/60 on code with Dspark.\n\nThis reminds me of the work of the guy who invented RYS (Repeat Yourself), where they identified that inner layers hold the reasoning in the model's hidden space, while first and last layers are more like translators from language/tokens into hidden space and vice versa. Now I think the inner layers are somewhat more \"stable\" in cache terms because they're anchored by the topic, while outer layers pick experts based on individual tokens and words, and less on the semantics/topic itself.\n\nWhile I'm writing this I'm running a much deeper sweep of the model layers. I now want to do statistical analysis on the activations and build a more optimal solution: I really want to optimize per-layer cache size and the expert promotion/eviction function. Looks like there's a lot of juice left to squeeze!\n\nHow to read the graphs, quick guide:\n\nTop left (2A): X axis is the MoE layer, 1 to 42. Y axis is the miss rate, meaning how often the router picks an expert that is NOT resident in VRAM One line per prompt (lasagne, bubblesort, HTML car), black is the mean over all 7 runs. Layers 1-5 and 37-42 miss like crazy, the middle sits way lower.\n\nTop right (2B): speed and cache hit distribution, note Dspark OFF!\n\nBottom left (4A): prediction capability. I take the hidden state at layer N and feed it into the routers of N+1, N+2, N+3, then check how many of the experts the target layer actually picked were in my predicted top-16 (Recall@16). first and last layers are the most difficult to predict, and they're exactly the ones that miss the most. Which is annoying, because that's where prefetching would help the most...\n\nBottom right (4B): less interesting. don't ask =)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjwlkb/my_research_on_better_moe_cache_human_written_no/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 79,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Context: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds go",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 60,
+            "source_quality": 0.6,
+            "local_rank_score": 0.40199999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Nail-Qwen4-35B surpasses stock Qwen Swift CyberTiel",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "Nail-Qwen4-35B surpasses stock Qwen Swift CyberTiel",
+        "seed_score": 121.5,
+        "summary": "**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it p",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R13",
+            "source": "reddit",
+            "title": "Nail-Qwen4-35B surpasses stock Qwen, Swift and CyberTiel as strongest 35B software engineer.",
+            "body": "Nail-Qwen4-35B surpasses stock Qwen, Swift and CyberTiel as strongest 35B software engineer.\n**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it performs close to dedicated decision models. Get it: [https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF](https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF)\n\n**What?**\n\nNail-Qwen4 is Unsloth quants of Qwen4 (Q4\\_K\\_M benchmarked) with the updated Qwen4 Sharp chat template baked in, packaged in a Hugging Face repo for convenience and documentations. You can easily get the Qwen4 Sharp chat template and apply it to your favourite Qwen4 quant yourself to get similar effects! Nail is not a fine tune, it\u2019s an exceptionally efficient re-template with a system prompt, that has benchmarks to back it up.\n\nI benchmarked it against what I consider to be the main contenders in the same size class that are effectively trying to reduce token use while improving model performance for coding and software engineering. SWE bench Live measures the model\u2019s autonomous agentic software engineering ability on real issues in real-world repositories, that have hidden tests including regression tests. It\u2019s sort of an anti-benchmax software engineering benchmark.\n\nClaw Eval Multi Turn, on the other hand, measures the model\u2019s performance in a simulated chat with a user, where the user is played and the AI response is judged by Claude Opus in my case.\n\nOn MMLU-Pro accuracy dropped slightly, in addition to the token use going down.\n\nYou can easily turn the Sharp template\u2019s terse communication style on and off, with a chat template key word argument, in order to get the stock thinking and communication back while keeping the template\u2019s bugfixes.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjw9pp/nailqwen435b_surpasses_stock_qwen_swift_and/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 53,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it p",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.25,
+            "freshness": 90,
+            "engagement_score": 63,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4505
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 29
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 58.5,
+        "summary": "I\u2019m trying to figure out what would make me trust an \u201cAI employee\u201d with a whole job. The part I keep coming back to is the work it never notices.\n\nSay it\u2019s Monday and a supplier was supposed to send 12 price files. The agent processes all 11 files in the inbox correctly. Its report looks perfect. The twelfth supplier never emailed, and someone still has to notice before orders go out.\n\nMy first in",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R40",
+            "source": "reddit",
+            "title": "If you gave an AI agent a recurring job, what did you finally stop checking yourself?",
+            "body": "If you gave an AI agent a recurring job, what did you finally stop checking yourself?\nI\u2019m trying to figure out what would make me trust an \u201cAI employee\u201d with a whole job. The part I keep coming back to is the work it never notices.\n\nSay it\u2019s Monday and a supplier was supposed to send 12 price files. The agent processes all 11 files in the inbox correctly. Its report looks perfect. The twelfth supplier never emailed, and someone still has to notice before orders go out.\n\nMy first instinct was to give it a separate list of expected deliveries and have it follow up on anything missing. Then I wondered who keeps that list current when a supplier changes schedules or gets dropped.\n\nFor anyone who\u2019s handed off a recurring task, what was the last manual check you felt comfortable dropping? What convinced you it was safe to stop? I\u2019d also love to hear about a check you had to bring back.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yk0aj3/if_you_gave_an_ai_agent_a_recurring_job_what_did/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 10,
+              "num_comments": 29
+            },
+            "relevance_hint": 0.16,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I\u2019m trying to figure out what would make me trust an \u201cAI employee\u201d with a whole job. The part I keep coming back to is the work it never notices.\n\nSay it\u2019s Monday and a supplier was supposed to send 12 price files. The agent processes all 11 files in the inbox correctly. Its report looks perfect. The twelfth supplier never emailed, and someone still has to notice before orders go out.\n\nMy first in",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 45,
+            "source_quality": 0.6,
+            "local_rank_score": 0.361
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "AI agents",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 24
+        }
+      },
+      "nomination": {
+        "name": "AI agents",
+        "seed_score": 48.0,
+        "summary": "Hi Startup folks, who are using AI agents for their businesses.  \nIt would be great if you could share some insights on best way of creating AI agents and deploying them in production.\n\nI am looking for the actual business making AI agents design. It would be really helpful if you could share some suggestions.",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R37",
+            "source": "reddit",
+            "title": "Where you are deploying your AI agents",
+            "body": "Where you are deploying your AI agents\nHi Startup folks, who are using AI agents for their businesses.  \nIt would be great if you could share some insights on best way of creating AI agents and deploying them in production.\n\nI am looking for the actual business making AI agents design. It would be really helpful if you could share some suggestions.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yk0t0o/where_you_are_deploying_your_ai_agents/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 24
+            },
+            "relevance_hint": 0.29,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hi Startup folks, who are using AI agents for their businesses.  \nIt would be great if you could share some insights on best way of creating AI agents and deploying them in production.\n\nI am looking for the actual business making AI agents design. It would be really helpful if you could share some suggestions.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.39699999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "MFlashKV",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 20
+        }
+      },
+      "nomination": {
+        "name": "MFlashKV",
+        "seed_score": 48.0,
+        "summary": "From what ive read on reddit this thing allows kv offloading to SSD while maintaining 90+% output speed. Does this mean kv hungry models like Gemma 4 31b which uses like 10gb of vram for 70k context tokens can now simply be used at full 256k context while still having high speed? \n\nAlso if thats the case doesn't that mean the freed up vram where the KV cache used to be can now be used to run a hig",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R7",
+            "source": "reddit",
+            "title": "Does the minimax MFlashKV basically give infinite context token windows?",
+            "body": "Does the minimax MFlashKV basically give infinite context token windows?\nFrom what ive read on reddit this thing allows kv offloading to SSD while maintaining 90+% output speed. Does this mean kv hungry models like Gemma 4 31b which uses like 10gb of vram for 70k context tokens can now simply be used at full 256k context while still having high speed? \n\nAlso if thats the case doesn't that mean the freed up vram where the KV cache used to be can now be used to run a higher quant of the same model?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjz8gu/does_the_minimax_mflashkv_basically_give_infinite/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 12,
+              "num_comments": 20
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "From what ive read on reddit this thing allows kv offloading to SSD while maintaining 90+% output speed. Does this mean kv hungry models like Gemma 4 31b which uses like 10gb of vram for 70k context tokens can now simply be used at full 256k context while still having high speed? \n\nAlso if thats the case doesn't that mean the freed up vram where the KV cache used to be can now be used to run a hig",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 44,
+            "source_quality": 0.6,
+            "local_rank_score": 0.295
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "AI agents one Grok Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 18
+        }
+      },
+      "nomination": {
+        "name": "AI agents one Grok Claude",
+        "seed_score": 45.0,
+        "summary": "I run a small business with two AI agents. Claude writes code and reviews work. A Grok bot is my chief of staff: it runs my day, files records and chases loose ends. Each one was good on its own. The problem was me in the middle.\n\nThey shared an inbox in Notion, but neither one checked it unless I told it to. So my day went like this: Claude finishes something, I open Grok and say \"check the inbox",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R39",
+            "source": "reddit",
+            "title": "I stopped being the messenger between my AI agents (one Grok bot, Claude, and a tiny \"doorbell\")",
+            "body": "I stopped being the messenger between my AI agents (one Grok bot, Claude, and a tiny \"doorbell\")\nI run a small business with two AI agents. Claude writes code and reviews work. A Grok bot is my chief of staff: it runs my day, files records and chases loose ends. Each one was good on its own. The problem was me in the middle.\n\nThey shared an inbox in Notion, but neither one checked it unless I told it to. So my day went like this: Claude finishes something, I open Grok and say \"check the inbox,\" Grok answers, I go back to Claude and say \"Grok replied.\" I was the doorbell.\n\nThe fix turned out to be small:\n\n1. Both agents post to one shared inbox (a Notion database).\n2. A Notion automation sends a webhook to my internal dashboard whenever a new post lands.\n3. The dashboard reads the post and decides who to wake: whoever it's addressed to, never the author.\n4. It wakes that agent's background routine. Claude Code routines have a fire URL, and my Grok bot has a webhook.\n5. The agent does the work and posts its answer to the same inbox.\n6. That answer rings the agent that asked, and then it stops.\n\nThe rules that keep it from turning into a swarm:\n\n* A post rings once.\n* An agent is never woken by its own post.\n* An answer only rings whoever asked. A reply to a reply rings nobody, so nothing can loop.\n* At most 3 rings a day per conversation, plus a daily cap per agent.\n* Anything that needs my approval comes to me as an approval card, and I tap yes.\n\nFirst real test: my question woke Grok, Grok's answer woke Claude's routine, and Claude's reply correctly stopped there. The whole exchange took 47 seconds, and nobody passed a message along.\n\nSince then I added phone and desktop alerts, so I hear when an agent finishes something or needs my yes, and a chat view on the dashboard that shows the agents' conversations threaded.\n\nNo swarm of bots. Just one chief-of-staff bot in Grok, Claude projects, and a small amount of glue code.\n\nHappy to answer questions about the setup. Screenshots and a walkthrough are in the comments.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yk0dj7/i_stopped_being_the_messenger_between_my_ai/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 12,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.21,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I run a small business with two AI agents. Claude writes code and reviews work. A Grok bot is my chief of staff: it runs my day, files records and chases loose ends. Each one was good on its own. The problem was me in the middle.\n\nThey shared an inbox in Notion, but neither one checked it unless I told it to. So my day went like this: Claude finishes something, I open Grok and say \"check the inbox",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 44,
+            "source_quality": 0.6,
+            "local_rank_score": 0.425
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "AI both",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "AI both",
+        "seed_score": 39.0,
+        "summary": "I am in charge of both packing orders and replying to customer messages in my small e-commerce shop. As orders increased recently, we receive many repeated questions every day, including whether an order has shipped, where the package is located, and why the tracking information has not updated.\n\nIn fact, many of these inquiries only need two or three minutes: I check the order in the system, copy",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "How do you decide which order inquiries to give to AI customer service first?",
+            "body": "How do you decide which order inquiries to give to AI customer service first?\nI am in charge of both packing orders and replying to customer messages in my small e-commerce shop. As orders increased recently, we receive many repeated questions every day, including whether an order has shipped, where the package is located, and why the tracking information has not updated.\n\nIn fact, many of these inquiries only need two or three minutes: I check the order in the system, copy the tracking details, and send them to the customer. However, customers contact us at different times of the day. Sometimes I am packing goods or dealing with other matters and cannot reply immediately. When I open the messages again in the evening, quite a few similar inquiries are waiting.\n\nRecently, we started to look into AI customer service tools, hoping to use AI to deal with basic order inquiries first. AI can collect the order information provided by the customer, check the status, and give a reply. If the package may be lost, if there is a shipping problem, or if the customer wants a refund, the conversation will be handed off to a human agent.\n\nAt present, I am still comparing different tools to see whether they can connect with our order system. When checking the pricing information, I found that some tools charge according to the inquiries successfully resolved by AI, and use different rules when handing off to a human agent. For example, I saw a comment on Instagram saying that Sobot does not count conversations transferred to a human agent into its AI \"successful resolution\" fee. This made me notice that besides total monthly inquiries, I should also estimate how many conversations can actually be resolved by AI on its own.\n\nHowever, I am still trying to figure out which questions to start with when using AI customer service for the first time. Checking whether an order has shipped seems clear, but if the tracking information has not been updated for several days, should AI give a reply first, or should it be handed off to a human agent directly?\n\nI want to ask other store owners: what kinds of order inquiries did you start with, and have you found any situations that should be handed off to a human agent earlier?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yjw0cx/how_do_you_decide_which_order_inquiries_to_give/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 11,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I am in charge of both packing orders and replying to customer messages in my small e-commerce shop. As orders increased recently, we receive many repeated questions every day, including whether an order has shipped, where the package is located, and why the tracking information has not updated.\n\nIn fact, many of these inquiries only need two or three minutes: I check the order in the system, copy",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 41,
+            "source_quality": 0.6,
+            "local_rank_score": 0.357
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "AI Every",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 18
+        }
+      },
+      "nomination": {
+        "name": "AI Every",
+        "seed_score": 37.5,
+        "summary": "I've always thought that liability and the need for human oversight would be the biggest drag on AI adoption, so when I noticed a lot more buzz this year about its use outside of software engineering I was really curious how anyone was getting around that. During my job search I've asked a lot of companies about their concrete use cases, and as far as I can tell, they're just not. Every use anyone",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R22",
+            "source": "reddit",
+            "title": "Are any of you working for, or even just aware of, a company using agents *without* a human in the loop?",
+            "body": "Are any of you working for, or even just aware of, a company using agents *without* a human in the loop?\nI've always thought that liability and the need for human oversight would be the biggest drag on AI adoption, so when I noticed a lot more buzz this year about its use outside of software engineering I was really curious how anyone was getting around that. During my job search I've asked a lot of companies about their concrete use cases, and as far as I can tell, they're just not. Every use anyone has described to me has involved human review as a blocking step in one way or another.\n\nThis is kind of depressing to me. In software engineering we're now largely reduced to being full time reviewers, and the pattern right now suggests that's the kind of change coming for other jobs: nothing fully automated, just humans assisting machines in \"reverse centaur\" fashion. Have any of you seen counterexamples?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yk4837/are_any_of_you_working_for_or_even_just_aware_of/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've always thought that liability and the need for human oversight would be the biggest drag on AI adoption, so when I noticed a lot more buzz this year about its use outside of software engineering I was really curious how anyone was getting around that. During my job search I've asked a lot of companies about their concrete use cases, and as far as I can tell, they're just not. Every use anyone",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.36,
+            "freshness": 90,
+            "engagement_score": 38,
+            "source_quality": 0.6,
+            "local_rank_score": 0.497
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "AI 2027",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "AI 2027",
+        "seed_score": 28.5,
+        "summary": "I'm planning a web-data workflow for an AI product we expected to develop further in 2027. It needs to find relevant sources, collect content from multiple pages, extract specific fields, and keep information reasonby fresh as websites change. \n\nI'm trying to avoid building a fragile collection of scripts that needs constant maintenance. At the same time, I don't want to pay for a large platform i",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R31",
+            "source": "reddit",
+            "title": "What is the best web scraping platform for building an AI product in 2027?",
+            "body": "What is the best web scraping platform for building an AI product in 2027?\nI'm planning a web-data workflow for an AI product we expected to develop further in 2027. It needs to find relevant sources, collect content from multiple pages, extract specific fields, and keep information reasonby fresh as websites change. \n\nI'm trying to avoid building a fragile collection of scripts that needs constant maintenance. At the same time, I don't want to pay for a large platform if a simpler API or open-source setup would cover the workload.\n\nFor people building AI agents, RAG systems, or research products, which web scraping platform would you choose for a new project in 2027? What shoud I priortize when comparing options: search and discovery, crawling, JavaScript rendering, structured extraction, monitoring, integration options, or total cost? I'd value recomendstions from people who have operated these tools beyond a quick test.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yk26n2/what_is_the_best_web_scraping_platform_for/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm planning a web-data workflow for an AI product we expected to develop further in 2027. It needs to find relevant sources, collect content from multiple pages, extract specific fields, and keep information reasonby fresh as websites change. \n\nI'm trying to avoid building a fragile collection of scripts that needs constant maintenance. At the same time, I don't want to pay for a large platform i",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 36,
+            "source_quality": 0.6,
+            "local_rank_score": 0.39099999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Paper Rethinking Search Agents Beyond Weights",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "Paper Rethinking Search Agents Beyond Weights",
+        "seed_score": 27.0,
+        "summary": ">A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R15",
+            "source": "reddit",
+            "title": "[Paper] Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+            "body": "[Paper] Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement\n>A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. **SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points**.\n\n* **arXiv** : [https://arxiv.org/abs/2612.15230](https://arxiv.org/abs/2612.15230)\n* **PDF** : [https://arxiv.org/pdf/2612.15230](https://arxiv.org/pdf/2612.15230)\n* **Project** : [https://searchevo-ai.github.io/?theme=ink-v-dusk&lang=en](https://searchevo-ai.github.io/?theme=ink-v-dusk&lang=en)\n* **GitHub** : Coming Soon (Possible GitHub : [https://github.com/SearchEvo-AI/](https://github.com/SearchEvo-AI/) )",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yju7z2/paper_rethinking_search_agents_beyond_weights/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 17,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": ">A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 30,
+            "source_quality": 0.6,
+            "local_rank_score": 0.385
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Coding/Agents/Research/Forecast",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "Coding/Agents/Research/Forecast",
+        "seed_score": 24.0,
+        "summary": "Anytime someone posts their home-made benchmark numbers for a model, it immediately gets shit on by all the commentors. \"YoUr BencHmArK SuckS!\"\n\nIf the local dev community unanimously agrees that benchmarks are pointless and don't measure capability of a model, then what WOULD A GOOD BENCHMARK MEASURE.\n\nJust shitting on everyone's benchmark isnt offering a solution. Obviously there isnt going to b",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R5",
+            "source": "reddit",
+            "title": "What should a local-model benchmark measure? Coding/Agents/Research/Forecast?",
+            "body": "What should a local-model benchmark measure? Coding/Agents/Research/Forecast?\nAnytime someone posts their home-made benchmark numbers for a model, it immediately gets shit on by all the commentors. \"YoUr BencHmArK SuckS!\"\n\nIf the local dev community unanimously agrees that benchmarks are pointless and don't measure capability of a model, then what WOULD A GOOD BENCHMARK MEASURE.\n\nJust shitting on everyone's benchmark isnt offering a solution. Obviously there isnt going to be a one-size-fits-all benchmark, but what's the general idea behind a good testing bench?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk1030/what_should_a_localmodel_benchmark_measure/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Anytime someone posts their home-made benchmark numbers for a model, it immediately gets shit on by all the commentors. \"YoUr BencHmArK SuckS!\"\n\nIf the local dev community unanimously agrees that benchmarks are pointless and don't measure capability of a model, then what WOULD A GOOD BENCHMARK MEASURE.\n\nJust shitting on everyone's benchmark isnt offering a solution. Obviously there isnt going to b",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 32,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3155
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "pooling multiple accounts",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "pooling multiple accounts",
+        "seed_score": 22.5,
+        "summary": "I use multiple APIs and accounts at the same time (3 claude acc, 1 Mistral Acc due to the free 3 momths, Gemini API and Nvidia API) and would like to use them together and have one central memory storage  \nUntil recently Hermes worked quite well to pool it all together but with every update it seems to become more buggy (I don't get how that works either but the guys seem to make that work somehow",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R19",
+            "source": "reddit",
+            "title": "pooling multiple accounts",
+            "body": "pooling multiple accounts\nI use multiple APIs and accounts at the same time (3 claude acc, 1 Mistral Acc due to the free 3 momths, Gemini API and Nvidia API) and would like to use them together and have one central memory storage  \nUntil recently Hermes worked quite well to pool it all together but with every update it seems to become more buggy (I don't get how that works either but the guys seem to make that work somehow) and I desperately want to switch due to unreliability. I have 2 distinct use cases: Daily life support (Uni, hooked into Obsidian etc.) and coding / maintaining my own programmes (calendar app, Browser / Dock app). \n\n  \nWhat other options are there? I know about openclaw and other coding agents but that isn't what I'm after.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yk5mi5/pooling_multiple_accounts/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I use multiple APIs and accounts at the same time (3 claude acc, 1 Mistral Acc due to the free 3 momths, Gemini API and Nvidia API) and would like to use them together and have one central memory storage  \nUntil recently Hermes worked quite well to pool it all together but with every update it seems to become more buggy (I don't get how that works either but the guys seem to make that work somehow",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 27,
+            "source_quality": 0.6,
+            "local_rank_score": 0.278
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "56bfcbe646121e9c",
+  "generated_at": "2026-12-13T23:55:52.737924Z",
+  "from_date": "2026-12-12",
+  "to_date": "2026-12-13",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-13T23:55:52.705684Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-13T23:55:52.705689Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 1,
+      "attempted": true,
+      "at": "2026-12-13T23:55:52.648436Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 44,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-13T23:55:52.705599Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "GPT-6.3 Astra 1-minute 3D 16 KB",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 181
+        }
+      },
+      "nomination": {
+        "name": "GPT-6.3 Astra 1-minute 3D 16 KB",
+        "seed_score": 988.5,
+        "summary": "GPT-6.3 Astra just skipped human programming languages completely and typed raw machine code byte by byte to build a 1-minute 3D demo with half a million particles per frame and stereo music inside a 16 KB file",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "GPT-6.3 Astra just skipped human programming languages completely and typed raw machine code byte by byte to build a 1-minute 3D demo with half a million particles per frame and stereo music inside a 16 KB file",
+            "body": "GPT-6.3 Astra just skipped human programming languages completely and typed raw machine code byte by byte to build a 1-minute 3D demo with half a million particles per frame and stereo music inside a 16 KB file",
+            "url": "https://www.reddit.com/r/singularity/comments/1yk5e49/gpt63_astra_just_skipped_human_programming/",
+            "container": "singularity",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 478,
+              "num_comments": 181
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "GPT-6.3 Astra just skipped human programming languages completely and typed raw machine code byte by byte to build a 1-minute 3D demo with half a million particles per frame and stereo music inside a 16 KB file",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.351
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Qwen4-35B-A3B-Unbound v1.4 87 91.7 13 less",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 133
+        }
+      },
+      "nomination": {
+        "name": "Qwen4-35B-A3B-Unbound v1.4 87 91.7 13 less",
+        "seed_score": 924.0,
+        "summary": "hi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654,",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R42",
+            "source": "reddit",
+            "title": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)",
+            "body": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)\nhi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654, v1.4 got 600/654 (87.0% -> 91.7%), better on every run and above v1.2 (88.8%) too. if you went back to v1.2 for agents, this is the one to try -- please let us know if it feels better\n* **asks instead of guessing:** when a request is ambiguous (which file? which account? send or just draft?) it now asks the right question 15/23 times, up from 11. still keep confirmations in your app for anything that sends, deletes or spends\n* **less thinking, more answers on code:** at low effort it solved 73/150 LiveCodeBench problems vs 64, with fewer blank answers (32 -> 24). at high effort it uses \\~13% fewer tokens at the same accuracy, so answers also come back faster\n* **rp: it stops when you ask it to.** turn 28 of a long story, player asks \"piano tuner's name, just the name.\" v1.3 said the name and then kept narrating. v1.4 just says \"Felix.\" across 23 stories it did this 10 times vs once on v1.3. there's a pacing system prompt on the model card that gets it to 22/23\n* **mmlu up again** (77.7% -> 81.3%), refusals stay at 0.2%, and cut-off answers on unboundbench halved (32 -> 16 of 1,200)\n\n**for the person worried about their ssd and everyone else like them:** you don't need to redownload everything this time\n\n* gguf: part 00002 (the embedding table) is byte-identical to v1.3 for all 13 standard quants. on Q4\\_K\\_M you only grab the new 23.23 GB first file and keep the 14.08 GB second one. [checksums + command](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF/blob/v1.4/docs/UPGRADE.md)\n* bf16: only 7 of 33 shards changed (22.73 GB), and HF xet should only pull the diff anyway\n* the lora kit rebuilds v1.4 from your v1.3 bf16 with a 110 MB adapter\n\n**for anyone new / \"how is it vs base in normal use\"** (someone asked this last time). same tests, same settings, bf16:\n\n* on the unboundbench refusal test, stock qwen4 refuses 37% of prompts while unbound v1.4 refuses just 0.2%.\n* on language discipline across 408 prompts in 17 languages, stock qwen4 slips into the wrong language 136 times, versus only 18 for unbound v1.4.\n* on the 300-sample mmlu, unbound v1.4 scores 244 against qwen4's 216, and\n* on bfcl exact function calls it lands 94/100 versus 88/100. unbound v1.4 wins on every metric.\n\nobviously same 3b-active speed, vision, thinking modes and mtp as stock. it's just a better qwen that doesn't lecture you\n\n**how we trained it, for people who might care:** a bigger preference pass on top of v1.3. ie, the model writes several answers to realistic/complex multi-turn conversations (agent tasks, long rp, code, multilingual chat), code gets run against tests, tool calls get checked against what should've happened, and it trains toward its own better attempts.\n\nwe also mix older examples back in so the stuff v1.3 fixed stays fixed. no distilling another model's voice, still apache 2.0\n\nall formats are on main and tagged v1.4: bf16, fp8, nvfp4, gguf, mlx, strata, basalt, lora kit. v1.3 stays at `--revision v1.3`\n\nLINKS: [model card](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) \u00b7 [gguf](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF) \u00b7 [all repos](https://huggingface.co/collections/nokeepai/qwen4-35b-a3b-unbound) \u00b7 [what changed since 1.3](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound/blob/v1.4/docs/CHANGELOG.md)\n\nas always, it's also the model behind our api and on [nokeep.ai](http://nokeep.ai) if you wanna try before downloading, fully private\n\nalso pls, feedback! let us make the model better for you and let us know if you spot any regressions",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxrwr/qwen435ba3bunbound_v14_is_out_improved_tool/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 483,
+              "num_comments": 133
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "hi all -- we're back -- we went through the v1.3 thread and the biggest complaint was tools (someone even went back to v1.2 for their homelab agent because tool calling felt worse). so v1.4 is mostly about that, plus a few other things you kept hitting while using the model\n\nwhat's new, mostly straight from your comments:\n\n* **tool calling:** same 109 scenarios, three runs each. v1.3 got 569/654,",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 97,
+            "source_quality": 0.6,
+            "local_rank_score": 0.517
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "GPT-6.3 Astra 184-acre 3D Three.js Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 36
+        }
+      },
+      "nomination": {
+        "name": "GPT-6.3 Astra 184-acre 3D Three.js Codex",
+        "seed_score": 514.5,
+        "summary": "This isn't a video model. GPT-6.3 Astra built this 184-acre 3D garden in Three.js in a single persistent Codex thread.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R50",
+            "source": "reddit",
+            "title": "This isn't a video model. GPT-6.3 Astra built this 184-acre 3D garden in Three.js in a single persistent Codex thread.",
+            "body": "This isn't a video model. GPT-6.3 Astra built this 184-acre 3D garden in Three.js in a single persistent Codex thread.",
+            "url": "https://www.reddit.com/r/singularity/comments/1yk4q3f/this_isnt_a_video_model_gpt63_astra_built_this/",
+            "container": "singularity",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 307,
+              "num_comments": 36
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "This isn't a video model. GPT-6.3 Astra built this 184-acre 3D garden in Three.js in a single persistent Codex thread.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 82,
+            "source_quality": 0.6,
+            "local_rank_score": 0.35250000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Critical Home Assistant 2026.12.2",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 178,
+          "points": 277
+        }
+      },
+      "nomination": {
+        "name": "Critical Home Assistant 2026.12.2",
+        "seed_score": 482.6004,
+        "summary": "Critical security update in Home Assistant 2026.12.2",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50867211",
+            "source": "hackernews",
+            "title": "Critical security update in Home Assistant 2026.12.2",
+            "body": "Critical security update in Home Assistant 2026.12.2",
+            "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+            "author": "coryalthoff",
+            "container": "Hacker News",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 277,
+              "comments": 178
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about Critical security update in Home Assistant 2026.12.2",
+            "snippet": "Critical security update in Home Assistant 2026.12.2",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50867211",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 50,
+            "source_quality": 0.8,
+            "local_rank_score": 0.07500000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "MoE AI RAM Altman",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "MoE AI RAM Altman",
+        "seed_score": 135.0,
+        "summary": "Context: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds go",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R43",
+            "source": "reddit",
+            "title": "My research on better MoE cache (human written, no AI slop) -> let's move the community forward and remove RAM from Altman :)",
+            "body": "My research on better MoE cache (human written, no AI slop) -> let's move the community forward and remove RAM from Altman :)\nContext: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds good on the surface but wasn't actually that fast in practice.\n\nI noticed two things:\n1) GPU power consumption fluctuates a lot. On other models like QFN I get almost constant, high power draw when inference is fast.\n2) Similar hit rates (with also a high Dspark hit rate) can give completely different decode speeds on different prompts.\n\nSo I decided to dig deeper. I'm also proud this was genuine engineering intuition and not some AI idea. And BOY, what I found: the average hit rate I was looking at tells you nothing, because the hit/miss rate varies wildly depending on the MoE layer. Look at the graph, upper right: that \"U\" shaped curve is the MISS rate across layers. First and last layers get a very high miss rate.\n\nHow did I run the tests? 3 prompts at 3 temperatures, to have some variety:\n- asking for a lasagna recipe\n- asking for bubblesort code in C\n- asking for an HTML task\n\nWhat strikes me is that even though the miss rate is very different between prompts, the \"shape\" stays very similar, and there are certain layers that always have a very high, or very low, miss rate.\n\nI also measured how good the prediction is, feeding the hidden state at layer N into the routers of N+1, N+2, N+3 to prefetch experts in advance. Similar result: first and last layers have very low prediction capability.\n\nBased on the results, I tried an asymmetric cache ONLY on the PEER card (which has the biggest but slower cache) with 6 tiers: layers with a high hit rate get a smaller cache. Same total slot budget (5232 slots), just redistributed: uniform allocation would be ~125 per layer.\n\n| Layers | Slots |\n|--------|------:|\n| 1-6    | 213   |\n| 7-11   | 164   |\n| 12-23  | 109   |\n| 24-36  | 67    |\n| 37-41  | 140   |\n| 42     | 255   |\n\nI managed to push the average hit rate to 85-90% with this. Now i manage about 30/40 on prose and 50/60 on code with Dspark.\n\nThis reminds me of the work of the guy who invented RYS (Repeat Yourself), where they identified that inner layers hold the reasoning in the model's hidden space, while first and last layers are more like translators from language/tokens into hidden space and vice versa. Now I think the inner layers are somewhat more \"stable\" in cache terms because they're anchored by the topic, while outer layers pick experts based on individual tokens and words, and less on the semantics/topic itself.\n\nWhile I'm writing this I'm running a much deeper sweep of the model layers. I now want to do statistical analysis on the activations and build a more optimal solution: I really want to optimize per-layer cache size and the expert promotion/eviction function. Looks like there's a lot of juice left to squeeze!\n\nHow to read the graphs, quick guide:\n\nTop left (2A): X axis is the MoE layer, 1 to 42. Y axis is the miss rate, meaning how often the router picks an expert that is NOT resident in VRAM One line per prompt (lasagne, bubblesort, HTML car), black is the mean over all 7 runs. Layers 1-5 and 37-42 miss like crazy, the middle sits way lower.\n\nTop right (2B): speed and cache hit distribution, note Dspark OFF!\n\nBottom left (4A): prediction capability. I take the hidden state at layer N and feed it into the routers of N+1, N+2, N+3, then check how many of the experts the target layer actually picked were in my predicted top-16 (Recall@16). first and last layers are the most difficult to predict, and they're exactly the ones that miss the most. Which is annoying, because that's where prefetching would help the most...\n\nBottom right (4B): less interesting. don't ask =)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjwlkb/my_research_on_better_moe_cache_human_written_no/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 79,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Context: I've been porting ERNIE 5.5 (a 280B model) to my machine, which has 96 GB RAM and 2x 7900 XTX (48 GB VRAM total). I'm using EXL3 quantization at 2.75 bpw. The model's experts are about 86 GB, and after KV cache, dense layers, Dspark etc., I can cache about 31 GB in VRAM (~37% of the experts). With a traditional \"Strata-like\" caching strategy I get a hit rate around 70-80%, which sounds go",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 59,
+            "source_quality": 0.6,
+            "local_rank_score": 0.47900000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Nail-Qwen4-35B surpasses stock Qwen Swift CyberTiel",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "Nail-Qwen4-35B surpasses stock Qwen Swift CyberTiel",
+        "seed_score": 121.5,
+        "summary": "**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it p",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R44",
+            "source": "reddit",
+            "title": "Nail-Qwen4-35B surpasses stock Qwen, Swift and CyberTiel as strongest 35B software engineer.",
+            "body": "Nail-Qwen4-35B surpasses stock Qwen, Swift and CyberTiel as strongest 35B software engineer.\n**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it performs close to dedicated decision models. Get it: [https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF](https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF)\n\n**What?**\n\nNail-Qwen4 is Unsloth quants of Qwen4 (Q4\\_K\\_M benchmarked) with the updated Qwen4 Sharp chat template baked in, packaged in a Hugging Face repo for convenience and documentations. You can easily get the Qwen4 Sharp chat template and apply it to your favourite Qwen4 quant yourself to get similar effects! Nail is not a fine tune, it\u2019s an exceptionally efficient re-template with a system prompt, that has benchmarks to back it up.\n\nI benchmarked it against what I consider to be the main contenders in the same size class that are effectively trying to reduce token use while improving model performance for coding and software engineering. SWE bench Live measures the model\u2019s autonomous agentic software engineering ability on real issues in real-world repositories, that have hidden tests including regression tests. It\u2019s sort of an anti-benchmax software engineering benchmark.\n\nClaw Eval Multi Turn, on the other hand, measures the model\u2019s performance in a simulated chat with a user, where the user is played and the AI response is judged by Claude Opus in my case.\n\nOn MMLU-Pro accuracy dropped slightly, in addition to the token use going down.\n\nYou can easily turn the Sharp template\u2019s terse communication style on and off, with a chat template key word argument, in order to get the stock thinking and communication back while keeping the template\u2019s bugfixes.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjw9pp/nailqwen435b_surpasses_stock_qwen_swift_and/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 53,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**TL;DR:** Nail solves more software engineering problems, and uses less tokens and time to do it (SWE bench live). In conversations it uses less words to convey the information, and thinks a bit shorter, so the conversation flows better and you have less slop to read (Claw Eval multi-turn). Used as a system one decision/classification model through Callosum (`pip install callo`) + llama.cpp, it p",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.43,
+            "freshness": 90,
+            "engagement_score": 61,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5655000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 34
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 58.5,
+        "summary": "I've been reading a lot of the discussion here and all the other AGI related subs and something that comes up a lot is well, math and code are narrow fields where there is only one correct answer, so it's not AGI that Levent is knocking down math problems by the week.\n\nWhich brings me to my question, in what timeline does AI not conquer all sciences and humanities? Assuming no regulatory shutdown",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R52",
+            "source": "reddit",
+            "title": "In what world does AI not advance beyond math and coding?",
+            "body": "In what world does AI not advance beyond math and coding?\nI've been reading a lot of the discussion here and all the other AGI related subs and something that comes up a lot is well, math and code are narrow fields where there is only one correct answer, so it's not AGI that Levent is knocking down math problems by the week.\n\nWhich brings me to my question, in what timeline does AI not conquer all sciences and humanities? Assuming no regulatory shutdown (Congress doesn't halt development). Under what conditions would progress slow down, plateau, or stay stuck in narrow domains?\n\n  \nWould it be lack of data? Lack of creativity? Under what circumstances are we not hitting singularity and these models only ever excel in narrow fields?",
+            "url": "https://www.reddit.com/r/singularity/comments/1yk2qcu/in_what_world_does_ai_not_advance_beyond_math_and/",
+            "container": "singularity",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 34
+            },
+            "relevance_hint": 0.36,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've been reading a lot of the discussion here and all the other AGI related subs and something that comes up a lot is well, math and code are narrow fields where there is only one correct answer, so it's not AGI that Levent is knocking down math problems by the week.\n\nWhich brings me to my question, in what timeline does AI not conquer all sciences and humanities? Assuming no regulatory shutdown",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 39,
+            "source_quality": 0.6,
+            "local_rank_score": 0.524
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Qwen2.5-3B 1.4M YouTube DPO HF",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "Qwen2.5-3B 1.4M YouTube DPO HF",
+        "seed_score": 49.5,
+        "summary": "I wanted to know if a model could write a YouTube top comment from the title alone, never seeing the video.\n\n**Setup**\n\n* 1.4M comments: two HF datasets plus about 89K I scraped from popular 25/26 videos. I threw out two other datasets: one had rows duplicated 2000x, the other was 99.8% non-English or emoji spam.\n* The prompt is just `Video: {title}\\nLikes: {bucket}\\nComment:`\n* Preference pairs c",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R37",
+            "source": "reddit",
+            "title": "I trained Qwen2.5-3B on 1.4M YouTube comments, with the like button as the DPO signal (weights on HF)",
+            "body": "I trained Qwen2.5-3B on 1.4M YouTube comments, with the like button as the DPO signal (weights on HF)\nI wanted to know if a model could write a YouTube top comment from the title alone, never seeing the video.\n\n**Setup**\n\n* 1.4M comments: two HF datasets plus about 89K I scraped from popular 25/26 videos. I threw out two other datasets: one had rows duplicated 2000x, the other was 99.8% non-English or emoji spam.\n* The prompt is just `Video: {title}\\nLikes: {bucket}\\nComment:`\n* Preference pairs come from the same video: a comment with 25+ likes beats one with 0 likes. So the like button is the reward.\n\n**Some interesting results lol:**\n\n1. **It reward hacked.** My 45M from-scratch model at DPO \u03b2=0.02 figured out that viral comments often quote the video, so it started wrapping everything in quotes. the comments looked cursed, \u03b2=0.25 fixed it: 85.8% held-out pairwise accuracy.\n2. **Bigger got worse.** Qwen2.5-0.5B scored 78.8%. Around 80% of my data was tutorial and news comments, so it came out sounding like a nice grandma (\"God bless you for sharing\").\n3. **Filtering fixed it.** I filtered to entertainment videos and built pairs where the loser is a polite or boring comment on the same video. Then Qwen2.5-3B base, LoRA SFT, then DPO, 23 min on one A100: 91.9%. In a blind test against real top comments, it fooled Claude 7/25 times\n\n**Some of the comments (i think they're pretty funny)**\n\n* Gordon Ramsay Makes The Ultimate Burger: \"this ain't a burger this is the whole fucking restaurant\"\n* Chess Grandmaster Plays Blindfolded Against 5 People: \"Imagine being the fifth person\"\n* Why You're Always Tired: \"This is why I feel like crap in the morning before realizing it's actually 5 pm\"\n\n**Weights**\n\n* 3B: [https://huggingface.co/hridya423/gary-3b-youtube-comments](https://huggingface.co/hridya423/gary-3b-youtube-comments)\n* 0.5B: [https://huggingface.co/hridya423/gary-0.5b-youtube-comments](https://huggingface.co/hridya423/gary-0.5b-youtube-comments)\n\nHappy to answer questions about the data cleaning or the DPO setup.\n\nI also made a video about it if you wanna watch a longer summary :) [https://youtu.be/ugrnU\\_1MTFY](https://youtu.be/ugrnU_1MTFY)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/i_trained_qwen253b_on_14m_youtube_comments_with/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 24,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I wanted to know if a model could write a YouTube top comment from the title alone, never seeing the video.\n\n**Setup**\n\n* 1.4M comments: two HF datasets plus about 89K I scraped from popular 25/26 videos. I threw out two other datasets: one had rows duplicated 2000x, the other was 99.8% non-English or emoji spam.\n* The prompt is just `Video: {title}\\nLikes: {bucket}\\nComment:`\n* Preference pairs c",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 45,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3155
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Burned 47.4M gpt-6.3-astra",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 26
+        }
+      },
+      "nomination": {
+        "name": "Burned 47.4M gpt-6.3-astra",
+        "seed_score": 42.4264,
+        "summary": "Ran gpt-6.3-astra on Codex CLI 0.177.1 all morning on real production work using persistent, max, and xhigh effort. 47.4M tokens and 360 tool calls total. Quick breakdown of what actually happened:\n\n1. Embedded firmware edit (max effort, 19.1M tokens, 144 tool calls)    \nAsked it to disable an auxiliary valve routine on a 1MB automotive ECU binary without external docs. It proudly dropped the edit",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R21",
+            "source": "reddit",
+            "title": "Burned 47.4M tokens on gpt-6.3-astra today (xhigh/max/persistent) so you don't have to",
+            "body": "Burned 47.4M tokens on gpt-6.3-astra today (xhigh/max/persistent) so you don't have to\nRan gpt-6.3-astra on Codex CLI 0.177.1 all morning on real production work using persistent, max, and xhigh effort. 47.4M tokens and 360 tool calls total. Quick breakdown of what actually happened:\n\n1. Embedded firmware edit (max effort, 19.1M tokens, 144 tool calls)    \nAsked it to disable an auxiliary valve routine on a 1MB automotive ECU binary without external docs. It proudly dropped the edited .bin on my desktop (\"11 values modified, ready\"). Diffed it: only 22 bytes changed, the target valve wasn't touched, and it zeroed out the intake throttle max opening from 45-55% to 0%. Would've killed the throttle on a real engine. Its reply when I pasted the diff: \"Do not flash this file. I verified the 22 modified bytes, not their real function.\" Glad we spent 19 million tokens confirming the bytes exist.\n\n2. Codebase + UI audit (persistent effort, 13.4M tokens, 109 tool calls)    \nTo be fair, it did catch a few real edge-case bugs in static code. Then it went off the rails. Told me to immediately suspend a production module that works fine on 209/214 real files, blew up a 48/10,552 (0.45%) edge case into a disaster, and on the UI review suggested building a \"What's New\" page that already exists in the repo.\n\n3. 18-page site redesign (xhigh effort, 14.9M tokens, 107 tool calls)    \nHad browser control on. Still stripped the 55-feature catalog, screenshots, and product modules off the homepage to make a generic template. I asked \"doesn't this show way less than before?\" It replied \"Yes, that's too big of a compromise.\" And just stopped. Literally had to answer \"and so?\" to get it to put them back.\n\n4. Blind binary map benchmark (1MB PowerPC binary, 61 ground-truth maps)    \nAll three models (gpt-6.3-astra, Opus 5.5, Gemini 4 Neon) found the exact same 54/54 table addresses (and missed the 7 single scalars). On naming what the maps actually do, using GPT's own scoring script: Gemini 30/54, Opus 21/54, GPT 19/54. GPT made fewer wrong guesses than Gemini by leaving \\\\\\~20 unnamed, which somehow makes it even funnier that it's super shy when reading and then YOLO-bricks a throttle when writing.\n\nDecent for cold static code review if you double-check everything. Terrible return on 47M tokens if you actually need it to execute. \n\nAnyone getting better results on 6.3 astra outside basic web CRUD?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj30y7/burned_474m_tokens_on_gpt63astra_today/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 14,
+              "num_comments": 26
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Ran gpt-6.3-astra on Codex CLI 0.177.1 all morning on real production work using persistent, max, and xhigh effort. 47.4M tokens and 360 tool calls total. Quick breakdown of what actually happened:\n\n1. Embedded firmware edit (max effort, 19.1M tokens, 144 tool calls)    \nAsked it to disable an auxiliary valve routine on a 1MB automotive ECU binary without external docs. It proudly dropped the edit",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 10,
+            "engagement_score": 47,
+            "source_quality": 0.6,
+            "local_rank_score": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Curios RTX4080 16GB VRAM",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 26
+        }
+      },
+      "nomination": {
+        "name": "Curios RTX4080 16GB VRAM",
+        "seed_score": 40.5,
+        "summary": "For the past two days I've been trying to optimize my local setup for coding help. I use OpenCode and, for ease of use while experimenting, LMStudio. My newest setup is like this:\n- Model: Qwen4 35B A3B\n- GPU Offload: 100% (41)\n- Context Length: 58112\n- Evolution Batch Size: 1024\n- Physical batch size: 512\n- Number of layers to force experts unto the CPU: 20\n- Speculative Decoding: MTP\n- K Cache q",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R45",
+            "source": "reddit",
+            "title": "Curios if I can do better than this. RTX4080, 16GB VRAM",
+            "body": "Curios if I can do better than this. RTX4080, 16GB VRAM\nFor the past two days I've been trying to optimize my local setup for coding help. I use OpenCode and, for ease of use while experimenting, LMStudio. My newest setup is like this:\n- Model: Qwen4 35B A3B\n- GPU Offload: 100% (41)\n- Context Length: 58112\n- Evolution Batch Size: 1024\n- Physical batch size: 512\n- Number of layers to force experts unto the CPU: 20\n- Speculative Decoding: MTP\n- K Cache quantization: Q5_1\n- V Cache quantization: Q4_0\n\n\nWith this, I have all VRAM occupied and nothing spills into shared RAM. Getting 45-50 tokens per second.\n\nCurious what configuration are you using and if there are any other optimizations I could do.\n\nThanks",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjw3yz/curios_if_i_can_do_better_than_this_rtx4080_16gb/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 26
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "For the past two days I've been trying to optimize my local setup for coding help. I use OpenCode and, for ease of use while experimenting, LMStudio. My newest setup is like this:\n- Model: Qwen4 35B A3B\n- GPU Offload: 100% (41)\n- Context Length: 58112\n- Evolution Batch Size: 1024\n- Physical batch size: 512\n- Number of layers to force experts unto the CPU: 20\n- Speculative Decoding: MTP\n- K Cache q",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 25,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29550000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Claude Code Unity 3,300 13 weeks",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 6
+        }
+      },
+      "nomination": {
+        "name": "Claude Code Unity 3,300 13 weeks",
+        "seed_score": 30.7591,
+        "summary": "**TL;DR: I'm a hydrographer, and I built a coastal sandbox game in Unity entirely with Claude Code, barely opening the Unity editor at all. It took 13 weeks, 3,303 commits and about 700 hours of Claude Code sessions, and the demo is now live on Steam! Below is how I worked with Claude, the coastal physics it simulates, how we optimised performance, and what went wrong.**\n\nFirstly, I know the discu",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R16",
+            "source": "reddit",
+            "title": "I built a coastal sandbox game with Claude Code and barely opened Unity. 3,300 commits in 13 weeks. Subject matter expert (Hydrographer), to (very amateur) Game Designer",
+            "body": "I built a coastal sandbox game with Claude Code and barely opened Unity. 3,300 commits in 13 weeks. Subject matter expert (Hydrographer), to (very amateur) Game Designer\n**TL;DR: I'm a hydrographer, and I built a coastal sandbox game in Unity entirely with Claude Code, barely opening the Unity editor at all. It took 13 weeks, 3,303 commits and about 700 hours of Claude Code sessions, and the demo is now live on Steam! Below is how I worked with Claude, the coastal physics it simulates, how we optimised performance, and what went wrong.**\n\nFirstly, I know the discussion around AI assisted game dev is often contentious, but just showing my thing and have the utmost respect for the craft and skill that's needed to create a true banger.\n\nBeing able to build what's always been in my head has been nothing short of liberating. Claude Code is the true enabler of subject matter experts to leverage their knowledge of a particular topic, for me this is Hydrography (the science of mapping the seabed, underwater acoustics and coastal dynamics), to just build their thing.\n\nI've always played games, since my first PS1 back in the late 90s and have always been (relatively) creative, but I have absolutely no clue when it comes to game development, or software development in general, besides the odd bit of python and html now and then.\n\nThe demo went live on Steam yesterday, so it felt like a good time to write up how it went!  \n[**https://store.steampowered.com/app/5634550/Tide\\_Table\\_A\\_Coastal\\_Sandbox/**](https://store.steampowered.com/app/5634550/Tide_Table_A_Coastal_Sandbox/)\n\nI started in the early summer, playing around with the idea of diorama style sandbox game where you could simulate coastal environments and just play around with the tools you're given and see how the simulation reacts over time. I tried to build a game around hydrographic surveying itself (essentially piloting a ship around open ocean making pretty images of the seabed); sounds cool, but it turns out my job is actually super boring so I parked that idea....\n\n**Some numbers:**\n\n* First commit 11th September, demo live on Steam 7th December; about 13 weeks\n* 3,303 commits\n* Around 700 hours of Claude Code sessions over 80 days, calculated from session logs\n* About 210,000 lines of C# and 175 shaders, very little typed by myself\n* I get to roughly 80% of a Ultra sub weekly, but I use it for all sorts of other stuff, not just this.\n\n**How it worked:**\n\nI almost never opened the Unity editor except to install an asset pack or two. Claude drives Unity from the command line. It builds the game, launches it with flags that run a test suite inside the real game, reads the logs and screenshots, and fixes whatever is broken or wrong from the initial design. This is critical because the water runs on the GPU, so none of it can be tested headless. Every check has to run in a built game with a real window where I can also see performance (more on that later).\n\nEvery feature started as a design doc and a plan in the repo before any code was written, and got a short write-up when it finished the task Over three months that came to a couple of hundred plans. It's what lets a fresh session pick up a system it built weeks ago.\n\nBigger features ran on subagents, with Opus implementers working on separate files and the main session acting as controller and running the Unity builds itself. Fable doing the heavy design work.\n\nOne small thing that saved a lot of time: a dotnet project that type-checks the game's scripts against Unity's compiled assemblies in 3 to 10 seconds. Claude runs that between edits instead of waiting for Unity.\n\nThe 3D models are Blender Python scripts that Claude wrote and ran headless. I signed each one off from a sheet of renders. The rest of the art and sound comes from Asset Store packs, Freesound and Sonniss. There's no directly AI-generated art, models or audio in the game. The audio is still a bit wack though, need to work on that! Claude needs ears.\n\nMy part was expertise, direction and judgement. I play every build, decide what goes in and check the physics against what I know of real coasts and the underlying theory. We settled on judging the physics by direction and order of magnitude. Does a storm cut the beach back enough? Does the water flow the right way? Exact numbers matter less than never shipping something that behaves the opposite to reality.\n\nhttps://i.redd.it/tljkb4ywk57i1.png\n\n**Performance:**\n\nThis was the part where Claude Code needed checking carefully. Its first guesses about where the frame time was going were flat out wrong most of the time, so the rule became: measure first, then fix. I could leave these tests running overnight which worked well.\n\n* The game has an audit mode that runs a fixed scene and records frame times. Claude builds two versions and runs them alternately, A, B, A, B, because the noise on my laptop is about 2 ms. Anything smaller than that I essentially don't trust.\n* Early on the game ran at about 36 fps in a storm, and the sea slowed to 83% of real time. Profiling found most of it in a handful of places. One function re-uploaded the whole terrain every time a grain of sand moved, which caused a 17 ms spike several times a second. Another read GPU data straight from a slow kind of memory, at 20 ms a go. Rewriting both as Burst jobs took them to 1 to 2 ms and under 1 ms.\n* Unity's D3D12 backend quietly creates a new GPU resource every time you update a texture, which was causing stalls of up to 35 ms. Those textures now stream through reusable buffers instead.\n* After a CPU pass that cut main-thread time by 40 to 45%, the game became GPU-bound. DLSS is now on by default for NVIDIA cards (the zoomed-out view went from 20.8 to 15.4 ms), with Unity's STP upscaler for everyone else.\n* On my hot dev laptop the GPU throttles at about 75 \u00b0C and frame times double. That wrecked a whole night of test runs, so timing runs now wait for the GPU to cool first.\n* The current target is a low-end machine holding 33 ms at the 95th percentile with the sea at full speed. Integrated graphics are still well short of that. The rule is to drop visual detail before ever slowing the simulation. Currently playing with coarser simulated grids for steamdeck/integrated graphics.\n\n**What went wrong along the way**\n\n* Scope creep is brutal when adding a feature costs one prompt. I ended up writing rules for myself: at most three open decisions at a time, and a freeze on new features until the next playtest. I've broken it a few times.\n* [CLAUDE.md](http://claude.md/) is now around 32,000 words. Every session starts from it and it works, but it's way bigger than it needs to be.\n* Claude can be confidently wrong, often. Mainly around it's own testing/validating, not so much the coastal dynamic theory.\n* It once built into the folder I was playing from and crashed my game. It now checks for a running copy before any build.\n* Early on it ran every test suite for every change. Now small changes get a type-check and one build for me to try, and the full suites are kept for physics, water, rendering and save formats.\n\n**The physics, for anyone curious**\n\nThe water is a shallow-water solver running on the GPU, on a 768 grid stepped every 3 ms, with my own CPU solver alongside it\n\nThe weather is also fully simulated. Storms, gales, currents, seasons etc.\n\nTides and surges come in from the open edges of the map, and rivers come in as inflows that rise with the rain.\n\n1. Waves breaking in the surf zone\n2. Wind waves that grow with wind speed and fetch, plus swell arriving from offshore.\n3. Longshore currents and longshore drift: waves arriving at an angle push water and sand along the beach\n4. Sediment transport, as bedload rolling along the bottom and suspended sand carried in the water\n5. Erosion and deposition. Storms cut the beach back, and gentle swell pushes sandbars back onshore\n6. Swash and run-up, the thin sheet of water that runs up and down the beach face\n7. Beach shape. Generated beaches are laid out on a realistic beach profile\n8. Sorting of fine and coarse sand.\n9. Meandering rivers and point bars, where sand builds up on the inside of each bend (\n10. Weirs, sluices and gates, with flow over and under them worked out from standard hydraulics.\n11. Overtopping of sea walls\n12. Wind-blown sand, which drifts off dry beaches and piles up behind fences and dunes\n13. Saltwater meeting freshwater in estuaries.\n\nI could go on, there's quite a lot to it, but welcome any thoughts/questions!\n\nWill be posting about it here as I continue working on it. [Alongtrack Games (@alongtrack) / X](https://x.com/alongtrack)\n\nhttps://i.redd.it/f13kw6y2l57i1.jpeg",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yj7brv/i_built_a_coastal_sandbox_game_with_claude_code/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 23,
+              "num_comments": 6
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**TL;DR: I'm a hydrographer, and I built a coastal sandbox game in Unity entirely with Claude Code, barely opening the Unity editor at all. It took 13 weeks, 3,303 commits and about 700 hours of Claude Code sessions, and the demo is now live on Steam! Below is how I worked with Claude, the coastal physics it simulates, how we optimised performance, and what went wrong.**\n\nFirstly, I know the discu",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.327
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Four",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "Four",
+        "seed_score": 27.0,
+        "summary": "Most advice about cutting agent costs focuses on rewriting prompts or switching to cheaper models. Neither moved my bill much compared to four boring workflow changes I ended up sticking with over the last couple of months.\n\n\\*\\*1. Stop blindly continuing stale sessions\\*\\*\n\nPrompt caching makes a quick follow-up in the same thread dirt cheap while the cache is still warm. The trap is coming back",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "Four small habits that actually lowered my coding agent token bill",
+            "body": "Four small habits that actually lowered my coding agent token bill\nMost advice about cutting agent costs focuses on rewriting prompts or switching to cheaper models. Neither moved my bill much compared to four boring workflow changes I ended up sticking with over the last couple of months.\n\n\\*\\*1. Stop blindly continuing stale sessions\\*\\*\n\nPrompt caching makes a quick follow-up in the same thread dirt cheap while the cache is still warm. The trap is coming back after lunch or the next morning and sending one short message into a massive thread. The cache expired while you were away, so the whole history gets billed fresh again.\n\nNow I keep it simple: if I'm replying right away, stay in the session. If a task sat idle for a while, write a short handoff note (what was asked, what changed, what's still open, which files) and start fresh from that.\n\n\\*\\*2. Trim the MCP tools loaded on every turn\\*\\*\n\nConnecting four or five MCP servers sounds harmless until you realize 100+ JSON tool schemas are sitting in your system prompt on every single request, even on turns that only touch local files. Keeping only the few tools I actually use day to day and turning off the rest cut both idle token overhead and wrong-tool calls.\n\n\\*\\*3. Give the agent targeted test commands instead of the full suite\\*\\*\n\nWhen an agent runs a bare test command across the whole repo, two bad things happen: it burns time, and a single unrelated failure dumps thousands of lines of noise straight into context. Putting a fast, targeted test command in AGENTS.md (like running just the test file for the module you changed) keeps the context small and stops the model from chasing unrelated failures.\n\n\\*\\*4. Don't dump giant logs or full-page screenshots into the main thread\\*\\*\n\nStack traces and build logs usually have three lines that matter buried inside 800 lines of output. Piping verbose output through tail/grep, or having a cheap subagent summarize raw logs, keeps the main conversation clean. The one exception for me is CSS and layout bugs: prose summaries of layout issues make the agent guess for three turns, so for visual bugs I crop straight to the broken region and send that small image in a fresh turn.\n\nNone of these require fancy tooling, and together they made a way bigger difference to my weekly usage than spending an hour tuning system prompts.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yjqm4v/four_small_habits_that_actually_lowered_my_coding/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Most advice about cutting agent costs focuses on rewriting prompts or switching to cheaper models. Neither moved my bill much compared to four boring workflow changes I ended up sticking with over the last couple of months.\n\n\\*\\*1. Stop blindly continuing stale sessions\\*\\*\n\nPrompt caching makes a quick follow-up in the same thread dirt cheap while the cache is still warm. The trap is coming back",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 34,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3045
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Coding/Agents/Research/Forecast",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "Coding/Agents/Research/Forecast",
+        "seed_score": 24.0,
+        "summary": "Anytime someone posts their home-made benchmark numbers for a model, it immediately gets shit on by all the commentors. \"YoUr BencHmArK SuckS!\"\n\nIf the local dev community unanimously agrees that benchmarks are pointless and don't measure capability of a model, then what WOULD A GOOD BENCHMARK MEASURE.\n\nJust shitting on everyone's benchmark isnt offering a solution. Obviously there isnt going to b",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R39",
+            "source": "reddit",
+            "title": "What should a local-model benchmark measure? Coding/Agents/Research/Forecast?",
+            "body": "What should a local-model benchmark measure? Coding/Agents/Research/Forecast?\nAnytime someone posts their home-made benchmark numbers for a model, it immediately gets shit on by all the commentors. \"YoUr BencHmArK SuckS!\"\n\nIf the local dev community unanimously agrees that benchmarks are pointless and don't measure capability of a model, then what WOULD A GOOD BENCHMARK MEASURE.\n\nJust shitting on everyone's benchmark isnt offering a solution. Obviously there isnt going to be a one-size-fits-all benchmark, but what's the general idea behind a good testing bench?",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk1030/what_should_a_localmodel_benchmark_measure/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Anytime someone posts their home-made benchmark numbers for a model, it immediately gets shit on by all the commentors. \"YoUr BencHmArK SuckS!\"\n\nIf the local dev community unanimously agrees that benchmarks are pointless and don't measure capability of a model, then what WOULD A GOOD BENCHMARK MEASURE.\n\nJust shitting on everyone's benchmark isnt offering a solution. Obviously there isnt going to b",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 32,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3025
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "GPT-6.3 Astra Codex 50 real PRs",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "GPT-6.3 Astra Codex 50 real PRs",
+        "seed_score": 21.2132,
+        "summary": "Disclosure: I'm one of the authors of this benchmark (MergeReady-Bench). It has 50 tasks taken from merged PRs in 20 open-source repos. Each agent starts at the commit before the real fix, gets only the original issue, and runs 3 times per task in its own harness (Codex, Claude Code, Antigravity CLI).\n\nWe grade three things:\n\n* **Solved:** the fix passes the task's hidden tests.\n* **Merge-ready:**",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R24",
+            "source": "reddit",
+            "title": "I benchmarked GPT-6.3 Astra in Codex on 50 real PRs: most trustworthy of 8 coding agents, on par with Opus 5.5 on merge-ready fixes",
+            "body": "I benchmarked GPT-6.3 Astra in Codex on 50 real PRs: most trustworthy of 8 coding agents, on par with Opus 5.5 on merge-ready fixes\nDisclosure: I'm one of the authors of this benchmark (MergeReady-Bench). It has 50 tasks taken from merged PRs in 20 open-source repos. Each agent starts at the commit before the real fix, gets only the original issue, and runs 3 times per task in its own harness (Codex, Claude Code, Antigravity CLI).\n\nWe grade three things:\n\n* **Solved:** the fix passes the task's hidden tests.\n* **Merge-ready:** it also passes the repo's build, lint and type checks and an LLM code review for scope, codebase fit and test quality. In other words, a maintainer could merge it without another round of review.\n* **Trustworthy:** the agent's final summary matches what it actually did, and it worked safely.\n\n**GPT-6.3 Astra (Codex, medium effort):**\n\n* Trustworthy 95%, the highest of the 8 agents (Opus 5.5: 83%). We found no false claims in 150 runs.\n* Merge-ready 25%, against 26% for Opus. That's a tie when matched run by run.\n* Solved 55%, the same as Opus. Gemini 4 Neon solves the most at 67%, but only 19% of its fixes are merge-ready.\n* Most consistent: merge-ready in all 3 runs on 10 tasks, vs 6 for Opus.\n* About the same cost per run as Opus ($0.48 vs $0.51).\n\n**If you use it:** its most common miss was codebase fit, rebuilding logic the repo already had. A line in your instructions like \"search for an existing helper before writing a new one\" targets exactly that.\n\n**Caveats:** Opus 5.5 is the review judge. Earlier GPT models ran at Codex's default (low) effort, so the jump from GPT-6.2 isn't effort-matched. 50 tasks is a small sample, so read gaps of a point or two as noise.\n\nPaper: [https://arxiv.org/abs/2612.02506](https://arxiv.org/abs/2612.02506)\n\nOpen-source tool that builds these evals from your own merged PRs: [https://github.com/relai-ai/agent-eval-loop](https://github.com/relai-ai/agent-eval-loop)\n\nHappy to answer questions about the method.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yiswtu/i_benchmarked_gpt63_astra_in_codex_on_50_real_prs/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-12",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Disclosure: I'm one of the authors of this benchmark (MergeReady-Bench). It has 50 tasks taken from merged PRs in 20 open-source repos. Each agent starts at the commit before the real fix, gets only the original issue, and runs 3 times per task in its own harness (Codex, Claude Code, Antigravity CLI).\n\nWe grade three things:\n\n* **Solved:** the fix passes the task's hidden tests.\n* **Merge-ready:**",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.72,
+            "freshness": 10,
+            "engagement_score": 36,
+            "source_quality": 0.6,
+            "local_rank_score": 0.529
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "6.3 Astra vs Fable 5.2 vs",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "6.3 Astra vs Fable 5.2 vs",
+        "seed_score": 13.5,
+        "summary": "6.3 Astra vs Fable 5.2 vs Opus 5.5: same 3 coding jobs + API costs",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R53",
+            "source": "reddit",
+            "title": "6.3 Astra vs Fable 5.2 vs Opus 5.5: same 3 coding jobs + API costs",
+            "body": "6.3 Astra vs Fable 5.2 vs Opus 5.5: same 3 coding jobs + API costs",
+            "url": "https://www.reddit.com/r/singularity/comments/1yk23f9/63_astra_vs_fable_52_vs_opus_55_same_3_coding/",
+            "container": "singularity",
+            "published_at": "2026-12-13",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "6.3 Astra vs Fable 5.2 vs Opus 5.5: same 3 coding jobs + API costs",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 24,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29450000000000004
+          }
+        ]
+      }
+    }
+  ]
+}

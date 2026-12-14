@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-15",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-15.json",
+ "fetched_at": "2026-12-14T23:55:27+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 8,
+  "ok": 8,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "OpenAI merges Chat and Work in ChatGPT, shares usage allowance with Codex",
+   "category": "feature_update",
+   "event_time": "2026-12-14T18:03:56Z",
+   "primary_url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+   "facts": [
+    "ChatGPT and Codex now share one usage allowance.",
+    "Instant text chats are unlimited and don’t count toward your usage allowance."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ChatGPT/status/2132537085676732642",
+     "official": true,
+     "author": "@ChatGPT",
+     "check": "ok",
+     "created_at": "2026-12-14T18:03:56Z",
+     "text": "A few things to know:\n\n- You still have access to all the same models on your plan and can choose which one to use.\n\n- ChatGPT and Codex now share one usage allowance.\n\n- Instant text chats are unlimited and don’t count toward your usage allowance.\n\n- We’re continuing to make our models more efficient so your allowance goes further.\n\nLearn more: https://help.openai.com/en/articles/20001733",
+     "likes": 1207,
+     "retweets": 91,
+     "replies": 118,
+     "views": 248458,
+     "reply_to": "@ChatGPT"
+    },
+    {
+     "url": "https://x.com/gdb/status/2132598117719851218",
+     "official": true,
+     "author": "@gdb",
+     "check": "ok",
+     "created_at": "2026-12-14T22:06:27Z",
+     "text": "No more work tab! The best UI is no UI.",
+     "likes": 1071,
+     "retweets": 33,
+     "replies": 121,
+     "views": 71463,
+     "quote": {
+      "author": "@ChatGPT",
+      "text": "A few things to know:\n\n- You still have access to all the same models on your plan and can choose which one to use.\n\n- ChatGPT and Codex now share one usage allowance.\n\n- Instant text chats are unlimited and don’t count toward your usage allowance.\n\n- We’re continuing to make our models more efficient so your allowance goes further.\n\nLearn more: https://help.openai.com/en/articles/20001733"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Claude Code v2.1.347 adds /eval-builder and rm safeguards",
+   "category": "feature_update",
+   "event_time": "2026-12-14T19:55:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "facts": [
+    "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+    "Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Khaled865412521/status/2132600571555095000",
+     "official": false,
+     "author": "@Khaled865412521",
+     "check": "ok",
+     "created_at": "2026-12-14T22:16:12Z",
+     "text": "Claude Code 2.1.347 can now replay /code-review on your past pull requests to check if a review-rules change actually helps.\n\nWhat's new:\n• /eval-builder runs that test (beta, paid plans)\n• A built-in check refuses to rm your home folder, the whole disk or a top-level system folder, even inside a script\n• When auto mode blocks an action: ctrl+x y always allows it, ctrl+x o allows it once\n\nWhich review rule would you test first?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 21
+    },
+    {
+     "url": "https://x.com/atsushi_apps/status/2132600766095557026",
+     "official": false,
+     "author": "@atsushi_apps",
+     "check": "ok",
+     "created_at": "2026-12-14T22:16:59Z",
+     "text": "#ClaudeCode #個人開発\nClaude Code 2.1.347 の主な変更。\n\n・ホームフォルダやディスク全体を消すコマンド（rm）を、スクリプトの中でも止めるように\n・自動で進めるモードで止められた操作を、その場で許可できるように\n・読んでいない記憶のメモを上書きする不具合を修正\n\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+     "likes": 3,
+     "retweets": 0,
+     "replies": 0,
+     "views": 110
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Vite CVE-2026-140097 exploited to steal Claude Code, Codex and other AI tool credentials",
+   "category": "discussion",
+   "event_time": "2026-12-14T12:00:00Z",
+   "primary_url": "https://www.codewithkarani.com/blog/vite-cve-2026-140097-sw-rpc-backdoor-claude-code-codex-logins",
+   "facts": [
+    "Attackers exploiting the Vite dev server flaw CVE-2026-140097 are now leaving a hidden backdoor inside the developer's own dev server and hunting for the login files of AI coding tools: Claude Code, OpenAI Codex, Gemini CLI and Google Antigravity.",
+    "The vulnerability is tracked as CVE-2026-140097, with a reported CVSS score of 9.1."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/AKhomssi/status/2132601022795112543",
+     "official": false,
+     "author": "@AKhomssi",
+     "check": "ok",
+     "created_at": "2026-12-14T22:18:00Z",
+     "text": "🚨 Your AI coding agent’s credentials could be at risk — and the vulnerability isn’t even inside the AI tool.\n\nAttackers are exploiting a critical Vite development-server flaw to target credentials used by:\n\nClaude Code\nOpenAI Codex\nGoogle Antigravity\nGemini CLI\n\nThe vulnerability is tracked as CVE-2026-140097, with a reported CVSS score of 9.1.\n\nThe important detail:\n\nThe attack targets Vite development servers exposed to the network. It can then attempt to access sensitive developer credentials and tokens.\n\nWhat developers should do:\n\nUpgrade Vite to a patched version.\nAvoid exposing development servers to untrusted networks.\nReview access logs for suspicious activity.\nRotate credentials if a machine may have been compromised.\n\nThis is a reminder that AI agents introduce another valuable target: the credentials that give them access to your projects.\n\nRead the report:\nhttps://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html\n\n#CyberSecurity #Vite #ClaudeCode #Codex #GeminiCLI #AI #connect #founder #indiehacker #SaaS",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 3,
+     "views": 132
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Amplifying December 2026 report: Claude Code leads coding agent public output",
+   "category": "adoption_survey",
+   "event_time": "2026-12-14T00:00:00Z",
+   "primary_url": "https://amplifying.ai/research/state-of-coding-agents",
+   "facts": [
+    "Of 226.4M attributed commits and pull requests on public GitHub, the top three (Claude Code, Cursor, and Replit Agent) account for 94 %, and Claude Code alone is 83 %.",
+    "Visible agent output is top-heavy and led by Claude Code."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Stag raises $10.2M to simulate infrastructure changes before deployment for AI agents",
+   "category": "funding",
+   "event_time": "2026-12-14T14:40:00Z",
+   "primary_url": "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html",
+   "facts": [
+    "Stag, the change simulation platform that enables engineers and AI coding agents to predict and prevent unsafe side effects of code changes before they reach production, today announced a $10.2 million seed round led by Costanoa.",
+    "Stag analyzed thousands of customer infrastructure changes and flagged more than 60% as unsafe."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Qwen Code v0.30.0 adds Git worktree isolation for local sub-sessions",
+   "category": "feature_update",
+   "event_time": "2026-12-13T18:52:00Z",
+   "primary_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+   "facts": [
+    "Local sub-sessions can use isolation: \"worktree\" to edit a separate Git checkout based on the parent's committed HEAD, with cleanup on failed launches.",
+    "The daemon's default concurrent live session cap per workspace rises from 32 to 128."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/samsom32450/status/2132398490336772143",
+     "official": false,
+     "author": "@samsom32450",
+     "check": "ok",
+     "created_at": "2026-12-14T08:53:12Z",
+     "text": "MULTIPLE AI CODING AGENTS WORKING WITHOUT STEPPING ON EACH OTHER'S CODE?\n\nThat's one of the biggest improvements in Qwen Code v0.30.0.\n\nAlibaba's open-source AI coding agent now improves how developers manage parallel agent sessions.\n\nTHE BIG FEATURE: GIT WORKTREE ISOLATION\n\nImagine asking three AI agents to work on the same project:\n\n1. Agent A builds a new feature.\n2. Agent B fixes a bug.\n3. Agent C writes tests.\n\nInstead of all three editing the same working directory, each sub-agent can use its own Git worktree.\n\nThis helps prevent conflicting file changes and makes parallel development easier to manage.\n\nWHAT ELSE IS NEW?\n\n→ Maximum live sessions per workspace increased from 32 to 128.\n→ Persistent controls to disable individual hooks.\n→ Session-level circuit breakers and recovery.\n→ Web Shell search across up to 256 workspaces.\n\nWHO BENEFITS?\n\n→ Developers managing multiple AI agents.\n→ Teams building complex applications.\n→ Engineers working across multiple repositories.\n→ People experimenting with autonomous coding workflows.\n\nCOST\n\nQwen Code is open source under Apache 2.0. You can use supported Qwen models and configure other compatible providers. Model API usage may incur separate costs.\n\nWHY THIS UPDATE MATTERS\n\nThe next challenge for AI coding isn't simply making one agent smarter.\n\nIt's coordinating multiple agents safely, letting them work in parallel without constantly interfering with each other's changes.\n\nQwen Code is making progress in that direction.",
+     "likes": 10,
+     "retweets": 0,
+     "replies": 9,
+     "views": 407,
+     "quote": {
+      "author": "@samsom32450",
+      "text": "YOUR AI CODING AGENTS CAN NOW WORK IN ISOLATED GIT WORKTREES\n\nQwen Code v0.30.0 brings a major upgrade:\n\n→ Separate workspaces for sub-agents\n→ Up to 128 concurrent sessions\n→ Safer agent hooks\n→ Better multi-workspace search\n\nOpen source."
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Developers share signs their teams are fully vibe coding with AI agents",
+   "category": "discussion",
+   "event_time": "2026-12-14T22:24:17Z",
+   "primary_url": null,
+   "facts": [
+    "signs your team is fully vibe coding now: 1. nobody wrote the code, everybody approved it 2. the PR description is longer than the PR 3. \"who told claude to do that\" comes up in every standup"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/dropmetrics/status/2132602603091488993",
+     "official": false,
+     "author": "@dropmetrics",
+     "check": "ok",
+     "created_at": "2026-12-14T22:24:17Z",
+     "text": "signs your team is fully vibe coding now:\n\n1. nobody wrote the code, everybody approved it\n2. the PR description is longer than the PR\n3. \"who told claude to do that\" comes up in every standup\n4. two agents fixed the same bug two different ways on the same day\n5. your teammate's agent deleted the function your agent wrote an hour ago\n6. code review is asking another agent \"does this look fine\"\n7. the README is finally accurate because no human touched it\n8. nobody knows why it works and everyone's scared to touch it\n\nwhat's #9 for your team?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 19
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Community notes on parallel agent worktrees and multi-agent coding",
+   "category": "trend",
+   "event_time": "2026-12-14T08:53:12Z",
+   "primary_url": null,
+   "facts": [
+    "MULTIPLE AI CODING AGENTS WORKING WITHOUT STEPPING ON EACH OTHER'S CODE? That's one of the biggest improvements in Qwen Code v0.30.0."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/samsom32450/status/2132398490336772143",
+     "official": false,
+     "author": "@samsom32450",
+     "check": "ok",
+     "created_at": "2026-12-14T08:53:12Z",
+     "text": "MULTIPLE AI CODING AGENTS WORKING WITHOUT STEPPING ON EACH OTHER'S CODE?\n\nThat's one of the biggest improvements in Qwen Code v0.30.0.\n\nAlibaba's open-source AI coding agent now improves how developers manage parallel agent sessions.\n\nTHE BIG FEATURE: GIT WORKTREE ISOLATION\n\nImagine asking three AI agents to work on the same project:\n\n1. Agent A builds a new feature.\n2. Agent B fixes a bug.\n3. Agent C writes tests.\n\nInstead of all three editing the same working directory, each sub-agent can use its own Git worktree.\n\nThis helps prevent conflicting file changes and makes parallel development easier to manage.\n\nWHAT ELSE IS NEW?\n\n→ Maximum live sessions per workspace increased from 32 to 128.\n→ Persistent controls to disable individual hooks.\n→ Session-level circuit breakers and recovery.\n→ Web Shell search across up to 256 workspaces.\n\nWHO BENEFITS?\n\n→ Developers managing multiple AI agents.\n→ Teams building complex applications.\n→ Engineers working across multiple repositories.\n→ People experimenting with autonomous coding workflows.\n\nCOST\n\nQwen Code is open source under Apache 2.0. You can use supported Qwen models and configure other compatible providers. Model API usage may incur separate costs.\n\nWHY THIS UPDATE MATTERS\n\nThe next challenge for AI coding isn't simply making one agent smarter.\n\nIt's coordinating multiple agents safely, letting them work in parallel without constantly interfering with each other's changes.\n\nQwen Code is making progress in that direction.",
+     "likes": 10,
+     "retweets": 0,
+     "replies": 9,
+     "views": 407,
+     "quote": {
+      "author": "@samsom32450",
+      "text": "YOUR AI CODING AGENTS CAN NOW WORK IN ISOLATED GIT WORKTREES\n\nQwen Code v0.30.0 brings a major upgrade:\n\n→ Separate workspaces for sub-agents\n→ Up to 128 concurrent sessions\n→ Safer agent hooks\n→ Better multi-workspace search\n\nOpen source."
+     }
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

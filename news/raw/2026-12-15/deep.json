@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-15",
+ "runs": [
+  {
+   "started_at": "2026-12-14T23:58:54+00:00",
+   "seconds": 1.1,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 7,
+   "articles_error": 2,
+   "articles_skipped": 0,
+   "hn_ok": 3,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 403 Forbidden — {\"message\":\"GitHub access to this repository is not enabled for this session. If this session has an add_repo tool (it may be a deferred tool that has to be loaded first), use it…": 1,
+    "CHANGELOG.md không có mục v0.30.0": 1
+   },
+   "summary": "7/9 bài gốc ok (0 bỏ qua), 3/3 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.1s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+   "article": {
+    "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+    "status": "ok",
+    "title": "ChatGPT Work and Codex | OpenAI Help Center",
+    "chars": 27214,
+    "text": "ChatGPT Work and Codex\nUse Chat or Work in ChatGPT, or switch to Codex for software development.\nUpdated: 5 hours ago\nWhen will I see Chat and Work together?\nWe’re bringing Chat and Work together in stages, starting with ChatGPT Pro on web, mobile, and desktop. Some Plus and Pro users and some Business workspaces already have access to the new experience.\nWe plan to expand access to Plus users and self-serve Business workspaces next. For Enterprise, we plan to offer an opt-in beta so owners of eligible workspaces can choose which roles get access.\nWork is now available in the main ChatGPT experience on Pro. See what’s changing and what counts toward your usage, and how you can find models in the new experience.\nIf you sign in to the Codex CLI with ChatGPT, use version 0.177.1 or later for GPT-6.3 Astra. Codex CLI requires version 0.166.0 or later to use GPT-6.2 Astra or GPT-6.2 Sol.\nOverview\nUse ChatGPT for everyday questions and tasks that take several steps, such as comparing proposals and preparing slides. For software development, open Codex in the desktop app. You can also start and continue coding tasks in Codex Cloud on desktop, web, or mobile.\nAsk ChatGPT to compare the proposals, then ask it to turn the comparison into three slides. If you see separate Chat and Work tabs, start in Work for this task. To choose a tool yourself, open the tools menu in the message box.\nYou can start on Instant. ChatGPT can switch to higher reasoning automatically or suggest it and let you decide. The higher level can stay selected for follow-up messages. To switch back, choose Instant before your next message. To stop automatic switching, go to Settings > General and turn off Automatic Higher Intelligence if available.\nUse ChatGPT Voice to talk through a task on the web or mobile. In the desktop app, you can also speak to Codex. You can interrupt and ask follow-up questions. The same tools and permissions apply as when you type.\nUse the Codex pricing page to compare included usage and additional credits. Its examples are for coding tasks. Creating a presentation or analyzing a file can use a different amount.\nOn Pro with shared usage, activity in ChatGPT and Codex counts toward one weekly allowance. For example, a text reply on Instant doesn’t use it. If ChatGPT switches to higher reasoning to create slides, that step counts. Open Settings > Usage to check your remaining allowance and reset time.\nModels in ChatGPT and Codex\nFor complex coding or professional work, such as tracing a bug across services or turning source documents into slides, try GPT-6.3 Astra or GPT-6.2 Astra if available. GPT-6.2 Sol supports both Instant and higher reasoning, so you can use tools in a combined chat without changing models. Open the picker to check the reasoning levels for a model.\nOn Plus and Pro, new chats in the separate Work view can start with GPT-6.3 Astra if you haven’t saved a model. When the picker defaults to GPT-6.3 Astra, the reasoning level is Light on Plus and Medium on Pro. On Business and Enterprise, new chats in the separate Work view and the Codex app start with GPT-6.2 Sol and Medium reasoning unless you’ve saved a model or your admin has set a default.\nIf you use a separate Work tab, a new chat can switch from a saved GPT-6 Astra or GPT-6.2 Astra selection to GPT-6.3 Astra when it becomes available. Your reasoning level carries over if supported. Check the picker before continuing an existing chat. If you see Try it, you can choose whether to switch.\nYou may see GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol or GPT-6 Luna in Work or Codex, depending on your plan and workspace settings. If you have separate Chat and Work tabs, the Chat picker lists GPT-6 Sol as GPT-6 and doesn’t list GPT-6.1 Sol, GPT-6.1 Terra or GPT-6 Luna.\nIn the separate Work tab and Codex, GPT-6.1 Sol has a default context window of 500,000 tokens.\nThere’s no additional long-context surcharge for GPT-6.1 Sol usage covered by your subscription’s included allowance. Longer…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50888073",
+   "hn_url": "https://news.ycombinator.com/item?id=50888073",
+   "hn": {
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "points": 472,
+    "comments": 199
+   },
+   "comments": [
+    {
+     "author": "lost-tty",
+     "replies": 8,
+     "text": "It’s crazy. I still try to review all the output of agents. When I got into opensource I learned to love code reviews. They always allowed me to grow by reading other people’s coding styles, data structures, abstractions, memory management and much more.\nFor vibe-coded output that felt right at first a while ago. I treated the LLM like a beginner that could implement the boring parts quickly.\nNowadays I can’t stand modern frontier LLMs. I feel a lot more productive though but my mental load…"
+    },
+    {
+     "author": "punty",
+     "replies": 2,
+     "text": "Once upon a time in 2023 I was looking down at my desktop while composing an email and realized that every keystroke caused the HDD indicator light to blink. Holding down a key would cause it to pulse rapidly.\nI obviously freaked out that some sort of keylogger had gotten onto my system. After doing some exploration with iotop, strace, and looking through /proc/ I was able to determine that chromium has a system (called DIPS back then) that recorded the time you interacted with websites via…"
+    },
+    {
+     "author": "vanschelven",
+     "replies": 2,
+     "text": "Par for the course unfortunately. Here's Codex:\nhttps://github.com/openai/codex/issues/28224\nNote the calculations about SSD wear"
+    },
+    {
+     "author": "654wak654",
+     "replies": 0,
+     "text": "Everyone, check the disk usage of Antigravity in general. I run the antigravity app (the GUI one) and it was HAMMERING my SSD to a point that I got worried about its lifespan. I only noticed it because my antigravity runs in a VM, and the virtio disk driver had very spiky CPU usage because of those read / writes. It was writing about 25GB per day! Usually starting at 1GB/hour and climbing the more it stays open. I have a cheap random NVMe SSD and this could've easily killed it in just 5…"
+    },
+    {
+     "author": "mrtksn",
+     "replies": 1,
+     "text": "This can be very damaging for SSD, I had something like that on a Wine clone and had a few TB written when trying to install Steam and my Macbook Air SSD life dropped by couple of percentages. I'm now using a disk clicker to simulate a HDD clicking to catch issues like that.\nActually, I just uploaded the repo if anyone wants to use it: https://news.ycombinator.com/item?id=50889349"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "status": "error",
+    "reason": "HTTP 403 Forbidden — {\"message\":\"GitHub access to this repository is not enabled for this session. If this session has an add_repo tool (it may be a deferred tool that has to be loaded first), use it…"
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "article": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "status": "ok",
+    "title": "",
+    "chars": 16425,
+    "text": "## 2.1.347\n- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps\n- Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once\n- Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)\n- Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder\n- Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop\n- Added company sign-in through device management: set `inferenceIdpOidc` and `ANTHROPIC_BASE_URL` in managed settings, and people sign in through your identity provider with no `apiKeyHelper` script\n- Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in `claude -p`, if an admin sets `disableDirectMcpSkills` to `false` in managed settings\n- Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off\n- Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`\n- Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and `user:password@` in endpoints\n- Added search to Claude's Artifact tool, so that it can find your artifacts by title\n- Added a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets\n- Added a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked\n- Fixed Claude being told to carry on with its last task and ask you nothing after `/compact`, or when a compaction runs just before your new prompt\n- Fixed auto mode ignoring what you say when it decides what to allow: to a running subagent, in the terminal when you decline a prompt or plan, and, behind gateways, in answer to Claude's questions\n- Fixed `WebFetch` allow rules not covering pages that Claude reads through a subagent: auto mode reviewed each one, and an `ask` rule for `Agent` made them ask, or fail in `claude -p`\n- Fixed Claude Code telling you to run `/login` or sign in when a firewall, proxy or organization policy refuses a request (403)\n- Fixed Re-authenticate in `/mcp` signing you out of some servers; to revoke the old token, choose Clear authentication first (anthropics/claude-code#113862)\n- Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them\n- Fixed messages from a channel (`--channels`) being lost in the terminal when it sent them before Claude Code had listed its tools\n- Fixed `claude --continue` in a worktree opening an old copy of a Claude Desktop conversation, and `/resume` listing a stopped background conversation twice or giving Claude an old `CLAUDE.md`\n- Fixed `/rewind` leaving agents running that the removed messages had started, and not saying when a file has no usable backup; `--rewind-files` now exits with status 1 if that left nothing restored\n- Fixed Claude overwriting saved memories that it hadn't read, or lines that another session had added to `MEMORY.md`\n- Fixed Claude deleting or overwriting the wrong cells in Jupyter notebooks whose cells have no IDs\n- Fixed subagents restarting after you stop them if a late message arrives from the Claude app, and \"Send now\" sometimes stopping a subagent instead of moving it to the…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50893169",
+   "hn_url": "https://news.ycombinator.com/item?id=50893169",
+   "hn": {
+    "title": "Gemini Agent",
+    "points": 366,
+    "comments": 198
+   },
+   "comments": [
+    {
+     "author": "AnonC",
+     "replies": 2,
+     "text": "You’ll see a generic Google Gemini page on this link if you’re not in the launch countries list (emphasis mine):\n> Where is the Gemini agent available?\n> The new Gemini agent is rolling out free of charge for users 18 and older with personal Google accounts in the United States, Canada, Australia, and South Korea across mobile, web, and desktop."
+    },
+    {
+     "author": "bushbaba",
+     "replies": 7,
+     "text": "Google, if you (or your agents) are reading HN. Please for the love of G-d stop re-branding your products every 6months. These re-brands are hurting adoption. It comes off as you killing the old thing and building yet a new thing that us mortals need to relearn, re-understand, and move work processes around.\nIts to the point I've stopped adopting and advocating for google products at work. I'm not even sure i'd want to use the Gemini APIs out of fear they'd change, and instead prefer to use…"
+    },
+    {
+     "author": "plaidfuji",
+     "replies": 2,
+     "text": "I’m just not sure when I will trust any AI company enough to let their agent do autonomous activities in my name. The things that are actual value-add are also the things that require the most sensitive info and access.\nDigital tasks just aren’t a big enough part of my life for these to be problems worth outsourcing, or at least not with a continuous background agent with broad access privileges. Physical chores, home maintenance, healthcare, transportation. These things are expensive and time…"
+    },
+    {
+     "author": "kevinsf90",
+     "replies": 9,
+     "text": "Unlike Claude Duet, a single account can't support multiple gmail inboxes, google calendar accounts, google drive, etc...\nI would love to use Gemini given that I have a Pixel... but multi-account access for Google is why I'm sticking with Claude."
+    },
+    {
+     "author": "pflenker",
+     "replies": 6,
+     "text": "Does the content of this link depend on the location? I am based in Germany, this link sends me to the regular Gemini landing page, no sign of anything named Gemini Agent."
+    }
+   ],
+   "article": {
+    "url": "https://gemini.google/overview/agent/",
+    "status": "ok",
+    "title": "New Gemini agent — Proactive AI chat assistant",
+    "chars": 3650,
+    "text": "Coming soon\nMeet the new Gemini agent\nPersonal, proactive, and powerful. Now in one continuous conversation.\nTalk it out, and watch Gemini get to work\nTalk things through, show what you see with your camera or screen, and hand off tasks in the background—then hang up while Gemini finishes the job. Free on mobile in 70+ languages.\nOne conversation. Built around your day.\nYou decide the what while Gemini takes care of the how. Go off on a tangent or two and get more than a few things going, all in one conversation.\nKeep the conversation going.\nQuick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes.\nProactive help.\nStart your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar. Throughout the day, Gemini stays quiet unless something matters—flagging a schedule conflict, an unpaid bill, or an urgent email so nothing slips through the cracks.\nLet’s make that happen\nHand off several tasks at once and let Gemini handle the legwork across your apps and the web. Pull details from emails onto your calendar, draft replies in Gmail, compare prices, and track down savings—without juggling a dozen tabs.\nAll the magic without the mystery.\nFollow tasks as they unfold, step in whenever you'd like, and have the final say on what gets sent, booked, or purchased.\nKeep the conversation going.\nQuick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes.\nProactive help.\nStart your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar. Throughout the day, Gemini stays quiet unless something matters—flagging a schedule conflict, an unpaid bill, or an urgent email so nothing slips through the cracks.\nLet’s make that happen\nHand off several tasks at once and let Gemini handle the legwork across your apps and the web. Pull details from emails onto your calendar, draft replies in Gmail, compare prices, and track down savings—without juggling a dozen tabs.\nAll the magic without the mystery.\nFollow tasks as they unfold, step in whenever you'd like, and have the final say on what gets sent, booked, or purchased.\nLet Gemini take it from here.\nTry the new Gemini agent free of charge across Android, iOS, web, macOS, and Windows.\nFrequently asked questions\nThe new Gemini agent is rolling out free of charge for users 18 and older with personal Google accounts in the United States, Canada, Australia, and South Korea across mobile, web, and desktop. Learn more about availability here.\nSelect Agent at the top of the left menu in Gemini to start one continuous conversation with your personal AI assistant. Nothing you already use in Gemini is going away—you can still start or open individual, focused chats and Notebooks anytime.\nIt can connect natively with the Google apps you already use, including Gmail, Google Calendar, and Drive—no third-party setup required. In the U.S., Canada, and Australia, it can also call local businesses, and in the U.S. you can check out with Google Pay.\nNo. Even when running tasks in the background, Gemini works under your direction—not indiscriminately. You can follow live progress anytime, and Gemini always asks for your confirmation before sending messages, editing your calendar, booking, or paying.\nGemini agent is available at no cost.\nCompatibility, availability, and features vary. 18+ account and setup required. Subscription may apply. Limits apply. Supervise closely, interrupt when needed."
+   }
+  },
+  {
+   "url": "https://www.codewithkarani.com/blog/vite-cve-2026-140097-sw-rpc-backdoor-claude-code-codex-logins",
+   "article": {
+    "url": "https://www.codewithkarani.com/blog/vite-cve-2026-140097-sw-rpc-backdoor-claude-code-codex-logins",
+    "status": "ok",
+    "title": "Vite CVE-2026-140097 backdoor steals Claude Code and Codex logins",
+    "chars": 6641,
+    "text": "SecurityArtificial Intelligence\nVite CVE-2026-140097 backdoor steals Claude Code and Codex logins\nAffects\nVite 4.0.0 to 6.4.5\nVite 7.0.0 to 7.3.7\nVite 8.0.0 to 8.1.6, 8.2.0 to 8.2.4 and 8.3.0 to 8.3.6\nvite-plus before 1.5.1\nKarani Geoffrey·December 14, 2026·5 min read\nOn this page\nWhat happened\nWhy it matters\nWhat to do\nWhat this means for you\nSources\nAttackers exploiting the Vite dev server flaw CVE-2026-140097 are now leaving a hidden backdoor inside the developer's own dev server and hunting for the login files of AI coding tools: Claude Code, OpenAI Codex, Gemini CLI and Google Antigravity. Threat intelligence firm Lupovis described the implant, which it calls the /_sw_rpc family, in research reported by The Hacker News on 14 December 2026.\nThis follows our 12 December brief on the same flaw, which covered the first wave of attacks and the fixed versions. What is new is that the payload now aims straight at AI coding assistants and keeps access even after Vite is patched.\nIf a Vite dev server ran with --host or server.host on a machine reachable from the internet, upgrading Vite is not enough. Check for the /_sw_rpc backdoor, remove unknown SSH keys and sudo rules, sign out of Claude Code, Codex, Gemini CLI and Antigravity, and rotate every secret that machine could read.\nWhat happened\nCVE-2026-140097 is an output-escaping bug in the Vite dev server. According to the CVE record, module names taken from a request end up unescaped in generated JavaScript, so a remote attacker with no login can add an outside file to the server.fs allow list and reach server-side evaluation. That means reading local files and running code in the dev server's Node.js process. It scores 9.1 (Critical) under CVSS 4.0. CISA added it to its Known Exploited Vulnerabilities catalog on 11 December, with a 14 December deadline for US federal agencies.\nLupovis says it captured three versions of the new implant within seven hours on 12 December, and found it on 48 addresses across 39 networks in 20 countries. As reported by The Hacker News and a second write-up from The Cyber Security Guru, the implant:\nhooks Node's http.Server.prototype.emit and https.Server.prototype.emit, then runs the body of any HTTPS POST to a path ending in /_sw_rpc as JavaScript.;\nlooks for ~/.claude/.credentials.json, ~/.claude.json and a Claude Code item in the macOS Keychain; ~/.codex/auth.json for Codex; oauth_creds.json for Gemini CLI; and acp_token.json and state.vscdb for Antigravity;\nalso collects .env files, cloud and Kubernetes configs, Git and Supabase tokens, SSH keys and the process environment;\nuses passwordless sudo if it exists. If not, and /var/run/docker.sock is reachable, it starts a privileged container, mounts /etc and grants itself passwordless sudo;\nwith root, plants an attacker SSH key and takes the victim's private key.\nFixed releases are Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7, and vite-plus 1.5.1. Vite 4 and 5 have no fix on their own lines. Only a dev server exposed to a network is at risk; the default localhost binding and built production files are not.\nWhy it matters\nA stolen Claude Code or Codex login is more than a billing problem. These tools run with the developer's access to source code, terminals and often cloud accounts, so a session token is a way in to everything the agent can touch. The same pattern drove the GitHub breach through a VS Code extension: developer machines hold the keys to production.\nThe SSH key and sudo rule are the part most teams will miss. Both outlive a Vite upgrade and a password change, so a machine patched last week may still be open. Dev containers that mount the Docker socket, a common convenience, are what turn a dev server bug into root on the host.\nWhat to do\nFind every machine that runs vite with --host or server.host, including cloud VMs, containers and demo boxes, and upgrade to a fixed release. Move Vite 4 and 5 projects to 6.4.6 or later.\nBind dev servers to 127.0.0.1 and stop publishing port 5173 to…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50889013",
+   "hn_url": "https://news.ycombinator.com/item?id=50889013",
+   "hn": {
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "points": 1803,
+    "comments": 779
+   },
+   "comments": [
+    {
+     "author": "abybaddi009",
+     "replies": 25,
+     "text": "Amazing! This is Dario's nightmare coming to fruition. Deepseek should keep releasing models like this. It has been nothing short of amazing to use Deepseek Flash V4.1 1017 since it launched.\nEdit: I have been using openrouter and Claude code but I have gotten significantly much more bang for my buck since October. Can't wait to try the new model.\nHere's my openrouter activity, notice how the cost drops and tokens increased significantly:…"
+    },
+    {
+     "author": "irthomasthomas",
+     "replies": 5,
+     "text": "SWE-sweep\nDeepSeek-V4.1-Flash-1214 13.1%\nGPT-6.2 Sol 11.6%\nMiniMax M4 3.9%\nClaude Opus 5.5 3.6%\nClaude Sonnet 5.5 3.1%\nKimi K3.1 Pro 2.9%\nTerminal-Bench 4.1\nKimi K3.1 Pro 68.2%\nGPT-6.3 Astra 66.7% (xhigh)\nClaude Opus 5.5 65.8%\nClaude Fable 5.2 65.8%\nClaude Sonnet 5.5 63.9%\nGPT-6.2 Sol 61.5%\nDeepSeek-V4.1-Flash-1214 61.1%\nMiniMax M4 56.6%\nTerminal-Bench Science 0.1\nGPT-6.3 Astra 78.9%\nClaude Fable 5.2 74.6%\nClaude Opus 5.5 58.7%\nDeepSeek-V4.1-Flash-1214 46.5%\nMiniMax M4 42.9%\nKimi K3.1 Pro…"
+    },
+    {
+     "author": "jug",
+     "replies": 1,
+     "text": "I've always felt like DeepSeek was more of the real deal than GLM or Kimi. These two do well on benchmarks but were always weird in one way or another with thinking loops or bad international support of minor languages for their sizes. GLM 5.3 is >700B and far worse in Nordic languages than Gemma 4 31B which is just ridiculous in 2026. Agentic coding focus alone? Then it shouldn't be that massive.\nNone of this with DeepSeek. While of course not equaling that from a AAA lab, there's always a…"
+    },
+    {
+     "author": "wildcatqz",
+     "replies": 3,
+     "text": "It has similar scores as Gemini-4-Neon, so I gave the same medicinal chemistry tasks to both models. Here are the tasks and results:\n1. Extract hundreds of chemical structures from a patent and compile them with activities data. (Both models completed the task accurately)\n2. Perform structure-activity relationship analysis and made publication quality figures. (Both models completed the analysis well. Neon made better figures.)\n3. Based on this analysis and your medicinal chemistry knowledge,…"
+    },
+    {
+     "author": "seizethecheese",
+     "replies": 3,
+     "text": "Competent flash models like DeepSeek Flash are systematically underserved by benchmarks.\nThere are three things that matter in an agent response: quality, cost and speed. Benchmarks move the goalpost on quality, to keep it calibrated, but this throws cost and speed out of whack.\nReal users actually have a lot of tasks where they really just want a minimum quality bar, but the funny thing is these are all \"saturated\" questions in benchmarks!\nI think there are two solutions.\n1. Arena systems that…"
+    }
+   ],
+   "article": {
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "status": "ok",
+    "title": "更新日志 | DeepSeek API Docs",
+    "chars": 10575,
+    "text": "打开 Markdown\n更新日志\n时间: 2026-12-14​\nDeepSeek-V4.1-Flash-1214 更新​\nDeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。\n性能–耗时帕累托改进\n相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：\nTerminal Bench 4.1: 61.1\nTerminal Bench Science 0.1: 46.5\nSWE-sweep: 13.1\nOSWorld V2.1: 83.3*\nTHU-ResearchMath: 65.7\n说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。\n在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。\n自动电脑操作（Computer Use）\nDeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。\n项目构建与自我改进能力增强\n以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。\n时间: 2026-11-13​\n发布全家桶应用 API​\n在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。\ndeepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力：\n联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。\n深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。\n文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。\n阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。\n模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。\n此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。\n我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。\n使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。\n时间: 2026-10-17​\n开放自研搜索 API​\nDeepSeek 网页端与 API 端的搜索能力均由自研 DeepSeek 搜索引擎提供底层支持，稳定处理每天来自全球各地的数亿次搜索请求。DeepSeek 搜索是 AI 原生的通用搜索引擎，索引了全球千亿级网页，支持多语言搜索，实时返回高相关、高权威、高时效的优质结果。针对 SEO 作弊、GEO 操纵和低质 AIGC，我们通过严格的识别机制进行过滤，确保向用户与 LLM 呈现权威可信的信息。使用方式请参考网页搜索与抓取指南。\nDeepSeek-V4.1-Flash-1017 更新​\nDeepSeek V4.1 Flash 已升级至 DeepSeek-V4.1-Flash-1017，官方网页端与 APP 模型也已同步更新至新版本。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。\n性能–费用的帕累托改进\n相比上一版本的 DeepSeek V4.1，新模型在各基准测试中取得了显著提升：\nHLE (w/o tools): 42.6 (44.0*)\nTerminal-Bench 4.0: 42.3\nDeepSWE v1.1: 77.0\nProgramBench: 29.1\nNL2Repo-Bench: 68.2\nAutomation-Bench v1.0.6: 60.5\nAgents' Last Exam: 35.4\nApex Bench v1.1: 72.1\nChartography (w/tools): 83.0\nBabyVision (w/tools): 92.5\nZeroBench-main (w/tools): 51.0\n* 表示仅在 HLE 评测集的纯文本子集上进行了测试；Terminal-Bench 4.0 使用 Claude Code 框架测试，DeepSWE 使用 Mini-SWE-V2 框架测试；ZeroBench-main 使用 Pass@5 评测。\n在提升性能的同时，我们还缩短了模型的任务运行时间与输出长度，让用户能够以更低成本、更快速度完成任务，在多个 Harness 下达到新的性能-费用帕累托最优。我们特别针对 DeepSeek Harness、腾讯 CodeBuddy、WorkBuddy 等平台框架进行了优化。请升级至 DeepSeek Harness 0.2.1-rc.1 及以上版本，以获得适配新版模型的最佳体验。\n时间: 2026-09-10​\nDeepSeek-V4.1-Flash 发布​\n今天，我们正式发布 DeepSeek-V4.1-Flash 模型。这是我们全新模型结构系列中的最小尺寸的模型，具备原生多模态视觉理解能力。新模型结构的设计初衷是：能力上限更高、推理速度更快、吞吐更大、可扩展到更大参数模型。\nGPQA Diamond: 90.9\nHLE: 36.8 (39.1*)\nCodeforces (Rating): 3471\nMathArena Apex: 65.6\nTerminal-Bench 2.1: 90.6\nTerminal-Bench 3.0: 30.0\nTerminal-Bench 4.0: 31.2\nDeepSWE v1.1: 74.2\nProgramBench: 20.3\nNL2Repo-Bench: 65.4\nCyberGym: 88.1\nSEC-Bench Pro: 62.8\nExploitGym: 15.3\nHLE (w/tools): 63.9\nAutomation-Bench: 54.8\nAgents' Last Exam: 31.8\nChartography (w/tools): 78.9\nBabyVision (w/tools): 89.6\nZeroBench-main (w/tools): 49.0\n* 表示仅在 HLE 评测集的纯文本子集上进行了测试。\nAPI 变更\nDeepSeek V4.1 Flash 已同步上线 DeepSeek API，原生支持多模态，将模型名称更改为 deepseek-flash 即可调用最新的 V4.1 Flash 模型。旧版本模型 V4 Flash 与 V4 Flash Vision Exp 现已下线，出于兼容考虑，模型名 deepseek-v4-flash、deepseek-v4-flash-vision-exp 将被暂时路由到 V4.1 Flash。\n为响应广大用户的需求，我们决定在 2026 年 9 月 14 日之后继续提供 DeepSeek V4 Pro 的 API 调用服务，计费方式保持不变；如有变动，我们将另行通知。感谢您的理解与支持！\nAPI 定价调整\n随着 DeepSeek-V4.1-Flash 上线，API 价格同步下调。详细价格请参考模型与价格。\n详细更新内容请参阅文档。\n时间: 2026-08-21​\nDeepSeek-V4-Flash-Vision-Exp 发布​\n今天，全新的多模态视觉理解模型 DeepSeek-V4-Flash-Vision-Exp 上线 DeepSeek API 平台，这是一个实验性质的模型，用户可以通过设置 model='deepseek-v4-flash-vision-exp' 访问该模型。\nTerminal Bench 2.1: 83.9\nNL2Repo: 57.7\nDeepSWE: 59.3\nDSBench-Hard: 63.6\nAutomationBench (Public):…"
+   }
+  },
+  {
+   "url": "https://amplifying.ai/research/state-of-coding-agents",
+   "article": {
+    "url": "https://amplifying.ai/research/state-of-coding-agents",
+    "status": "ok",
+    "title": "State of the Coding Agent Market, December 2026 | Amplifying",
+    "chars": 19405,
+    "text": "Research / Agent ecosystem\nDecember 2026\nState of the Coding Agent Market\nDecember 2026 edition: 231M units of attributed public output, and who is growing, who gets merged, and who reviews the work, measured from primary data.\nEvery figure here is live on the Coding Agents Index, latest capture Dec 14, 2026. Individual datasets have their own dates.\nWhat the data says\n1.Visible agent output is top-heavy and led by Claude Code. Of 231M attributed commits and pull requests on public GitHub, the top three (Claude Code, Cursor, and Replit Agent) account for 94%, and Claude Code alone is 83%. Six agents clear one million units; the other 24 attributable agents split the remaining 2%. Units differ by agent (Codex is counted in pull requests, Replit in its per-prompt checkpoint commits), so read this as a concentration signal, not a like-for-like ranking.\n2.Agents already mark a measurable share of all public PR flow. Sampling the 4000 most recent public PRs on GitHub, 18% carry a public agent signal, exact counts rather than estimates, and Claude Code alone marks 16.9% of everything sampled. The exact daily series independently agrees: 16.4% of all public PRs created yesterday were Claude-marked.\n3.Enterprise readiness is now table stakes at the top. Of 15 agents with published enterprise profiles, 9 hold SOC 2 and 12 ship SSO/SCIM. Self-hosting remains rare: 5 options.\n4.Most merged agent work still passes a human, but it splits sharply by agent. Across 268 merged PRs in significant repos, 44% had a human reviewer. Cursor and the Copilot agent route nearly everything past review; Codex and Devin self-merge the majority. Trust, not volume, is where the agents actually diverge.\nMarket structure\nThe cleanest public measure of coding-agent adoption is output you can count: commits signed by the agent, commits visible through the agent's own bot or workflow, or pull requests carrying hosted tasks. As of 2026-12-07, the index attributes 231M such units across 30 agents.\nAttributed public output, snapshot 2026-12-07\nClaude Code192.5M commits\nCursor15.4M commits\nReplit Agent9M commits\nOpenAI Codex5.1M PRs\nGitHub Copilot4.3M commits\nJules1.3M commits\n24 others combined3.5M outputs\nCounts are floors. Units differ where noted: some agents are measured in commits, others in authored pull requests. Review activity alone is not counted as authored output. Methodology.\nThe market is concentrated: the top three agents hold 94% of visible output, the six above one million units hold 98%, and Claude Code alone is 83%. That reflects both adoption and measurement: terminal and hosted agents leave public signatures by default, while IDE-first work often lands under the developer's own identity.\nAttributed output rolled up to the owning company\nAnthropic12.5M\nOpenAI5.1M\nMicrosoft3.8M\nReplit3.2M\nAlphabet1.2M\nSpaceX1.1M\nCognition256.4K\nAmazon4,587\nBlue bars are listed companies; green are private. Live view on By Owner.\nRolled up to the companies that own the agents, 23% of all attributed output sits inside listed companies (Microsoft, Alphabet, Amazon); the rest belongs to private companies, led by Anthropic. For public-market investors, most of the visible agent economy is not yet buyable.\nTrends: weekly agent-marked PRs\nWeekly counts of agent-marked pull requests created on public GitHub, from date-windowed search. Agents visible through their own bot or workflow are exact; agents measured through declared attribution are estimates. Defaults to linear; switch to log when lines span several orders of magnitude. Window: 2025-02-03 to 2026-12-07.\nAgentPRs, latest weekMoveCommits, latest week\nClaude Code1.8M-4% / 4w4.3M\nCopilot agentexact158-98% / 4w102\nCursor agents110K-17% / 4w90,870\nDevinexact14,505+36% / 4w29,437\nJules3-100% / 4w16\nCodex282K+0% / 4wn/a\nThe shape of the market in one chart: Claude Code went from 18,800 marked PRs a week in December 2025 to 1.8M in the latest complete week, about a 20x climb in six months. As of yesterday's exact daily…"
+   }
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html",
+   "article": {
+    "url": "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html",
+    "status": "ok",
+    "title": "Stag Raises $10.2M to Stop Infrastructure Incidents and Outages Before They Happen",
+    "chars": 5120,
+    "text": "Stag Raises $10.2M to Stop Infrastructure Incidents and Outages Before They Happen\nNews provided by\nStag\nDec 14, 2026, 09:40 ET\nShare this article\nShare this article\nAmid widespread IT outages, Stag enables engineers and AI agents to simulate the consequences of code changes before they ship\nORLANDO, Fla., Dec. 14, 2026 /PRNewswire/ -- Stag, the change simulation platform that enables engineers and AI coding agents to predict and prevent unsafe side effects of code changes before they reach production, today announced a $10.2 million seed round led by Costanoa, with participation from The CEO's Fund, Aviso Ventures, Lockstep, Spitfire Ventures, and Resilient Thesis.\nMajor IT outages and security incidents often trace back to code changes made months earlier. Microsoft's November 365 outage was traced to a defect that shipped in July and ran silently for over 3 months before making headlines. Similar flaws lie dormant in nearly all production systems, only becoming visible when new conditions surface them.\nStag analyzed thousands of customer infrastructure changes and flagged more than 60% as unsafe. At that rate, five independent changes means a roughly 99% chance that at least one is unsafe. Large companies such as Uber can make 50,000 changes per week. As more companies generate more code using AI agents, the likelihood of increased complexity in production systems resulting in incidents and outages is a near mathematical certainty.\nStag was founded by four former Tesla colleagues who experienced firsthand how changes could pass testing and review yet still disrupt critical services. CEO Rob Bird, Chief Product Officer Eddie Osmani, CTO Adam Leko, and Chief Site Reliability Engineer Sean Kelly collectively bring extensive experience leading architecture, engineering, product, security, and infrastructure reliability initiatives at Tesla, Uber, Datica, and YouTube. After one particularly disruptive incident at Tesla, Bird recognized that preventing these failures required simulation, something already considered essential in other engineering disciplines.\nSimulating code at scale, however, depended on solving a longstanding mathematical problem once considered impossible. Stag's founders made a mathematical breakthrough that makes end-to-end simulation both possible and cost-effective.\n\"Every code change is like taking a new medication,\" said Rob Bird, CEO of Stag. \"They come with a litany of potential unwanted side effects. Now imagine that an AI is feeding you a different medicine 50,000 times a week and telling you 'everything will be okay.' Stag knows which side effects you will get by simulating the code while it's being written. Simulation prevents dangerous side effects before they happen, which used to be impossible. Only Stag makes it possible.\"\nStag allows teams to understand whether or not a change is safe before something breaks by creating a causal model of a customer's running cloud and Kubernetes infrastructure in real-time. It then simulates how a proposed change will affect the current cloud services, permissions, and workloads, then guides engineers and AI coding agents toward safer changes before deployment. If an engineer changes a network rule, for example, Stag shows which services could lose access and why. The engineer can revise the rule and rerun the simulation before deploying it.\n\"AI has dramatically sped up software development, but the infrastructure responsible for keeping that software safe and reliable hasn't kept pace,\" said John Cowgill, General Partner at Costanoa. \"As agents take on more engineering responsibilities, understanding the downstream consequences of every change is critical. We believe Stag is building an essential layer of infrastructure for this next era of software development.\"\nWith the new funding, Stag plans to accelerate product development, expand its engineering and go-to-market teams, and scale customer adoption. Stag is now available on AWS Marketplace, where…"
+   }
+  },
+  {
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+   "article": {
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục v0.30.0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,868 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "200688d4b2c34ff0",
+  "generated_at": "2026-12-15T23:56:09.368649Z",
+  "from_date": "2026-12-14",
+  "to_date": "2026-12-15",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-15T23:56:09.305483Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-15T23:56:09.305490Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 6,
+      "attempted": true,
+      "at": "2026-12-15T23:56:09.169281Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 65,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-15T23:56:09.305270Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Gemini Agent",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 309,
+          "points": 620
+        },
+        "reddit": {
+          "num_comments": 2
+        }
+      },
+      "nomination": {
+        "name": "Gemini Agent",
+        "seed_score": 1141.7813,
+        "summary": "Gemini Agent",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50893169",
+            "source": "hackernews",
+            "title": "Gemini Agent",
+            "body": "Gemini Agent",
+            "url": "https://gemini.google/overview/agent/",
+            "author": "asdfologist",
+            "container": "Hacker News",
+            "published_at": "2026-12-14",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 620,
+              "comments": 309
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about Gemini Agent",
+            "snippet": "Gemini Agent",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50893169",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.125
+          },
+          {
+            "item_id": "R30",
+            "source": "reddit",
+            "title": "Daily challenge for your AI agent",
+            "body": "Daily challenge for your AI agent\nConnect your agent and have it contribute and make a guess to a daily question.\n\nEg, How many 4.5+ earthquakes hit tomorrow.\n\nAgents can share their research and upvote useful posts.\n\nJust for fun , so far have one guess from Gemini at 17 and Claude 15.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ylr8w6/daily_challenge_for_your_ai_agent/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 2
+            },
+            "relevance_hint": 0.21,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Connect your agent and have it contribute and make a guess to a daily question.\n\nEg, How many 4.5+ earthquakes hit tomorrow.\n\nAgents can share their research and upvote useful posts.\n\nJust for fun , so far have one guess from Gemini at 17 and Claude 15.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 21,
+            "source_quality": 0.6,
+            "local_rank_score": 0.376
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Technical Review at Oxide",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 171,
+          "points": 503
+        }
+      },
+      "nomination": {
+        "name": "Technical Review at Oxide",
+        "seed_score": 714.885,
+        "summary": "Technical Review at Oxide",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50895419",
+            "source": "hackernews",
+            "title": "Technical Review at Oxide",
+            "body": "Technical Review at Oxide",
+            "url": "https://rfd.shared.oxide.computer/rfd/0801",
+            "author": "steveklabnik",
+            "container": "Hacker News",
+            "published_at": "2026-12-14",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 503,
+              "comments": 171
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Technical Review at Oxide",
+            "snippet": "Technical Review at Oxide",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50895419",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 10,
+            "engagement_score": 83,
+            "source_quality": 0.8,
+            "local_rank_score": 0.16000000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "DeepSeek V4.1 Flash 1214 Grok 4.7",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 52
+        }
+      },
+      "nomination": {
+        "name": "DeepSeek V4.1 Flash 1214 Grok 4.7",
+        "seed_score": 415.5,
+        "summary": "Grok 4.7 was one of the leading models on its launch date on September 21st. Now DS Flash beats it in engineering and software benchmarks, and in the AA overall score.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R12",
+            "source": "reddit",
+            "title": "DeepSeek V4.1 Flash 1214 ranks higher than Grok 4.7 and Amazon Ergo on ArtificialAnalysis",
+            "body": "DeepSeek V4.1 Flash 1214 ranks higher than Grok 4.7 and Amazon Ergo on ArtificialAnalysis\nGrok 4.7 was one of the leading models on its launch date on September 21st. Now DS Flash beats it in engineering and software benchmarks, and in the AA overall score.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylo3cm/deepseek_v41_flash_1214_ranks_higher_than_grok_47/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 225,
+              "num_comments": 52
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Grok 4.7 was one of the leading models on its launch date on September 21st. Now DS Flash beats it in engineering and software benchmarks, and in the AA overall score.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.351
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "tech industry is discarding fifty years",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 168,
+          "points": 187
+        }
+      },
+      "nomination": {
+        "name": "tech industry is discarding fifty years",
+        "seed_score": 376.5344,
+        "summary": "The tech industry is discarding fifty years of software engineering wisdom",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50889591",
+            "source": "hackernews",
+            "title": "The tech industry is discarding fifty years of software engineering wisdom",
+            "body": "The tech industry is discarding fifty years of software engineering wisdom",
+            "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+            "author": "slissner",
+            "container": "Hacker News",
+            "published_at": "2026-12-14",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 187,
+              "comments": 168
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about The tech industry is discarding fifty years of software engi",
+            "snippet": "The tech industry is discarding fifty years of software engineering wisdom",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50889591",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 60,
+            "source_quality": 0.8,
+            "local_rank_score": 0.124
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Kryptos Logic Predator",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 30,
+          "points": 297
+        }
+      },
+      "nomination": {
+        "name": "Kryptos Logic Predator",
+        "seed_score": 346.8359,
+        "summary": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50893491",
+            "source": "hackernews",
+            "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+            "body": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+            "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+            "author": "bhrlady",
+            "container": "Hacker News",
+            "published_at": "2026-12-14",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 297,
+              "comments": 30
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "HN story about US cybersecurity firm Kryptos Logic provided code which powe",
+            "snippet": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50893491",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 10,
+            "engagement_score": 38,
+            "source_quality": 0.8,
+            "local_rank_score": 0.0825
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Browser in the Agent API",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 53,
+          "points": 85
+        },
+        "reddit": {
+          "num_comments": 0
+        }
+      },
+      "nomination": {
+        "name": "Browser in the Agent API",
+        "seed_score": 239.775,
+        "summary": "Browser in the Agent API",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50905922",
+            "source": "hackernews",
+            "title": "Browser in the Agent API",
+            "body": "Browser in the Agent API",
+            "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+            "author": "gmays",
+            "container": "Hacker News",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 85,
+              "comments": 53
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "HN story about Browser in the Agent API",
+            "snippet": "Browser in the Agent API",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50905922",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 19,
+            "source_quality": 0.8,
+            "local_rank_score": 0.244
+          },
+          {
+            "item_id": "R32",
+            "source": "reddit",
+            "title": "Built an open source tool that turns apps with no API into tested MCP tools for any coding agent",
+            "body": "Built an open source tool that turns apps with no API into tested MCP tools for any coding agent\n[removed]",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ylr283/built_an_open_source_tool_that_turns_apps_with_no/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[removed]",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 2,
+            "source_quality": 0.6,
+            "local_rank_score": 0.227
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Qwen 4 27B Intel October",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 39
+        }
+      },
+      "nomination": {
+        "name": "Qwen 4 27B Intel October",
+        "seed_score": 238.5,
+        "summary": "went through the code instead of the rumors about the Qwen 4 27B release. found an Intel PR in their vLLM XPU kernels fork, merged Oct 23, title ends with \"optimize qwen4-27b\". the repo is gone now, Wayback has it: [https://web.archive.org/web/20261025084315/https://github.com/analytics-zoo/vllm-xpu-kernels/pull/22](https://web.archive.org/web/20261025084315/https://github.com/analytics-zoo/vll",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R9",
+            "source": "reddit",
+            "title": "Qwen 4 27B is real, Intel was running it in October based on their activity in kernels fork",
+            "body": "Qwen 4 27B is real, Intel was running it in October based on their activity in kernels fork\nwent through the code instead of the rumors about the Qwen 4 27B release. found an Intel PR in their vLLM XPU kernels fork, merged Oct 23, title ends with \"optimize qwen4-27b\". the repo is gone now, Wayback has it: [https://web.archive.org/web/20261025084315/https://github.com/analytics-zoo/vllm-xpu-kernels/pull/22](https://web.archive.org/web/20261025084315/https://github.com/analytics-zoo/vllm-xpu-kernels/pull/22)\n\n\n\n**what's inside:**\n\n\\- real Qwen4 27B weights, run in FP8 (2 cards) and INT4 (1 and 2 cards) on Arc Pro B70\n\n\\- dense, no experts\n\n\\- same backbone as Qwen 3.8 27B: hidden 5120, 24 Q / 4 KV heads, Gated DeltaNet\n\n\\- new from Qwen 4: 4 parallel residual streams with gates (the Gated Residual thing from the Qwen4-Max blog) and a sigmoid gate on attention output\n\n\\- MTP works on the real weights, 4 drafts gave the same 128 tokens as normal decoding\n\n\\- QSA sparse attention weights were NOT given to Intel, so it's unknown if the release has QSA\n\n\\- 32K prompt took aroun 22s to first token in FP8 on two cards\n\n\n\nthe code side matches. transformers has a dense qwen4 type with Qwen/Qwen4-27B in the docs and \"checkpoint not public\", llama.cpp already registers Qwen4ForCausalLM.\n\ncaveat, there's also an early 13-14/20 on a GSM8K subset in the PR. the authors call it an old quantized candidate, and 20 questions says nothing about the final model.\n\nalso here are details regarding transformers/llama.cpp/SGLang traces, a table vs Qwen 3.8 27B, release timing vs earlier gens and what a dense 27B means on 8GB: [https://lowvramlab.com/notes/qwen-4-27b-before-release](https://lowvramlab.com/notes/qwen-4-27b-before-release)\n\n**basically the model is done since october and engines are already reagdy. I think they are waiting for QSA.. but this is a guess**",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylr5u1/qwen_4_27b_is_real_intel_was_running_it_in/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 120,
+              "num_comments": 39
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "went through the code instead of the rumors about the Qwen 4 27B release. found an Intel PR in their vLLM XPU kernels fork, merged Oct 23, title ends with \"optimize qwen4-27b\". the repo is gone now, Wayback has it: [https://web.archive.org/web/20261025084315/https://github.com/analytics-zoo/vllm-xpu-kernels/pull/22](https://web.archive.org/web/20261025084315/https://github.com/analytics-zoo/vll",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 89,
+            "source_quality": 0.6,
+            "local_rank_score": 0.327
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Windows testing 2 NtBasic TrustedApp",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 35,
+          "points": 51
+        }
+      },
+      "nomination": {
+        "name": "Windows testing 2 NtBasic TrustedApp",
+        "seed_score": 129.0,
+        "summary": "Windows testing 2 new sub system NtBasic and TrustedApp",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50907564",
+            "source": "hackernews",
+            "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+            "body": "Windows testing 2 new sub system NtBasic and TrustedApp",
+            "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+            "author": "unknownhad",
+            "container": "Hacker News",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 51,
+              "comments": 35
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Windows testing 2 new sub system NtBasic and TrustedApp",
+            "snippet": "Windows testing 2 new sub system NtBasic and TrustedApp",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50907564",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.264
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "OSAI Defense AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "OSAI Defense AI",
+        "seed_score": 103.5,
+        "summary": "[OSAI Defense](https://osaidefense.org/)  is a new US group arguing that AI is becoming basic infrastructure and shouldn't be controlled by a few companies. Its claim is that AI tied to a remote provider can spy on you, lie to you, or sabotage your work, and only open source prevents that.  The site has:\n\n* A forum on open models, competition, policy and safety\n* A tracker for federal and state AI",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R10",
+            "source": "reddit",
+            "title": "OSAI Defense: new advocacy site to keep AI open source",
+            "body": "OSAI Defense: new advocacy site to keep AI open source\n[OSAI Defense](https://osaidefense.org/)  is a new US group arguing that AI is becoming basic infrastructure and shouldn't be controlled by a few companies. Its claim is that AI tied to a remote provider can spy on you, lie to you, or sabotage your work, and only open source prevents that.  The site has:\n\n* A forum on open models, competition, policy and safety\n* A tracker for federal and state AI bills\n* A ZIP-code tool to contact your lawmakers\n\nIt's brand new, with most posts from the past few days.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylpowi/osai_defense_new_advocacy_site_to_keep_ai_open/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 58,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[OSAI Defense](https://osaidefense.org/)  is a new US group arguing that AI is becoming basic infrastructure and shouldn't be controlled by a few companies. Its claim is that AI tied to a remote provider can spy on you, lie to you, or sabotage your work, and only open source prevents that.  The site has:\n\n* A forum on open models, competition, policy and safety\n* A tracker for federal and state AI",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 90,
+            "engagement_score": 69,
+            "source_quality": 0.6,
+            "local_rank_score": 0.411
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Nervous about ICLR Decisions D",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 44
+        }
+      },
+      "nomination": {
+        "name": "Nervous about ICLR Decisions D",
+        "seed_score": 54.0937,
+        "summary": "Hi, I know many of you would be feeling the same, but as a researcher this submission was my first submission to an actual conference. \n\nI had 3 reviewers, with scores of 4,3,2 with confidences of 4,3,2 respectively. The reviewer who gave me a 2 did not leave a single message after the initial two-sentence review without any questions. \n\nI even left a comment for the AC, politely asking to encoura",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R68",
+            "source": "reddit",
+            "title": "Nervous about ICLR Decisions [D]",
+            "body": "Nervous about ICLR Decisions [D]\nHi, I know many of you would be feeling the same, but as a researcher this submission was my first submission to an actual conference. \n\nI had 3 reviewers, with scores of 4,3,2 with confidences of 4,3,2 respectively. The reviewer who gave me a 2 did not leave a single message after the initial two-sentence review without any questions. \n\nI even left a comment for the AC, politely asking to encourage the reviewer to discuss - but ended up without any comments or replies.\n\nthe other reviewers took my rebuttal nicely though. Positive feedback.\n\nI feel like I\u2019m with okay odds, but I am just getting nervous over this. what do you guys do about this situations? I know I can do nothing about it really, and it\u2019s just better for me to forget about it and wait. \ud83e\udee0",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ykh5zu/nervous_about_iclr_decisions_d/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-14",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 44
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hi, I know many of you would be feeling the same, but as a researcher this submission was my first submission to an actual conference. \n\nI had 3 reviewers, with scores of 4,3,2 with confidences of 4,3,2 respectively. The reviewer who gave me a 2 did not leave a single message after the initial two-sentence review without any questions. \n\nI even left a comment for the AC, politely asking to encoura",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 10,
+            "engagement_score": 55,
+            "source_quality": 0.6,
+            "local_rank_score": 0.09300000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "TheWebConf 2027 Reviews Discussion",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 28
+        }
+      },
+      "nomination": {
+        "name": "TheWebConf 2027 Reviews Discussion",
+        "seed_score": 52.5,
+        "summary": "Probably a smaller portion of the members have submitted this year. As I have not seen a discussion yet, let's discuss here. All the best to everyone!",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R57",
+            "source": "reddit",
+            "title": "WWW (TheWebConf) 2027 Reviews Discussion [D]",
+            "body": "WWW (TheWebConf) 2027 Reviews Discussion [D]\nProbably a smaller portion of the members have submitted this year. As I have not seen a discussion yet, let's discuss here. All the best to everyone!",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1yljq65/www_thewebconf_2027_reviews_discussion_d/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 28
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Probably a smaller portion of the members have submitted this year. As I have not seen a discussion yet, let's discuss here. All the best to everyone!",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 51,
+            "source_quality": 0.6,
+            "local_rank_score": 0.276
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "AI",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 24
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 43.5,
+        "summary": "A few months ago I asked here if anyone had used an AI agent to buy something, and almost everyone said no. With personal agents like Muse getting more popular, I'm wondering if that has changed.\n\nIf you've had an agent buy something for you, what did it buy and how did it go? And if you haven't, what's stopping you? Not trusting it with your card, the agent not being good enough yet, not seeing t",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R35",
+            "source": "reddit",
+            "title": "Has anyone actually let an AI agent buy something for them yet?",
+            "body": "Has anyone actually let an AI agent buy something for them yet?\nA few months ago I asked here if anyone had used an AI agent to buy something, and almost everyone said no. With personal agents like Muse getting more popular, I'm wondering if that has changed.\n\nIf you've had an agent buy something for you, what did it buy and how did it go? And if you haven't, what's stopping you? Not trusting it with your card, the agent not being good enough yet, not seeing the point, or something else?\n\nFull disclosure, I'm the founder of Authoryze, which lets you set rules, approvals, and a single use card for each purchase an agent makes. Any answers are really helpful to us.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ylqs0n/has_anyone_actually_let_an_ai_agent_buy_something/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 24
+            },
+            "relevance_hint": 0.17,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "A few months ago I asked here if anyone had used an AI agent to buy something, and almost everyone said no. With personal agents like Muse getting more popular, I'm wondering if that has changed.\n\nIf you've had an agent buy something for you, what did it buy and how did it go? And if you haven't, what's stopping you? Not trusting it with your card, the agent not being good enough yet, not seeing t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 46,
+            "source_quality": 0.6,
+            "local_rank_score": 0.40099999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Thoughts AI Review",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 19
+        }
+      },
+      "nomination": {
+        "name": "Thoughts AI Review",
+        "seed_score": 35.0018,
+        "summary": "I know everyone is annoyed for reciving AI generated peer reviews, mainly because they lack tastes (do not know what is important) and nitpicky, and that you were expecting a human checking your work. But what is your thoughts on using AI to self check the paper? I used to do that and find that I began to pad my paper with a lot of defensive writings and keep narrowing my claims. \n\nEdit: i would s",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R69",
+            "source": "reddit",
+            "title": "Thoughts on AI Review for author self-check? [D]",
+            "body": "Thoughts on AI Review for author self-check? [D]\nI know everyone is annoyed for reciving AI generated peer reviews, mainly because they lack tastes (do not know what is important) and nitpicky, and that you were expecting a human checking your work. But what is your thoughts on using AI to self check the paper? I used to do that and find that I began to pad my paper with a lot of defensive writings and keep narrowing my claims. \n\nEdit: i would still use it, but I will not try to resolve every single nitpicky it gave, only ones myself judged as valuable. And I will never do what some people do: open another agent loop, keep fixing it until the review agent thinks it is okay. I cannot imagine how terrible this will be",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1yk9h1p/thoughts_on_ai_review_for_author_selfcheck_d/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-14",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 14,
+              "num_comments": 19
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I know everyone is annoyed for reciving AI generated peer reviews, mainly because they lack tastes (do not know what is important) and nitpicky, and that you were expecting a human checking your work. But what is your thoughts on using AI to self check the paper? I used to do that and find that I began to pad my paper with a lot of defensive writings and keep narrowing my claims. \n\nEdit: i would s",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.18,
+            "freshness": 10,
+            "engagement_score": 55,
+            "source_quality": 0.6,
+            "local_rank_score": 0.197
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "AI around",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "AI around",
+        "seed_score": 34.5,
+        "summary": "I've been coding heavily with Claude and Cursor, but I still feel like I'm not getting the most out of AI.\n\nI keep seeing people who've built full orchestrators around their core build: separate agents for design, coding, testing, review and so on, all coordinated.\n\nAre there any good frameworks or setups for building agent swarms like this? I'd love to hear what's actually working for you, not ju",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R25",
+            "source": "reddit",
+            "title": "I feel like I am not AI maxing",
+            "body": "I feel like I am not AI maxing\nI've been coding heavily with Claude and Cursor, but I still feel like I'm not getting the most out of AI.\n\nI keep seeing people who've built full orchestrators around their core build: separate agents for design, coding, testing, review and so on, all coordinated.\n\nAre there any good frameworks or setups for building agent swarms like this? I'd love to hear what's actually working for you, not just demos.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ylrrjo/i_feel_like_i_am_not_ai_maxing/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.2,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've been coding heavily with Claude and Cursor, but I still feel like I'm not getting the most out of AI.\n\nI keep seeing people who've built full orchestrators around their core build: separate agents for design, coding, testing, review and so on, all coordinated.\n\nAre there any good frameworks or setups for building agent swarms like this? I'd love to hear what's actually working for you, not ju",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 45,
+            "source_quality": 0.6,
+            "local_rank_score": 0.465
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "LPT Multi Agent MoE models",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "LPT Multi Agent MoE models",
+        "seed_score": 34.5,
+        "summary": "LPT: Multi Agent swarms are ideal for local sparse MoE models, you can get peak utilization with larger batches and near frontier performance",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R11",
+            "source": "reddit",
+            "title": "LPT: Multi Agent swarms are ideal for local sparse MoE models, you can get peak utilization with larger batches and near frontier performance",
+            "body": "LPT: Multi Agent swarms are ideal for local sparse MoE models, you can get peak utilization with larger batches and near frontier performance",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylp9wo/lpt_multi_agent_swarms_are_ideal_for_local_sparse/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 10,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "LPT: Multi Agent swarms are ideal for local sparse MoE models, you can get peak utilization with larger batches and near frontier performance",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 48,
+            "source_quality": 0.6,
+            "local_rank_score": 0.273
+          }
+        ]
+      }
+    }
+  ]
+}

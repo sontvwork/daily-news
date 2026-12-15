@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-16",
+ "runs": [
+  {
+   "started_at": "2026-12-15T23:58:50+00:00",
+   "seconds": 2.1,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 12,
+   "articles_ok": 9,
+   "articles_error": 2,
+   "articles_skipped": 0,
+   "hn_ok": 6,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 403 Forbidden — Just a moment... <meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-dnFyheXPCN7w5kSg9OFGDK&#39; &#39;unsafe-eval&#39;…": 1,
+    "trang không có text (có thể render bằng JS)": 1
+   },
+   "summary": "9/11 bài gốc ok (0 bỏ qua), 6/6 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 2.1s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "article": {
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "status": "ok",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools | TechCrunch",
+    "chars": 4800,
+    "text": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for API access, making it a popular choice among student developers and others who are trying to manage their AI expenses.\nTo make the system work, the company uses open source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March. By the time the company retooled its app and relaunched in May, open source models had seen significant improvements.\nImage Credits:Freebuff\n“When I relaunched in May, DeepSeek V4 had come out, and we served their Flash and their Pro models in our app,” says Grugett, a serial entrepreneur.\nAfter building other startups in the AI coding and prediction markets space, Grugett was excited to finally get into the Y Combinator startup accelerator. “I applied like five times,” he says.\nGrugett is joined by co-founders Dawson Chen, Josh Park (CTO), and Sam Park.\nToday, Freebuff can work as an AI assistant with its agent “Buffy” — similar to Meta’s Muse or Instinct — and as a vibe-coding tool that can build apps and games or publish websites.\nImage Credits:Freebuff\nThe combination of being both more capable and free has allowed the app to surpass 1 million users. This includes around 300,000 monthly active users and 50,000 daily active users, many of whom are using Freebuff for their side projects, classes at school, and sometimes contract work.\n“They’re either using us when they ran out of usage, or they’re using us because they’re a student and they just didn’t want to pay,” Grugett says.\nIt’s also now seeing a $7.5 million annual run rate, with 10% week-over-week growth, according to Grugett.\nNow that Freebuff has expanded beyond the terminal, it’s seen increased traction with nondevelopers, who now make up the majority of its user base.\nImage Credits:Freebuff\n“We’re trying to build all of the AI consumer apps … we want to be on par with all what the labs are offering users,” says Grugett.\nMaking the product available for free has been possible because DeepSeek itself is now more capable and fairly cheap (inference costs have dropped a ton, Grugett notes).\nImage Credits:Freebuff\nMeanwhile, the ads are not too obtrusive, as they sit above the composer window and don’t stop or block users’ work. Many of the ads are aimed at developers, like those from developer tool companies. Others come from a third-party ad network.\nToday, Freebuff offers its users unlimited AI usage in 16 countries and five free hours per day in other markets.\nImage Credits:Freebuff\nGoing forward, the company aims to introduce a new feature it calls “agentic ads,” which is where the user agrees to have the agent do something on their behalf — like integrate an advertiser’s API into their codebase.\nSan Francisco-based Freebuff is a team of 10 backed by Standard Capital, Y Combinator, and Vercel. Its total raise to date is $15 million, including a $13.3 million Series A.\nUpdated to correct that the total funding, not the Series A, was $15M.\nTopics\nAI, ai apps, Apps, coding, developers, Fundraising, Startups\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\nSarah Perez\nConsumer News Editor\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\nYou can contact or verify outreach from Sarah by emailing [email protected] or via encrypted message at sarahperez.01 on Signal.\nView Bio\n2027\nSan Francisco\nGet…"
+   }
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+   "article": {
+    "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+    "status": "ok",
+    "title": "GitHub Noodles is in technical preview - GitHub Changelog",
+    "chars": 3545,
+    "text": "Back to changelog\nRelease\nDecember 15, 2026•2 minutes read\nGitHub Noodles is in technical preview\nGitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nNow humans and agents build software side by side at machine speed. Teams explore ideas, build, verify, and learn in fast parallel loops, and knowing what was decided and why matters more than ever. That shift calls for a new medium of collaboration where people and agents share the full context of the work from the start.\nMeet GitHub Noodles, now in technical preview by invitation. A noodle is a living workspace on GitHub built for humans and coding agents working together. Your notes, prototypes, whiteboards, decisions, and checklists live next to your repositories, so every decision carries its reasoning forward and each loop starts smarter than the last.\nInside a noodle\nDecisions as a first-class primitive: Teams make important calls every week, and those calls fade in chat threads and old docs until the same debate starts over. In a noodle, each decision lives right next to your plans and prototypes with an owner, a deadline, and the reasoning behind it. When a new teammate or coding agent joins later, the call stays clear and settled.\nClickable HTML prototypes: Build and share interactive prototypes alongside your plans so teammates and stakeholders can test ideas before writing production code.\nShared Markdown pages: Start private, share when ready, and refine requirements with inline comments alongside your team and agents.\nChecklists and GitHub issues: Break approved plans into tasks for teammates or agents, and turn items into GitHub issues and track work through to merged pull requests.\nDoodle whiteboards: Sketch flows and diagrams visually right next to your specs and prototypes.\nUse agents with Noodles\nIn the browser: Use GitHub Copilot in Noodles to draft, review, and improve pages with your team. Agents can read requirements, recorded decisions, and approved prototypes to help break the plan into checklists.\nWith local coding agents: Connect your agent through the Noodles plugin, which includes a Model Context Protocol (MCP) server, tools, and skills. Your agent can read the workspace, pick up tasks, and post progress updates in the noodle.\nAvailability\nJoin the waitlist to request access for yourself. Organization owners can request access for their organization. Joining the waitlist does not guarantee access. We will email you if you are approved.\nCopilot features in Noodles consume GitHub AI Credits and may require a separate GitHub Copilot plan with AI credits enabled. Learn more about GitHub Noodles in our documentation.\nRelated Posts\nDEC.15Release\nPull request artifacts are now in public preview\nCollaboration Tools\nDEC.3Improvement\nPull request Overview updates for comments and reviews\nCollaboration Tools\nDEC.3Release\nSHA-256 Git repositories are now in public preview\nCollaboration Tools\nNOV.20Release\nGitHub Enterprise Server 3.23 release candidate\nCollaboration Tools\nNOV.20Improvement\nPin your favorite repositories to your dashboard\nCollaboration Tools\nNOV.19Improvement\nImprovements on the pull request overview in public preview\nCollaboration Tools\nNOV.17Release\nGitHub Event Streams is now in preview\nCollaboration Tools\nEcosystem and Accessibility\nNOV.10Improvement\nA more informative GitHub dashboard\nCollaboration Tools\nNOV.5Release\nNew pull request overview page in public preview\nCollaboration Tools"
+   }
+  },
+  {
+   "url": "https://sakana.ai/sakana-code-release/",
+   "article": {
+    "url": "https://sakana.ai/sakana-code-release/",
+    "status": "ok",
+    "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+    "chars": 21871,
+    "text": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents\nDecember 15, 2026\n（＊日本語は英文の後に）\nToday, Sakana AI is excited to introduce Sakana Code, a high-performance, extensible open-source coding agent, alongside Fugu Max v2, our next-generation orchestration model. Together, they push the Pareto frontier for cost-efficiency and agentic performance. Built for transparency and deep customization, Sakana Code's core engine and CLI are available on GitHub under the Apache 2.0 license. Starting today, developers can access Sakana Code via a desktop application for macOS or a CLI for macOS and Linux (with Fugu Max v2 configured as the default model), while Fugu Max v2 (priced at $1.0/$4.5/$0.1 per 1M input/output/cached tokens) is also accessible directly through our API.\nSakana Code: https://sakana.ai/code/\nSakana Fugu: https://sakana.ai/fugu/\nCo-Evolving Models and Harnesses\nSince the release of the Fugu model series, developers have increasingly integrated our models into existing coding agents like Codex and Claude Code, and we want Fugu models to remain powerful wherever users work. However, unlocking a model’s full potential depends on the harness around it. That is, the layer that governs how context is managed, tools are invoked, and multi-step trajectories unfold. Open-sourcing this harness makes that layer transparent and extensible, laying the groundwork for co-evolution and closing the loop for recursive self-improvement (RSI). In this loop, execution signals from the harness continuously improve the model, while the model in turn refines and extends the harness itself.\nThis dynamic is even more powerful for an orchestration model like Fugu. In a multi-model system, improving performance goes beyond fine-tuning a single worker: it means refining how tasks are dispatched, evolving multi-agent workflows, and dynamically integrating or discovering new specialized workers as they emerge, as we recently demonstrated with MASS. Pairing an orchestration model with an open, extensible harness turns that entire stack into a single co-evolving system.\nSakana Code: Built for Extensibility and Fugu\nTo make this possible, we built Sakana Code, the agent we use for coding, document drafting, and research across the company, and the exact tool we are releasing to the public today. Simply describe your task, and the agent will analyze the code and reference files, providing a clear preview of proposed changes. With your permission, it executes commands on the fly, explaining each action and outcome in straightforward terms.\nSakana Code goes far beyond source code. Feed it your documents, datasets, or spreadsheets, and it transforms them into comprehensive reports complete with cited sources, in-depth analysis, and clear charts, saving them directly to your specified folder. You can also select individual files from Google Drive, providing only the context a task requires without granting access to your entire drive.\nWhat Makes Sakana Code Different\nDesigned around Fugu and Sakana AI's models. Sakana Code is custom-tuned, from system instructions and tool presentation to output handling, to fit how Sakana AI's models work, including how Fugu orchestrates its agents.\nOpen source and extensible. The core engine and CLI of Sakana Code are available on GitHub under the Apache 2.0 license. The control loop, toolset, middleware, and user interface can all be swapped out as plugins. The system prompts sent to the model are implemented as a template in the bundled middleware, so you can read it and rewrite it from the settings screen. You can even write your own middleware in WebAssembly to run right inside the harness.\nFugu Max v2: Pushing the Cost-Performance Frontier\nPowering Sakana Code is Fugu Max v2, a major upgrade built on the Fugu Max line of models designed for real-world use. Since the launch of our first-generation Sakana Fugu models in June and September 2026, we have made significant strides in efficiency and performance.…"
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+   "article": {
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+    "status": "ok",
+    "title": "How Meesho lets AI clear low-risk pull requests | OpenAI",
+    "chars": 3991,
+    "text": "December 15, 2026\nHow Meesho lets AI clear low-risk pull requests\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nStart building with OpenAI\nCompany size: Startup\nRegion: Asia-Pacific & Oceania\nIndustry: Retail\nProducts: API, Codex\nMeesho⁠(opens in a new window) is an Indian e-commerce marketplace. Many of its customers live outside major cities and are buying online for the first time. “They are new to this entire experience of buying or selling online,” says Vibin Reddy, principal engineer at Meesho.\nAs AI writes more code across the industry, a change can look safe in one service and still affect the services that depend on it. Meesho built mReview with GPT‑6.1 Sol⁠ and the Codex SDK⁠(opens in a new window) to catch those problems while developers are still working on a change. Meesho tracks the share of bugs mReview catches on its own and the share of its comments developers resolve.\nFor Vibin, that second measure is the clearest sign of whether engineers trust mReview.\n“We know the developers are trusting the tool only if they’re resolving the comments.”\n— Vibin Reddy, Principal Engineer, Meesho\nChecking the evidence before flagging a bug\nThe bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.\nThen, a separate agent checks each finding. It traces the change through the code that calls it and the services it interacts with. If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Another agent combines duplicate findings and selects the most important issues to post; only blockers and warnings reach the pull request.\nFor Vibin, the appeal of GPT‑6.1 Sol is that Meesho can afford to have the model reason through problems that span large amounts of code. “You can throw very hard problems and also lots of data at it, which previously used to be very costly and just wouldn’t scale,” he says.\nCatching a blind spot in an automated test\nIn one example from Vibin, a pull request added product prices to an analytics report, along with a test meant to check that each price stayed lined up with the right item on the page. But the test gave every item the same price.\nAs mReview pointed out in a comment it marked as a blocker, swapping two items wouldn’t change the result. The test would pass even if the order was wrong, and it never checked which item each price belonged to. The engineer gave each item its own price, added the missing check and pushed the fix within a few seconds, before the change merged.\nA test that can’t fail is easy to miss in review because nothing breaks, and catching one matters more as coding agents write more of the tests.\nReserving human review for higher-risk changes\nmReview also assesses the risk of each pull request. When it’s uncertain, it assigns a higher risk level so an engineer can take a closer look. mReview approves a pull request automatically only when it's rated low risk and every comment on it has been resolved.\nLow-risk changes move faster, while reviewers focus their time on changes that could affect other services.\nJoin the new era of work\nMore than 1 million businesses around the world are achieving meaningful results with OpenAI.\nContact sales\nGet OpenAI for Business updates\nProduct updates, practical guides, upcoming events, and more.\nKeep reading\nPerplexity builds and secures AI search with Codex and Daybreak\nStartupDec 8, 2026\nHow Mozilla used GPT-6 Cyber to find 146 Firefox bugs\nDec 11, 2026\nSierra completes 3 months of work in 2 days with Codex\nStartupDec 4, 2026"
+   }
+  },
+  {
+   "url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+   "article": {
+    "url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+    "status": "ok",
+    "title": "Redefining the IDE: Intelligence, Delivered Everywhere - The JetBrains Blog",
+    "chars": 13808,
+    "text": "Company\nFollow\nFollow:\nX\nFacebook\nLinkedin\nInstagram\nYoutube\nRSS\nTiktok\nSubscribe\nVisit jetbrains.com\nRedefining the IDE: Intelligence, Delivered Everywhere\nAnastasia Kazakova\nDmitry Jemerov\nOur strategy for the agentic software development lifecycle (SDLC): one code intelligence engine for you and your agents, and the tools to work with both, wherever they run.\nDevelopers are spending less and less time in their IDEs. As AI takes on much of what IDEs used to handle on their own, the traditional IDE is stepping out of the spotlight. Nowadays, developers give a task to an agent, review what comes back, and open an editor only to check something or change a few lines. Many have stopped opening one at all.\nAfter 26 years of building IDEs, we face an uncomfortable question: Where do JetBrains IDEs fit as agents write more and more code?\nMany of you have said it, and we agree: The IDE, as most people think of it, is going away. Until now, the editor was at its center. That’s where we expressed our ideas directly as code. Today, more and more of that happens in chats with agents, and the familiar steps – editing, building, running tests, and fixing bugs – are moving into agent loops and task graphs.\nSo the IDE has to look different. But we believe the idea behind it still holds, and so do its three letters. That said, what they mean has now changed:\nIntegrated used to mean an editor, a compiler, and a debugger in one window. → Now it means you, your agents, and code intelligence, working together.\nDevelopment used to mean writing code, line by line. → Now it means giving tasks, reviewing, verifying, and stepping in as needed.\nEnvironment used to mean a window on your laptop. → Now it’s wherever your agents run: your own machine, a remote workspace, or a CI/CD pipeline.\nWhat the agents doing the work need now is what made the IDE worth opening in the first place: an exact understanding of the code. Which method actually runs, where a type is used, what a rename will break – an IDE computes all of this. An agent that only greps has to guess, and it pays for every guess in tokens and time.\nSo we’re taking that understanding to the agents, wherever they run, and reshaping our IDE around working with them so you can steer their work. In this post, we’ll show how JetBrains IDEs are changing for the agentic SDLC, why we think this is the right direction, and what we’ve already shipped.\nThe vision: A toolset for the agentic SDLC\nIn the agentic SDLC, work starts with a task, not with a project. The task goes to an agent, or to several at once, and they run wherever it makes sense: on your own machine, in a remote workspace, in a cloud sandbox, or in a CI/CD pipeline.\nFrom one developer, one IDE, and one project – to many agents, many dev environments, and one code intelligence engine.\nAt the center of both approaches is code intelligence. It’s what an IDE knows about your code: every symbol resolved, every usage found, and every type checked, across your codebase and its libraries. It’s why a JetBrains IDE can rename a method used in 100 files without breaking the build. Until recently, you could only get it inside our IDEs. Now we’re making it available everywhere and building the rest of the toolset around it:\nCode intelligence for your agents. The IDE CLI gives coding agents the engine behind our IDEs directly, with no editor at all – in the terminal, in a CI pipeline, or on your own platforms.\nOne interface for all your agents. Air in JetBrains IDEs, part of the bigger JetBrains Air system for building software with agents, allows you to run agents in your IDE and steer them from your phone, while using Air’s team and governance tools at the company level.\nOne workspace for all your languages. We are building a new workspace called JetBrains Focus. It brings it all together in one place, across all your languages and repositories, with Air built in.\nOr in your editor of choice. If you work in VS Code or Grok Build (formerly Cursor), our…"
+   }
+  },
+  {
+   "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+   "article": {
+    "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+    "status": "ok",
+    "title": "Voice conversations in Claude Code | Claude by Anthropic",
+    "chars": 1901,
+    "text": "You can now have a voice conversation with Claude in Claude Code on web and desktop. Select Talk to Claude in a session to start. Claude Code keeps the conversation going, doing what you ask and reporting back.\nVoice works in cloud and local sessions, and it's in beta on Pro, Max, Ultra, and Team plans.\nDec 15, 2026\nClaude profiles now available on Max plans\nClaude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.\nBetaArtifactsClaude\nDec 15, 2026\n/buddy is back\nNow hatching on Pro, Max, and Ultra accounts through Jan 3.\nGenerally availableClaude CodeDesktop\nDec 15, 2026\nSalesforce in Claude is now generally available\nSalesforce in Claude is now generally available on Team and Enterprise plans, with new skills for Marketing, Revenue Cloud, and B2B Commerce.\nGenerally availablePluginsClaude\nDec 15, 2026\nSSH sessions in Claude Desktop are now generally available\nSSH sessions in Claude Desktop's Code tab are now generally available, so you can run Claude Code on a remote machine you manage.\nGenerally availableClaude CodeDesktop\nDec 15, 2026\nMCP events are now in beta in Claude Code\nWe’re testing a way for Claude Code to react to events from MCP servers, and we’d like your feedback.\nBetaPluginsClaude Code\nDec 14, 2026\nClaude Design is now built into Claude\nYou can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.\nArtifactsDesignClaude\nDec 14, 2026\nHome is now available in Organization settings\nHome puts next steps for your organization on one page.\nAdmin controlsClaudeTeam\nDec 14, 2026\nPlugins API is now generally available\nClaude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.\nGenerally availableAdmin controlsPlugins"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50899404",
+   "hn_url": "https://news.ycombinator.com/item?id=50899404",
+   "hn": {
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "points": 895,
+    "comments": 423
+   },
+   "comments": [
+    {
+     "author": "aenis",
+     "replies": 17,
+     "text": "For some simple comparison, here is one of my benchmarks -- basically a \"design a car crash simulation engine, renderer and physics, put an AI-related joke in it, and pour syrup on the wreck\".\nI thought Fable 5.2 saturated the benchmark for good: https://youtu.be/9A37neVJfa4, but then Astra 6.3 proved me very, very wrong: https://youtu.be/n1AnyiGE48o.\nFor reference, Astra 6.2: https://youtu.be/q8C9Ct4qdh4\nCost wise, Fable 6.2 took 1.5 $200 subscriptions and around 12hrs to complete. Astra 6.3…"
+    },
+    {
+     "author": "primitivesuave",
+     "replies": 14,
+     "text": "I've been working on 3D modeling for WW2 industrial engineering designs [1][2][3]. Previously Claude Opus 5.5 was the clear winner on producing 3D designs, now it is (by far) Astra 6.3.\nAlso, I used to expend a full week's worth of token allowance on these designs with Claude at the $200/month plan, now with Astra it is around 20-30% of a $200/month allowance for the same effort.\n1. https://bailey.ww2.design\n2. https://kearney-trecker.ww2.design\n3. https://schloemann.ww2.design"
+    },
+    {
+     "author": "dabinat",
+     "replies": 13,
+     "text": "> I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.\nIt fascinates me that because code is now cheap and disposable, code is now the solution to every problem, even when that would ordinarily make no sense or be considered a waste."
+    },
+    {
+     "author": "daemonologist",
+     "replies": 5,
+     "text": "This (linked at the bottom of the OP) is insane, apparently generated by Astra in 3 hours - assets and everything: https://afterlight-piscine-des-ormes.openai.chatgpt.site/\n(There are some errors a human would spot immediately, and it slows way down in a few areas, but the sheer amount of detail and scale and variety of techniques had me walking virtually around with my mouth physically open. It's not just the environment you see in the screenshots - there are five or six pools with different…"
+    },
+    {
+     "author": "XenophileJKO",
+     "replies": 5,
+     "text": "Ok.. so I spent much of my weekend making a 20 minute 2D/3D animated movie for my friends with GPT-6.3 Astra and I've formed an opinion on it.\n1. The model is so far the strongest with modeling.\n2. Without some kind of meta structure (critics, etc) the model does not try very hard. Even when you specify maximal effort and quality, it just \"reaches low\". Example: Let's say you ask for a space battle, it would choose 2 ships.\n3. Animation of bodies is a real challenge for the model, animation in…"
+    }
+   ],
+   "article": {
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "status": "ok",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "chars": 9634,
+    "text": "Simon Willison’s Weblog\nNewsletter\nSponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon\nGPT-6.3 Astra is a beast at video creation and 3D modeling\n13th December 2026\nIt’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI’ll share some of my own experiments and dig into how it achieved these results.\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself.\nI ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:\nAstra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:\nThe kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.\nOpenAI retired their video generation model, Sora, earlier this year. So how did Astra create this animated video?\nUnsurprisingly, the answer is code, combined with their static image generation model.\nAstra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6, which was released on November 4th.\nHere’s one of those reference images:\nI extracted the prompts it sent to the image generator into this markdown file. Some highlights:\nAlmost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...]\nRescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder’s spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.\nWhy a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature.\nWhen I asked why it had picked a pelican, it said:\nIt was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark.\nMaking him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark.\nAstra has a dry sense of humor which I am rather enjoying.\nBut let’s talk about the code\nIn Astra’s own words:\nI generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.\nAstra is the first model I’ve used which seems keen to use C++!\nI had it provide me a zip file with all of the build scripts, which I’ve pushed to this GitHub repository. It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript.\nThere are some neat tricks in there.\nThe video is crafted from six generated images (0, 1, 2, 3, 4, 5), each of which is a triptych (the model’s own term) of three panels, as seen above.\nThe C++ code then animates them. tears.h is a fluid simulation engine for the tears (there are a lot of tears in this video). money.h generates rotating coins and fluttering bank notes entirely in code. cycling.h extracts and then deforms the leg parts of a pelican image to make it appear like it’s cycling.\nWhen I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed:\nThe audio narration was…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50905922",
+   "hn_url": "https://news.ycombinator.com/item?id=50905922",
+   "hn": {
+    "title": "Browser in the Agent API",
+    "points": 86,
+    "comments": 53
+   },
+   "comments": [
+    {
+     "author": "israrkhan",
+     "replies": 0,
+     "text": "There is agent-browser from vercel that is opensource. it is similar.\nhttps://agent-browser.dev/"
+    },
+    {
+     "author": "gbriel",
+     "replies": 1,
+     "text": "I'm building something similar called REL (https://rel.me), a browser for AI agents that runs locally on your Mac, with a native macOS frontend and a Rust backend.\nIt's built on a patched version of Chromium and supports persistent, isolated sessions, each with its own proxy and fingerprinting protections. You can connect your existing agents via MCP, the CLI, or Python."
+    },
+    {
+     "author": "frabjoused",
+     "replies": 1,
+     "text": "Claude, OpenAI, T3 code, hell even my startups harness can do the same thing already."
+    },
+    {
+     "author": "elijahjohnston",
+     "replies": 1,
+     "text": "Last year, I built a clunkier version of this for a client using browserless, Azure Durable Functions, and the Google Search API. The client had the Google Search query syntax as part of their previous process already, so it fit well. Unfortunately, Google deprecated the API and we were left to go with another 3rd party search vendor.\n> A common challenge with search is that finding the right page doesn’t always reveal the information an agent needs.\nWe encountered this. We were given a…"
+    },
+    {
+     "author": "maupin",
+     "replies": 1,
+     "text": "I've installed ketch in pi and I'm not sure why I'd need more."
+    }
+   ],
+   "article": {
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "status": "error",
+    "reason": "HTTP 403 Forbidden — Just a moment... <meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-dnFyheXPCN7w5kSg9OFGDK&#39; &#39;unsafe-eval&#39;…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "hn_url": "https://news.ycombinator.com/item?id=50908326",
+   "hn": {
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "points": 195,
+    "comments": 190,
+    "text": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools\nThings to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\"\nBut something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools\nJust wondering has anyone else noticed this? I'm not exactly sure why that is the case.\nOn my team alone we probably have 10 different little tools but everyone seems to only uses their own ones."
+   },
+   "comments": [
+    {
+     "author": "bluGill",
+     "replies": 7,
+     "text": "I work on my companies tools team, so part of my job is making reusable tools for everybody. I have 3 types of tools: those I create for myself; those I create for my self, but tell a select few about; and those I create for everybody.\nA tool for others to use is hard to create. You have to think about interface, how the tool composes with others even if you won't use it that way. You have to think about documentation. You have to think about error conditions. You have to provide a \"support…"
+    },
+    {
+     "author": "fathermarz",
+     "replies": 6,
+     "text": "Seeing this everywhere lately. I think when it takes 20 minutes to build your own thing, there is more friction in learning a coworker's tool and working around their quirks and flows than just prompting your way to something decent.\nBut now you have it so instead of 1 shared tool you get 10 tools that do the same thing, and my biggest fear right now is the attack surface grows for dependency trees on everyones laptops without getting vetted at all."
+    },
+    {
+     "author": "daemonk",
+     "replies": 0,
+     "text": "I used to write quick and dirty perl/python scripts to automate certain tasks. This is the equivalent of that, except we can now write quick and dirty entire apps.\nI am all for personalized software on demand."
+    },
+    {
+     "author": "notatoad",
+     "replies": 1,
+     "text": "I’m not even using my own vibe coded tools most of the time.\nBuilding a tool that’s generally useful is still hard work. More effort than most vibecoded tools get. Unless you’re going to actually put the effort in to find the edge cases and think through it, it’s easier to build a new tool than to try to re-use one.\nThe source code of the old vibecoded tool might still be useful though. I often find myself pointing Claude at the source code from previous tools as a starting point for a new…"
+    },
+    {
+     "author": "NikolaNovak",
+     "replies": 0,
+     "text": "Somewhat parallel to this, in retro computing circles and particularly commodore / spectrum, there is a massive deluge of both tools and games that people are generating / creating but nobody is using or playing. I'm not yet certain how I feel about it - on one hand if it brings people joy, awesome :). On the other hand, there's a complete lack of curation, quality, or commitment. It's hard to invest even a modicum of effort in trying something out when the effort put in is so slow, there's an…"
+    }
+   ]
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50906767",
+   "hn_url": "https://news.ycombinator.com/item?id=50906767",
+   "hn": {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "points": 153,
+    "comments": 94
+   },
+   "comments": [
+    {
+     "author": "ummonk",
+     "replies": 18,
+     "text": "On a similar note, idle ChatGPT or Claude tabs take up around half a GB each i my browser... Something about vibecoding culture seems to cause people to not care about bloat and resource usage."
+    },
+    {
+     "author": "justinblat",
+     "replies": 6,
+     "text": "Nice write up! I work on the API at OpenAI, and can probably shed a little light on the questions here. First off on SDK size ... you're right. We had a look right after this post, and immediately cut 20% off of the binary size:\nhttps://github.com/openai/openai-go/commit/bcf09451608efc003...\nWe have a few other fixes we're looking at right now that can trim it even further. We're even discussing the possibility of a Responses API endpoint-only package to keep it _very_ small. If you all have…"
+    },
+    {
+     "author": "julesrms",
+     "replies": 1,
+     "text": "FWIW the Juggler code agent is also a Go desktop app, including both of those SDKs (plus Gemini and many more annoying bloated SDKs and dependencies...) but I managed to keep the download size for all the platforms down at around 30MB: [https://github.com/juggler-ai/juggler/releases/]\nI did hit the same issue, and it turned out that 'html/template' was only one of four things disabling method pruning. Others were gRPC's 'x/net/trace' (dragged in by Google's genai SDK), our GUI framework's…"
+    },
+    {
+     "author": "Alexander9",
+     "replies": 3,
+     "text": "Hey, I’d really recommend not using the SDK. I built an agent harness in Go, and just using the api directly (including streaming) for seven providers took only 4,331 lines.\nLooks like it adds just 0.2 mb to the binary. You probably can have AI one shot this and you can also use my open source code as well"
+    },
+    {
+     "author": "bob1029",
+     "replies": 1,
+     "text": "HttpClient is all I've ever used to interface with OAI. Their .NET SDK is so far behind their latest products. It takes more effort to work around missing things like reasoning effort levels than it does to declare the POCOs you actually use and serialize them yourself."
+    }
+   ],
+   "article": {
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "status": "ok",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | Joe's Blog",
+    "chars": 5994,
+    "text": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB\n15 December 2026 · Joseph Liu · programming, rant\nI’ve been working on a small Go project that uses LLM APIs. To my great surprise, the compiled binary was over 100 MB! It turned out that 75 MB of that was due to the Anthropic and OpenAI SDKs. In this post, besides ranting briefly about the state of software engineering, I’ll explain why Go’s dead-code elimination did not help in this situation.\nFirst, the rant. Once I discovered that the Anthropic and OpenAI SDKs were the culprits, I looked at their respective codebases. Did you know that the Anthropic SDK requires 2 GB to build? In fact there are so many files at the root it takes me an entire minute to scroll to the README on GitHub. The story is similar for the OpenAI SDK.\nNow let me be a little more fair here. First, my project only uses very basic LLM API calls: I don’t need streaming, dreams, or anything nontrivial really. If one needs the full power of these APIs, I’m sure these SDKs pull their weight more. In addition, large parts of both these libraries are automatically generated from API specifications. Nonetheless, with the resources that Anthropic and OpenAI have, they can absolutely do better. Go SDKs for other comparable APIs, such as AWS, are also fairly large but do not pull in nearly as much as Anthropic or OpenAI for basic functionality.\nRight, onto some technical discussion. One might wonder why Go’s dead code elimination does not help. After all, even if the Anthropic and OpenAI SDKs contain hundreds of thousands of lines of code, most of that code should not be reachable when we only use the SDKs to make a simple LLM call. Here the root cause of the issue is twofold: a longstanding limitation of the Go linker makes things considerably worse, but I believe the choices made by the respective SDKs also play a significant role.\nThe key limitation of Go’s dead code elimination relevant here is that using runtime reflection anywhere within a project inhibits DCE analysis. Go’s reflection package provides a way to query a method by name on a runtime value via reflect.Value.MethodByName. Thus, if one calls rv.MethodByName(\"Foo\"), the method Foo on rv’s type cannot be safely DCE’d. When the argument to MethodByName is not statically known, the Go linker therefore conservatively disables DCE for all exported methods globally. This limitation is doubtless unfortunate, but well-known and documented on MethodByName.\nMy project did not use the reflect package directly. However, it included a static website component using Go’s standard HTML templating library, html/template. This package allows for writing templates that access fields and methods on arbitrary Go data passed in as context, and to do so it uses runtime reflection heavily in the implementation. Since I use values of type openai.Client and anthropic.Client elsewhere in my codebase, and various service types are accessible from those Client types, my final binary ultimately linked in ~500 OpenAI and Anthropic service methods in (while actually only calling one).\nAfter temporarily removing html/template, the Anthropic SDK contributes 8 MB (down from 25) and the OpenAI SDK 25 (down from 51). That is a pleasant improveemtn, but 12 MB and 29 MB are still significant. The remaining issue is, I believe, entirely due to the choices made in the Anthropic and OpenAI codebases. Let us focus on the OpenAI SDK. Some of the API response types are union types, in the sense that their structure can match one of several variants based on a discriminator tag. For instance, here is the first example I see in search:\ntype AudioVoiceNewParams struct {\nOfAudioSample *AudioVoiceNewParamsBodyAudioSample `json:\",inline\"`\nOfPrompt *AudioVoiceNewParamsBodyPrompt `json:\",inline\"`\nparamUnion\n}\nTo allow marshaling and unmarshaling this structure correctly at runtime, the SDK chooses to record the discriminator and variants at runtime in an initialization function. (For…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50905666",
+   "hn_url": "https://news.ycombinator.com/item?id=50905666",
+   "hn": {
+    "title": "Go Contributions in the LLM Era",
+    "points": 292,
+    "comments": 95
+   },
+   "comments": [
+    {
+     "author": "jzelinskie",
+     "replies": 6,
+     "text": "As a founder, I get asked quite often about customers just vibe-coding a replacement to SpiceDB. SpiceDB has always been open source, so really, LLMs don't change much here, but I found this portion of this post really sums it up well:\n>On the flip-side, software for security, banking, healthcare, industrial control, and, by extension, the foundational software upon which these are built—operating systems, libraries, compilers, databases—must satisfy much stricter quality criteria. Bugs in this…"
+    },
+    {
+     "author": "dofm",
+     "replies": 1,
+     "text": "> If an author hasn’t taken the time to review and stand behind their own contribution, it is unacceptable and unprofessional to expect a maintainer to spend their scarce time on it.\n> [...]\n> Consider your reputation at stake.\nIndeed."
+    },
+    {
+     "author": "certyfreak",
+     "replies": 1,
+     "text": "This is spot on. I genuinely believe that, in the coming months, most dev teams will switch in this direction. At least, not a strict enforcement on banning AI or not. but a middle ground that combines the strengths and weaknesses of both LLMs and humans.\n> An LLM’s output is limited only by the imagination of its users and the cost of tokens.\nNot only this, but LLMs tend to cut corners. So without authors' deep understanding of what's being built and the expectations, everything ends up as a…"
+    },
+    {
+     "author": "jackfreeman",
+     "replies": 0,
+     "text": "This is refreshing with so much vibe coding everywhere. Props to the Go team for being reasonable in understanding the value of LLMs combined with human understanding."
+    },
+    {
+     "author": "sparefolio",
+     "replies": 1,
+     "text": "Feels like the only realistic stance. Banning LLMs isn't enforceable, so holding authors to \"explain and defend every line in review\" puts the filter where it actually works."
+    }
+   ],
+   "article": {
+    "url": "https://go.dev/blog/llm-era",
+    "status": "error",
+    "reason": "trang không có text (có thể render bằng JS)"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50911482",
+   "hn_url": "https://news.ycombinator.com/item?id=50911482",
+   "hn": {
+    "title": "Gemini Decision 2",
+    "points": 83,
+    "comments": 34
+   },
+   "comments": [
+    {
+     "author": "mjb",
+     "replies": 0,
+     "text": "There are a ton of great open weight models in this category.\nOurs (Strands Decider V2 https://strandsagents.com/blog/introducing-strands-decider-v...) out-performs Gemini Decision 2 on some benchmarks, and is slightly behind on others. Decision 2 significantly out-performs us on Video-MME, but we're working on closing that gap.\nI love this category of models, and its great to see a ton of different folks innovating here."
+    },
+    {
+     "author": "Kuyawa",
+     "replies": 1,
+     "text": "Google is firing on all cylinders and at that pace they have a clear chance at winning the AI race. They have a huge advantage with all the data silos they collected through the years in search, images, audio, video, books, app engine, etc"
+    },
+    {
+     "author": "kakugawa",
+     "replies": 0,
+     "text": "https://artificialanalysis.ai/evaluations/artificial-analysi..."
+    },
+    {
+     "author": "arkaya-labs",
+     "replies": 1,
+     "text": "I wonder if this will lead to more determinism or reliability in LLMs especially at lower cost. I find the biggest issues with smaller LLMs (Qwen4-35b, Inkling 2 Mini) is you can't trust it for as much tasks as frontier Anthropic/OpenAI Models. Maybe applications such as cheap verification or validation could be the best use case?"
+    },
+    {
+     "author": "ploppyfenis",
+     "replies": 2,
+     "text": "i love decision models.\nthat is all."
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "status": "ok",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "chars": 8022,
+    "text": "Gemini Decision 2: A frontier decision model\nDec 15, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nGemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for business.\nFelix Yu\nPrincipal Scientist, Google DeepMind\nSarah McCarthy\nProduct Manager, Google DeepMind\nShare\nx.com\nFacebook\nLinkedIn\nMail\nWe're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accuracy across native multimodal and long-context tasks. It lets you score text, images, audio, and video in milliseconds to answer complex questions without output-token fees. You can try it today in Google AI Studio or in public preview with Gemini for business.\nSummaries were generated by Google AI. Generative AI is experimental.\nToday, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1. You can access it today through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business, at the same price of $0.10 per 1M input tokens with $0 output tokens.\nUnlike generative models that write out text word by word, a decision model takes your input (text, images, audio, video, or PDFs) along with fixed questions and directly returns probability scores for each option in one step. You can ask hundreds of yes/no, multiple-choice, or rubric-scoring questions against one shared input in milliseconds. Since we launched the Gemini Decisions API last month, teams across Google and external developers have scored more than 30 billion decisions through the API.\nFaster and more accurate\nGemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79. It also lowers end-to-end API latency to 120-170 ms. Across our evaluations, it displays the largest gains on multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding, and native multimodal tasks.\nWhat improves in practice\nFive areas see the biggest practical jump:\nLong-context document and transcript evaluation: Better reasoning lets you run dozens of compliance and rubric checks over contracts, PDFs, and multi-turn agent histories with up to 256K tokens in a single request.\nImage and video judgment: Stronger visual grounding and video understanding allow agents to verify screen state before clicking and score video frames directly.\nComplex, knowledge-intensive tasks: Higher scores on benchmarks like AA-Omniscience-Decision and MMLU-Pro enable fast grading of technical content and routing complex queries.\nAgentic routing and tool selection: Better tool-use judgment lets agents decide when to call a tool, route a query to a faster Gemini model, or escalate to deeper reasoning.\nIn-context ranking and retrieval: Stronger ranking accuracy enables search and RAG pipelines to rerank candidate documents or products in a single request.\nHere is how to evaluate a video across yes/no (noul), multiple-choice (choice), and rubric-scoring (score) questions in one API call:\nfrom google import genai\nclient = genai.Client(http_options={\"api_version\": \"v1beta\"})\nresult = client.decisions.create(\nmodel=\"gemini-decision-2\",\ninput=[\n{\n\"type\": \"video\",\n\"uri\": \"https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4\",\n\"mime_type\": \"video/mp4\",\n\"resolution\": \"low\",\n},\n],\nquestions={\n\"has_fire\": {\n\"type\": \"noul\",\n\"instructions\": \"Does the video show fire or flames?\",\n},\n\"format\": {\n\"type\": \"choice\",\n\"instructions\": \"Classify the video format.\",\n\"criteria\": {\n\"advertisement\": \"Product ad or commercial.\",\n\"tutorial\": \"How-to guide or walkthrough.\",\n\"news\": \"News report or interview.\",\n},\n},\n\"action_intensity\": {\n\"type\": \"score\",\n\"instructions\": \"Rate…"
+   }
+  }
+ ]
+}

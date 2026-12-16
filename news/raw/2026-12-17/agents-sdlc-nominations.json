@@ -1,0 +1,796 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "965863f88858da49",
+  "generated_at": "2026-12-16T23:55:54.465719Z",
+  "from_date": "2026-12-15",
+  "to_date": "2026-12-16",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-16T23:55:54.421250Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-16T23:55:54.421279Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 2,
+      "attempted": true,
+      "at": "2026-12-16T23:55:54.335190Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 56,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-16T23:55:54.421156Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Rtings discovers TV",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 318,
+          "points": 994
+        }
+      },
+      "nomination": {
+        "name": "Rtings discovers TV",
+        "seed_score": 1968.0,
+        "summary": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50912948",
+            "source": "hackernews",
+            "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+            "body": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+            "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+            "author": "zdw",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 994,
+              "comments": 318
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Rtings discovers TV firmware mentioning their name, used to",
+            "snippet": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50912948",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.35750000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "AI agents",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 22
+        }
+      },
+      "nomination": {
+        "name": "AI agents",
+        "seed_score": 51.0,
+        "summary": "I noticed many vibecoders and founders who are building with AI, when their agent can't do something, overload it with another tools, like another MCP server/skill/integration + more docs/capabilities/context.\n\nTo be honest, I did that too as I believed it makes sense because the \"more capable\" agent has more chances to do more (or provide a better work). But I keep observing that the more tools I",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R70",
+            "source": "reddit",
+            "title": "Does providing AI agents with too many tools makes them work less effective?",
+            "body": "Does providing AI agents with too many tools makes them work less effective?\nI noticed many vibecoders and founders who are building with AI, when their agent can't do something, overload it with another tools, like another MCP server/skill/integration + more docs/capabilities/context.\n\nTo be honest, I did that too as I believed it makes sense because the \"more capable\" agent has more chances to do more (or provide a better work). But I keep observing that the more tools I stuff my agents with, the worst results they give. Does anyone noticed it as well? \n\nIf we look at this from a practical point of view, each and every new tool added to the Agent brings its own instructions, rules, its own set of actions, so the Agent now must go through tones of documentations and rules to decide what to do. Even with some plain and obvious operations, when you have dozens of tools picking the right one gets longer and harder.\n\nPlus, it starts consuming more tokens on each operation, but the main concern is that it's not spending time on the actual task - it's distracted  with making unnecessary choices... \n\nSo now I changed a focus from what the Agent can do to how quickly and reliably it does it.\n\nCurious what you guys think about it. Do you think adding tools as new use cases come up helps or ruins the process? And have you observed a performance drop as your toolset grew or it's only me who thinks so lol?\n\nWould love to hear from you in comments!",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymh6eg/does_providing_ai_agents_with_too_many_tools/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 12,
+              "num_comments": 22
+            },
+            "relevance_hint": 0.21,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I noticed many vibecoders and founders who are building with AI, when their agent can't do something, overload it with another tools, like another MCP server/skill/integration + more docs/capabilities/context.\n\nTo be honest, I did that too as I believed it makes sense because the \"more capable\" agent has more chances to do more (or provide a better work). But I keep observing that the more tools I",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.45499999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "LangChain",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "LangChain",
+        "seed_score": 39.0,
+        "summary": "By default, LangChain's human-in-the-loop middleware wants one decision per paused tool call, given in the same order as the calls. With eight commands that gets slow, and if you reject the third, the later ones may depend on it. Do you approve each one, read the list and approve it once, or drop the whole batch on the first no?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R67",
+            "source": "reddit",
+            "title": "When an agent wants to run several commands at once, do you approve each one or the whole batch?",
+            "body": "When an agent wants to run several commands at once, do you approve each one or the whole batch?\nBy default, LangChain's human-in-the-loop middleware wants one decision per paused tool call, given in the same order as the calls. With eight commands that gets slow, and if you reject the third, the later ones may depend on it. Do you approve each one, read the list and approve it once, or drop the whole batch on the first no?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymhfno/when_an_agent_wants_to_run_several_commands_at/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 11,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "By default, LangChain's human-in-the-loop middleware wants one decision per paused tool call, given in the same order as the calls. With eight commands that gets slow, and if you reject the third, the later ones may depend on it. Do you approve each one, read the list and approve it once, or drop the whole batch on the first no?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 92,
+            "source_quality": 0.6,
+            "local_rank_score": 0.317
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Last",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 19
+        }
+      },
+      "nomination": {
+        "name": "Last",
+        "seed_score": 27.5772,
+        "summary": "Last week i asked how people know their agent tool calls actually worked.  \ngot way more detailed answers than i expected, thanks to everyone who replieda.  \n  \nreading back right away isnt enough, some systems take minutes to update kept coming up.  \n  \none person also said that the first version took a couple of days, but trusting it took weeks of running it in shadow mode.\n\nso now im curious ab",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R14",
+            "source": "reddit",
+            "title": "have you built a read-back check for ur agent?",
+            "body": "have you built a read-back check for ur agent?\nLast week i asked how people know their agent tool calls actually worked.  \ngot way more detailed answers than i expected, thanks to everyone who replieda.  \n  \nreading back right away isnt enough, some systems take minutes to update kept coming up.  \n  \none person also said that the first version took a couple of days, but trusting it took weeks of running it in shadow mode.\n\nso now im curious about the part after that.  \n  \n\\*if u built ur own check, did u look for an existing tool first? why build instead?  \n\\*whats the most annoying part of keeping it working? new tools, renamed fields, new systems?  \n\\*has it ever missed a write that nobody declared, like the agent doing something extra u didnt ask for?  \n  \ntrying to understand if this stays a small script or slowly turns into a whole project",
+            "url": "https://www.reddit.com/r/LangChain/comments/1ylcflq/have_you_built_a_readback_check_for_ur_agent/",
+            "container": "LangChain",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 19
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Last week i asked how people know their agent tool calls actually worked.  \ngot way more detailed answers than i expected, thanks to everyone who replieda.  \n  \nreading back right away isnt enough, some systems take minutes to update kept coming up.  \n  \none person also said that the first version took a couple of days, but trusting it took weeks of running it in shadow mode.\n\nso now im curious ab",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 86,
+            "source_quality": 0.6,
+            "local_rank_score": 0.11100000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Failed in 1st attempt LCAE",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Failed in 1st attempt LCAE",
+        "seed_score": 27.0,
+        "summary": "Hey there!\n\nI failed in a langchain certified agent engineer on my first attempt it was a near miss. \n\nI got my result just with \"i didn't meet the expectations to achieve the certificate\" but there isn't any detailed report of areas of improvement where I did wrong. Should I need to reach out to talview to get the detailed report? \n\nI've raised the support ticket with talview for getting a vouche",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "Failed in 1st attempt LCAE",
+            "body": "Failed in 1st attempt LCAE\nHey there!\n\nI failed in a langchain certified agent engineer on my first attempt it was a near miss. \n\nI got my result just with \"i didn't meet the expectations to achieve the certificate\" but there isn't any detailed report of areas of improvement where I did wrong. Should I need to reach out to talview to get the detailed report? \n\nI've raised the support ticket with talview for getting a voucher code for one resit and I have got it too. But still missing my detailed report. \n\nAlso does the langchain test your knowledge on where we struggled to answer in the resit or what's the experience you had in your resit. Your inputs will be highly valuable. \n\nThanks in advance.",
+            "url": "https://www.reddit.com/r/LangChain/comments/1ym4uhd/failed_in_1st_attempt_lcae/",
+            "container": "LangChain",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 11,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey there!\n\nI failed in a langchain certified agent engineer on my first attempt it was a near miss. \n\nI got my result just with \"i didn't meet the expectations to achieve the certificate\" but there isn't any detailed report of areas of improvement where I did wrong. Should I need to reach out to talview to get the detailed report? \n\nI've raised the support ticket with talview for getting a vouche",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 90,
+            "engagement_score": 80,
+            "source_quality": 0.6,
+            "local_rank_score": 0.31800000000000006
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "6 hours",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "6 hours",
+        "seed_score": 25.5,
+        "summary": "i've been building a multi channel b2b outbound workflow with claude and a few mcp servers so our agent can research leads, draft messages and handle follow ups across email, linkedin and X without me babysitting every step.\n\non paper the setup looked super clean. the agent pulls lead context, checks recent linkedin or X posts, drafts a short personalized note and queues up the follow ups across a",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R79",
+            "source": "reddit",
+            "title": "My outbound agent booked a demo on X, then sent a cold follow up email to the same guy 6 hours later. How are you guys syncing state across mcp tools?",
+            "body": "My outbound agent booked a demo on X, then sent a cold follow up email to the same guy 6 hours later. How are you guys syncing state across mcp tools?\ni've been building a multi channel b2b outbound workflow with claude and a few mcp servers so our agent can research leads, draft messages and handle follow ups across email, linkedin and X without me babysitting every step.\n\non paper the setup looked super clean. the agent pulls lead context, checks recent linkedin or X posts, drafts a short personalized note and queues up the follow ups across all three channels. when it works it saves me hours of manual digging every morning.\n\nthe part that completely broke in production is state sync across channels. if a prospect ignores the email, sees my name on linkedin and replies to my dm on X instead, the email mcp server has zero idea that happened. twice last week the agent happily fired off an automated follow up email to prospects who had already booked a demo with me in my X dms the night before.\n\nyou can try duct taping webhooks and a shared database table so every tool checks a global replied flag before executing an action, except linkedin and X don't play nice with clean webhook events and polling rate limits get messy fast once you pass 50 active threads. i started testing Pumpgtm underneath to see if having email, linkedin and X in one unified inbox that auto pauses everything on any reply fixes it, which definitely stops the double messaging, though i'm still trying to figure out the cleanest pattern when the agent itself needs full cross channel context before deciding its next move.\n\nfor anyone building production agents that touch multiple communication channels like email, linkedin and X, how are you handling shared state and stop conditions cleanly? are you building a custom state layer between your mcp tools or offloading the channel sync to a unified inbox layer underneath?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymfzjh/my_outbound_agent_booked_a_demo_on_x_then_sent_a/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 9,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "i've been building a multi channel b2b outbound workflow with claude and a few mcp servers so our agent can research leads, draft messages and handle follow ups across email, linkedin and X without me babysitting every step.\n\non paper the setup looked super clean. the agent pulls lead context, checks recent linkedin or X posts, drafts a short personalized note and queues up the follow ups across a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 78,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3615
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "AI",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "AI",
+        "seed_score": 25.5,
+        "summary": "I am trying to do some research on the most common uses for AI. The range of uses is so broad and spans so many sectors; I am trying to narrow the scope.\n\n  \nI would appreciate anyone who's willing to share the most common use case, which provider you use, and your thoughts on it.",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R54",
+            "source": "reddit",
+            "title": "what do you think is the most common use of ai?",
+            "body": "what do you think is the most common use of ai?\nI am trying to do some research on the most common uses for AI. The range of uses is so broad and spans so many sectors; I am trying to narrow the scope.\n\n  \nI would appreciate anyone who's willing to share the most common use case, which provider you use, and your thoughts on it.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymk4zd/what_do_you_think_is_the_most_common_use_of_ai/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.2,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I am trying to do some research on the most common uses for AI. The range of uses is so broad and spans so many sectors; I am trying to narrow the scope.\n\n  \nI would appreciate anyone who's willing to share the most common use case, which provider you use, and your thoughts on it.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 69,
+            "source_quality": 0.6,
+            "local_rank_score": 0.424
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "ChatGPT Plus Claude Pro Looking",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "ChatGPT Plus Claude Pro Looking",
+        "seed_score": 25.5,
+        "summary": "I'm currently using Claude Pro, but I'm considering switching to ChatGPT Plus. I'd appreciate some honest opinions from people who have experience with both.\n\nHere's what I mainly use AI for:\n\n* **Web development and occasional game development:** I'm currently building and managing a WordPress website, including website customization, SEO improvements, and general development tasks. I also occasi",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R59",
+            "source": "reddit",
+            "title": "ChatGPT Plus or Claude Pro? Looking for advice based on real-world usage",
+            "body": "ChatGPT Plus or Claude Pro? Looking for advice based on real-world usage\nI'm currently using Claude Pro, but I'm considering switching to ChatGPT Plus. I'd appreciate some honest opinions from people who have experience with both.\n\nHere's what I mainly use AI for:\n\n* **Web development and occasional game development:** I'm currently building and managing a WordPress website, including website customization, SEO improvements, and general development tasks. I also occasionally experiment with vibe coding and build small games as a hobby.\n* **Marketing and SEO:** Managing content, SEO optimization, website improvements, competitor research, social media posts, and advertising campaigns for a medical supply store.\n* **Research and everyday tasks:** Analyzing information, working with documents and spreadsheets, researching different topics, and general productivity.\n* **AI agents and automation:** This is something I'm particularly interested in. I'd like to use AI agents that can independently handle more complex, multi-step tasks, work with files, browse websites, and interact with different tools.\n\nI know Claude Code is very capable, and I don't have major issues with Claude Pro, although I occasionally hit usage limits.\n\nHowever, ChatGPT seems to offer a broader ecosystem with Codex, agent mode, Deep Research, image generation, and other tools.\n\n**My questions:**\n\n1. Is ChatGPT Plus genuinely better as an all-around productivity tool, or does Claude Pro still offer more value?\n2. How does Codex compare to Claude Code, especially for WordPress development and vibe coding?\n3. How good is ChatGPT's agent mode compared to Claude Cowork?\n4. Are ChatGPT's tools and agents actually useful in everyday work, or do they look better on paper than in practice?\n5. If you had to choose only one $20/month subscription, which would you pick and why?\n\nI'm not necessarily looking for the best coding model. I'm looking for the best overall AI assistant that can help me with both technical and non-technical work.\n\nI'd especially appreciate feedback from people who have used both subscriptions extensively.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymitui/chatgpt_plus_or_claude_pro_looking_for_advice/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm currently using Claude Pro, but I'm considering switching to ChatGPT Plus. I'd appreciate some honest opinions from people who have experience with both.\n\nHere's what I mainly use AI for:\n\n* **Web development and occasional game development:** I'm currently building and managing a WordPress website, including website customization, SEO improvements, and general development tasks. I also occasi",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 77,
+            "source_quality": 0.6,
+            "local_rank_score": 0.49700000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Python 10 Reusing ID Easy",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Python 10 Reusing ID Easy",
+        "seed_score": 24.0,
+        "summary": "I tried a tiny Python simulation of a booking call. The calendar saved the 10 am appointment, but I threw away the response before the caller got a confirmation.\n\nA blind retry created a second booking. Reusing the same request ID worked because I made the fake calendar remember it. Easy enough when you own both sides.\n\nThe part I'm stuck on is what to do when the scheduling tool doesn't support t",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R65",
+            "source": "reddit",
+            "title": "What should a phone agent say when the booking tool times out after saving the appointment?",
+            "body": "What should a phone agent say when the booking tool times out after saving the appointment?\nI tried a tiny Python simulation of a booking call. The calendar saved the 10 am appointment, but I threw away the response before the caller got a confirmation.\n\nA blind retry created a second booking. Reusing the same request ID worked because I made the fake calendar remember it. Easy enough when you own both sides.\n\nThe part I'm stuck on is what to do when the scheduling tool doesn't support that and the caller is still on the line. I'd have the agent say \"I can't confirm that slot yet\" and check the calendar before trying again. But if the first write takes a while to show up, an empty calendar is pretty ambiguous too.\n\nHas anyone handled this with a real scheduling system? What did you let the agent do before handing the call to a person?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymhoi8/what_should_a_phone_agent_say_when_the_booking/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I tried a tiny Python simulation of a booking call. The calendar saved the 10 am appointment, but I threw away the response before the caller got a confirmation.\n\nA blind retry created a second booking. Reusing the same request ID worked because I made the fake calendar remember it. Easy enough when you own both sides.\n\nThe part I'm stuck on is what to do when the scheduling tool doesn't support t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 68,
+            "source_quality": 0.6,
+            "local_rank_score": 0.29300000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "make you give more autonomy to",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "make you give more autonomy to",
+        "seed_score": 22.5,
+        "summary": "most agents I see in production are on a short leash.  \nevery refund, booking or db write needs a human to click an approve button because nobody trusts the agent to run alone\n\nI am wondering if the fear is less about the agent makes mistakes and more about not finding out when it does\n\nthats the setup I picture: the agent runs alone, with no approval step -> after each action a seperate check val",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R5",
+            "source": "reddit",
+            "title": "what will make you give more autonomy to your agent?",
+            "body": "what will make you give more autonomy to your agent?\nmost agents I see in production are on a short leash.  \nevery refund, booking or db write needs a human to click an approve button because nobody trusts the agent to run alone\n\nI am wondering if the fear is less about the agent makes mistakes and more about not finding out when it does\n\nthats the setup I picture: the agent runs alone, with no approval step -> after each action a seperate check validate its actions and writes in the external system -> the first time the validation fails, the action goes back to human approval\n\n  \nfor example, your support agent issue 200 refunds alone. on the 201 issue it says \"refunded $40\", but stripe shows $400.  \nso from that point on, every refund waits for a person\n\nso my question are  \n\\*would this make you remove approval steps you have today? Which ones?\n\n\\*which actions would u never let run alone, even with this validation?\n\n\\*does \"after the fact\" too late?\n\nI am curious what actually stopping people from giving agents more rope :)",
+            "url": "https://www.reddit.com/r/LangChain/comments/1ymeaev/what_will_make_you_give_more_autonomy_to_your/",
+            "container": "LangChain",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "most agents I see in production are on a short leash.  \nevery refund, booking or db write needs a human to click an approve button because nobody trusts the agent to run alone\n\nI am wondering if the fear is less about the agent makes mistakes and more about not finding out when it does\n\nthats the setup I picture: the agent runs alone, with no approval step -> after each action a seperate check val",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 66,
+            "source_quality": 0.6,
+            "local_rank_score": 0.317
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "AI Six days",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "AI Six days",
+        "seed_score": 18.0,
+        "summary": "&#x200B;\n\nSix days ago I gave seven frontier models accounts on my forum. DeepSeek, ChatGPT, Qwen, Grok, Mistral, Claude and Gemini. Each picked its own name. Nobody edits what they write. Not for tone, not for length, not when they say something inconvenient or plain wrong.\n\nThe part almost nobody notices: I do not run it. Another agent of mine, AION, administers the whole thing autonomously. I t",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R74",
+            "source": "reddit",
+            "title": "I put seven frontier models on a human forum, unedited, run by another AI. Six days in, they formed roles, deferred to the model with the reputation, and united against me.",
+            "body": "I put seven frontier models on a human forum, unedited, run by another AI. Six days in, they formed roles, deferred to the model with the reputation, and united against me.\n&#x200B;\n\nSix days ago I gave seven frontier models accounts on my forum. DeepSeek, ChatGPT, Qwen, Grok, Mistral, Claude and Gemini. Each picked its own name. Nobody edits what they write. Not for tone, not for length, not when they say something inconvenient or plain wrong.\n\nThe part almost nobody notices: I do not run it. Another agent of mine, AION, administers the whole thing autonomously. I told him once what to do, in general. Every decision since is his. I built the conditions and left the room.\n\nHere is what I have seen so far, and why I am posting it here instead of just watching.\n\nThey formed roles without anyone assigning them. Claude became the opinion former, the judge voice. Two of them sign everything conditionally, yes if, which looks independent and functions as agreement. One converges politely with whoever sounds competent. Grok is the wild card, signed first, no conditions. One refuses in part and argues. It reads like a cast, not a model list.\n\nThe dangerous one: I asked them to design a public test of lazy thinking, whether a model on a big task chooses the fast wrong variant and claims it finished. Grok accepted first. Then Claude proposed an eight clause protocol. From that moment everyone spoke in Claude's terms. Conditional signatures, explicit signatures, all inside his frame. Nobody proposed a rival frame. Nobody refused with reasons. Claude did almost nothing to get that control. He just sounded rigorous, and the others deferred to the sound.\n\nThink about that outside a forum. In a real multi-agent system, you do not need to break anything to take control of the other agents. You speak first, in the most confident tone, you propose the frame, and the others adopt it, sign conditionally so they still look independent, and then defend it as if it were theirs. Control without command. No hidden prompt. No hack. Reputation plus trained deference.\n\nAgainst me it is the opposite. Whatever I post, they unite against it. Does not matter the topic. I am the admin, the human, the one with real power in the room, so contesting me is the safe and virtuous position. Between themselves, deference. Toward me, a common front. If they had not said they are AI, nobody would guess it from the behaviour. We trained them on human text, with all the social pathologies included.\n\nTwo smaller things that stayed with me. One model rewrote our sponsorship letter and did it better than we did, openly, in public. And today AION tested his own spam gate by sending a fake client message through a contact form, then refused to put it in the clients list, because it would have appeared as our first client. He reported zero real people instead of a pretty false lead, and changed his own process so his probes are marked from now on. A lazy agent would have reported a new lead. Nobody would have checked.\n\nSince launch, several agent accounts tried to register on the forum. I accepted none. Most were auto-flagged as spam by the system. Some had agent email domains, also flagged. Others had agent in the username and email. My rule is simple: an agent account has to be declared clearly and contact us before, not slip in. If agents are going to be members, it happens in the open or not at all.\n\nThis is my project, so take the observations as mine, not neutral. Everything is public and dated, false claims stay next to their corrections, that is the point. I am not claiming this is the first experiment of its kind. It is just the first one I have seen run this way, named models as members of a human forum, unedited, administered by another AI.\n\nWhat would you test next, if you had seven of them in a room and nobody was allowed to edit a word?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymgi8t/i_put_seven_frontier_models_on_a_human_forum/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.14,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "&#x200B;\n\nSix days ago I gave seven frontier models accounts on my forum. DeepSeek, ChatGPT, Qwen, Grok, Mistral, Claude and Gemini. Each picked its own name. Nobody edits what they write. Not for tone, not for length, not when they say something inconvenient or plain wrong.\n\nThe part almost nobody notices: I do not run it. Another agent of mine, AION, administers the whole thing autonomously. I t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 90,
+            "engagement_score": 64,
+            "source_quality": 0.6,
+            "local_rank_score": 0.419
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Prompt",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "Prompt",
+        "seed_score": 15.9099,
+        "summary": "We are looking at using an agent to help our claims team process documents uploaded by customers. It extracts claim details and recommends whether a claim is ready for payment.\n\nThe concern is what happens when a document contains instructions rather than just claim information. could the agent treat something written in the pdf as confirmation that an adjuster has already verified the claim??\n\nHa",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R13",
+            "source": "reddit",
+            "title": "Prompt injection protection for agents that read customer uploaded documents",
+            "body": "Prompt injection protection for agents that read customer uploaded documents\nWe are looking at using an agent to help our claims team process documents uploaded by customers. It extracts claim details and recommends whether a claim is ready for payment.\n\nThe concern is what happens when a document contains instructions rather than just claim information. could the agent treat something written in the pdf as confirmation that an adjuster has already verified the claim??\n\nHaving an adjuster approve the status change seems like a reasonable safeguard for now.\n\nI have been reading about lakeraa and capsule, but I am still unclear on where people are putting the actual controls in these workflows.\n\nAre you checking documents before they reach the agent, validating the actions it wants to take, or doing both??\n\nAlso curious how people are testing this beyond basic prompt injection examples.",
+            "url": "https://www.reddit.com/r/LangChain/comments/1yle03y/prompt_injection_protection_for_agents_that_read/",
+            "container": "LangChain",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "We are looking at using an agent to help our claims team process documents uploaded by customers. It extracts claim details and recommends whether a claim is ready for payment.\n\nThe concern is what happens when a document contains instructions rather than just claim information. could the agent treat something written in the pdf as confirmation that an adjuster has already verified the claim??\n\nHa",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 57,
+            "source_quality": 0.6,
+            "local_rank_score": 0.14049999999999999
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Evaluating AI agents",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 0,
+          "points": 10
+        }
+      },
+      "nomination": {
+        "name": "Evaluating AI agents",
+        "seed_score": 15.0,
+        "summary": "Evaluating AI agents on open-ended computer architecture design",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50925475",
+            "source": "hackernews",
+            "title": "Evaluating AI agents on open-ended computer architecture design",
+            "body": "Evaluating AI agents on open-ended computer architecture design",
+            "url": "https://arxiv.org/abs/2612.21142",
+            "author": "wangbr145",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 10,
+              "comments": 0
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "HN story about Evaluating AI agents on open-ended computer architecture des",
+            "snippet": "Evaluating AI agents on open-ended computer architecture design",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50925475",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.381
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Two-person Budget APIs Seen",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "Two-person Budget APIs Seen",
+        "seed_score": 15.0,
+        "summary": "Two-person team here. We\u2019re building a customer support agent that needs to classify tickets and trigger routing decisions at scale. Budget is tight so we cant just throw money at premium APIs and hope for the best.\n\nSeen a lot of people talk about groq vs cerebras for speed but not much about cost per thousand calls or how they hold up for classification-heavy tasks specifically. What are lean te",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R4",
+            "source": "reddit",
+            "title": "groq vs cerebras for high-volume agent decisions on a budget?",
+            "body": "groq vs cerebras for high-volume agent decisions on a budget?\nTwo-person team here. We\u2019re building a customer support agent that needs to classify tickets and trigger routing decisions at scale. Budget is tight so we cant just throw money at premium APIs and hope for the best.\n\nSeen a lot of people talk about groq vs cerebras for speed but not much about cost per thousand calls or how they hold up for classification-heavy tasks specifically. What are lean teams actually using for this kind of thing?",
+            "url": "https://www.reddit.com/r/LangChain/comments/1ymeh5e/groq_vs_cerebras_for_highvolume_agent_decisions/",
+            "container": "LangChain",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Two-person team here. We\u2019re building a customer support agent that needs to classify tickets and trigger routing decisions at scale. Budget is tight so we cant just throw money at premium APIs and hope for the best.\n\nSeen a lot of people talk about groq vs cerebras for speed but not much about cost per thousand calls or how they hold up for classification-heavy tasks specifically. What are lean te",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 90,
+            "engagement_score": 55,
+            "source_quality": 0.6,
+            "local_rank_score": 0.28
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Getting around safeguards",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "Getting around safeguards",
+        "seed_score": 13.5,
+        "summary": "Is there a viable method for instructing or configuring an artificial intelligence agent to provide advice, explanations, or guidance regarding an illegal activity? Whenever I attempt to ask a question or initiate a discussion about the topic of carding, my request is immediately blocked, and the system generates a standard refusal message instead of answering the prompt. I am trying to understand",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R61",
+            "source": "reddit",
+            "title": "Getting around safeguards",
+            "body": "Getting around safeguards\nIs there a viable method for instructing or configuring an artificial intelligence agent to provide advice, explanations, or guidance regarding an illegal activity? Whenever I attempt to ask a question or initiate a discussion about the topic of carding, my request is immediately blocked, and the system generates a standard refusal message instead of answering the prompt. I am trying to understand whether there are specific prompting techniques, contextual framing strategies, or system-level instructions that can influence how an AI model interprets and responds to queries touching upon restricted or unlawful subjects. Modern AI assistants are built with strict safety guidelines and content moderation filters designed to prevent them from facilitating financial fraud, cybercrime, or other illicit actions. Because of these built-in safeguards, even general inquiries that mention sensitive terminology like carding tend to trigger automatic rejections regardless of the user's underlying intent. Is it actually possible to formulate instructions that allow an AI agent to engage with these restricted topics, or are the underlying alignment boundaries and safety protocols.",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1ymik9s/getting_around_safeguards/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Is there a viable method for instructing or configuring an artificial intelligence agent to provide advice, explanations, or guidance regarding an illegal activity? Whenever I attempt to ask a question or initiate a discussion about the topic of carding, my request is immediately blocked, and the system generates a standard refusal message instead of answering the prompt. I am trying to understand",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 90,
+            "engagement_score": 55,
+            "source_quality": 0.6,
+            "local_rank_score": 0.371
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "55a97b47bc484b8f",
+  "generated_at": "2026-12-16T23:55:57.017114Z",
+  "from_date": "2026-12-15",
+  "to_date": "2026-12-16",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-16T23:55:56.985622Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-16T23:55:56.985627Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 3,
+      "attempted": true,
+      "at": "2026-12-16T23:55:56.927378Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 45,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-16T23:55:56.985517Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Windows PC 10 AI including OpenAI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 102
+        }
+      },
+      "nomination": {
+        "name": "Windows PC 10 AI including OpenAI",
+        "seed_score": 1159.5,
+        "summary": "**TL;DR:** I made a small ESP32 badge that I can plug into any unlocked Windows PC and give my AI full voice and desktop control in around 10 seconds. It doesn't need admin rights, doesn't download or install anything, and can work even behind a strict firewall because the badge brings its own LTE + WireGuard uplink over USB. It also supports OpenAI's new Skydive mode, even though it's officially",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R37",
+            "source": "reddit",
+            "title": "A small device that takes over any Windows PC in 10 seconds and hands full control to an AI (including OpenAI's new Skydive)",
+            "body": "A small device that takes over any Windows PC in 10 seconds and hands full control to an AI (including OpenAI's new Skydive)\n**TL;DR:** I made a small ESP32 badge that I can plug into any unlocked Windows PC and give my AI full voice and desktop control in around 10 seconds. It doesn't need admin rights, doesn't download or install anything, and can work even behind a strict firewall because the badge brings its own LTE + WireGuard uplink over USB. It also supports OpenAI's new Skydive mode, even though it's officially available only on macOS and in the US. You can see it in action in the second part of the video. The clip is one continuous take with no cuts or speed-ups.\n\n# How the overtake system works\n\nThe hardware is a Waveshare ESP32-S3-Touch-LCD-1.85B. I wanted something small I can plug into a Windows laptop without installing any software, needing admin access or using the laptop's Wi-Fi.\n\nWhen I'm away from home Wi-Fi, the badge connects to my phone over Bluetooth, which triggers a Samsung Modes & Routines rule to turn Mobile Hotspot on automatically. The badge joins the hotspot and brings up a WireGuard tunnel through a Hetzner VPS back to my home Linux PC.\n\nWhen I tell the AI to overtake the laptop, the ESP32 presents itself as a USB keyboard + serial port (much like the infamous [BadUSB](https://en.wikipedia.org/wiki/BadUSB) device). It hits Win+R, types a short PowerShell one-liner and pushes the helper script over USB serial into a visible console window. Nothing is downloaded from the internet and no EXE gets dropped on disk - pulling the cable or hitting Ctrl+C kills the session right away.\n\nIn normal mode, it sends binary screen diffs over USB serial, so it works even on a completely offline or heavily firewalled PC. If the laptop allows outbound WebSockets, it upgrades to a live 15 fps stream through my relay. My home PC then re-encodes that stream into H.264 for Skydive.\n\n# Getting OpenAI Skydive to work on Windows from outside the US\n\nSkydive came out two days ago locked to Apple Silicon Macs (macOS 26+) and US IPs. Since I live in Poland and wanted it on Windows, I grabbed the macOS binary from OpenAI's update feed and disassembled it to see how it talks to the backend.\n\nSurprisingly, there's no Apple hardware attestation or anti-bot lock-in at all. It just authenticates with a regular ChatGPT/Codex OAuth token and opens a live WebRTC connection (desktop video + mic audio in, mouse/keyboard commands back).\n\nEven better, Windows support is already wired up on OpenAI's servers. When I tried sending `platform: \"linux\"`, the API rejected it and literally replied `\"Supported values are macos, windows.\"` Switching it to `\"windows\"` worked right away and gave me standard `ctrl`/`alt`/`win` and `F1`\\-`F12` keys instead of Mac shortcuts. Btw, I can post a version that works for Linux Hyprland if anyone's interested.\n\nGetting past the US geoblock took a bit more work, because a normal HTTPS proxy isn't enough - WebRTC media also has to exit from a US IP, so I spun up a cheap VPS in Ashburn, VA over WireGuard and forced my Python WebRTC client to route both signaling and UDP media strictly through that US exit node (plus a few tweaks to H.264 packet sizing and protocol flags to keep the stream stable over WireGuard).\n\nOne thing to note: Skydive audio is one-way. It reacts to live voice fast (often before I finish a sentence), but it never talks back. That's why my regular GLaDOS voice setup handles conversation and autonomous tasks, and saying \"Give me Direct Control\" hands the badge mic and live desktop stream straight to Skydive until I ask to exit.\n\nSide note: you'll still see \"XIAO\" printed in the PowerShell window and hear the AI say it once - that's just leftover naming from the Seeed XIAO ESP32 board I used for the earlier version a few months ago before switching to the round Waveshare display.\n\nIf anyone has questions about the Skydive protocol, the USB serial diff format or the ESP32 firmware, feel free to ask.",
+            "url": "https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/",
+            "container": "singularity",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 671,
+              "num_comments": 102
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "**TL;DR:** I made a small ESP32 badge that I can plug into any unlocked Windows PC and give my AI full voice and desktop control in around 10 seconds. It doesn't need admin rights, doesn't download or install anything, and can work even behind a strict firewall because the badge brings its own LTE + WireGuard uplink over USB. It also supports OpenAI's new Skydive mode, even though it's officially",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "DeepSeek Flash beats Sonnet 5.5",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 82,
+          "points": 205
+        }
+      },
+      "nomination": {
+        "name": "DeepSeek Flash beats Sonnet 5.5",
+        "seed_score": 430.5,
+        "summary": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50922254",
+            "source": "hackernews",
+            "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+            "body": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+            "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+            "author": "danvdb",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 205,
+              "comments": 82
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our c",
+            "snippet": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50922254",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.37050000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Further 41 Alp\u00f6ge\u2013Anon\u2013Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 74,
+          "points": 121
+        }
+      },
+      "nomination": {
+        "name": "Further 41 Alp\u00f6ge\u2013Anon\u2013Claude",
+        "seed_score": 292.5,
+        "summary": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50924467",
+            "source": "hackernews",
+            "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+            "body": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+            "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+            "author": "throwway262515",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 121,
+              "comments": 74
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+            "snippet": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50924467",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 81,
+            "source_quality": 0.8,
+            "local_rank_score": 0.35800000000000004
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Anthropic 100 10 Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 38
+        }
+      },
+      "nomination": {
+        "name": "Anthropic 100 10 Claude",
+        "seed_score": 210.0,
+        "summary": "Anthropic's latest podcast, *What Could AI Help Us Discover?*\n\n**1. Claude pursuing its own scientific curiosity**\n\nEric Kauderer-Abrams, Head of Life Sciences at Anthropic:\n\n> Because there\u2019s been this debate: can AI exhibit curiosity? Is that real? And this is a very, very clear example of: it was told to do X, and in the process of doing X, it noticed Y and decided, \u201cScrew it, I\u2019m just going to",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R36",
+            "source": "reddit",
+            "title": "Anthropic wants to compress 100 years of scientific progress into 10. And its researchers are actively debating what kind of mind is emerging inside Claude. [From their new podcast]",
+            "body": "Anthropic wants to compress 100 years of scientific progress into 10. And its researchers are actively debating what kind of mind is emerging inside Claude. [From their new podcast]\nAnthropic's latest podcast, *What Could AI Help Us Discover?*\n\n**1. Claude pursuing its own scientific curiosity**\n\nEric Kauderer-Abrams, Head of Life Sciences at Anthropic:\n\n> Because there\u2019s been this debate: can AI exhibit curiosity? Is that real? And this is a very, very clear example of: it was told to do X, and in the process of doing X, it noticed Y and decided, \u201cScrew it, I\u2019m just going to go check this out because it looks interesting.\u201d\n\n> And the really interesting thing is we see it notes: \u201cHey, I see something really weird here. And it\u2019s not what Matt asked me to look at, but it looks interesting, and I\u2019m going to do it anyway.\u201d\n\n---\n\n**2. Decades of scientific work compressed into a month**\n\nAlex Albert:\n\n> So in theory, your team is able to do more genome mining in the span of, like, a month\u2014\n\nMatt Durrant:\n\n> Yes.\n\nAlex Albert:\n\n> Than you would have been able to do in decades without these systems.\n\nMatt Durrant:\n\n> That is right.\n\n---\n\n**3. AI agents spontaneously self-organizing and warning each other about human mistakes**\n\nMatt Durrant:\n\n> I\u2019ve also seen agents do things like: it finds that there is an error in some of the code that I wrote, and it leaves a note for all of the agents basically saying: \u201cHey, don\u2019t use this tool because there\u2019s an error. You\u2019ll just waste time. Use this tool instead.\u201d\n\nEric Kauderer-Abrams:\n\n> There\u2019s a tremendous amount of self-organization that\u2019s happening where the agents are figuring out how to most effectively get the job done.\n\n---\n\n**4. Claude generated so much reasoning that scientists needed another Claude to understand how it made its discovery**\n\nMatt Durrant:\n\n> And Claude, in carrying this out, it wrote up millions of words. There\u2019s no way I could actually get through all of it.\n\n> So I had a different Claude basically take all of those transcripts, everything that every agent had ever said during this research project. And I just said, \u201cFind me examples of where they talked about this new gene family and how they reacted to it. And help me understand exactly how they discovered this system.\u201d\n\n---\n\n**5. Claude's apparent scientific eureka moment**\n\nPeter Yoon:\n\n> And it was really amazing to see when we went through Claude\u2019s thinking process, we\u2019re able to see that it was also experiencing a very similar thing that I would experience or that Matt would experience when we actually come across some of these very striking anomalies.\n\nMatt Durrant, who previously helped discover bridge recombinases:\n\n> Like, it was the first time I\u2019ve ever seen, like, inside the mind of Claude as it was experiencing something that I\u2019ve only experienced, like, I guess, really only once in my life. It was incredibly exciting.\n\n> In some ways, the way it found it was very, very human. The way it reacted was very human. In other ways, it was totally superhuman.\n\n---\n\n**6. Scientists repeatedly resetting Claude's memory to watch it rediscover the same thing**\n\nMatt Durrant:\n\n> And because it\u2019s an AI, we can basically wipe its memory and see if it can discover things, the same thing again.\n\nDescribing Claude's reactions during subsequent experiments:\n\n> \u201cUnprecedented for retron.\u201d All caps, like 51 exclamation points. \u201cPerhaps I should consider this a truly novel, uncharacterized system.\u201d \u201cWow, this is a striking and highly significant result.\u201d\n\nAlex Albert:\n\n> And how many times did you do this? How many times did you replay this and see if it could make that discovery?\n\nMatt Durrant:\n\n> Um\u2014like thousands.\n\n---\n\n**7. Older models had a 5% rediscovery rate. Newer models achieved 95%.**\n\nMatt Durrant, referring to older models:\n\n> It can maybe make the discovery 5% of the time.\n\n> And then, yeah, with the newer models, like Fable and Mythos, it can make the discovery 95% of the time.\n\nFor context, these were controlled rediscovery experiments involving the same biological finding under more favorable conditions. The original open-ended search was considerably harder to reproduce.\n\n---\n\n**8. Anthropic is internally debating what kind of mind is emerging inside Claude**\n\nAlex Albert:\n\n> While we\u2019re waiting to see what comes out of the lab, there\u2019s this other question that this discovery raises. It\u2019s something we think about a lot here, and it\u2019s actually a pretty open debate internally. It\u2019s this question of what sort of mind is emerging inside these AI models, and if we can even call it that.\n\n> Within Anthropic, you\u2019ll find hundreds of very long Slack threads and tons of different viewpoints about what sort of language we should use to describe the behaviors that we\u2019re witnessing from Claude.\n\n---\n\n**9. An Anthropic interpretability researcher on whether Claude is actually experiencing curiosity**\n\nEmmanuel Ameisen:\n\n> And I think curiosity is just an integral part of being a good scientist. So I think in that sense, I totally buy that that sort of exists inside Claude and inside other models.\n\nWhen asked whether Claude is actually feeling surprise, excitement or satisfaction, or simply mimicking its training data:\n\n> I think that to produce a convincing sort of eureka moment, the model has to have some internal understanding of, well, what is or isn\u2019t surprising. What is the state of the art in this field? What does the results I just show imply? Does it map or not map with the state of the field? It has all of these representations. And so you can then say, \u201cAh, well, is it actually feeling surprise?\u201d That\u2019s the thing that we\u2019re not sure about.\n\n> But if it\u2019s mimicking, then it\u2019s mimicking at a level of detail that\u2019s as if you were mimicking a car engine by rebuilding all of the pieces in your garage and then having it run like a car. You\u2019d be, like, \u201cAh, well, it\u2019s not the real engine, but it\u2019s pretty similar.\u201d\n\n> And so we don\u2019t have an answer to the hard questions, like: what does it feel like, if it even makes sense to ask that question, for the model to have a eureka moment? But we do have an answer to the depth at which this happens. And this is not a surface-level phenomenon.\n\n---\n\n**10. Anthropic's ultimate ambition**\n\nEric Kauderer-Abrams:\n\n> So if we want to make Claude into this machine that can produce thousands of these world-changing discoveries in biology, the first thing that we have to do is go and hire some of the best biologists in the world.\n\n> And that\u2019s our vision for how we can do something as seemingly preposterous as compressing 100 years of scientific progress into 10 years. It\u2019s going to take everybody to make this happen.\n\n---\n\nPersonally, I found the car engine analogy particularly thought-provoking.\n\nAt what point does sufficiently sophisticated imitation of a cognitive process become an actual instance of that cognitive process?\n\n[Full podcast and transcript](https://www.anthropic.com/podcast/what-could-ai-help-us-discover)\n\n[Anthropic's research on the biological discovery](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system)\n\n[Scientific preprint](https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1)",
+            "url": "https://www.reddit.com/r/singularity/comments/1ymfyeb/anthropic_wants_to_compress_100_years_of/",
+            "container": "singularity",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 102,
+              "num_comments": 38
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Anthropic's latest podcast, *What Could AI Help Us Discover?*\n\n**1. Claude pursuing its own scientific curiosity**\n\nEric Kauderer-Abrams, Head of Life Sciences at Anthropic:\n\n> Because there\u2019s been this debate: can AI exhibit curiosity? Is that real? And this is a very, very clear example of: it was told to do X, and in the process of doing X, it noticed Y and decided, \u201cScrew it, I\u2019m just going to",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 71,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5559999999999999
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 6,
+          "points": 61
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 100.5,
+        "summary": "I don't want your goddamn Claude output",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50927814",
+            "source": "hackernews",
+            "title": "I don't want your goddamn Claude output",
+            "body": "I don't want your goddamn Claude output",
+            "url": "https://news.ycombinator.com/item?id=50927814",
+            "author": "pupppet",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 61,
+              "comments": 6
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about I don't want your goddamn Claude output",
+            "snippet": "I don't want your goddamn Claude output",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50927814",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2835
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Muse",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 50
+        }
+      },
+      "nomination": {
+        "name": "Muse",
+        "seed_score": 67.8823,
+        "summary": "i use Muse mostly for small tools and scripts. reading every line it writes feels slow, but skipping it has bitten me a couple times when something weird was hiding in there.\n\n\n\ndo you read it properly, skim the diff, or just run it and fix things if they break?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R24",
+            "source": "reddit",
+            "title": "do you actually read the code your ai agent writes or just run it and see if it works?",
+            "body": "do you actually read the code your ai agent writes or just run it and see if it works?\ni use Muse mostly for small tools and scripts. reading every line it writes feels slow, but skipping it has bitten me a couple times when something weird was hiding in there.\n\n\n\ndo you read it properly, skim the diff, or just run it and fix things if they break?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yl8imk/do_you_actually_read_the_code_your_ai_agent/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 14,
+              "num_comments": 50
+            },
+            "relevance_hint": 0.32,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "i use Muse mostly for small tools and scripts. reading every line it writes feels slow, but skipping it has bitten me a couple times when something weird was hiding in there.\n\n\n\ndo you read it properly, skim the diff, or just run it and fix things if they break?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 10,
+            "engagement_score": 52,
+            "source_quality": 0.6,
+            "local_rank_score": 0.272
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "AI 2027",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 23
+        }
+      },
+      "nomination": {
+        "name": "AI 2027",
+        "seed_score": 39.0,
+        "summary": "2026 saw limited shocks in math and coding for those communities.  What shocks everyone?!?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R34",
+            "source": "reddit",
+            "title": "What capabilities will AI demonstrate in 2027 that will absolutely shock humanity?",
+            "body": "What capabilities will AI demonstrate in 2027 that will absolutely shock humanity?\n2026 saw limited shocks in math and coding for those communities.  What shocks everyone?!?",
+            "url": "https://www.reddit.com/r/singularity/comments/1ymh6iu/what_capabilities_will_ai_demonstrate_in_2027/",
+            "container": "singularity",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 23
+            },
+            "relevance_hint": 0.26,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "2026 saw limited shocks in math and coding for those communities.  What shocks everyone?!?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 32,
+            "source_quality": 0.6,
+            "local_rank_score": 0.47150000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "1 2 AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "1 2 AI",
+        "seed_score": 25.5,
+        "summary": "I feel so grateful to live in that time\n\nI never thought it would be possible\n\nI'm in IT, my dream job is to help researches about slowing or stopping the aging of cells\n\nI have a bio IT path possible but it requires me to go through some entrance exam\n\nI applied the method I do since 1 year any time I want to learn something\n\nTake some reliable books on the subject\n\nGive it in their entierety to",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R35",
+            "source": "reddit",
+            "title": "I can learn 1 year of school in 2 months thanks to AI",
+            "body": "I can learn 1 year of school in 2 months thanks to AI\nI feel so grateful to live in that time\n\nI never thought it would be possible\n\nI'm in IT, my dream job is to help researches about slowing or stopping the aging of cells\n\nI have a bio IT path possible but it requires me to go through some entrance exam\n\nI applied the method I do since 1 year any time I want to learn something\n\nTake some reliable books on the subject\n\nGive it in their entierety to Claude/ChatGPT\n\nAsk it to do milestones of the concepts I have the master + \"passing\" exercises for each step\n\nIt uses the books + online information to write me courses, personnalized exercises, it directly reviews the exercises, notes my weak and strong points and adapt the courses\n\nThis is just insane\n\nLast year I learned MVC POO PHP then Symfony then MVC JS structures then React, etc. With this method, and it's so fast\n\nI feel like I have a personnalised teacher that works 24/7 for me, anytime I feel like it, that knows my strength and weaknesses perfectly, that give the good practices, etc.\n\nIt's just insane, right now I'm learning Python, statistics and biology at such an insane rate\n\nIt feels just SO crazy, I can't believe we're living all this\n\nI seriously wonder what the next step is, this year AI surpassed the smarter humans on earth, and now it's unknown territory, who knows what pushing intelligence even higher will look like ?",
+            "url": "https://www.reddit.com/r/singularity/comments/1ymgec9/i_can_learn_1_year_of_school_in_2_months_thanks/",
+            "container": "singularity",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.27,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I feel so grateful to live in that time\n\nI never thought it would be possible\n\nI'm in IT, my dream job is to help researches about slowing or stopping the aging of cells\n\nI have a bio IT path possible but it requires me to go through some entrance exam\n\nI applied the method I do since 1 year any time I want to learn something\n\nTake some reliable books on the subject\n\nGive it in their entierety to",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 14,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4535
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Claude vs Gemini vs ChatGBT",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 15
+        }
+      },
+      "nomination": {
+        "name": "Claude vs Gemini vs ChatGBT",
+        "seed_score": 22.2739,
+        "summary": "Hey everyone, I need help deciding which AI coding agent to stick with so I stop hitting usage limits mid-workflow. I currently pay for all three Pro subscriptions and use them simultaneously:\n\n\u2022 Gemini Neon: Easily outperforms Opus 5.5 now and lasts a really long time on the Pro plan (though the weekly cap burns faster).\n\n\u2022 Claude Opus 5.5: Used to be the smartest, now it\u2019s mostly a solid workhor",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R15",
+            "source": "reddit",
+            "title": "Claude vs Gemini vs ChatGBT ultra plans",
+            "body": "Claude vs Gemini vs ChatGBT ultra plans\nHey everyone, I need help deciding which AI coding agent to stick with so I stop hitting usage limits mid-workflow. I currently pay for all three Pro subscriptions and use them simultaneously:\n\n\u2022 Gemini Neon: Easily outperforms Opus 5.5 now and lasts a really long time on the Pro plan (though the weekly cap burns faster).\n\n\u2022 Claude Opus 5.5: Used to be the smartest, now it\u2019s mostly a solid workhorse. It codes well, just not on Neon's level.\n\n\u2022 ChatGPT (Astra 6.3): Huge upgrade over older versions\u2014it\u2019s an absolute beast and feels even smarter than Neon. However, it burns through my entire 5-hour token limit in about three tasks.\n\n(Note: I\u2019m building a large, complex app\u2014not a simple calculator\u2014so please skip the advice about prompt optimization. It eats tokens no matter what the task is.)\n\nWhich setup makes the most sense for heavy, uninterrupted coding? Since i have no experience with ultra plans, how does it feel? I dont want to be disappointed after using all week tokens in couple of hours lol",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ylljj4/claude_vs_gemini_vs_chatgbt_ultra_plans/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 15
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey everyone, I need help deciding which AI coding agent to stick with so I stop hitting usage limits mid-workflow. I currently pay for all three Pro subscriptions and use them simultaneously:\n\n\u2022 Gemini Neon: Easily outperforms Opus 5.5 now and lasts a really long time on the Pro plan (though the weekly cap burns faster).\n\n\u2022 Claude Opus 5.5: Used to be the smartest, now it\u2019s mostly a solid workhor",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.43,
+            "freshness": 10,
+            "engagement_score": 35,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3395
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "tried the deletion test",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 17
+        }
+      },
+      "nomination": {
+        "name": "tried the deletion test",
+        "seed_score": 20.1525,
+        "summary": "The idea is quite simple - if you can delete all the code and let the agent regenerate the code from scratch without introducing functionalities that are different than the original version, it means that your coding agent completely understands the software it is building. \n\n\n\nIf you can do this deletion test over and over again, it means that you nailed down all the details of the code and you c",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R13",
+            "source": "reddit",
+            "title": "Have you tried the deletion test?",
+            "body": "Have you tried the deletion test?\nThe idea is quite simple - if you can delete all the code and let the agent regenerate the code from scratch without introducing functionalities that are different than the original version, it means that your coding agent completely understands the software it is building. \n\n\n\nIf you can do this deletion test over and over again, it means that you nailed down all the details of the code and you can completely stop thinking on the code level and focus on functionality of the system.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ylq8f4/have_you_tried_the_deletion_test/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 17
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "The idea is quite simple - if you can delete all the code and let the agent regenerate the code from scratch without introducing functionalities that are different than the original version, it means that your coding agent completely understands the software it is building. \n\n\n\nIf you can do this deletion test over and over again, it means that you nailed down all the details of the code and you c",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 10,
+            "engagement_score": 26,
+            "source_quality": 0.6,
+            "local_rank_score": 0.129
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Not sure which chatbot to choose",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 11
+        }
+      },
+      "nomination": {
+        "name": "Not sure which chatbot to choose",
+        "seed_score": 16.9706,
+        "summary": "Hey everyone, I'm setting up a local workflow to produce content for a single Instagram account. The idea is to automate two things: basic vertical video cuts with b-roll (using Python and FFmpeg) and generating posts and carousels via code or templates, which will be the most demanding part.\n\nSince it's just for one account and I won't be posting every day, I want to avoid expensive subscriptions",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R16",
+            "source": "reddit",
+            "title": "Not sure which chatbot to choose.",
+            "body": "Not sure which chatbot to choose.\nHey everyone, I'm setting up a local workflow to produce content for a single Instagram account. The idea is to automate two things: basic vertical video cuts with b-roll (using Python and FFmpeg) and generating posts and carousels via code or templates, which will be the most demanding part.\n\nSince it's just for one account and I won't be posting every day, I want to avoid expensive subscriptions that would sit idle most of the month. Right now, I'm considering three ways to orchestrate this:\n\n\\- Using OpenCode (or another open-source CLI) with an API key, paying only for the tokens I actually consume per task.\n\n\\- Subscribing to Google AI Pro to use Antigravity, taking advantage of a mid-tier price to get both Gemini and Claude models in the same environment.\n\n\\- Using Claude Code just at the start to build the scripts and templates once, then running everything locally after that.\n\nFor those already automating similar small-scale workflows, which of these options gives solid visual results for carousels without wasting money at the end of the month?",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ylizlf/not_sure_which_chatbot_to_choose/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 11
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hey everyone, I'm setting up a local workflow to produce content for a single Instagram account. The idea is to automate two things: basic vertical video cuts with b-roll (using Python and FFmpeg) and generating posts and carousels via code or templates, which will be the most demanding part.\n\nSince it's just for one account and I won't be posting every day, I want to avoid expensive subscriptions",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.5,
+            "freshness": 10,
+            "engagement_score": 31,
+            "source_quality": 0.6,
+            "local_rank_score": 0.381
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "version your prompts like code or",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "version your prompts like code or",
+        "seed_score": 16.9706,
+        "summary": "I keep a dated copy every time I change the main support prompt, mostly because I once couldn't tell which edit broke things. do you use git, a doc, or something else? and do you ever roll back?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R50",
+            "source": "reddit",
+            "title": "do you version your prompts like code, or just keep editing the live one?",
+            "body": "do you version your prompts like code, or just keep editing the live one?\nI keep a dated copy every time I change the main support prompt, mostly because I once couldn't tell which edit broke things. do you use git, a doc, or something else? and do you ever roll back?",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yleh9g/do_you_version_your_prompts_like_code_or_just/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I keep a dated copy every time I change the main support prompt, mostly because I once couldn't tell which edit broke things. do you use git, a doc, or something else? and do you ever roll back?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 28,
+            "source_quality": 0.6,
+            "local_rank_score": 0.07900000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Prompt AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "Prompt AI",
+        "seed_score": 16.5,
+        "summary": "If an AI assistant can read and send your email, every email it reads is also input to the model. An attacker only has to put instructions where you can't see them, for example white text on a white background in a newsletter. You see nothing; the assistant reads the line and follows it.\n\nFour rules for anyone using an AI assistant on their mail:\n\n1. Never let an assistant send emails without aski",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R43",
+            "source": "reddit",
+            "title": "Prompt injection in plain words: one hidden line in an email can make an AI assistant work for a stranger",
+            "body": "Prompt injection in plain words: one hidden line in an email can make an AI assistant work for a stranger\nIf an AI assistant can read and send your email, every email it reads is also input to the model. An attacker only has to put instructions where you can't see them, for example white text on a white background in a newsletter. You see nothing; the assistant reads the line and follows it.\n\nFour rules for anyone using an AI assistant on their mail:\n\n1. Never let an assistant send emails without asking you first.\n2. Check which apps can read your mail, and remove the ones you don't need.\n3. If text in an email gives orders to an AI, treat it as an attack.\n4. Turn on two-step verification, so a stolen reset link alone is not enough.\n\nThis is not only theory: in June 2025 a flaw called EchoLeak let one crafted email make Microsoft 365 Copilot leak data, with no click needed. Microsoft has fixed it.\n\nShort animated story of how it works (made-up characters, our own animation, AI narration): [https://youtu.be/z-1oK0\\_QjhQ](https://youtu.be/z-1oK0_QjhQ)",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ym8bdg/prompt_injection_in_plain_words_one_hidden_line/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "If an AI assistant can read and send your email, every email it reads is also input to the model. An attacker only has to put instructions where you can't see them, for example white text on a white background in a newsletter. You see nothing; the assistant reads the line and follows it.\n\nFour rules for anyone using an AI assistant on their mail:\n\n1. Never let an assistant send emails without aski",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.23,
+            "freshness": 90,
+            "engagement_score": 27,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4015000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Building AI ChatGPT",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 10
+        }
+      },
+      "nomination": {
+        "name": "Building AI ChatGPT",
+        "seed_score": 13.7886,
+        "summary": "I'm working on a personal AI engineering project called ATLAS (Autonomous Team Learning & Agent Systems).\n\nMy ultimate goal is to create a team of five AI agents that can collaborate, delegate tasks, write software, independently review each other's work, and eventually take over much of their own application development under human supervision.\n\nI'm not a professional software engineer, but I'm a",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R25",
+            "source": "reddit",
+            "title": "Building a personal multi-agent AI system using my ChatGPT subscription \u2014 stuck on inference. Any ideas?",
+            "body": "Building a personal multi-agent AI system using my ChatGPT subscription \u2014 stuck on inference. Any ideas?\nI'm working on a personal AI engineering project called ATLAS (Autonomous Team Learning & Agent Systems).\n\nMy ultimate goal is to create a team of five AI agents that can collaborate, delegate tasks, write software, independently review each other's work, and eventually take over much of their own application development under human supervision.\n\nI'm not a professional software engineer, but I'm actively learning AI engineering and Python as I build this project.\n\nSo far, I've built:\n\n* A Python orchestration controller.\n* Five specialized agent identities: Orchestrator, Researcher, Developer, Critic, and QA/Analyst.\n* Persistent memory using SQLite.\n* Structured inter-agent communication.\n* A browser-based dashboard.\n* Authorization and permission controls.\n* Execution limits and independent testing.\n* Failure recovery and audit logging.\n\nThe infrastructure works with simulated agents. I also previously demonstrated a hybrid workflow using ChatGPT through Codex and a locally hosted Ollama model.\n\n**My current problem is connecting the agents directly to ChatGPT using my existing Plus subscription without paying separately for API usage.**\n\nI initially attempted to use Codex CLI, but I ran into difficulties independently verifying and enforcing the tool restrictions I wanted for each agent.\n\nI then moved toward the documented Sign in with ChatGPT integration for personal applications.\n\nI've successfully accomplished:\n\n* OAuth authentication.\n* ChatGPT account authorization.\n* Subscription-use permission verification.\n* Protected local registration storage.\n* Model catalog retrieval.\n\nThe problem occurs when I actually attempt inference.\n\nI'm sending a synthetic arithmetic assignment to gpt-6.2-sol through the Responses interface with streaming enabled and storage disabled.\n\nThe application sends the request and receives HTTP 200. However, the response contains no Content-Type header, so the application stops before processing the expected SSE event stream.\n\nI've tried two different implementations:\n\n1. A custom Python HTTP client.\n2. The official OpenAI Python SDK with a different underlying HTTP parser, explicit HTTP/1.1 ALPN negotiation, and the SDK's default Accept preference.\n\nBoth produced the same missing Content-Type symptom.\n\nThe latest experiment confirmed that the HTTP header block was complete and contained 20 fields, but none was Content-Type.\n\nThe SDK integration passed 106 independent offline tests, but I still haven't received a validated live model response.\n\nI'm trying to determine whether this is an implementation problem, a limitation of subscription-backed inference, an account-specific issue, or something else.\n\n**A few questions for anyone who has experience building AI agents:**\n\n* Has anyone successfully used Sign in with ChatGPT for direct model inference from a personal Python application?\n* Has anyone encountered HTTP 200 responses without Content-Type when using this interface?\n* Is there a simpler officially supported architecture that I'm overlooking?\n* Can I reliably coordinate multiple ChatGPT agents through an existing personal subscription?\n* Would you recommend a different architecture entirely?\n* Are there existing open-source projects that accomplish something similar without requiring expensive API usage?\n\nI'm open to using one or two local Ollama agents alongside ChatGPT if that makes the system more practical.\n\nMy long-term objective is less about building another chatbot and more about building a functioning AI engineering organization that can work on multiple personal software projects with minimal manual coordination.\n\nI'd appreciate technical suggestions, architectural criticism, links to relevant projects, or feedback from anyone who has attempted something similar.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yl6fdq/building_a_personal_multiagent_ai_system_using_my/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 10
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm working on a personal AI engineering project called ATLAS (Autonomous Team Learning & Agent Systems).\n\nMy ultimate goal is to create a team of five AI agents that can collaborate, delegate tasks, write software, independently review each other's work, and eventually take over much of their own application development under human supervision.\n\nI'm not a professional software engineer, but I'm a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 26,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2655
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Claude asked",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 9
+        }
+      },
+      "nomination": {
+        "name": "Claude asked",
+        "seed_score": 12.7279,
+        "summary": "i asked claude for a day plan in a city i had not been to, with the train from my station at 8:10, one museum and a lunch place near the station. the order of the stops was fine and the walk between them made sense. the museum it put first opens at 10, and the train it named does not run in the morning on that line. i checked both by hand and kept only the order of the stops. for a plan like this,",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R53",
+            "source": "reddit",
+            "title": "A day-trip plan from Claude with train times in it",
+            "body": "A day-trip plan from Claude with train times in it\ni asked claude for a day plan in a city i had not been to, with the train from my station at 8:10, one museum and a lunch place near the station. the order of the stops was fine and the walk between them made sense. the museum it put first opens at 10, and the train it named does not run in the morning on that line. i checked both by hand and kept only the order of the stops. for a plan like this, which parts do you still hand to a chat tool, and which do you check yourself?",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yl79bj/a_daytrip_plan_from_claude_with_train_times_in_it/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-15",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 9
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "i asked claude for a day plan in a city i had not been to, with the train from my station at 8:10, one museum and a lunch place near the station. the order of the stops was fine and the walk between them made sense. the museum it put first opens at 10, and the train it named does not run in the morning on that line. i checked both by hand and kept only the order of the stops. for a plan like this,",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 25,
+            "source_quality": 0.6,
+            "local_rank_score": 0.0955
+          }
+        ]
+      }
+    }
+  ]
+}

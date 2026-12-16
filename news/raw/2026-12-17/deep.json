@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-17",
+ "runs": [
+  {
+   "started_at": "2026-12-16T23:58:06+00:00",
+   "seconds": 3.9,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 12,
+   "articles_ok": 10,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 8,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "trang không có text (có thể render bằng JS)": 1
+   },
+   "summary": "10/11 bài gốc ok (0 bỏ qua), 8/8 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 3.9s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "hn_url": "https://news.ycombinator.com/item?id=50922254",
+   "hn": {
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "points": 205,
+    "comments": 82
+   },
+   "comments": [
+    {
+     "author": "ggreer",
+     "replies": 2,
+     "text": "Before clicking on the article, I assumed the benchmark was cost, and that was somewhat true. Their benchmarks aren't public, but it's strange to me that bigger and newer models don't necessarily do better. Sonnet 5.5 beats Astra 6, which beats Astra 6.2. And all but one Anthropic or OpenAI model has a 100% cache hit rate. The exception is Sonnet 5.5, which is 99%. That seems very suspicious.\nAlso Pangram says the post is 85% AI written.[1]\n1.…"
+    },
+    {
+     "author": "jrflo",
+     "replies": 3,
+     "text": "It looks like DeepSeek is really focusing on coding capabilities with this model. On Artificial Analysis it's nowhere near the frontier set by OpenAI's models. Meanwhile, it's only 1 point behind Sol on their blended coding benchmark.\nAnother interesting note is Muse Ember scores the same as DeepSeek on the intelligence index while being 10x cheaper.\nhttps://artificialanalysis.ai/#intelligence-efficiency-tabs"
+    },
+    {
+     "author": "qwerpy",
+     "replies": 5,
+     "text": "I’d love for this to be generally true but I tried it yesterday on a graphical issue in my hobby project. Context window got up to 800K, spent $1 usd on the task, still had issues that Sol caught. Had Sol redo it, cost way less on the monthly subscription than $1. Maybe it’s better on pure coding work."
+    },
+    {
+     "author": "taosx",
+     "replies": 0,
+     "text": "I've also had very good results on my own eval and I thought my tasks may be a better fit for deepseek (ts/rs). I tested opus 5.5, astra 6.3 and deepseek-flash, surprisingly deepseek-flash almost as good as astra, especially at understanding my intent and proposing the next step. opus 5.5 did best (it saturated the eval except of 1 task). This was out of 71 tasks:\nOpus-5.5 , 70 of 71 (99%)\nAstra-6.3 , 57 of 71 (80%)\ndeepseek-flash , 56 of 71 (79%)\nqwen4-35A-3B , 47 of 71 (66%)\n* opus 5.5 ran…"
+    },
+    {
+     "author": "freehorse",
+     "replies": 0,
+     "text": "Something is weird here. In [0] they have different tabs for \"tasks solved\" and \"tests passed\". GPT models (astra, sol) seem to score the highest in \"tests passed\" (~97%) but lower than other models in \"tasks solved\" (86-88%). Most models fall but it seems sharper in these ones.\nThe difference between the two scores is that a task counts as failed if even a single hidden test within that task fails, while the \"tests passed\" is an average over all hidden tests from all tasks, and thus a task…"
+    }
+   ],
+   "article": {
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "status": "ok",
+    "title": "DeepSeek V4.1 Flash 1214 coding benchmark: tied #4 of 36 | Requesty",
+    "chars": 9231,
+    "text": "Sections (8)▾\n01How we tested\n02The leaderboard\n031214 against earlier DeepSeek versions\n04The harder the task, the bigger the jump\n05How 1214 works differently\n06What it costs\n07The scorecard\n08Caveats\nDeepSeek V4.1 Flash 1214 solved 113 of the 129 tasks in the Requesty Coding Benchmark, 87.6%. That ties it for 4th place out of 36 models with Claude Sonnet 5.5 and GPT-6 Astra. The whole run cost $14.86, or $0.13 per solved task. The three models above it cost 7.7x to 30x more for each task they solve.\nRequesty Coding Benchmark leaderboard: DeepSeek V4.1 Flash 1214 tied #4 of 36 at 87.6% and $0.13 per solved task\nWe ran it the day after release, alongside the previous version, DeepSeek V4.1 Flash 1017, on the same tasks, harness and machine. 1214 solved 15 points more, and almost all of the gain is on the hardest tasks.\nHow we tested\nThe Requesty Coding Benchmark has 129 tasks taken from real changes to our own Go backend: the router, billing, provider adapters and analytics. The model gets the repository at the commit before the change and a description of what to build. It is graded on hidden tests it never sees: the tests the original change made pass, plus the existing tests, which must keep passing. A task counts as solved only when all of them pass.\nTasks are split by difficulty: 14 easy, 28 medium, 39 hard, 30 xhard and 18 xtreme. Every model runs in the same agent harness with the same tools (run commands, read, edit and write files, task lists, web search), in its own container per task, with a limit of 80 turns.\nBoth DeepSeek versions ran on 15 December 2026, 12 tasks at a time. Costs are what Requesty billed for each run, not list prices multiplied out. The other 34 models on the leaderboard come from our published results and two newer runs (GLM 5.4 and GPT-6.3 Astra), all on the same tasks and harness.\nThe leaderboard\nRankModelTasks solvedxhard solvedCost per solved task\n1claude-opus-5-592.2%86.7%$1.01\n2claude-fable-5.189.1%80.0%$3.90\n3gemini-4-argon88.4%80.0%$2.43\n4deepseek-v4.1-flash-121487.6%83.3%$0.13\n4claude-sonnet-5-587.6%70.0%$0.59\n4gpt-6-astra87.6%73.3%$2.40\n7gpt-6.1-sol86.8%66.7%$0.30\n8gpt-6.2-astra86.0%76.7%$1.37\n8gemini-4-carbon86.0%83.3%$3.16\n10gpt-6.3-astra84.5%76.7%$0.91\n18deepseek-v4.1-flash76.7%56.7%$0.41\n23deepseek-v4.1-flash-101772.9%46.7%$0.12\n28deepseek-v4-pro68.2%36.7%$2.66\nAmong the top ten, 1214 is the cheapest per solved task by a wide margin: the next cheapest is GPT-6.1 Sol at $0.30. Only Claude Opus 5.5 and Gemini 4 Carbon solve as many xhard tasks or more.\n1214 against earlier DeepSeek versions\nDeepSeek versions on the Requesty Coding Benchmark: tasks solved, xhard tasks solved and cost per solved task\nV4 ProV4.1 FlashV4.1 Flash 1017V4.1 Flash 1214\nTasks solved68.2%76.7%72.9%87.6%\nxhard solved36.7%56.7%46.7%83.3%\nCost per solved task$2.66$0.41$0.120$0.132\n1017 scored below the original V4.1 Flash on our tasks, but solved them far more cheaply. 1214 keeps that low cost and puts the score 11 points above the original V4.1 Flash.\nThe harder the task, the bigger the jump\nTasks solved by difficulty, DeepSeek V4.1 Flash 1214 against 1017\nDifficulty10171214Change\neasy (14)13 (93%)13 (93%)0\nmedium (28)27 (96%)28 (100%)+4 pts\nhard (39)35 (90%)37 (95%)+5 pts\nxhard (30)14 (47%)25 (83%)+37 pts\nxtreme (18)5 (28%)10 (56%)+28 pts\nBoth versions handle easy and medium tasks. The difference shows up on multi-file changes with tricky edge cases, which is where coding agents spend most of their time and money.\nHead to head on the same 129 tasks: both solve 91, only 1214 solves 22, only 1017 solves 3, neither solves 13\nTask by task, the upgrade costs very little. 1214 solves 22 tasks that 1017 cannot, 17 of them xhard or xtreme. 1017 solves only 3 that 1214 misses.\nHow 1214 works differently\nIt reaches the same fix in fewer turns. On the 91 tasks both versions solve, 1214 needs a median of 22 turns against 26. The gap grows with difficulty: 35 against 56 on xhard tasks. It also hits the 80-turn limit less…"
+   }
+  },
+  {
+   "url": "https://github.com/saadkamal/opensky",
+   "hn_url": "https://news.ycombinator.com/item?id=50920909",
+   "hn": {
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "points": 412,
+    "comments": 106
+   },
+   "comments": [
+    {
+     "author": "jjice",
+     "replies": 10,
+     "text": "The most interesting part of this to me is the fact it's got 356 commits in like two days that aren't just super small nonsense commits. This is a notable amount of code, from multiple people. I'm not going to read enough of this code to know if it's of good quality, but it's pretty wild we're at the point you can make _something_ at this level this quick with multiple contributors.\nI'm very curious how projects like this look, say, six months from now. So far, most things get ramped up for two…"
+    },
+    {
+     "author": "FloatArtifact",
+     "replies": 2,
+     "text": "As somebody that works with accessibility and leverages speech recognition in their day-to-day workflow through voice commands, this looks very interesting. However, I'm not willing to sell my soul to openAI or any other provider. There needs to be local inference.\nI'm floored by how fast the open source community is moving. I think we'll have a reasonable competitor in about a year, and it's because we're going to need some specialized models to compete with similar architecture to what OpenAI…"
+    },
+    {
+     "author": "hidelooktropic",
+     "replies": 0,
+     "text": "The demo is sped up. The docs said it took it 73 seconds but the video is 33. AI voice dubbed in later."
+    },
+    {
+     "author": "ricardobeat",
+     "replies": 2,
+     "text": "Does this have any chance of competing against a model that directly consumes streams of audio and video?\nThey measure \"latency\" in the millisecond range, but that's for transcription, the steps are still sequential. The demos are sped up which doesn't look great."
+    },
+    {
+     "author": "mentalgear",
+     "replies": 1,
+     "text": "This is great - the biggest concern with skydive is that it requires you to give the llm provider (openAI or other big tech) access to all the data on your device - which is very troublesome if you know a little bit about how user data was handled by big tech in the past. This at least allows using a local model."
+    }
+   ],
+   "article": {
+    "url": "https://github.com/saadkamal/opensky",
+    "status": "ok",
+    "title": "",
+    "chars": 31349,
+    "text": "# The best open-source alternative to OpenAI Skydive\n**Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or [run offline with Ollama and Whisper](docs/local.md).\n**[Download Opensky](#download)** · [33-second demo](https://saadkamal.github.io/opensky/#demo) · [Quick start](#quick-start) · [Compare with Skydive](#opensky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)\n[Community discussions](https://github.com/saadkamal/opensky/discussions) · [Roadmap and where to help](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [How decisions are made](GOVERNANCE.md)\n**“Can you pull up the reviews?”** I was shopping for a pink camera. Opensky found the only review and pointed out that it was for the white version. [How I recorded it](#shopping-by-voice).\n## Download\n[Opensky 0.8.0](https://github.com/saadkamal/opensky/releases/tag/v0.8.0) · [SHA-256 checksums](https://github.com/saadkamal/opensky/releases/download/v0.8.0/SHA256SUMS) · [Build from source](#build-from-source)\n| Desktop | Download | First launch |\n| --- | --- | --- |\n| macOS · Apple Silicon | [**Mac installer (.dmg)**](https://github.com/saadkamal/opensky/releases/download/v0.8.0/Opensky-0.8.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.8.0/Opensky-0.8.0-mac-arm64.zip) | Open the DMG and drag Opensky to Applications. |\n| Windows · x64 | [**Windows installer (.exe)**](https://github.com/saadkamal/opensky/releases/download/v0.8.0/Opensky-0.8.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.8.0/Opensky-0.8.0-win-x64.zip) | Run Setup. For the ZIP, extract the whole folder and open `Opensky.exe`. |\n| Linux · x64 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.8.0/Opensky-0.8.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.8.0/Opensky-0.8.0-linux-x64.tar.gz) | Install the [desktop tools](docs/linux.md) and make the AppImage executable. For tar.gz, extract it and run `./opensky`. |\n**The Mac and Windows downloads are signed.** Apple also notarized the Mac app and disk image.\n**If Windows blocked 0.7.0 at startup**, download the new installer or extract the entire 0.8.0 ZIP into a fresh folder. We now sign the native module and the DLLs that Windows flagged. Leave Smart App Control enabled.\n**Try it without an account or API key.** Choose **Skip for now**, type `label Hello` and press Enter. A label appears on your screen. Next, type `open downloads` to open your Downloads folder. Both commands run on your computer.\n**Using voice on Mac?** Use the current Mac download. Open **Settings → Permissions → Microphone** and click **Allow**. If the button says **Settings**, enable Opensky in **Privacy & Security → Microphone**, then quit and reopen the app. Choose a model marked **Voice** or **Live audio + video** in **Connection**.\n**Using Omarchy?** Follow the [Hyprland guide](docs/linux.md) to float the bar and bind shortcuts to show and stop it. Use one active display on Hyprland. X11 uses `xdotool`.\n**Using GNOME on Wayland?** [Set up the desktop portal](docs/linux.md#gnome-on-wayland). Approve GNOME’s permission dialog when it opens.\n**Using niri or Sway?** Try the [experimental mode](docs/linux.md#niri-and-sway) for `scroll`, `screenshot`, `open` and `label` on one active display. Keyboard commands, voice and model requests are disabled.\n### Updates\nIf you’re on Windows 0.6.0, quit Opensky from the tray and run the latest installer once. On Windows, Mac and Linux AppImage, choose **Check for Updates** from the tray or **Settings → Preferences**. Opensky asks before downloading and again before restarting. To hear about new releases automatically, turn on **Check…"
+   }
+  },
+  {
+   "url": "https://go.dev/blog/llm-era",
+   "hn_url": "https://news.ycombinator.com/item?id=50905666",
+   "hn": {
+    "title": "Go Contributions in the LLM Era",
+    "points": 514,
+    "comments": 198
+   },
+   "comments": [
+    {
+     "author": "flowerthoughts",
+     "replies": 5,
+     "text": "> For these reasons, going forward, the Go project will expect that contributors have self-reviewed and fully understand their contributions before asking project maintainers to review their code or bug reports.\nVery lenient and reasonable. Hard to determine, though. With the Google ethos, you need to assume good faith, so you spend the time to review and give comments. Then you've already spent the time before you determine if it's slop.\nSo this will need to change reviews to be more top-down…"
+    },
+    {
+     "author": "jackfreeman",
+     "replies": 0,
+     "text": "This is refreshing with so much vibe coding everywhere. Props to the Go team for being reasonable in understanding the value of LLMs combined with human understanding."
+    },
+    {
+     "author": "softwaredoug",
+     "replies": 3,
+     "text": "It seems we see a pretty massive split in approaches to AI code between foundational open source infrastructure (more review, AI skeptical, or no AI) and many user-facing applications (nobody looks at the code / software factories).\nYou wonder if this turns into two completely different disciplines longer term. The former a completely different type of engineering than the latter.\nOr after good enough AI and enough maintainer turnover, will that difference go away?"
+    },
+    {
+     "author": "certyfreak",
+     "replies": 2,
+     "text": "This is spot on. I genuinely believe that, in the coming months, most dev teams will switch in this direction. At least, not a strict enforcement on banning AI or not. but a middle ground that combines the strengths and weaknesses of both LLMs and humans.\n> An LLM’s output is limited only by the imagination of its users and the cost of tokens.\nNot only this, but LLMs tend to cut corners. So without authors' deep understanding of what's being built and the expectations, everything ends up as a…"
+    },
+    {
+     "author": "surround",
+     "replies": 2,
+     "text": "There's ongoing debate at my work on whether we should allow LLM-generated commit messages and PR descriptions. I thought this was an interesting take:\n> It is difficult to write a coherent CL description or issue comment without fully understanding what a change or issue is about.\n> LLMs can write them but they tend to be overly verbose and full of unimportant details. Writing them yourself, or at the very least, carefully curating LLM-generated prose, may be a little bit more work. If that is…"
+    }
+   ],
+   "article": {
+    "url": "https://go.dev/blog/llm-era",
+    "status": "error",
+    "reason": "trang không có text (có thể render bằng JS)"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50921547",
+   "hn_url": "https://news.ycombinator.com/item?id=50921547",
+   "hn": {
+    "title": "Gemini Titanium",
+    "points": 621,
+    "comments": 295
+   },
+   "comments": [
+    {
+     "author": "r1ch",
+     "replies": 11,
+     "text": "It's very odd that they consider reverse engineering more dangerous than penetration testing. Being able to immediately decode malicious scripts / executables to determine their impact is really important for defenders, and it's something models are really good at too, doing in minutes what would take days of manual research. Hopefully something just got lost in translation in the marketing page and it's more like \"adaptive exploit development\".\nIt also seems like Google is still making it…"
+    },
+    {
+     "author": "fabitosh",
+     "replies": 21,
+     "text": "These cybersec models seem to target primarily large, established organizations with their gated access. Should a small startup even care about these model releases? I keep seeing the headlines, but I haven't really stumbled upon actual day-to-day usage from smaller teams, is that out there?\nIf you want to take security somewhat seriously as a startup, to what extent should you look into this? Can you just run an AI audit using the smartest accessible general model, or at what point does that…"
+    },
+    {
+     "author": "qwertytyyuu",
+     "replies": 0,
+     "text": "I really do not like this naming scheme. Its going to be so confusing in the future when we get a seemingly periodic table of models."
+    },
+    {
+     "author": "quibono",
+     "replies": 9,
+     "text": "The security gating of all these cyber-security focused models worries me. It seems like most models coming out require special applications and vetting processes to access them, and any cyber-security adjacent use case triggers blocks.\nEven the likes of Z.ai with their GLM line are starting to do this. What does the non-enterprise, salt of the earth developer do to keep up?"
+    },
+    {
+     "author": "prima-facie",
+     "replies": 10,
+     "text": "Google is the immortal snail which will eventually win the AI race."
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "status": "ok",
+    "title": "Introducing Gemini Titanium for frontier cyber defense",
+    "chars": 15494,
+    "text": "Advancing frontier cyber defense with Gemini Titanium\nDec 16, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nGemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.\nRaluca Ada Popa\nDistinguished Research Scientist, Google DeepMind\nShare\nx.com\nFacebook\nLinkedIn\nMail\nIn this article\nThe world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.\nToday, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners.\nAt Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models.\nAs attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.\nUsing Gemini Titanium at Google and with security researchers\nWe’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day.\nFinding and fixing hidden browser bugs in Chrome: Chrome’s security team used CodeMender, our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase. Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium's multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in over 97% of cases. The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will accelerate this pace and quality even further.\nUsing Gemini Titanium for real-world AI pentesting with Wiz: Wiz evaluated Titanium inside Red Agent, its AI-powered penetration tester, across complex, authorized environments. Titanium chained a previously unknown and buried route in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access — going from initial clue to full bypass in just 15 minutes within a single run on a target, whereas 370+ prior agent-hours had found zero critical findings. Building on these results, Wiz is rolling Titanium out into production workflows as part of its ongoing Red Agent expansion — including swarm capabilities for web application pentesting — as well as in its Scan for Good program.\nHardening company networks with Mandiant Consulting: To help organizations identify and close hidden enterprise IT weaknesses before real attackers find them, Mandiant evaluated Titanium across various simulated defense exercises in an isolated test environment. The model rebuilt nearly 99.05% of a standalone program byte-for-byte to speed up security analysis – compared to under 1% with our prior cyber model. Starting with no prior access on a custom 9-computer, multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege escalation paths in under two hours, matching senior red-team performance benchmarks.\nAccelerating threat investigations with the team behind Google’s Security Operations: To help security operations teams cut…"
+   }
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+   "article": {
+    "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+    "status": "ok",
+    "title": "MCP Apps in the GitHub Copilot app - GitHub Changelog",
+    "chars": 1657,
+    "text": "Back to changelog\nRelease\nDecember 16, 2026•1 minute read\nMCP Apps in the GitHub Copilot app\nYou can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.\nWhen a tool from a connected server returns an MCP App, you might use it to explore a chart, inspect a dashboard, or fill out a form. You can interact with the app directly in the conversation or open supported views in the session's side panel to keep them visible while you continue chatting.\nFor example, connect the Datadog MCP server to explore an interactive latency chart, or the Excalidraw MCP server to open an interactive architecture diagram without leaving the conversation.\nTo try the preview, connect an MCP server that offers an MCP App. Tools that don't offer an interactive view still work as before.\nLearn more about Using MCP Apps.\nRelated Posts\nDEC.15Release\nOn-demand secret scanning expands to VS Code Chat\nCopilot\nApplication Security\nDEC.15Retired\nGitHub Copilot models deprecated on December 14, 2026\nCopilot\nDEC.15Improvement\nKimi K3.1 Pro is now available in GitHub Copilot\nCopilot\nDEC.15Release\nGitHub Copilot now supports computer use in cloud sessions\nCopilot\nDEC.15Improvement\nAgent Merge in the cloud adds review fixes and easier rollout\nCopilot\nDEC.15Improvement\nCopilot Automations: easier sharing and new tools\nCopilot\nDEC.15Improvement\nCopilot code review: Max, Adaptive, security scans generally available, new 30% off discount\nCopilot\nApplication Security\nSupply Chain Security\nDEC.15Release\nNew ways to build and test with Copilot in the cloud\nCopilot\nDEC.12Release\nDecision models in GitHub Copilot\nCopilot\nCLI\nModels"
+   }
+  },
+  {
+   "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+   "article": {
+    "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+    "status": "ok",
+    "title": "Easier agentic building with Antigravity for Workspace users | Google Workspace Blog",
+    "chars": 7785,
+    "text": "Product Announcements\nGoogle Antigravity and new AI discovery hub come to Google Workspace\nDecember 16, 2026\nChandu Thota\nVP, Engineering, Google Workspace\nVarun Mohan\nSenior Director, Engineering, Google DeepMind\nTry Google Workspace at No Cost\nGet a business email, all the storage you need, video conferencing, and more.\nSIGN UP\nOver the past few weeks, we have been focused on bringing Google Antigravity and Gemini 4 Neon directly to Google Workspace. Following last week's gradual rollout of the Gemini agent and the introduction of minis, we are now making it simpler for technical teams to build with our latest AI models and coding agents using their existing work accounts.\nToday, we are rolling out two updates for Workspace customers: Simpler user access to Antigravity with straightforward admin controls, and the new AI discovery hub, which gives users a clear view of their approved AI tools.\nFlexible plans for teams\nStarting today, eligible Workspace customers can purchase Antigravity through Gemini for business via a Team plan (Standard or Premium), opt-in pay-as-you-go prepaid credits, or a combination of both.\nFor those who already know our individual plans, the structure will look familiar. Team Standard includes generous Gemini model entitlements for Antigravity usage, comparable to Google AI Pro; and Team Premium includes 5x the quota of Team Standard with Antigravity entitlements, comparable to Google AI Ultra ($100/month). Both include access to Gemini under one seat, so teams do not need to manage separate subscriptions.\nOrganizations will soon be able to mix and match Team Standard and Premium licenses across users, for example, Standard for everyday work along with Premium for developers running heavier agent workflows. Customers that prefer to pay strictly for usage can turn on pay-as-you-go credits with no additional seat fee.\nWhen a busy sprint pushes usage past a Team plan's included quota, work does not have to stop. Organizations can opt into pay-as-you-go prepaid credits so overages, and third-party AI model usage, draw automatically from a prepaid balance. Third-party models are turned off by default across all plans and are available on a pay-as-you-go basis only after an administrator enables prepaid credits and allows third-party model usage (not available on Workspace Business Starter or Enterprise Starter plans). Because usage stays within prepaid credits (with optional monthly auto-reload caps), administrators can keep spend predictable.\nSimpler to use, with no Google Cloud setup\nWe also wanted to remove the setup overhead that can slow teams down. Using Antigravity with a Workspace account beyond the limited starter quota no longer requires opening the Google Cloud console, creating a project, or configuring IAM permissions.\nOnce a Workspace administrator enables a Team plan or turns on pay-as-you-go prepaid credits, developers can simply download or update the Antigravity desktop app (minimum version 2.41.1) or the Antigravity CLI (minimum version 1.5.31) and sign in with their existing Workspace account. From there, they can work with coding agents in their repositories and terminals across the editor, Agent Manager view, and parallel workflows.\nDevelopers can now easily sign in to Antigravity with their existing Workspace account and use it without a Google Cloud setup.\nIf an organization has not yet turned on a Team plan or prepaid credits, developers can send a quick upgrade request directly from Antigravity. Their Workspace administrator receives an email with a direct link to enable a Team plan or add prepaid credits in a few clicks.\nAntigravity is available today for eligible Workspace customers as an additional Google service under updated Antigravity terms and the Google Privacy Policy. Your Workspace content is not used to train foundational Gemini models without explicit permission. We are working to bring full Google Cloud terms and additional enterprise compliance controls…"
+   }
+  },
+  {
+   "url": "https://github.com/mksglu/context-mode",
+   "article": {
+    "url": "https://github.com/mksglu/context-mode",
+    "status": "ok",
+    "title": "",
+    "chars": 38138,
+    "text": "# Context Mode\n**A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**\n[](https://www.npmjs.com/package/context-mode) [](https://github.com/mksglu/context-mode) [](https://discord.gg/DCN9jUgN5v) [](LICENSE)\n**41K GitHub stars · 1.2M npm downloads** (read 2026-12-16, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)\n> The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&utm_medium=readme&utm_content=quote)\n**Contents:** [Why](#why) · [Adoption](#adoption-stars-and-npm-downloads) · [Install](#install) · [Try it](#try-it) · [Use cases](#use-cases) · [Benchmarks](#benchmarks) · [How it works](#how-it-works) · [Tools](#tools) · [Security and privacy](#security-and-privacy) · [Context Mode Gateway](#context-mode-gateway) · [License](#license) · [Community](#community)\n## Why\nA coding agent reads files, runs commands and fetches pages, and every result goes into its context window.\nThe Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.\n- **The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.\n- **Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.\n- **The plugin keeps your data on your machine.** Every index lives in `~/.context-mode`: one `context.db` per project.\n- **Zero telemetry.** The plugin keeps all usage data on your machine. [Security and privacy](#security-and-privacy) lists each network call it makes.\n- **Works offline after install.** Sandbox runs, file indexing and search use local SQLite and your own runtimes.\n- **Code Mode.** The agent writes a short script instead of reading the data, and only what the script prints reaches the context: see [How it works, step 5](#code-mode).\n- **Small replies.** On the 36 bench rows with 10 KB or more of raw output, the plugin's median reply is 99.4% smaller than the raw output.\n## Adoption: stars and npm downloads\nOpen the [interactive chart](https://contextmode.ai/open-source/stats?utm_source=github&utm_medium=readme&utm_content=adoption#daily) and point at a bar to read its value. Tabs there show days, weeks, months and years. Stars come from the GitHub GraphQL API (`starredAt`); npm downloads come from `api.npmjs.org/downloads/range`. The total up to 2026-10-29 is 683K npm downloads (`stats.json` keeps a daily copy). A daily job redraws both charts.\n- **Hacker News.** \"MCP server that reduces Claude Code context consumption by 98%\" reached the front page with 570+ points and 107 comments on 2026-02-28 ([thread](https://news.ycombinator.com/item?id=47193064)).\n- **GitHub Trending.** A bot that watches GitHub Trending logged the repo there on 14 days from 2026-04-24 to 2026-10-17 ([uibm/trending-watcher](https://github.com/uibm/trending-watcher/issues?q=%22mksglu%2Fcontext-mode%22)).\nStarred by engineers at these companies: each name is the company field of 2 or more stargazer profiles, read with the GitHub GraphQL API on 2026-11-01 ([data](docs/assets/readme/data/stargazer-companies.json)).\n## Install\nPick your agent: [Claude Code](#install-claude-code) · [Codex](#install-codex) · [Gemini CLI](#install-gemini) · [Qwen Code](#install-qwen) · [Pi](#install-pi) · [OMP](#install-omp) · [OpenCode](#install-opencode) · [Copilot CLI](#install-copilot-cli) · [Kiro](#install-kiro) · [VS…"
+   }
+  },
+  {
+   "url": "https://docs.factory.com/workstreams/overview",
+   "article": {
+    "url": "https://docs.factory.com/workstreams/overview",
+    "status": "ok",
+    "title": "WorkstreamsFactory",
+    "chars": 7303,
+    "text": "Workstreams\nGive a fleet of agents a goal to own. An orchestrator splits the work, keeps the agents coordinated, keeps what they learn, and brings the work back as pull requests.\nNote\nWorkstreams is generally available on every Factory plan. Organization managers can limit who uses it with Workstream Access.\nA workstream in the Factory App: the orchestrator chat on the left and the Agents tab on the right, with agents under Waiting on you, Working, and Idle\nA workstream puts a fleet of agents behind one goal and keeps them on it for as long as the goal needs: a framework migration, a feature that spans several services, a backlog of bugs, or ongoing work such as keeping a service's alerts triaged. You describe the goal to an orchestrator. It breaks the goal into areas, puts an agent on each one, and keeps them coordinated while they work in parallel. The work comes back as pull requests for you to review, and what the agents learn stays in the workstream for the next piece of work.\nYou start and steer workstreams in the Factory App.\nHow a workstream is organized\nOrchestrator\nThe lead session you talk to. It plans the work, delegates it to agents, keeps them coordinated, and asks you when a decision is yours.\nAgents\nDroid sessions the orchestrator starts. Each owns one piece of the work, reports back to the orchestrator, and can open pull requests. You can open any agent and talk to it directly.\nMachines\nWhere the orchestrator and agents run: a fresh cloud computer from an environment, a Droid Computer (a managed cloud computer or your own computer connected through Remote Control), or this computer. On your own computer, agents run commands with the tools, repositories, and accounts already set up there. See Run workstreams on your own computer.\nShared folder\nDocuments the orchestrator and every agent read and write, on every machine they run on, such as plans, notes, findings, and deliverables. You browse it and add files in the Files tab.\nPull requests\nPull requests the orchestrator and agents open or work on, with their CI status. You review them in the PRs tab.\nWhen to use a workstream\nUse a workstream for ambitious or complex work: a migration, a feature that spans several services, a backlog of bugs, or a goal your team owns for months. For a quick, one-off change, a regular session is faster and uses fewer tokens than a team of agents.\nA workstream does more than deliver the items you ask for. As it works, it builds up the systems around your goal:\nMemory: decisions, conventions, and findings collect in the shared folder, so new agents can read what the workstream already knows.\nAutomations: when the orchestrator notices work that repeats, it proposes an automation and creates it once you agree, such as a check on the health of changes after they ship, a watch for regressions, or a daily summary. Automations can also bring in new work on a schedule or from a webhook, such as a regular check of a Slack channel or Linear team for new requests.\nFollow-through: the orchestrator tracks every task until it's done, can send failing checks and review feedback back to the agent that owns the pull request, and asks you when a decision is yours.\nThe work keeps being looked after once the first pull requests merge, and a workstream that has run for weeks has a record of decisions and findings that a new one wouldn't have.\nNote\nFactory Missions is being deprecated, and workstreams replace it. Where you would start a mission, start a workstream instead; pick the Migration starter for a migration, or Core Engineering for other large changes. To carry a mission's progress into a workstream, see Continue a mission as a workstream.\nHow it works\n1\nStart a workstream\nClick New Workstream in the sidebar, pick a starter or name it after the goal, and choose where the orchestrator runs.\n2\nTell the orchestrator the goal\nThe orchestrator waits for your first message. Describe what you want, the constraints that matter, and what done looks…"
+   }
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "hn_url": "https://news.ycombinator.com/item?id=50921547",
+   "hn": {
+    "title": "Gemini Titanium",
+    "points": 621,
+    "comments": 295
+   },
+   "comments": [
+    {
+     "author": "r1ch",
+     "replies": 11,
+     "text": "It's very odd that they consider reverse engineering more dangerous than penetration testing. Being able to immediately decode malicious scripts / executables to determine their impact is really important for defenders, and it's something models are really good at too, doing in minutes what would take days of manual research. Hopefully something just got lost in translation in the marketing page and it's more like \"adaptive exploit development\".\nIt also seems like Google is still making it…"
+    },
+    {
+     "author": "fabitosh",
+     "replies": 21,
+     "text": "These cybersec models seem to target primarily large, established organizations with their gated access. Should a small startup even care about these model releases? I keep seeing the headlines, but I haven't really stumbled upon actual day-to-day usage from smaller teams, is that out there?\nIf you want to take security somewhat seriously as a startup, to what extent should you look into this? Can you just run an AI audit using the smartest accessible general model, or at what point does that…"
+    },
+    {
+     "author": "qwertytyyuu",
+     "replies": 0,
+     "text": "I really do not like this naming scheme. Its going to be so confusing in the future when we get a seemingly periodic table of models."
+    },
+    {
+     "author": "quibono",
+     "replies": 9,
+     "text": "The security gating of all these cyber-security focused models worries me. It seems like most models coming out require special applications and vetting processes to access them, and any cyber-security adjacent use case triggers blocks.\nEven the likes of Z.ai with their GLM line are starting to do this. What does the non-enterprise, salt of the earth developer do to keep up?"
+    },
+    {
+     "author": "prima-facie",
+     "replies": 10,
+     "text": "Google is the immortal snail which will eventually win the AI race."
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "status": "ok",
+    "title": "Introducing Gemini Titanium for frontier cyber defense",
+    "chars": 15494,
+    "text": "Advancing frontier cyber defense with Gemini Titanium\nDec 16, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nGemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.\nRaluca Ada Popa\nDistinguished Research Scientist, Google DeepMind\nShare\nx.com\nFacebook\nLinkedIn\nMail\nIn this article\nThe world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.\nToday, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners.\nAt Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models.\nAs attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.\nUsing Gemini Titanium at Google and with security researchers\nWe’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day.\nFinding and fixing hidden browser bugs in Chrome: Chrome’s security team used CodeMender, our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase. Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium's multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in over 97% of cases. The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will accelerate this pace and quality even further.\nUsing Gemini Titanium for real-world AI pentesting with Wiz: Wiz evaluated Titanium inside Red Agent, its AI-powered penetration tester, across complex, authorized environments. Titanium chained a previously unknown and buried route in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access — going from initial clue to full bypass in just 15 minutes within a single run on a target, whereas 370+ prior agent-hours had found zero critical findings. Building on these results, Wiz is rolling Titanium out into production workflows as part of its ongoing Red Agent expansion — including swarm capabilities for web application pentesting — as well as in its Scan for Good program.\nHardening company networks with Mandiant Consulting: To help organizations identify and close hidden enterprise IT weaknesses before real attackers find them, Mandiant evaluated Titanium across various simulated defense exercises in an isolated test environment. The model rebuilt nearly 99.05% of a standalone program byte-for-byte to speed up security analysis – compared to under 1% with our prior cyber model. Starting with no prior access on a custom 9-computer, multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege escalation paths in under two hours, matching senior red-team performance benchmarks.\nAccelerating threat investigations with the team behind Google’s Security Operations: To help security operations teams cut…"
+   }
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "hn_url": "https://news.ycombinator.com/item?id=50914441",
+   "hn": {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "points": 500,
+    "comments": 288
+   },
+   "comments": [
+    {
+     "author": "achristenson",
+     "replies": 34,
+     "text": "It’s hard to see a long-term solution to these AI tools dramatically expanding the surface area for attacks while keeping the internet open and connected.\nIs reducing internet exposure the only way to stay secure 5 years from now? Airgap everything sensitive and go on-prem? Stop trusting cloud or third-party solutions? Little to no IoT connected devices?"
+    },
+    {
+     "author": "dwm",
+     "replies": 3,
+     "text": "Ha, used a similar construction to describe this situation myself:\nhttps://dwm.me.uk/articles/2026/technical-debt-rate-hike/"
+    },
+    {
+     "author": "ashu1461",
+     "replies": 2,
+     "text": "There is one good point which is highlighted in the article: while AI attack tools or AI attackers have tools which are automated and can think of the next vulnerability on the basis of feedback from the last one, the responses to those tools are still pretty much manual which is causing a lot of chaos.\nIn my org as well, we had to spend a good amount of time firefighting a few such instances."
+    },
+    {
+     "author": "paul_h",
+     "replies": 0,
+     "text": "Steve Freeman on a Chris Matts 2010 thought: \"Bad code isn't Technical Debt, it's an unhedged Call Option\" ->https://higherorderlogic.com/programming/2023/10/06/bad-code... (2023 isn't the publish date, and theres a jekyll/hugo snafu in Steve's blog presently."
+    },
+    {
+     "author": "piotrgrudzien",
+     "replies": 0,
+     "text": "This most likely tried hitting us last weekend:\nhttps://x.com/GruPiotr/status/2133158760432492814\nhttps://x.com/GruPiotr/status/2132800531013738819\nhttps://x.com/GruPiotr/status/2132451869427450197"
+    }
+   ],
+   "article": {
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "status": "ok",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security",
+    "chars": 24365,
+    "text": "December 15, 2026\n18 Comments\nThe recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\nThe FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX, an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn.\nExperts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms.\nUsing natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “password spraying” attacks to break into online accounts, and poring over all public code commits made by employees at the targeted app, website or network in the hunt for leaked API keys.\nAccording to the FBI, ARTEX excels at “identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations, and applications created across different business units.”\nThere is a phrase in the lexicon of information security called “tech debt” that aptly describes why these autonomous attack platforms are having so much success right now. Put simply, tech debt is the accumulation and continued use of outdated IT infrastructure that is unpalatably expensive and/or inconvenient to replace. It describes a pattern of “security by obscurity” that involves hiding and limiting access to all of the IT stuff that’s woefully insecure, often while repeatedly kicking the can down the road on a variety of important security initiatives.\nTech debt often flows from a failure to revisit critical security assumptions made eons ago in Internet time, such as the amount of resources an attacker would likely need to exploit security gaps, or the likelihood of certain types of cyberattacks. But as the FBI explained in its warning, tools like ARTEX provide robust automation for the time-consuming phases of attacks — vulnerability enumeration and exploitation — meaning that even small shoestring-budget threat groups can now run concurrent intrusion campaigns at a scale previously unavailable to them.\nPatrick Gray, co-host of the Risky Business podcast, put it succinctly in a recent show that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.\n“I think there’s a lot of chickens coming home to roost,” Gray said. “I think for too long people really have relied…"
+   }
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "hn_url": "https://news.ycombinator.com/item?id=50925298",
+   "hn": {
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "points": 202,
+    "comments": 81
+   },
+   "comments": [
+    {
+     "author": "htrp",
+     "replies": 1,
+     "text": ">Try and build with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding.\n>Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the Gemini API (gemini-live-1). View the developer docs, full model comparison guide, and pricing.\n>Try Gemini…"
+    },
+    {
+     "author": "rahimnathwani",
+     "replies": 0,
+     "text": "I tried a short conversation with https://aistudio.google.com/live?model=gemini-live-duplex-1 and after a couple of minutes, the audio started lagging. The text transcript on the screen was always up to date, but I could read the transcript a couple of sentences ahead of what I was hearing. It felt really weird, because I was responding to what I was reading, and what I was hearing was constantly on the previous thought.\nReally weird. I hope that's a UI problem in AI Studio, and not an issue…"
+    },
+    {
+     "author": "multiplegeorges",
+     "replies": 2,
+     "text": "This, plus Gemini Titanium and Neon, is the Google sleeping giant waking up?"
+    },
+    {
+     "author": "aiiotnoodle",
+     "replies": 3,
+     "text": "Just tried it here.\nhttps://aistudio.google.com/live?model=gemini-live-1\nSeems good."
+    },
+    {
+     "author": "jrflo",
+     "replies": 6,
+     "text": "Crazy that OpenAI launched the full duplex (triplex?) audio/text/video encoding with Astra a week ago and now Google has it too? I was under the impression that actually processing all of those datatypes simultaneously (instead of chopping them up and feeding it in one at a time) was novel."
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "status": "ok",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "chars": 11134,
+    "text": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\nDec 16, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nToday, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once, while Gemini Live 1 upgrades our production engine for global scale.\nSlav Petrov\nVice President, Research at Google DeepMind\nTara Sainath\nDistinguished Research Scientist, On behalf of Gemini Audio and Vision Areas\nShare\nx.com\nFacebook\nLinkedIn\nMail\nWe're introducing Gemini Live 1 and Gemini Live Duplex 1, our new models for real-time audio and video conversation. Gemini Live Duplex 1 can see, listen, and speak at the same time so you can collaborate naturally without waiting your turn to talk. You can try both models today in Google AI Studio or use Gemini Live 1 on mobile in the Gemini app.\nSummaries were generated by Google AI. Generative AI is experimental.\nWe're introducing Gemini Live 1 and Gemini Live Duplex 1, our newest AI models built for natural spoken conversations. Instead of waiting for awkward pauses, Gemini Live Duplex 1 can talk, listen, and see through your camera at the same time. You can brainstorm out loud, show what you're looking at, and interrupt naturally just like talking with a friend. You can try Gemini Live 1 today in the Gemini app.\nSummaries were generated by Google AI. Generative AI is experimental.\nExplore other styles:\nToday, we’re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.\nBoth models share an upgraded foundation from our Gemini 4 Live model — with warmer, more natural, expressive voices and real-time video and screen understanding. They also adopt the new naming system introduced in our Gemini Transcribe 1 release to mark a new era of audio models. Each model is designed for a distinct role:\nGemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls.\nGemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it. Primarily optimized for English, it also supports 2000+ voices.\nStarting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API. Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app.\nFrontier-level real-time conversation models\nOn the Artificial Analysis Speech-to-Speech Index, which measures audio dialogue models across task completion, reasoning, and human preference, Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3. Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy. Both models also lead on Hume’s overall Real World VoiceEQ leaderboard, which measures a model's ability to maintain naturalness of voice and conversation quality under challenging and adversarial conditions.\nImplicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions.\nArtificial Analysis Speech-to-Speech Index measures reasoning, task completion, and user preference for audio conversation models\nTau 2.0 (EN) task accuracy vs. Arena Elo human preference (top-right is better)\nHuman evaluation on Hume Real World VoiceEQ benchmark (overall mean on a 1 to 5 scale across five conversational factors: voice naturalness, expressive robustness, problem redirecting, emotion understanding, and…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "hn_url": "https://news.ycombinator.com/item?id=50908326",
+   "hn": {
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "points": 411,
+    "comments": 334,
+    "text": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools\nThings to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\"\nBut something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools\nJust wondering has anyone else noticed this? I'm not exactly sure why that is the case.\nOn my team alone we probably have 10 different little tools but everyone seems to only uses their own ones."
+   },
+   "comments": [
+    {
+     "author": "bluGill",
+     "replies": 12,
+     "text": "I work on my companies tools team, so part of my job is making reusable tools for everybody. I have 3 types of tools: those I create for myself; those I create for my self, but tell a select few about; and those I create for everybody.\nA tool for others to use is hard to create. You have to think about interface, how the tool composes with others even if you won't use it that way. You have to think about documentation. You have to think about error conditions. You have to provide a \"support…"
+    },
+    {
+     "author": "fathermarz",
+     "replies": 8,
+     "text": "Seeing this everywhere lately. I think when it takes 20 minutes to build your own thing, there is more friction in learning a coworker's tool and working around their quirks and flows than just prompting your way to something decent.\nBut now you have it so instead of 1 shared tool you get 10 tools that do the same thing, and my biggest fear right now is the attack surface grows for dependency trees on everyones laptops without getting vetted at all."
+    },
+    {
+     "author": "notatoad",
+     "replies": 2,
+     "text": "I’m not even using my own vibe coded tools most of the time.\nBuilding a tool that’s generally useful is still hard work. More effort than most vibecoded tools get. Unless you’re going to actually put the effort in to find the edge cases and think through it, it’s easier to build a new tool than to try to re-use one.\nThe source code of the old vibecoded tool might still be useful though. I often find myself pointing Claude at the source code from previous tools as a starting point for a new…"
+    },
+    {
+     "author": "svachalek",
+     "replies": 8,
+     "text": "I'm starting to realize software is no longer a product, with probably some exceptional carveouts for things like operating systems and databases. Apps are like your notes from a class or a meeting, something you do for yourself and may or may not ever use again. Possibly something someone else will ask you to share, but they'll forget about it soon after.\nAll of the value moves to the model that creates the app. Whether proprietary or open weights dominate in the end is going to have a major…"
+    },
+    {
+     "author": "hypfer",
+     "replies": 1,
+     "text": "I feel like a lot of people would like to have that feeling of being a valued toolmaker for others. However, they're not really interested in the actual needs of those others.\nInteresting to see that that is an industry-wide issue.\nReminds me of 8yo me creating a music mix for my parent's birthday party to only after handing it over being told that that's nice, however, I never asked what music they actually want to listen to."
+    }
+   ]
+  }
+ ]
+}

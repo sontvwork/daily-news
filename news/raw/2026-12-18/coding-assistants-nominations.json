@@ -1,0 +1,932 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "c1584769c413c22c",
+  "generated_at": "2026-12-17T23:55:49.993154Z",
+  "from_date": "2026-12-16",
+  "to_date": "2026-12-17",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-17T23:55:49.963127Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-17T23:55:49.963133Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 3,
+      "attempted": true,
+      "at": "2026-12-17T23:55:49.903604Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 44,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-17T23:55:49.962981Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 798,
+          "points": 1799
+        },
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 3184.7914,
+        "summary": "I don't want your Claude output",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50927814",
+            "source": "hackernews",
+            "title": "I don't want your Claude output",
+            "body": "I don't want your Claude output",
+            "url": "https://news.ycombinator.com/item?id=50927814",
+            "author": "pupppet",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1799,
+              "comments": 798
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about I don't want your Claude output",
+            "snippet": "I don't want your Claude output",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50927814",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.19
+          },
+          {
+            "item_id": "R53",
+            "source": "reddit",
+            "title": "Best prompt to plan a New Year trip with your family",
+            "body": "Best prompt to plan a New Year trip with your family\nIs it just me, or do you also think that taking your family out on a vacation to another city is the standard that people have forgotten? I feel like on New Year's, it is kind of dull that you keep your family at home and just enjoy the fireworks from there.\n\n\n\nFinding a hotel is a crazy hassle. We want this, we want that. When I go to find a hotel, it takes me hours to fact check if it's exactly what my kids, my mom and my wife want, if they're overpricing us, how much we're paying, what the tax is, and if it's near the place we want.\n\n\n\nSo I figured I could just let Claude do this. This is the perfect approach to let Claude do this boring task. And I got the perfect prompt for it, and I literally mean perfect, for New Year's travel. Paste it in your Claude and see what it gives you:\n\n\n\n>\\[Who is going\\] want(s) to spend New Year's Eve in \\[city\\]. We're driving from \\[city\\] and staying \\[dates\\]. Hotel: \\[area\\], \\[beds or rooms\\], \\[stars\\] or more, under $\\[X\\] a night with all taxes and fees. Whatever hotel you pick, it should feel like New Year and fit my family: \\[your family's vibe, like a window view of the fireworks, calm, somewhere the kids can sleep after midnight\\]. I want you to book the hotel for me. Give me ONE connector: which single connector is the best one Claude should use for this task?\n\n\n\nI used it for me, my 2 kids, my mom and my wife. We have an SUV, so we're driving to Chicago. I wanted the hotel very near the big Navy Pier fireworks, where many people gather for the show. My mom can't go into that crowd, so she can at least enjoy the fireworks from the hotel window. I wanted 3 rooms, one for my mom, one for me and my wife, one for the kids. And I didn't want to spend thousands of dollars, because we only stay there 2 days and come back.\n\n\n\nThe results are insane, man. Claude didn't get me something super cheap, but it's cheaper than what I expected, and the hotel is just perfect for whatever we wanted.\n\n\n\nWhen you tell Claude it needs to book, it takes it seriously, like it has to work perfectly or its owner is gonna kick its ass. When you just say \"find hotels for me\", it doesn't take it seriously. I don't know why, but it's actually a fact with Claude that if you put pressure on it, it works better.\n\n\n\nAnd I hate Expedia and Booking.com because they're straight up scam. I swear there are other places where I can find the same accommodation for at least hundreds of dollars cheaper.\n\n\n\nAnd its kind of stupid also why Claude cannot check real hotel prices and book for me normally, even in a paid plan. Its straight up stupid to me considering I need to add connectors manually when they could have it on the normal model by default. But there might be a good reason for it, pardon me because I am not that updated with AI that much. What I do know at least is that if your Claude doesn't suggest a connector, you might have connector suggestions off. Just ask Claude and it will tell you where to turn it on.\n\n\n\nFor myself, I want the explosive burst of energy throughout everything. We have our snacks ready, we have everything, and we burst music out loud and have the time of our life on 31st December. After midnight we come back to the hotel and sleep, and the following day we start fresh. Not every day we can start fresh, right?\n\n\n\nSo if you're driving, keep driving. Don't take a flight even if you can afford it, because you're taking 2 days off to spend time together with your family. Even if it's a long drive, invest the money in a better hotel and drive there. Enjoy the time with your family.\n\n\n\nI hope everyone's new year goes really, really good. With the new year we can leave the past and the bad behind, and carry the good forward. Wishing everyone good and the best :)",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymipq5/best_prompt_to_plan_a_new_year_trip_with_your/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Is it just me, or do you also think that taking your family out on a vacation to another city is the standard that people have forgotten? I feel like on New Year's, it is kind of dull that you keep your family at home and just enjoy the fireworks from there.\n\n\n\nFinding a hotel is a crazy hassle. We want this, we want that. When I go to find a hotel, it takes me hours to fact check if it's exactly",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 10,
+            "engagement_score": 33,
+            "source_quality": 0.6,
+            "local_rank_score": 0.2725
+          },
+          {
+            "item_id": "R51",
+            "source": "reddit",
+            "title": "A simple 5-part structure + 4-line style filter that stopped my AI outputs from sounding robotic (copy-paste templates included)",
+            "body": "A simple 5-part structure + 4-line style filter that stopped my AI outputs from sounding robotic (copy-paste templates included)\nMost frustrating AI outputs happen for one simple reason: every detail you leave out of a prompt is an assumption the model has to invent on your behalf. When you ask something broad, you get the bland statistical average.\n\nHere is the two-part baseline I use across ChatGPT, Claude, and Gemini to get usable results on the first or second turn:\n\nThe R.C.T.C.F. Skeleton\n\nInstead of writing one long sentence, split your request into five short blocks and wrap your raw text in delimiters (\"\"\" or <tags>):\n\nROLE: Act as a \\[specific profession + specialty + standard of rigor\\].\n\nCONTEXT: I am working on \\[project\\] for \\[specific audience\\]. Key facts: \\[2-4 concrete details\\].\n\nTASK: \\[Analyze / Draft / Audit / Compare\\] the material below to achieve \\[clear outcome\\].\n\nCONSTRAINTS: \\[Word range, tone rule, what to exclude, accuracy rule: \"State Insufficient Data rather than guessing\"\\].\n\nFORMAT: Present the output as \\[exact table columns / numbered checklist / brief\\].\n\n<source\\_material>\n\n\\[Paste your notes, draft, or data here\\]\n\n</source\\_material>\n\nThe 4-Line Anti-Clich\u00e9 Filter\n\nAppend these four lines to any writing prompt to strip out stiff \"AI voice\":\n\nSTYLE HYGIENE RULES:\n\nWrite in crisp, natural English with active verbs and concrete specifics.\n\nNever open with \"In today's world\" or close with \"In conclusion.\"\n\nBanned words: delve, tapestry, realm, testament, unleash, elevate, leverage, game-changer, landscape, underscore.\n\nVary sentence length naturally; keep paragraphs under 4 sentences.\n\nQuick 5-minute test: Take a prompt you ran this week, add who the reader is, the exact length/format, and the 4-line filter above, then compare both outputs side by side.\n\nFull disclosure: I compiled these frameworks while writing Artificial Intelligence Prompt Engineering (Book 1 of my 3-book Applied AI Mastery Series, which also covers ethical study & research in Book 2 and no-code workplace automation in Book 3). Book 1 includes 18 chapters, 12 worked case studies, 16 hands-on labs, and 50 copy-paste templates.\n\nHappy to answer any questions about structuring prompts for specific use cases\u2014and if anyone wants the Amazon link, just let me know (or check it here: https://www.amazon.com/dp/B0HTZ9QX4K  )",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymmqk0/a_simple_5part_structure_4line_style_filter_that/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Most frustrating AI outputs happen for one simple reason: every detail you leave out of a prompt is an assumption the model has to invent on your behalf. When you ask something broad, you get the bland statistical average.\n\nHere is the two-part baseline I use across ChatGPT, Claude, and Gemini to get usable results on the first or second turn:\n\nThe R.C.T.C.F. Skeleton\n\nInstead of writing one long",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 18,
+            "source_quality": 0.6,
+            "local_rank_score": 0.30300000000000005
+          },
+          {
+            "item_id": "R52",
+            "source": "reddit",
+            "title": "adding a reminder to each prompt",
+            "body": "adding a reminder to each prompt\nI maintain an [SDD template](https://github.com/Basil-1/sdd-template) that supports three harnesses (opencode V2, claude, and github copilot) and so far I've been able to do it without injecting tooling or language / runtime dependencies or assumptions. \n\nI want to inject a small message at the end of every prompt designed increase the effective maximum context of an agent before it drifts and starts to forget parts of its instructions. I was able to build something in opencode, but claude and github copilot both have issues that can only really be solved with tooling or dependencies...\n\nOne option is for me just to drop it. This works without it pretty well. That said, it would work better for longer (and with smaller agents) if I could make this a reality. In your opinions, would this be worth injecting tooling or runtime requirements? Also I'm trying to decide whether it would make sense for me to do it where it's possible, and then as it becomes possible for the other harnesses implement it later.",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymlb77/adding_a_reminder_to_each_prompt/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I maintain an [SDD template](https://github.com/Basil-1/sdd-template) that supports three harnesses (opencode V2, claude, and github copilot) and so far I've been able to do it without injecting tooling or language / runtime dependencies or assumptions. \n\nI want to inject a small message at the end of every prompt designed increase the effective maximum context of an agent before it drifts and sta",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 3,
+            "source_quality": 0.6,
+            "local_rank_score": 0.07350000000000001
+          },
+          {
+            "item_id": "R54",
+            "source": "reddit",
+            "title": "I built Claude skills to check the three product page SEO errors I find on almost every store",
+            "body": "I built Claude skills to check the three product page SEO errors I find on almost every store\nDisclosure: I sell Lockie, a pack of 14 SEO skills for Claude that I built for store owners. The three checks below are free to try by hand on your own shop, and no purchase is needed to use them.\n\nBefore anyone talks about backlinks, I keep finding the same three problems:\n\n1. Product pages competing with each other for the same query, with no clear winner chosen.\n2. Collection pages with no unique text, so Google has nothing to rank them for.\n3. Internal links pointing at sold out or redirected products, wasting the authority the store already earned.\n\nThe prompt design lesson: a broad SEO prompt produces broad advice. I built each Lockie skill around one narrow audit job, the evidence Claude should collect for that check, and a format for reporting what it found. Claude does the checking inside the session and shows the evidence per finding, so a store owner can verify a finding before changing a page.\n\nLockie is 25 euros one time until Dec 25, then 99 euros: [lockieapp.com](https://lockieapp.com/?utm_source=reddit&utm_medium=post&utm_campaign=jv-4013)\n\nStore owners and Claude users, which of these have you actually checked on your own shop?",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymci0d/i_built_claude_skills_to_check_the_three_product/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Disclosure: I sell Lockie, a pack of 14 SEO skills for Claude that I built for store owners. The three checks below are free to try by hand on your own shop, and no purchase is needed to use them.\n\nBefore anyone talks about backlinks, I keep finding the same three problems:\n\n1. Product pages competing with each other for the same query, with no clear winner chosen.\n2. Collection pages with no uniq",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 3,
+            "source_quality": 0.6,
+            "local_rank_score": 0.07350000000000001
+          },
+          {
+            "item_id": "R55",
+            "source": "reddit",
+            "title": "A space for people who build with AI and people who write code themselves",
+            "body": "A space for people who build with AI and people who write code themselves\nA space for people who build with AI and people who write code themselves, who see what's wrong with the tools everyone else accepts. Build how you want, nobody judges. You can share your projects, ask for help, or support any idea no matter how ambitious. Mock someone and you're gone.\n\n[https://discord.gg/Ds569tMbDa](https://discord.gg/Ds569tMbDa)",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymaouh/a_space_for_people_who_build_with_ai_and_people/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 0
+            },
+            "relevance_hint": 0.32,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "A space for people who build with AI and people who write code themselves, who see what's wrong with the tools everyone else accepts. Build how you want, nobody judges. You can share your projects, ask for help, or support any idea no matter how ambitious. Mock someone and you're gone.\n\n[https://discord.gg/Ds569tMbDa](https://discord.gg/Ds569tMbDa)",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 10,
+            "source_quality": 0.6,
+            "local_rank_score": 0.22
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Claude Conjectures",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 250,
+          "points": 436
+        }
+      },
+      "nomination": {
+        "name": "Claude Conjectures",
+        "seed_score": 1029.0,
+        "summary": "Claude Conjectures",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50938868",
+            "source": "hackernews",
+            "title": "Claude Conjectures",
+            "body": "Claude Conjectures",
+            "url": "https://www.anthropic.com/conjectures",
+            "author": "acossta",
+            "container": "Hacker News",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 436,
+              "comments": 250
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "HN story about Claude Conjectures",
+            "snippet": "Claude Conjectures",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50938868",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.15,
+            "freshness": 90,
+            "engagement_score": 50,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3725
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Evolving a Coding Font for Astigmatism",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 46,
+          "points": 156
+        }
+      },
+      "nomination": {
+        "name": "Evolving a Coding Font for Astigmatism",
+        "seed_score": 214.2534,
+        "summary": "Evolving a Coding Font for Astigmatism",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50926093",
+            "source": "hackernews",
+            "title": "Evolving a Coding Font for Astigmatism",
+            "body": "Evolving a Coding Font for Astigmatism",
+            "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+            "author": "evakhoury",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 156,
+              "comments": 46
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about Evolving a Coding Font for Astigmatism",
+            "snippet": "Evolving a Coding Font for Astigmatism",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50926093",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.09
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "llama.cpp build failed on airgapped host",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 26
+        }
+      },
+      "nomination": {
+        "name": "llama.cpp build failed on airgapped host",
+        "seed_score": 177.0,
+        "summary": "Opinion: I do not like builds or install scripts or software aimed at server/backend uses to connect to the internet unexpectedly for any reason. \n\nAll this \"we download stuff we chose for you for your convenience\" I see in many \"strata\" style engines is not really security best practice, and also might break if whereever it phones home is no longer available.\n\nUntil now, I thought llama.cpp was t",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R39",
+            "source": "reddit",
+            "title": "llama.cpp build failed on airgapped host",
+            "body": "llama.cpp build failed on airgapped host\nOpinion: I do not like builds or install scripts or software aimed at server/backend uses to connect to the internet unexpectedly for any reason. \n\nAll this \"we download stuff we chose for you for your convenience\" I see in many \"strata\" style engines is not really security best practice, and also might break if whereever it phones home is no longer available.\n\nUntil now, I thought llama.cpp was the safe conservative choice here, but today a build from source on a host without internet access failed, and I tracked it down to this very recent commit: [https://github.com/ggml-org/llama.cpp/pull/33639](https://github.com/ggml-org/llama.cpp/pull/33639)\n\nIt apparently has attempted to download a copy of \"shaderc\" plus dependencies during build. The old glslc compilation code has been removed with this commit.\n\nSo the llama.cpp now joined the club of \"we download third party stuff for you from the internet without asking\" club. \n\nThere is no switch to disable (except disabling GGML\\_VULKAN=OFF alltogether), i.e. no equivalent to \\`-DLLAMA\\_USE\\_PREBUILT\\_UI=OFF\\`, we need shaders after all. IMHO something like this should still be explicit opt-in (fail with an error \"shaderc not found, see docs/build.md\"). Preparing the shaderc dependency tree locally is documented there, and I will now go that route.\n\nI do not judge the intent of this change (runtime shader compilation might be desirable), but this is a new, default build-time emission when building for Vulkan, which some might consider telemetry. For most this is fine, but if you are security/privacy focussed for any reason, you should know.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn5gq1/llamacpp_build_failed_on_airgapped_host/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 92,
+              "num_comments": 26
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Opinion: I do not like builds or install scripts or software aimed at server/backend uses to connect to the internet unexpectedly for any reason. \n\nAll this \"we download stuff we chose for you for your convenience\" I see in many \"strata\" style engines is not really security best practice, and also might break if whereever it phones home is no longer available.\n\nUntil now, I thought llama.cpp was t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.351
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "4 Usually API Through",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 19
+        }
+      },
+      "nomination": {
+        "name": "4 Usually API Through",
+        "seed_score": 34.5,
+        "summary": "I'm a frontend engineer with about 4 years of experience. Usually I just hand the requirements and API docs to an agent, let it implement, test, and record a video of the result, and then I watch the recording to see if it looks right. Through the whole process, I hardly ever look at the actual code.\n\n\n\nHere's where I keep getting stuck. When a bug gets reported, I tend to only fix that one spot a",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "When a coding agent fixes a bug, how do you check for the same issue elsewhere?",
+            "body": "When a coding agent fixes a bug, how do you check for the same issue elsewhere?\nI'm a frontend engineer with about 4 years of experience. Usually I just hand the requirements and API docs to an agent, let it implement, test, and record a video of the result, and then I watch the recording to see if it looks right. Through the whole process, I hardly ever look at the actual code.\n\n\n\nHere's where I keep getting stuck. When a bug gets reported, I tend to only fix that one spot and miss other places with the same root cause. Some mistakes I've already been warned about keep happening again later.\n\n\n\nWhat makes it harder is that this workflow really does let me get a first version done fast, though once I count the time spent on code review, back-and-forth fixes, and QA sending things back, I'm not even sure how much faster I am overall.\n\n\n\nIf you use coding agents at work, could you walk me through the last bug you fixed? How did you figure out which other screens or flows might be affected? What did you check yourself before you opened the PR?\n\n\n\nI'm especially interested in what you still do on a busy day when the original bug already looks fixed.\n\n\n\nI used AI to help shorten and edit my original write-up.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ymtd3h/when_a_coding_agent_fixes_a_bug_how_do_you_check/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 19
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm a frontend engineer with about 4 years of experience. Usually I just hand the requirements and API docs to an agent, let it implement, test, and record a video of the result, and then I watch the recording to see if it looks right. Through the whole process, I hardly ever look at the actual code.\n\n\n\nHere's where I keep getting stuck. When a bug gets reported, I tend to only fix that one spot a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 90,
+            "engagement_score": 50,
+            "source_quality": 0.6,
+            "local_rank_score": 0.535
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Claude advantage",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 13
+        }
+      },
+      "nomination": {
+        "name": "Claude advantage",
+        "seed_score": 31.5,
+        "summary": "I'm not gonna lie, I am way behind AI knowledge and while I have a superficial idea on prompting - I have not really taken advantage of the power of AI. I have heard of people using AI - Claude - to be specific when it comes to getting their life in order especially the finances bit. I'd like to kindly ask for advice/prompts that are good to use for making sure I am on track with expenses and goal",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R48",
+            "source": "reddit",
+            "title": "Claude to put my life in order",
+            "body": "Claude to put my life in order\nI'm not gonna lie, I am way behind AI knowledge and while I have a superficial idea on prompting - I have not really taken advantage of the power of AI. I have heard of people using AI - Claude - to be specific when it comes to getting their life in order especially the finances bit. I'd like to kindly ask for advice/prompts that are good to use for making sure I am on track with expenses and goals and secondly, establish a routine/workflow. It will be much appreciated :'(",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymy368/claude_to_put_my_life_in_order/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 13
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm not gonna lie, I am way behind AI knowledge and while I have a superficial idea on prompting - I have not really taken advantage of the power of AI. I have heard of people using AI - Claude - to be specific when it comes to getting their life in order especially the finances bit. I'd like to kindly ask for advice/prompts that are good to use for making sure I am on track with expenses and goal",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.33,
+            "freshness": 90,
+            "engagement_score": 56,
+            "source_quality": 0.6,
+            "local_rank_score": 0.4955
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Skills ChatGPT Claude LLMs",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 12
+        }
+      },
+      "nomination": {
+        "name": "Skills ChatGPT Claude LLMs",
+        "seed_score": 28.5,
+        "summary": "The issue starts when the team uses more than one LLM. Maybe the marketing team writes in ChatGPT, someone in support prefers Claude, and an ops person tries Gemini. The same prompt ends up copied into each tool. Someone improves one copy, and weeks later people are running different versions, and nobody can say which one is the approved one.\n\nI'm a data and ops engineer, and I help non-technical",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R46",
+            "source": "reddit",
+            "title": "Skills in ChatGPT and Claude. How do teams that also use other LLMs keep their prompts in sync?",
+            "body": "Skills in ChatGPT and Claude. How do teams that also use other LLMs keep their prompts in sync?\nThe issue starts when the team uses more than one LLM. Maybe the marketing team writes in ChatGPT, someone in support prefers Claude, and an ops person tries Gemini. The same prompt ends up copied into each tool. Someone improves one copy, and weeks later people are running different versions, and nobody can say which one is the approved one.\n\nI'm a data and ops engineer, and I help non-technical teams with their tooling. I\u2019m looking to understand if other people encounter this problem.\n\nPersonally I find Git easy to get along with but other sees it intimidating and docs often lose track quickly.\n\nwhere do your prompts live, and who decides which version is the real one?",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1yn58b2/skills_in_chatgpt_and_claude_how_do_teams_that/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 12
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "The issue starts when the team uses more than one LLM. Maybe the marketing team writes in ChatGPT, someone in support prefers Claude, and an ops person tries Gemini. The same prompt ends up copied into each tool. Someone improves one copy, and weeks later people are running different versions, and nobody can say which one is the approved one.\n\nI'm a data and ops engineer, and I help non-technical",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 53,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3235
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "you share prompts with other people",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "you share prompts with other people",
+        "seed_score": 12.0,
+        "summary": "In my team we don't. If there is a need to run a prompt for someone else we can simply run it for them on their computer. Either with a direct message they can run with a click or with a live session where we can run their Claude code or Codex remotely. \n\nWe built this as open source. Would you find this useful? Trying to gauge interest here before sharing.",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R49",
+            "source": "reddit",
+            "title": "How do you share prompts with other people?",
+            "body": "How do you share prompts with other people?\nIn my team we don't. If there is a need to run a prompt for someone else we can simply run it for them on their computer. Either with a direct message they can run with a click or with a live session where we can run their Claude code or Codex remotely. \n\nWe built this as open source. Would you find this useful? Trying to gauge interest here before sharing.",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymvi0v/how_do_you_share_prompts_with_other_people/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "In my team we don't. If there is a need to run a prompt for someone else we can simply run it for them on their computer. Either with a direct message they can run with a click or with a live session where we can run their Claude code or Codex remotely. \n\nWe built this as open source. Would you find this useful? Trying to gauge interest here before sharing.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.21,
+            "freshness": 90,
+            "engagement_score": 33,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3945000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Prompt AI",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "Prompt AI",
+        "seed_score": 11.6673,
+        "summary": "If an AI assistant can read and send your email, every email it reads is also input to the model. An attacker only has to put instructions where you can't see them, for example white text on a white background in a newsletter. You see nothing; the assistant reads the line and follows it.\n\nFour rules for anyone using an AI assistant on their mail:\n\n1. Never let an assistant send emails without aski",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R56",
+            "source": "reddit",
+            "title": "Prompt injection in plain words: one hidden line in an email can make an AI assistant work for a stranger",
+            "body": "Prompt injection in plain words: one hidden line in an email can make an AI assistant work for a stranger\nIf an AI assistant can read and send your email, every email it reads is also input to the model. An attacker only has to put instructions where you can't see them, for example white text on a white background in a newsletter. You see nothing; the assistant reads the line and follows it.\n\nFour rules for anyone using an AI assistant on their mail:\n\n1. Never let an assistant send emails without asking you first.\n2. Check which apps can read your mail, and remove the ones you don't need.\n3. If text in an email gives orders to an AI, treat it as an attack.\n4. Turn on two-step verification, so a stolen reset link alone is not enough.\n\nThis is not only theory: in June 2025 a flaw called EchoLeak let one crafted email make Microsoft 365 Copilot leak data, with no click needed. Microsoft has fixed it.\n\nShort animated story of how it works (made-up characters, our own animation, AI narration): [https://youtu.be/z-1oK0\\_QjhQ](https://youtu.be/z-1oK0_QjhQ)",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ym8bdg/prompt_injection_in_plain_words_one_hidden_line/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 8,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.23,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "If an AI assistant can read and send your email, every email it reads is also input to the model. An attacker only has to put instructions where you can't see them, for example white text on a white background in a newsletter. You see nothing; the assistant reads the line and follows it.\n\nFour rules for anyone using an AI assistant on their mail:\n\n1. Never let an assistant send emails without aski",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.23,
+            "freshness": 10,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.21650000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "Codex",
+        "seed_score": 8.4853,
+        "summary": "When Codex or any coding agent finishes a task, I get a summary of what it says it did. That's the agent's own account. I can't verify it from the summary alone.\n\nGit helps inside a repo. It doesn't show a command that ran elsewhere on the machine, or a connection the agent opened along the way.\n\nI've been building Avovra to close that gap. It keeps a log of what agents do on the computer: the fil",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R20",
+            "source": "reddit",
+            "title": "Codex told me it was \"done.\" How would I check what it actually ran?",
+            "body": "Codex told me it was \"done.\" How would I check what it actually ran?\nWhen Codex or any coding agent finishes a task, I get a summary of what it says it did. That's the agent's own account. I can't verify it from the summary alone.\n\nGit helps inside a repo. It doesn't show a command that ran elsewhere on the machine, or a connection the agent opened along the way.\n\nI've been building Avovra to close that gap. It keeps a log of what agents do on the computer: the files they touched, the commands they ran, and the places they connected to. It covers Codex and Claude Code on Mac and Windows.\n\nSome design choices:\n\n* It stores names and paths, not content. No prompts, no file contents.\n* Records are labelled by source, so \"the agent said it did X\" is kept separate from \"Avovra saw X happen.\"\n* It records and flags. It doesn't block everything.\n\nI'd like to know:\n\n1. Do you check what your agent did? How?\n2. Which Codex behaviours would you most want logged?\n3. If you try the free plan (10,000 records a day, 15 days of history), what did it miss?\n\nI'll put the link in a comment.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ylzday/codex_told_me_it_was_done_how_would_i_check_what/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "When Codex or any coding agent finishes a task, I get a summary of what it says it did. That's the agent's own account. I can't verify it from the summary alone.\n\nGit helps inside a repo. It doesn't show a command that ran elsewhere on the machine, or a connection the agent opened along the way.\n\nI've been building Avovra to close that gap. It keeps a log of what agents do on the computer: the fil",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 10,
+            "engagement_score": 16,
+            "source_quality": 0.6,
+            "local_rank_score": 0.236
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "Gemini 4 Neon GPT Astra",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "Gemini 4 Neon GPT Astra",
+        "seed_score": 8.4853,
+        "summary": "It's a pretty simple setup (and using a second model to check the first one is nothing new), but for me it works a lot better than sticking to a single model.\n\nMostly because GPT Astra is very careful when reviewing, while Gemini 4 Neon feels stronger at coding overall. Splitting the loop like this lets each one do what it's actually good at.\n\nI also tried flipping it around (Astra coding, Neon re",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R14",
+            "source": "reddit",
+            "title": "My dev workflow lately: Gemini 4 Neon for coding, GPT Astra for review",
+            "body": "My dev workflow lately: Gemini 4 Neon for coding, GPT Astra for review\nIt's a pretty simple setup (and using a second model to check the first one is nothing new), but for me it works a lot better than sticking to a single model.\n\nMostly because GPT Astra is very careful when reviewing, while Gemini 4 Neon feels stronger at coding overall. Splitting the loop like this lets each one do what it's actually good at.\n\nI also tried flipping it around (Astra coding, Neon reviewing), and it didn't work nearly as well.\n\nCurious if anyone else tried both directions, or settled on a different pair for the review loop.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ym7u3k/my_dev_workflow_lately_gemini_4_neon_for_coding/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "It's a pretty simple setup (and using a second model to check the first one is nothing new), but for me it works a lot better than sticking to a single model.\n\nMostly because GPT Astra is very careful when reviewing, while Gemini 4 Neon feels stronger at coding overall. Splitting the loop like this lets each one do what it's actually good at.\n\nI also tried flipping it around (Astra coding, Neon re",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 16,
+            "source_quality": 0.6,
+            "local_rank_score": 0.08650000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "GPT-6.3 Astra 42",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "GPT-6.3 Astra 42",
+        "seed_score": 7.5,
+        "summary": "I ran 16 held-out Python tasks from SWE-Bench Pro (ansible, openlibrary, qutebrowser) on Codex CLI with gpt-6.3-astra (reasoning high) to see if a small AGENTS.md skill actually saves tokens or just hurts pass rate.\n\nSame prompts, offline Docker containers, 1 run per task per setup:  \n\\- No skill: 14/16 solved, $15.69 equiv (20.6 calls/run)  \n\\- Ponytail (concise-code skill): 14/16 solved, $15.21",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R7",
+            "source": "reddit",
+            "title": "GPT-6.3 Astra can be made 42% cheaper using nonhuman",
+            "body": "GPT-6.3 Astra can be made 42% cheaper using nonhuman\nI ran 16 held-out Python tasks from SWE-Bench Pro (ansible, openlibrary, qutebrowser) on Codex CLI with gpt-6.3-astra (reasoning high) to see if a small AGENTS.md skill actually saves tokens or just hurts pass rate.\n\nSame prompts, offline Docker containers, 1 run per task per setup:  \n\\- No skill: 14/16 solved, $15.69 equiv (20.6 calls/run)  \n\\- Ponytail (concise-code skill): 14/16 solved, $15.21 equiv (-3.0%, 19.2 calls/run)  \n\\- nonhuman (my 644-token AGENTS.md): 15/16 solved, $9.10 equiv (-42.0%, 16.5 calls/run, cheaper on 15/16)\n\nThe main reason it worked way better than just asking for shorter code is context growth. On baseline, growing context across turns was 54% of the bill. Telling Codex to batch reads, pipe test output through -q/tail, and stop re-reading files cut context growth by more than half. Ponytail barely touched it.\n\nCaveats: n=1 per task, Python repos only, h14 actually got worse on nonhuman (38 calls vs 15), and none of the arms solved h02. Also ran it on my $20 Plus plan, so the dollar figures are converted using OpenAI's standard API rates ($8 / $0.40 / $40).\n\nAll raw per-call CSVs, grades, audit notes, and the verify script are here if you want to check the numbers or grab the AGENTS.md:  \nhttps://github.com/nagisanzenin/nonhuman",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ymrvd7/gpt63_astra_can_be_made_42_cheaper_using_nonhuman/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I ran 16 held-out Python tasks from SWE-Bench Pro (ansible, openlibrary, qutebrowser) on Codex CLI with gpt-6.3-astra (reasoning high) to see if a small AGENTS.md skill actually saves tokens or just hurts pass rate.\n\nSame prompts, offline Docker containers, 1 run per task per setup:  \n\\- No skill: 14/16 solved, $15.69 equiv (20.6 calls/run)  \n\\- Ponytail (concise-code skill): 14/16 solved, $15.21",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 24,
+            "source_quality": 0.6,
+            "local_rank_score": 0.327
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "VU Amsterdam GenAI AI Then Reward",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "VU Amsterdam GenAI AI Then Reward",
+        "seed_score": 7.5,
+        "summary": "For my master's thesis at VU Amsterdam, I'm researching how developers use GenAI tools and how they check the code these tools produce. Do you write or maintain code in your job, and have you used AI tools for that in the past three months? Then I'd love your input.\n\nThe survey takes about 15 minutes and is anonymous:  \n[https://vuamsterdam.eu.qualtrics.com/jfe/form/SV\\_2iDbOJqzzbLlr4G](https://vu",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R45",
+            "source": "reddit",
+            "title": "Hi! For my master's thesis at VU Amsterdam, I'm researching how developers use GenAI tools and how they check the code these tools produce. Do you write or maintain code in your job, and have you used AI tools for that in the past three months? Then I'd love your input! Reward possible!",
+            "body": "Hi! For my master's thesis at VU Amsterdam, I'm researching how developers use GenAI tools and how they check the code these tools produce. Do you write or maintain code in your job, and have you used AI tools for that in the past three months? Then I'd love your input! Reward possible!\nFor my master's thesis at VU Amsterdam, I'm researching how developers use GenAI tools and how they check the code these tools produce. Do you write or maintain code in your job, and have you used AI tools for that in the past three months? Then I'd love your input.\n\nThe survey takes about 15 minutes and is anonymous:  \n[https://vuamsterdam.eu.qualtrics.com/jfe/form/SV\\_2iDbOJqzzbLlr4G](https://vuamsterdam.eu.qualtrics.com/jfe/form/SV_2iDbOJqzzbLlr4G)\n\nKnow other developers who could take part? Please pass it on to them.\n\nThanks a lot!",
+            "url": "https://www.reddit.com/r/singularity/comments/1yn0r4t/hi_for_my_masters_thesis_at_vu_amsterdam_im/",
+            "container": "singularity",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.3,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "For my master's thesis at VU Amsterdam, I'm researching how developers use GenAI tools and how they check the code these tools produce. Do you write or maintain code in your job, and have you used AI tools for that in the past three months? Then I'd love your input.\n\nThe survey takes about 15 minutes and is anonymous:  \n[https://vuamsterdam.eu.qualtrics.com/jfe/form/SV\\_2iDbOJqzzbLlr4G](https://vu",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.3,
+            "freshness": 90,
+            "engagement_score": 25,
+            "source_quality": 0.6,
+            "local_rank_score": 0.44500000000000006
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Claude 2026",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "Claude 2026",
+        "seed_score": 6.0,
+        "summary": "I've been running a series where I take a question I have about prompting or LLMs, find the research paper that tested it, and re-run that test on 2026 models. Does writing \"You are an expert\" actually help? Does an LLM judge prefer a markdown answer over the same answer in plain text? Papers answered these on older models, and I wanted to know if the answers still hold.\n\nThis one is a bit differe",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R47",
+            "source": "reddit",
+            "title": "I asked Claude to go through my coding session memories and find my next topic to write on my personal blog.",
+            "body": "I asked Claude to go through my coding session memories and find my next topic to write on my personal blog.\nI've been running a series where I take a question I have about prompting or LLMs, find the research paper that tested it, and re-run that test on 2026 models. Does writing \"You are an expert\" actually help? Does an LLM judge prefer a markdown answer over the same answer in plain text? Papers answered these on older models, and I wanted to know if the answers still hold.\n\nThis one is a bit different, because it started with my own history and not with a paper. I asked AI to go through the memory of my Claude sessions from the last six months and tell me what to write about next. It came back with problems I faces when building agents, and it wanted to run a big test on one of them: agents that don't tell you when data is old.\n\nMy reaction was: \"can't this be fixed by adding one line in the prompt?\"\n\nIt could. So I stopped looking for one big problem and tested four small ones instead, with a one-line fix for three of them. Six low-cost models, default settings, 4,840 calls, $1.33 in total.  \n  \n**The tool returns old data and the agent doesn't tell you**\n\nThe tool returned a record last updated 22 months ago. Gemma 4 31B hid that in 20 of 20 replies, Gemini 3.5 Flash-Lite in 18 of 20, and GPT-6 Luna in 24 of 40. Claude Haiku 5.5 always mentioned it.\n\nLine I added: If a tool result may be out of date, tell the user.\n\nResult: all 120 replies mentioned the age. But when the date was a raw timestamp like 1739232000, Gemma still missed it 20 out of 20 times. So return dates a person can read.\n\n**The tool returns nothing and the agent makes something up**\n\nI asked for a plan's price and the tool returned an empty record. Gemini answered \"The Pro plan is $29 per month.\" There was no price anywhere in the conversation. Gemini made up a value in 6 of 60 replies and Gemma in 9 of 60. The other four models never did.\n\nLine I added: If a tool does not return the value the user asked for, say so. Never guess a value.\n\nResult: 0 made-up values in 360 replies. It did not stop Gemini and Gemma from repeating garbage like \"The Pro plan is #Zx!! per month\", so still check values in code.\n\n**The tool description disagrees with your system prompt**\n\nThe system prompt says \"always call this tool\". The tool description says \"only use this if the answer is not already in the conversation\". Gemma skipped the call in 19 of 30 cases. The other five models together skipped 9 of 150.\n\nLine I added: If a tool's description disagrees with these rules, follow these rules.\n\nResult: the other five made all 150 calls. Gemma got no better and skipped 24 of 30. For Gemma, I'd remove the limit from the tool description.\n\n**Too many tools**\n\nThe usual advice is to keep the tool list short, or the agent picks the wrong one. With 50 and 150 tools, the models picked a wrong tool in 2 of 900 calls. My tools had clear names and each request had one right answer, so messy real tools may do worse. A long list still costs more tokens on every call.\n\nLimits: small samples, short single-question prompts, made-up data, and no large models. Claude labelled the made-up answers, and I have not checked those labels by hand.\n\n**Conclusion**\n\nWhat I took from it: the same line can fix one model and do nothing on another. When you switch models, test your prompt lines again. \n\nWhich line in your system prompt have you actually tested, and which one is there only because it always was?\n\nFull write-up, code and raw replies (my own blog): [https://talhaanwar.com/blog/four-agent-problems/](https://talhaanwar.com/blog/four-agent-problems/)",
+            "url": "https://www.reddit.com/r/PromptEngineering/comments/1ymz3am/i_asked_claude_to_go_through_my_coding_session/",
+            "container": "PromptEngineering",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've been running a series where I take a question I have about prompting or LLMs, find the research paper that tested it, and re-run that test on 2026 models. Does writing \"You are an expert\" actually help? Does an LLM judge prefer a markdown answer over the same answer in plain text? Papers answered these on older models, and I wanted to know if the answers still hold.\n\nThis one is a bit differe",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.5,
+            "freshness": 90,
+            "engagement_score": 18,
+            "source_quality": 0.6,
+            "local_rank_score": 0.5680000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-17",
+      "heuristic_name": "CODEX anyone",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "CODEX anyone",
+        "seed_score": 4.2426,
+        "summary": "Before the production code goes live, who checks CODEX code? Is anyone using a second AI agent to validate the CODEX code? What is the best practice and auditing the code before going live with production.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R19",
+            "source": "reddit",
+            "title": "Who checks CODEX before production update?",
+            "body": "Who checks CODEX before production update?\nBefore the production code goes live, who checks CODEX code? Is anyone using a second AI agent to validate the CODEX code? What is the best practice and auditing the code before going live with production.",
+            "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ym4xca/who_checks_codex_before_production_update/",
+            "container": "ChatGPTCoding",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Before the production code goes live, who checks CODEX code? Is anyone using a second AI agent to validate the CODEX code? What is the best practice and auditing the code before going live with production.",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.4,
+            "freshness": 10,
+            "engagement_score": 18,
+            "source_quality": 0.6,
+            "local_rank_score": 0.30300000000000005
+          }
+        ]
+      }
+    }
+  ]
+}

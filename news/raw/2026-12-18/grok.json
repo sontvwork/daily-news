@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-18",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-18.json",
+ "fetched_at": "2026-12-17T23:55:30+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 7,
+  "posts": 7,
+  "ok": 7,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Mistral releases open-weight Mistral 5 Nano and Flash models",
+   "category": "model_infra",
+   "event_time": "2026-12-17T18:26:27Z",
+   "primary_url": "https://mistral.ai/news/mistral-5/",
+   "facts": [
+    "Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost.",
+    "Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.",
+    "Mistral 5 Flash outperforms leading open models on agentic coding tasks."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/MistralAI/status/2133629913743663493",
+     "official": true,
+     "author": "@MistralAI",
+     "check": "ok",
+     "created_at": "2026-12-17T18:26:27Z",
+     "text": "As the world debates\nthe fate of open weights,\nwe’re running back the 7B…\nand setting the NemoChonks free.\n\nHello from Mistral 5 Nano and Flash, aka the NemoChonks.\n\nPound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best open OR proprietary models in their weight-class.\n\nNemoChonk Nano (95B / 7B Active) delivers frontier-class intelligence at ~1/10th the size of the average frontier model, with higher intelligence-per-dollar output than any model today, open or closed.\n\nThe larger NemoChonk Flash (422B / 24B Active) matches the performance of the latest models from DeepSeek, GLM, and Qwen while being roughly 33% smaller, and handily outperforms every US-built open model.\n\nThe NemoChonks are jointly pretrained with @NVIDIAAI  as part of the Nemotron Coalition. Together, we’re bringing Europe and the US back to the open frontier.",
+     "likes": 10141,
+     "retweets": 1185,
+     "replies": 333,
+     "views": 525676
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Claude Code 2.1.352 adds stacked branch code review and MCP parameter rules",
+   "category": "feature_update",
+   "event_time": "2026-12-17T18:35:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "facts": [
+    "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request.",
+    "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*).",
+    "Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/atsushi_apps/status/2133689020622537094",
+     "official": false,
+     "author": "@atsushi_apps",
+     "check": "ok",
+     "created_at": "2026-12-17T22:21:19Z",
+     "text": "#ClaudeCode #個人開発\nClaude Code 2.1.352 が出ました。\n・「/」のメニューで日本語のスキル名を打つと、メニューが閉じる不具合を修正\n・動き出した作業を Esc で止めると、Claude が「断られた」と思って同じ作業をやり直す不具合を修正\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+     "likes": 7,
+     "retweets": 0,
+     "replies": 0,
+     "views": 244
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Perplexity launches Perplexity for Engineering coding agent",
+   "category": "tool_launch",
+   "event_time": "2026-12-17T17:39:07Z",
+   "primary_url": "https://www.perplexity.ai/hub/solutions/engineering",
+   "facts": [
+    "Perplexity is now a coding agent across local dev environments, remote machines, and the cloud.",
+    "It orchestrates frontier models and persistent Teammates from a single workspace.",
+    "Perplexity for Engineering is live now on the Mac app and Perplexity CLI (macOS and Linux) for Pro, Max, and self-serve Enterprise subscribers."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/perplexity_ai/status/2133618005741645871",
+     "official": true,
+     "author": "@perplexity_ai",
+     "check": "ok",
+     "created_at": "2026-12-17T17:39:07Z",
+     "text": "Introducing Perplexity for Engineering.\n\nPerplexity is now a coding agent across local dev environments, remote machines, and the cloud.\n\nIt orchestrates frontier models and persistent Teammates from a single workspace.",
+     "likes": 1267,
+     "retweets": 105,
+     "replies": 122,
+     "views": 182763
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "GitHub Copilot generally available in Xcode 27.3 built-in assistant",
+   "category": "feature_update",
+   "event_time": "2026-12-16T00:00:00Z",
+   "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "facts": [
+    "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode.",
+    "This integration brings Copilot's agentic coding capabilities into your native Xcode workflow, helping you write code, explore your codebase, and make changes across files.",
+    "Update to Xcode 27.3, then navigate to Xcode > Settings > Intelligence to configure GitHub Copilot. All Copilot plans are supported."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/MikoReports/status/2133673631490424969",
+     "official": false,
+     "author": "@MikoReports",
+     "check": "ok",
+     "created_at": "2026-12-17T21:20:10Z",
+     "text": "GitHub Copilot is now generally available inside Xcode 27.3, on all Copilot plans. Open Xcode → Settings → Intelligence to connect it without using a beta. The separate Copilot extension is still available.\n\nhttps://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 12
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Agent Plugins 1.1 adds portable hooks for coding agents",
+   "category": "tool_launch",
+   "event_time": "2026-12-16T21:28:23Z",
+   "primary_url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+   "facts": [
+    "Agent Plugins 1.1 is now available, bringing portable hooks to agents.",
+    "Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients.",
+    "Version 1.1 launches with support in ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build (formerly Cursor), and Kiro."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/vercel/status/2133313310997033451",
+     "official": true,
+     "author": "@vercel",
+     "check": "ok",
+     "created_at": "2026-12-16T21:28:23Z",
+     "text": "Agent Plugins 1.1 lets you write portable hooks. Bundle them with skills and MCP configs to run checks, add context, and automate steps.\n\nBuilt with @awsdevelopers, @github, @openaidevs, @SpaceXSI, and our newest member @GoogleDeepMind.\n\nhttps://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+     "likes": 236,
+     "retweets": 21,
+     "replies": 39,
+     "views": 45211
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "GitHub adds REST API to assign code scanning alerts to agentic autofix",
+   "category": "feature_update",
+   "event_time": "2026-12-16T20:00:06Z",
+   "primary_url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+   "facts": [
+    "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session.",
+    "To get started, send a POST request to /repos/{owner}/{repo}/code-scanning/agentic-autofixes with an alert_numbers array containing the alerts you want to assign.",
+    "A 202 Accepted response means the session has been queued."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/GHchangelog/status/2133291096771874962",
+     "official": true,
+     "author": "@GHchangelog",
+     "check": "ok",
+     "created_at": "2026-12-16T20:00:06Z",
+     "text": "You can now assign up to 25 code scanning alerts to a single agentic autofix session via the REST API.\n• Requires write access, permissions to manage alerts, and agentic autofix enabled on the repo\n\nhttps://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+     "likes": 12,
+     "retweets": 0,
+     "replies": 0,
+     "views": 2035
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "LangChain introduces raven-1 for evaluating agent trajectories",
+   "category": "model_infra",
+   "event_time": "2026-12-16T17:44:00Z",
+   "primary_url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+   "facts": [
+    "raven-1 is a Trajectory Model that helps you understand how agents behave across entire threads.",
+    "It delivers 90% of Opus 5.5’s accuracy at 450x lower cost and beats the latest decision models on accuracy at roughly equal price.",
+    "raven-1 is available free at launch in LangSmith Online Evaluators and OpenRouter using the System One API."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/LangChain/status/2133256911893983259",
+     "official": true,
+     "author": "@LangChain",
+     "check": "ok",
+     "created_at": "2026-12-16T17:44:16Z",
+     "text": "raven-1 is our new Trajectory Model for evaluating agents in production.\n\n• 90% of Opus 5.5's eval accuracy at ~450× lower cost\n• Cheap enough to eval every run, so you don't miss agent errors\n• Points to the exact messages and tool calls behind its answers for fast debugging\n\nTry it free on LangSmith or via @OpenRouter → https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+     "likes": 866,
+     "retweets": 87,
+     "replies": 76,
+     "views": 218573
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

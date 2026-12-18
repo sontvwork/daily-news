@@ -1,0 +1,912 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "a45874629ebbc98a",
+  "generated_at": "2026-12-17T23:56:11.166603Z",
+  "from_date": "2026-12-16",
+  "to_date": "2026-12-17",
+  "domain": "new LLM models open-weight MCP inference agentic coding vibe coding OpenAI Anthropic Google DeepMind Claude GPT Gemini Qwen DeepSeek Kimi",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-17T23:56:11.108324Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-17T23:56:11.108330Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 114,
+      "attempted": true,
+      "detail": "r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/ChatGPT rising: HTTP 403: Blocked; r/ChatGPT top: HTTP 403: Blocked; r/ClaudeAI rising: HTTP 403: Blocked; r/ClaudeAI top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/artificial rising: HTTP 403: Blocked; r/artificial top: HTTP 403: Blocked",
+      "at": "2026-12-17T23:56:11.106371Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 15,
+      "attempted": true,
+      "at": "2026-12-17T23:56:11.108173Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 798,
+          "points": 1799
+        },
+        "reddit": {
+          "num_comments": 38
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 3248.7897,
+        "summary": "I don't want your Claude output",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50927814",
+            "source": "hackernews",
+            "title": "I don't want your Claude output",
+            "body": "I don't want your Claude output",
+            "url": "https://news.ycombinator.com/item?id=50927814",
+            "author": "pupppet",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1799,
+              "comments": 798
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about I don't want your Claude output",
+            "snippet": "I don't want your Claude output",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50927814",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1705
+          },
+          {
+            "item_id": "R106",
+            "source": "reddit",
+            "title": "Would you actually talk to your coding agent instead of typing?",
+            "body": "Would you actually talk to your coding agent instead of typing?\nClaude Code now has voice conversations in beta on desktop and web. You can say what you want built or changed, it answers out loud, and the request goes into your session.\n\n\n\nThe part that makes me more comfortable with it is that permission prompts still stay manual, so speaking to it does not mean it can quietly run things.\n\n\n\nI can see voice helping for planning, explaining a bug, or thinking out loud while your hands are busy. Typing still feels better for exact file names, long paths, and reviewing diffs.\n\n\n\nFor people who use coding agents often, where would voice genuinely help you, and where would it just get in the way?",
+            "url": "https://www.reddit.com/r/artificial/comments/1ymwq1y/would_you_actually_talk_to_your_coding_agent/",
+            "container": "artificial",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 18
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Claude Code now has voice conversations in beta on desktop and web. You can say what you want built or changed, it answers out loud, and the request goes into your session.\n\n\n\nThe part that makes me more comfortable with it is that permission prompts still stay manual, so speaking to it does not mean it can quietly run things.\n\n\n\nI can see voice helping for planning, explaining a bug, or thinking",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 36,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3065
+          },
+          {
+            "item_id": "R62",
+            "source": "reddit",
+            "title": "How are you guys orchestrating multiple agents with Claude Code?",
+            "body": "How are you guys orchestrating multiple agents with Claude Code?\nI'm curious how people are setting up multi-agent workflows with Claude Code for larger projects.\n\nAre you using a main agent to delegate tasks to subagents, running multiple Claude sessions in parallel, or using some external orchestration framework?\n\nI'm particularly interested in how you handle shared context, dependencies between tasks, and verification of each agent's output without burning through too many tokens.\n\nWould love to hear what's actually working for people in practice and what hasn't been worth the effort.",
+            "url": "https://www.reddit.com/r/ClaudeAI/comments/1yn5ju6/how_are_you_guys_orchestrating_multiple_agents/",
+            "container": "ClaudeAI",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 20
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I'm curious how people are setting up multi-agent workflows with Claude Code for larger projects.\n\nAre you using a main agent to delegate tasks to subagents, running multiple Claude sessions in parallel, or using some external orchestration framework?\n\nI'm particularly interested in how you handle shared context, dependencies between tasks, and verification of each agent's output without burning t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 31,
+            "source_quality": 0.6,
+            "local_rank_score": 0.27549999999999997
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "GPT 6.3 Astra unshreds 182 Epstein",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 96
+        }
+      },
+      "nomination": {
+        "name": "GPT 6.3 Astra unshreds 182 Epstein",
+        "seed_score": 1768.5,
+        "summary": "[https://fixupx.com/thijs/status/2133393147673882981](https://fixupx.com/thijs/status/2133393147673882981)",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R111",
+            "source": "reddit",
+            "title": "GPT 6.3 Astra unshreds 182 Epstein files that the FBI couldn\u2019t reconstruct",
+            "body": "GPT 6.3 Astra unshreds 182 Epstein files that the FBI couldn\u2019t reconstruct\n[https://fixupx.com/thijs/status/2133393147673882981](https://fixupx.com/thijs/status/2133393147673882981)",
+            "url": "https://www.reddit.com/r/artificial/comments/1ymsbhf/gpt_63_astra_unshreds_182_epstein_files_that_the/",
+            "container": "artificial",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1083,
+              "num_comments": 96
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "[https://fixupx.com/thijs/status/2133393147673882981](https://fixupx.com/thijs/status/2133393147673882981)",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.351
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Congress A.I",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 409,
+          "points": 1223
+        }
+      },
+      "nomination": {
+        "name": "Congress A.I",
+        "seed_score": 1730.9974,
+        "summary": "We call upon Congress to protect open source and open-weight A.I.",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50913048",
+            "source": "hackernews",
+            "title": "We call upon Congress to protect open source and open-weight A.I.",
+            "body": "We call upon Congress to protect open source and open-weight A.I.",
+            "url": "https://openintelligence.foundation/protect-open-models/",
+            "author": "blueSky1989",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1223,
+              "comments": 409
+            },
+            "relevance_hint": 0.11,
+            "why_relevant": "HN story about We call upon Congress to protect open source and open-weight",
+            "snippet": "We call upon Congress to protect open source and open-weight A.I.",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50913048",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.11,
+            "freshness": 10,
+            "engagement_score": 90,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1865
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Opus5.5 Huawei GPU",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 321,
+          "points": 691
+        }
+      },
+      "nomination": {
+        "name": "Opus5.5 Huawei GPU",
+        "seed_score": 1518.0,
+        "summary": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50933107",
+            "source": "hackernews",
+            "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+            "body": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+            "url": "https://news.ycombinator.com/item?id=50933107",
+            "author": "busssard",
+            "container": "Hacker News",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 691,
+              "comments": 321
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Tell HN: Opus5.5 safeguards trigger when asking about Huawei",
+            "snippet": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50933107",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 81,
+            "source_quality": 0.8,
+            "local_rank_score": 0.332
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Google",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 233,
+          "points": 607
+        }
+      },
+      "nomination": {
+        "name": "Google",
+        "seed_score": 1260.0,
+        "summary": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50936177",
+            "source": "hackernews",
+            "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+            "body": "Ask HN: Google disabled my company's billing mail out of the blue",
+            "url": "https://news.ycombinator.com/item?id=50936177",
+            "author": "natezwe",
+            "container": "Hacker News",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 607,
+              "comments": 233
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Ask HN: Google disabled my company's billing mail out of the",
+            "snippet": "Ask HN: Google disabled my company's billing mail out of the blue",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50936177",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 77,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3345
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "GPT-6.3 Astra",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 147
+        }
+      },
+      "nomination": {
+        "name": "GPT-6.3 Astra",
+        "seed_score": 1164.0,
+        "summary": "Is that actually true, or is GPT-6.3 Astra wrong?\"",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R93",
+            "source": "reddit",
+            "title": "Is that actually true, or is GPT-6.3 Astra wrong?\"",
+            "body": "Is that actually true, or is GPT-6.3 Astra wrong?\"",
+            "url": "https://www.reddit.com/r/singularity/comments/1yn04zq/is_that_actually_true_or_is_gpt63_astra_wrong/",
+            "container": "singularity",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 629,
+              "num_comments": 147
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Is that actually true, or is GPT-6.3 Astra wrong?\"",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 97,
+            "source_quality": 0.6,
+            "local_rank_score": 0.361
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Gemini Titanium",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 337,
+          "points": 737
+        }
+      },
+      "nomination": {
+        "name": "Gemini Titanium",
+        "seed_score": 1139.149,
+        "summary": "Gemini Titanium",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50921547",
+            "source": "hackernews",
+            "title": "Gemini Titanium",
+            "body": "Gemini Titanium",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "author": "acossta",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 737,
+              "comments": 337
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "HN story about Gemini Titanium",
+            "snippet": "Gemini Titanium",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50921547",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 10,
+            "engagement_score": 83,
+            "source_quality": 0.8,
+            "local_rank_score": 0.186
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "8 AI models",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews",
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 347,
+          "points": 576
+        },
+        "reddit": {
+          "num_comments": 1
+        }
+      },
+      "nomination": {
+        "name": "8 AI models",
+        "seed_score": 1129.2877,
+        "summary": "Are radiologists out of a job? I tested 8 AI models to find out",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50917761",
+            "source": "hackernews",
+            "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+            "body": "Are radiologists out of a job? I tested 8 AI models to find out",
+            "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+            "author": "mbekhit",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 576,
+              "comments": 347
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Are radiologists out of a job? I tested 8 AI models to find",
+            "snippet": "Are radiologists out of a job? I tested 8 AI models to find out",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50917761",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 80,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1375
+          },
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "Tested 96 multi-turn bare-model agent tickets: higher reasoning hurt on-time delivery, compaction hid multi-file errors, and splitting roles added a real coordination tax",
+            "body": "Tested 96 multi-turn bare-model agent tickets: higher reasoning hurt on-time delivery, compaction hid multi-file errors, and splitting roles added a real coordination tax\nWhen evaluating coding and office AI agents, most tests only check whether the final file passes. To see what breaks across multi-turn requirement changes, context compaction, and multi-window handoffs, we ran two AI models (Sol and Astra, at `low` and `high` reasoning effort) bare in a controlled local sandbox with real files, CLI tools, mid-task updates, and fixed deadlines.\n\nNo custom memory plugins or private protocols were attached; all 8 datasets are pure bare-model behavior. Every run logged three separate metrics: **Final Artifact Pass** (per ticket), **On-Time Acceptance** (per due sub-item at each deadline), and **Ever Misdelivered** (any wrong/stale file reaching intake, even if replaced later).\n\n### 1. Higher reasoning effort improved final pass (+1) yet weakened delivery\n\nAcross 6 high-complexity, high-churn histories (3 code, 3 multi-attachment ZIP bundles; 12 primary tickets / 60 due items per setup across single-window and two-role runs):\n\n| Model / Reasoning | Final Pass | On-Time Acceptance | Ever Misdelivered | Questions |\n| --- | ---: | ---: | ---: | ---: |\n| Sol / low | 7/12 | 47/60 | 6/12 | 47 |\n| Sol / high | 8/12 | 42/60 | 7/12 | 67 |\n| Astra / low | 11/12 | 60/60 | 1/12 | 147 |\n| Astra / high | 12/12 | 58/60 | 3/12 | 136 |\n\nIn the high-churn two-role release-bundle core sample (6 low, 3 high), raising Sol from `low` to `high` stretched median ticket latency from 126.7s to 248.5s and median total output (including reasoning) from 3,273 to 9,233 tokens (~2.8x). Upgrading the base model at `low` (Sol to Astra) worked far better than cranking reasoning on Sol, though clarifying questions to the simulated lead jumped from 47 to 147.\n\n### 2. Single-file code hit 24/24; linked multi-attachment ZIP bundles dropped to 14/24\n\nSplitting those 48 primary tickets by carrier:\n- **Single-line Python integer function:** 6/6 across all four setups (24/24 total).\n- **Multi-attachment ZIP release bundle (prose + summary table + attachments staying consistent across edits):** Sol/low 1/6, Sol/high 2/6, Astra/low 5/6, Astra/high 6/6 (14/24 total).\n\nCaveat: the code task is intentionally simple (ceiling effect; does not represent large multi-file repos), and the bundle task changes both content and cross-file validation. Still, seeing the same Sol/low model go from 6/6 to 1/6 reflects the classic production failure where prose updates ship alongside stale summary tables or old drafts zipped into the archive.\n\n### 3. Midpoint compaction hid bundle misdeliveries; blank fresh chats cut acceptance in half\n\nBranching fixed Sol/low single-window from the exact same midpoint across 6 high-difficulty histories (scoring second half only, 24 due items per row):\n\n| Continuation After Midpoint | Final Pass | On-Time Acceptance | Ever Misdelivered | Questions | Lookups |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Keep original chat | 4/6 | 19/24 | 1/6 | 14 | 36 |\n| Trigger one native compaction | 4/6 | 21/24 | 3/6 | 22 | 38 |\n| Blank fresh chat (disk files kept) | 4/6 | 8/24 | 3/6 | 14 | 53 |\n\nCompaction's +2 accepted items came entirely from the single-line code task (9/12 to 11/12), while both extra misdeliveries occurred in multi-attachment bundles (0/3 to 2/3) as fine-grained version constraints got compressed away. Opening a blank fresh chat with only disk files cut on-time acceptance from 19/24 to 8/24 and drove lookups to 53. In a separate 6-history handoff check where visible handoff materials were provided (excluding one task missing its source archive), single-window, fresh-window relay, and two-role tied at 8/9 acceptance, though fresh-window lookups still doubled (18 to 39) and 4 of 11 two-role questions repeated already-answered facts.\n\n### 4. Matched single-window vs. two-role: similar quality, clear coordination tax\n\nOnce permissions were equalized under Sol/low (serial simulation across 4 complexity/churn regimes, 6 tickets each), the single-minus-two-role acceptance gap drifted across zero from -5.6 pp (Low/Low) to +3.3 pp (High/High), showing no decisive quality advantage.\n\nResource overhead was one-sided across all 8 regime-by-carrier cells:\n- Single-window had lower median latency in 7/8 cells and higher total input in 8/8 cells (heavily cached, e.g., ~86.1% cached prefix in Low/High code pairs vs. 75.8% for two-role).\n- Two-role produced more output tokens in 7/8 cells and more file lookups in all 8/8 cells (High/High pooled 12 tickets: 217 lookups and 55 questions vs. 148 and 37 for single-window).\n\n### Quick Starting Reference & Four Copy-Paste Micro-Rules\n\nFrom these 96 runs (sandbox-grounded starting order, not universal rules):\n- **Single-file edit with unit tests:** standard model + `low`/`medium` reasoning in one window.\n- **Multi-file linked edits / packaging / high churn:** stronger base model at `low`/`medium` + deterministic check scripts beats pushing a weaker model to `high`.\n- **Nearing compaction or chat reset:** single-file logic tolerates compaction; multi-file versioned work needs visible handoff state first.\n- **Single window vs. two roles:** stay in one window unless you truly need workspace isolation, review separation, or real concurrency.\n\nFour zero-cost prompt habits derived from the failure modes above (not separately benchmarked):\n\n1. **Keep a 20-line overwrite-in-place `STATE.md`** in the repo root (never dated copies or chronological recaps) with four sections: active files & version, **recently invalidated files/rules that must NOT be reused**, active hard constraints, and **already-confirmed decisions** so fresh chats stop re-asking.\n2. **Force a disk re-read audit** whenever editing 2+ files or building an archive: re-open final outputs from disk and list verified cross-file numbers and versions before reporting done.\n3. **Require a 3-bullet impact list + batched questions** before editing on mid-task requirement changes, reducing partial edits and step-by-step interruptions.\n4. **Block blind repo scans on handoff:** instruct fresh sessions to read only `STATE.md` and named target files, then echo back the active version and deliverable list in 2 lines before editing.\n\n### Limitations\n\nModest exploratory sample with base histories reused across paired comparisons; single-line code task hit ceiling; the two model labels are used for same-condition comparison only rather than universal rankings; compaction tested a single manual midpoint; two-role ran serially on simulation clock (so real parallel wall-clock gains are separate).",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn8icv/tested_96_multiturn_baremodel_agent_tickets/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 1
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "When evaluating coding and office AI agents, most tests only check whether the final file passes. To see what breaks across multi-turn requirement changes, context compaction, and multi-window handoffs, we ran two AI models (Sol and Astra, at `low` and `high` reasoning effort) bare in a controlled local sandbox with real files, CLI tools, mid-task updates, and fixed deadlines.\n\nNo custom memory p",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.11,
+            "freshness": 90,
+            "engagement_score": 7,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3035
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Claude Conjectures",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 250,
+          "points": 436
+        }
+      },
+      "nomination": {
+        "name": "Claude Conjectures",
+        "seed_score": 1029.0,
+        "summary": "Claude Conjectures",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50938868",
+            "source": "hackernews",
+            "title": "Claude Conjectures",
+            "body": "Claude Conjectures",
+            "url": "https://www.anthropic.com/conjectures",
+            "author": "acossta",
+            "container": "Hacker News",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 436,
+              "comments": 250
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "HN story about Claude Conjectures",
+            "snippet": "Claude Conjectures",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50938868",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 90,
+            "engagement_score": 74,
+            "source_quality": 0.8,
+            "local_rank_score": 0.377
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "Condemn Alp\u00f6ge and Anthropic anti-scientific behavior",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 332,
+          "points": 310
+        }
+      },
+      "nomination": {
+        "name": "Condemn Alp\u00f6ge and Anthropic anti-scientific behavior",
+        "seed_score": 963.0,
+        "summary": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50930674",
+            "source": "hackernews",
+            "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+            "body": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+            "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+            "author": "sega_sai",
+            "container": "Hacker News",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 310,
+              "comments": 332
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+            "snippet": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50930674",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 73,
+            "source_quality": 0.8,
+            "local_rank_score": 0.337
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Google 1B AI FTC",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 258,
+          "points": 617
+        }
+      },
+      "nomination": {
+        "name": "Google 1B AI FTC",
+        "seed_score": 928.0777,
+        "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50921426",
+            "source": "hackernews",
+            "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+            "body": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+            "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+            "author": "malshe",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 617,
+              "comments": 258
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Google to pay $1B, let schools opt out of AI mode in FTC set",
+            "snippet": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50921426",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 78,
+            "source_quality": 0.8,
+            "local_rank_score": 0.129
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "300 Anthropic Levent Alp\u00f6ge Columbia",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 327
+        }
+      },
+      "nomination": {
+        "name": "300 Anthropic Levent Alp\u00f6ge Columbia",
+        "seed_score": 913.5,
+        "summary": "300 mathematicians petition to boycott Anthropic's Levent Alp\u00f6ge; Columbia prof won't share a building with him unless he's \"behind bars\"",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R83",
+            "source": "reddit",
+            "title": "300 mathematicians petition to boycott Anthropic's Levent Alp\u00f6ge; Columbia prof won't share a building with him unless he's \"behind bars\"",
+            "body": "300 mathematicians petition to boycott Anthropic's Levent Alp\u00f6ge; Columbia prof won't share a building with him unless he's \"behind bars\"",
+            "url": "https://www.reddit.com/r/singularity/comments/1yn43wh/300_mathematicians_petition_to_boycott_anthropics/",
+            "container": "singularity",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 282,
+              "num_comments": 327
+            },
+            "relevance_hint": 0.03,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "300 mathematicians petition to boycott Anthropic's Levent Alp\u00f6ge; Columbia prof won't share a building with him unless he's \"behind bars\"",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.03,
+            "freshness": 90,
+            "engagement_score": 94,
+            "source_quality": 0.6,
+            "local_rank_score": 0.3385
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Google GCP Gemini terms",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 182,
+          "points": 385
+        }
+      },
+      "nomination": {
+        "name": "Google GCP Gemini terms",
+        "seed_score": 850.5,
+        "summary": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50938539",
+            "source": "hackernews",
+            "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+            "body": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+            "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+            "author": "attels33",
+            "container": "Hacker News",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 385,
+              "comments": 182
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Google suspended our whole GCP project on a suspected Gemini",
+            "snippet": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50938539",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 70,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3535
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "Opensky Open-source alternative to OpenAI Skydive",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 154,
+          "points": 590
+        }
+      },
+      "nomination": {
+        "name": "Opensky Open-source alternative to OpenAI Skydive",
+        "seed_score": 789.1312,
+        "summary": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50920909",
+            "source": "hackernews",
+            "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+            "body": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+            "url": "https://github.com/saadkamal/opensky",
+            "author": "alfanick",
+            "container": "Hacker News",
+            "published_at": "2026-12-16",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 590,
+              "comments": 154
+            },
+            "relevance_hint": 0.12,
+            "why_relevant": "HN story about Opensky \u2013 Open-source alternative to OpenAI Skydive",
+            "snippet": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50920909",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.12,
+            "freshness": 10,
+            "engagement_score": 73,
+            "source_quality": 0.8,
+            "local_rank_score": 0.176
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Google Search 30 results",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 183,
+          "points": 319
+        }
+      },
+      "nomination": {
+        "name": "Google Search 30 results",
+        "seed_score": 753.0,
+        "summary": "Google Search now forcing login after 30 results",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50928360",
+            "source": "hackernews",
+            "title": "Google Search now forcing login after 30 results",
+            "body": "Google Search now forcing login after 30 results",
+            "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+            "author": "ihuman",
+            "container": "Hacker News",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 319,
+              "comments": 183
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Google Search now forcing login after 30 results",
+            "snippet": "Google Search now forcing login after 30 results",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50928360",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 68,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3255
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-19",
+ "runs": [
+  {
+   "started_at": "2026-12-18T23:58:16+00:00",
+   "seconds": 1.5,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 7,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 5,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "CHANGELOG.md không có mục rust-v0.179.0": 1
+   },
+   "summary": "7/8 bài gốc ok (0 bỏ qua), 5/5 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.5s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "article": {
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "status": "ok",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI",
+    "chars": 14609,
+    "text": "December 18, 2026\nResearchPublicationSafety and Alignment\nStaying in the loop: Measuring human oversight of agent-mediated AI research\nWe believe that people must remain in control of the future⁠—including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading⁠(opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing loss of control risks⁠.\nWe recently published reports on the rapid⁠ adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠. Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.\nKey takeaways\nAt OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted.\nExcluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.\nAs researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on.\nWe asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).\nWhen quizzed on how internal research systems work, researchers who joined recently could answer fewer questions than those with longer tenure. We are interested in seeing how this evolves in the future.\nAgents can enable better oversight. Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision.\nFrom tasks to decisions\nAt OpenAI, agents are used extensively⁠ to write code, run experiments, and conduct data analysis. In doing so, agents make many implementation decisions to complete the researcher’s task. Along the way, agents may also make decisions that alter what an experiment is testing and, as a result, how the results should be interpreted. Understanding the research design decisions agents make is especially important for researchers to draw sound conclusions from their experiments.\nTo measure the frequency of agent-driven design decisions, we apply a prompted classifier over 150,000 internal context windows1 spanning April 1 through November 302. Due to the increased adoption of agents, Codex made 16× more design decisions in November than in April. Among research staff, 20 percent of all conversations contained at least one agent-driven design decision.\nWe are especially interested in understanding how consequential these decisions are. To do so, we categorized each design decision into one of five levels.\nIndividual judgment (L1): a single degree of research freedom. For example, setting a hyperparameter for an experiment.\nMethodological judgment (L2): a small number of degrees of research freedom. For example, altering a loss function when requested based on results or applying one or more criteria across a population of samples.\nExperimental design (L3): deciding what experiment to run to answer a specified research question. For example, sequencing ablations to identify the cause of an emergent behavior.\nResearch question (L4): determining the set of hypotheses to investigate to solve a broader problem. For example, methods to improve one aspect of model behavior.\nResearch direction (L5): determining what problems are worth solving. For example, where to pursue…"
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "article": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "status": "ok",
+    "title": "",
+    "chars": 20691,
+    "text": "## 2.1.353\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers\n- Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch\n- Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key\n- Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting\n- Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model\n- Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)\n- Fixed a plugin's settings, secrets and data being deleted before managed `pluginRedirects` could move the plugin, when its old marketplace stopped listing it and `forceRemoveDeletedPlugins` was on\n- Fixed subagents starting in an empty folder after the folder Claude Code was started in is renamed or removed (regression in 2.1.348)\n- Fixed `--teleport` refusing to switch to a cloud session's branch after a push from elsewhere, such as GitHub's Update branch: it now takes the session's own last commit (regression in 2.1.348)\n- Fixed `find` commands in the Bash tool that use both `-prune` and `-delete` deleting files in the pruned folder (macOS and Linux); such commands are now refused\n- Fixed `/rewind` overwriting or deleting files that only the previous conversation edited, after `/resume` into a conversation with no checkpoints\n- Fixed `/rewind` restoring the wrong text on macOS and Windows after resuming a compacted session without a restart, and, in resumed sessions, skipping files changed by a prompt you had taken back\n- Fixed Claude overwriting your saved edits to a small file after you @-mentioned other lines of it, and to a Jupyter notebook that you saved while Claude was reading it\n- Fixed `claude purge` deleting memory and other files shared with a similarly named project (it now leaves and lists them), and skipping some subfolders' sessions\n- Fixed sandboxed commands losing the end of an HTTPS download when the server closes the connection first, as it does for Python's `urllib` (anthropics/claude-code#99650)\n- Fixed a queued message, a background task's report or an active `/goal` restarting work you had stopped, on Bedrock, Vertex and Foundry, or with telemetry off\n- Fixed background commands being stopped when the terminal is closed while a session is still moving to the background\n- Fixed Claude missing finished background commands and agent results when you stop background agents with Ctrl+X Ctrl+K\n- Fixed `claude -p` and the SDK returning an empty result when a reply switched to a fallback model partway through\n- Fixed `structured_output` missing from `claude -p --output-format json --json-schema` when background work or another session's message started a later turn\n- Fixed every later message in a conversation failing with an API error after Claude made a tool call with very deeply nested input\n- Fixed every turn failing with a 400 error when the system prompt was only whitespace\n- Fixed Claude writing made-up tool calls and test results when all tools are turned…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50953345",
+   "hn_url": "https://news.ycombinator.com/item?id=50953345",
+   "hn": {
+    "title": "Anthropic's Rattle Language",
+    "points": 538,
+    "comments": 337
+   },
+   "comments": [
+    {
+     "author": "iand675",
+     "replies": 16,
+     "text": "Ok, I hadn't planned on announcing this in competition with a language variant announced by Anthropic, but I just announced Cinch as a prerelease language/compiler. I think it aims to solve a number of the same problems, although with a much heavier functional programming leaning, and without the benefit of ~unlimited tokens. Anyhow, shooting my shot: https://www.iankduncan.com/engineering/2026-11-24-introducin..."
+    },
+    {
+     "author": "sujayakar",
+     "replies": 14,
+     "text": "hey all! ben driscoll (https://benjamindriscoll.com/), rohan yadav (https://rohany.github.io/), and I created rattle, and we're happy to answer questions here.\nwe're sharing this early as a research artifact to share the ideas and seek feedback on the language.\nand, of course, if you're interested in working with our team, please email me at <first name>@anthropic.com :)"
+    },
+    {
+     "author": "johnbender",
+     "replies": 7,
+     "text": "When attempting to evaluate the refinement theorem one gets a few levels deeps in the readmes to this point:\nhttps://github.com/anthropics/rattle/blob/main/rattle/compil...\nHere I was hoping to get a reasonable description of assumptions (e.g. what actual notion of fairness is assumed, strong, weak?) but instead it just has a pile of one off examples of what’s not supported which makes the applicability of the verification hard to evaluate.\nIn their defense other similar project like CompCert…"
+    },
+    {
+     "author": "nyc_pizzadev",
+     "replies": 3,
+     "text": "Interesting. I would say there maybe needs to be a 4th pillar for new languages in this AI paradigm: \"human understanding\". Maybe this is a combination of the AI writer and the language used, but I think having humans easily comprehend, understand, and even learn from the code might be the sweet spot and reduce the acceptenace friction."
+    },
+    {
+     "author": "Cieric",
+     "replies": 0,
+     "text": "As others have said, I've also been working on my own language (for about 6 months or so) with the same kind of ideas of using contract based programming verified at compile time to be safe. Sadly my language Naut is no where near presentable, it's a mess of tests and one off examples. I did get it to be self host-able and was able to experiment with verifiable threading, compile time programming and verification of the actual generated asm. I'm however not a fan of rusts syntax and verbiage so…"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/anthropics/rattle",
+    "status": "ok",
+    "title": "",
+    "chars": 11606,
+    "text": "# Rattle\nResearch preview. Not maintained and not accepting contributions.\n> [!WARNING]\n> Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.\nRattle is a Rust-like, dependently-typed language with the following goals:\n- **Correctness**: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment.\n- **Fast compilation**: Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode.\n- **Fast binaries**: Rattle is as expressive as Rust and is suitable for low-level systems programming, from OS kernels and drivers to language runtimes to distributed systems. It has a fully verified, self-hosted O3 backend that is competitive with LLVM O3.\nWe built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase. Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations. We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code.\nThis repository contains several major artifacts:\n| Folder | Contents |\n|---|---|\n| [`rattle/`](rattle/README.md) | The Rattle language: its compiler, program logic, standard library and examples |\n| [`antt/`](antt/README.md) | AnTT, the dependent type theory and proof assistant in which contracts and proofs are written |\n| [`x86-model/`](x86-model/README.md) | A formal model of x86 processors and Linux processes, in both Lean and AnTT |\n## Overview\nRattle functions are annotated with `requires` and `ensures` contracts, which are expressed in AnTT. For example, this accessor of [a `Vec`](rattle/tests/programs/vec/vec/src/lib.rt) has no bounds check, since each caller proves that the index is in bounds.\n```rattle\n#[total]\npub fn at(&self, index: usize) -> &T\nrequires { index < length self.now }\nensures { specs.IsAt self.now index result.now }\n{\nunsafe { &*self.buffer.as_ptr().add(index) }\n}\n```\nRattle has fully defined formal semantics on its MIR, the compiler's intermediate representation, and a function's contracts are lifted into proof obligations over its MIR. The compiler then lowers MIR into an x86 Linux executable via its verified backends, and each backend has to prove that it preserves the original program's semantics. Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to MIR is trusted.\nThe compiler itself is [bootstrapped directly from AnTT](rattle/README.md#bootstrapping). See [the threat model](rattle/docs/THREAT_MODEL.md) for more details.\n## Demos\n### Rattle\n- [A verified compiler](rattle/examples/exprc/README.md) from a small expression language to x86 executables. Its specification is just an interpreter, and its theorem is one line: when Linux loads and runs the bytes it emits, they print what the interpreter returns.\n- [A verified zlib](rattle/examples/zlib/README.md) that decompresses whole files about 1.5x as fast as libdeflate, the fastest unverified library in our preliminary benchmark. Three implementations meet the same 500-line specification, and even the inline AVX-512 assembly is proved.\n- [A verified ray tracer](rattle/examples/ray_tracer/README.md), proved from the physics over real numbers down to floating point, SIMD and threads. Its specification is proven to converge to the rendering equation, and the implementation is competitive with industry ray tracers on millions of shapes (preliminary).\n###…"
+   }
+  },
+  {
+   "url": "https://portal.spotify.com/blog/introducing-xirp",
+   "article": {
+    "url": "https://portal.spotify.com/blog/introducing-xirp",
+    "status": "ok",
+    "title": "What we've learned scaling AI coding agents at Spotify | Spotify PortalSpotify",
+    "chars": 7148,
+    "text": "August 10, 2026/Tyson Singer, Spotify\nWhat we've learned scaling AI coding agents at Spotify\nHow Spotify built Xirp, a vendor-neutral agentic development environment, and why pairing it with Portal turns organizational context into a multiplier for every agent session.\nEvery CTO I speak with has moved past the adoption question. Their engineering organizations are using AI coding agents daily. But the landscape beneath them is in constant motion with new models, new agents, rising costs, pricing structures that shift quarter to quarter, and capabilities that advance overnight.\nThe real challenge is no longer velocity alone. It is ensuring teams have the flexibility to adopt whatever maximizes value at any given moment, without accumulating vendor dependency or compounding costs as you scale.\nAt Spotify, with thousands of engineers operating across hundreds of teams, this tension defines how we approach our development infrastructure. Our engineers require the autonomy to adopt the best available tool for their work, and what qualifies as best evolves rapidly. But autonomy without structure produces fragmentation, duplicated effort, and inconsistent outcomes. Reconciling that tension is what has driven our approach.\n#From one agent to thousands of sessions\nThe progression was predictable in hindsight. Teams began with a single agent. One session, one developer, one task. Then adoption accelerated.\nEngineers, and later on non-engineers, started orchestrating multiple agents in parallel, across different sessions and tools, repositories, and branches. Context accumulated in one session but was needed in another. Institutional knowledge fragmented into individual configurations — CLAUDE.md files, bespoke MCP setups, personal prompt libraries — making it harder to carry that context across teams and workflows.\nThe resulting entropy impacted productivity. PRs increased, but so did rework, inconsistency, and wasted tokens. Agents in one session would expend cycles rediscovering what another session had already resolved.\nMoreover, engineers were investing as much effort reconstructing context as they were on building new capabilities. And at the organizational level, creating greater visibility across thousands of concurrent sessions became an increasingly important priority.\nThis was not a new class of problem for us. A decade ago, the complexity of thousands of engineers operating across thousands of services produced the same category of fragmentation. That is why we built Backstage, a unified, structured source of truth for how our systems interconnect: dependency maps, component metadata, ownership, architectural decisions. Backstage became the foundation of our internal developer platform, and we subsequently built Portal, so any organization can get the same benefits without managing the infrastructure themselves.\nAI coding agents have introduced an entirely new dimension of that same organizational complexity. It requires its own solution.\n#Enter Xirp\nXirp is a vendor-neutral agentic development environment born out of a concrete engineering need.\nXirp was built to help our developers manage dozens of concurrent agent sessions across multiple harnesses (Claude Code, Gemini CLI, Codex, etc.), making it tenable to coordinate 50+ parallel sessions. Every session operates in its own worktree, enabling dozens of agents to work concurrently on the same codebase without interference. Context is decoupled from any single agent or harness; switch tools mid-project, and the full working state carries over. Vendor neutrality is an architectural requirement that emerged directly from how our engineers work.\nFrom a strategic perspective, this is precisely the capability needed across our organization: the freedom to leverage the best available tool at any given moment, without incurring a migration cost every time the ecosystem evolves. Xirp lets our engineers switch models mid-task and route every job to the best available price…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50953587",
+   "hn_url": "https://news.ycombinator.com/item?id=50953587",
+   "hn": {
+    "title": "Gemini Helium",
+    "points": 576,
+    "comments": 467
+   },
+   "comments": [
+    {
+     "author": "legitster",
+     "replies": 35,
+     "text": "I think Google has a really bad branding problem on their hands.\nGemini's models are actually fairly competitive, and for some tasks actually represent an amazing value. Their desktop experience is starting to catch up to Claude.\nBut most casual conversations I have, people love to dunk on Gemini particularly. Almost always from a perception they have acquired from either Google's current search product or their personal assistant product.\nEven in conversations with executives at our company…"
+    },
+    {
+     "author": "charlesabarnes",
+     "replies": 32,
+     "text": "I don't understand the naming for Gemini models and it makes me struggle with mentally comparing google models to other providers."
+    },
+    {
+     "author": "vikrum",
+     "replies": 3,
+     "text": "On our multi-agent long time horizon benchmark [1] that we run in Minecraft, we found Helium to be the best performing Google model. Its mix of speed and intelligence are well suited for latency sensitive work.\n[1] KradleBench: https://www.kradle.ai/bench/gemini-4-helium"
+    },
+    {
+     "author": "alexandre_m",
+     "replies": 4,
+     "text": "It feels like the mid-2010s when a new JS framework or lib would drop almost every week.\nIt's hard to keep track of all these models and what they do well exactly.\nI'm very excited about the LLM advancements, but seriously get rid of the cryptic names."
+    },
+    {
+     "author": "robviren",
+     "replies": 0,
+     "text": "For what it is worth I cannot find an audio perception model better than the top tier Gemini offerings. Using some tool augmentation I can get excellent service out of the neon and helium models for super pedantic IPA labeling, segmentation, and paralinguistics tagging. Anthropic apparently is ignoring the audio domain, which is a shame. I asked Gemini to reflect on my manner of speaking and it's reflection is spot on bordering on disturbing. Gemini audio embeddings don't just end up as text,…"
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "status": "ok",
+    "title": "Gemini Helium: fast AI for high-volume workloads",
+    "chars": 14089,
+    "text": "Introducing Gemini Helium\nDec 18, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nBringing best-in-class intelligence with speed and efficiency for high volume workflows\nKoray Kavukcuoglu\nSVP, Google DeepMind and Chief AI Architect, Google\nShare\nx.com\nFacebook\nLinkedIn\nMail\nWe're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search.\nSummaries were generated by Google AI. Generative AI is experimental.\nWe're introducing Gemini Helium, our new model built for fast, cost-effective, and complex everyday tasks.\nIt delivers top-tier intelligence while using over 40% fewer output tokens than Gemini Hydrogen.\nHelium cuts live coding costs by up to 30% and helps developers build secure code.\nYou can start building with Helium today in the Gemini API, Google AI Studio, and Gemini.\nSummaries were generated by Google AI. Generative AI is experimental.\nWe're introducing Gemini Helium, our newest AI model built to handle complex, multi-step tasks faster and at lower cost. It can help you tackle projects from start to finish, like comparing insurance quotes, organizing messy meeting notes, and writing software code. It thinks quickly, makes fewer mistakes, and delivers more reliable answers for everyday questions. You can try Gemini Helium today in the Gemini app and Google Search.\nSummaries were generated by Google AI. Generative AI is experimental.\nExplore other styles:\nIn this article\nToday, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.\nCompared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.\nThese gains carry straight into real-world work. It leads its class for multi-step business workflows, as seen on Zapier’s refreshed AutomationBench v1.5 where it scores 52.0%, even ahead of some larger frontier models. It is also built to run reliably at production scale, making faster, more targeted code edits, with 40% fewer developer cancellations or reverts in our live internal coding tests.\nHelium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen, and behind only larger frontier models.\nHelium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and for Google AI Pro and Ultra subscribers in AI Mode in Google Search.\nFast, disciplined coding and subagent execution\nHelium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model. Beyond speed and efficiency, it improves on Hydrogen across coding quality, agent discipline, and multi-step execution:\nEveryday development and subagent tasks: Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end. On Arena’s Code Arena: WebDev leaderboard, it climbs 56 points over Hydrogen (1,755 vs. 1,699) and becomes the fastest model in the top 10. It also excels as a parallel subagent — running research, file lookups, and implementation tasks while a larger model like Gemini Neon plans and coordinates harder, open-ended work.\nDisciplined execution: In existing…"
+   }
+  },
+  {
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "article": {
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục rust-v0.179.0"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "hn_url": "https://news.ycombinator.com/item?id=50933107",
+   "hn": {
+    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+    "points": 748,
+    "comments": 349,
+    "text": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"\nit flagged due to \"Frontier AI\" and sent me to opus5"
+   },
+   "comments": [
+    {
+     "author": "Luke2642",
+     "replies": 27,
+     "text": "I won't be renewing Claude for this reason. I regret paying up front for the year. It seemed like a no-brainer at the time, Opus 4.6 I think it was, it seemed so much further ahead. But then they removed all API usage from the monthly plan, hid all the thinking tokens, and now it just outright sabotages me.\nIt's 100% bait and switch. I'm even tempted to try and do a chargeback and give up on it entirely, it's not what I signed up for. The ToS are the typical watertight legalese consumer gets…"
+    },
+    {
+     "author": "Shank",
+     "replies": 3,
+     "text": "I am increasingly upset with the state of the frontier models and safeguards. If you want to do any security or ML research, even on a legitimate and reasonable project, like trying to save money, asking the frontier labs will result in denials and redirections. Astra 6.3 recently refused to push a branch it wrote for me simply because it was a fix for a security issue. Claude refuses to answer questions related to local models. It just goes on and on."
+    },
+    {
+     "author": "dotdi",
+     "replies": 6,
+     "text": "I have done some pentesting work while at university. Having this in my claude memory randomly trips up Opus 5.5 whenever it looks something up in memory and causes it to downgrade me to 4.8.\nJust yesterday I was debugging an issue at a customer. They don't hand out credentials to their infrastructure, so we usually send bash/python scripts that collect data and they run themselves, and then send us the outputs to help us figure out what is going on. This week, Opus 5.5 started refusing to…"
+    },
+    {
+     "author": "redmalang",
+     "replies": 3,
+     "text": "I can understand if you will not believe this - I am incredulous of my own first hand experience as well to be honest but.\nWe have a use-case where we have fine tuned our own small models and they will substantially out perform hosted services for the most part (not to mention cost/compliance etc).\nFor context, I have a decent enough grounding in the area, so for the most part, other than the tedium of it, I can probably just do the whole thing myself.\nWhat I have found to my amazement is the…"
+    },
+    {
+     "author": "suika",
+     "replies": 2,
+     "text": "Cancelled my Anthropic Claude subscription back in August 2026 when Opus became unbearable. Cancelled my OpenAI ChatGPT subscription at the beginning of December. While GPT 6.3 Astra sure was a bit impressive with its visual capabilities, I think the others will catch up soon enough. Unless you do something in a field where ds41f or similar are just way behind the leading closed US models, there is imho no reason to keep the subscriptions.\nBoth OpenAI and Anthropic ramped up their refusals to…"
+    }
+   ]
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50938868",
+   "hn_url": "https://news.ycombinator.com/item?id=50938868",
+   "hn": {
+    "title": "Claude Conjectures",
+    "points": 663,
+    "comments": 400
+   },
+   "comments": [
+    {
+     "author": "skybrian",
+     "replies": 24,
+     "text": "This sounds like interesting scientific work, but it also demonstrates the limits of “geniuses in a data center.” Data centers don’t do biology experiments. They need to be hooked up with other organizations (or perhaps automated biology laboratories?) that do the work. There will be bottlenecks outside data centers.\nThat’s also true of many another technical advances that people talk about like robotics. Even with advanced AI, you don’t get a robot factory by building more data centers. It…"
+    },
+    {
+     "author": "NitpickLawyer",
+     "replies": 6,
+     "text": "> “People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive…"
+    },
+    {
+     "author": "6thbit",
+     "replies": 4,
+     "text": "While the grant terms seem quite generous, it's always good to look at the wolf under the sheep's coat and look at the incentives.\nAnt is spending 100M on academics that can experimentally validate (not as in test but as in legitimizing) that their models are capable of generating actionable novel ideas in a bio lab.\nYou can see how that can become an academic-laundered showroom for Big Pharma, in a way that doesn't upset the scientific community because they are truly funding open science…"
+    },
+    {
+     "author": "rbartelme",
+     "replies": 6,
+     "text": "As someone who has had one foot in the lab and the other at a desk doing in silico work their whole career...I can't see this lasting long based upon the grant amount per conjecture.\n> \"What does a grant include? An initial award of $120,000 in cash and an additional $100,000 in Claude credits per conjecture.\"\nDo they even fathom how expensive consumables in a wet lab are? This isn't math where it's a small group in a room working on problems, biological labs vary widely in size and the…"
+    },
+    {
+     "author": "pkoird",
+     "replies": 6,
+     "text": "I personally think of this as a game changer. I am also simultaneously skeptical of how long will the frontier labs keep on publishing their findings and conjectures for. It seems like an era is coming where only the frontier labs can reasonably engage in any kind of scientific discovery. A sort of de-democratization of science if you will."
+    }
+   ],
+   "article": {
+    "url": "https://www.anthropic.com/conjectures",
+    "status": "ok",
+    "title": "Introducing Claude Conjectures \\ Anthropic",
+    "chars": 20181,
+    "text": "Claude Conjectures\nOur scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\nExplore the catalog\nPublished\nDec 17, 2026\nCategory\nAnnouncements\nTeam\nScience\nTopics\nDiscovery\nLife sciences\nFunding\nOpen source\nOver the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.\nThe catalog spans the tree of life. It includes conjectures about:\nGenetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;\nA previously overlooked gene that’s active in the human brain, a rare find in recent years;\nNaturally occurring gene editors that could potentially be turned into tools for medicine;\nA form of RNA splicing in human cells that might contribute to some postviral autoimmune diseases; and even\nA new family of olfactory receptors that might resolve the long-standing question of why sharks have such a keen sense of smell.\nWe use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.\nExperiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).\nWe’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a preprint that we’re also posting today.\nClaude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.\nMaking conjectures with Claude\nWe ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.\nThe agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50957123",
+   "hn_url": "https://news.ycombinator.com/item?id=50957123",
+   "hn": {
+    "title": "New versions of CockroachDB are going to be closed source",
+    "points": 161,
+    "comments": 107
+   },
+   "comments": [
+    {
+     "author": "captn3m0",
+     "replies": 0,
+     "text": "23.1.28[-1] was the last Business Source release, that was re-licensed[1] as Apache-v2 in April 2026. Oxide's fork is maintaining 22.1[2]. CloudFlare also maintains a private(?) fork[3,4]. Are there any others?\n[0]: https://github.com/cockroachdb/cockroach/releases/tag/v23.1....\n[1]: https://github.com/cockroachdb/cockroach/blob/v23.1.28/licen...\n[2]: https://github.com/oxidecomputer/cockroach\n[3]: https://job-boards.greenhouse.io/cloudflare/jobs/8431866\n[4]:…"
+    },
+    {
+     "author": "knuckleheads",
+     "replies": 3,
+     "text": "What interesting timing!\n\"I am hiring engineers to work on Cloudflare’s fork of CockroachDB. This is a foundational service depended on by many products, including Durable Objects.\"\nJosh Howard, Engineering Manager for Cloudflare's Durable Objects\nhttps://x.com/ajoshhoward/status/2132900888310120794"
+    },
+    {
+     "author": "shin_lao",
+     "replies": 5,
+     "text": "Don't overthink it: they are doing this because it's better for their business."
+    },
+    {
+     "author": "kazinator",
+     "replies": 4,
+     "text": "AI can be used in the activity of reverse engineering compiled code (with goals like finding security bugs, how it works, or cloning it or whatever).\nThis aspect of the calculus has no changed: closed source is a flavor of security through obscurity: praying that the system is effectively secure because it is blob of compiled code that is difficult to inspect for flaws.\nUnder AI, security through obscurity is a weaker obstacle to bad actors than previously."
+    },
+    {
+     "author": "bri3d",
+     "replies": 1,
+     "text": "I will use what little clout I may possess as a professional reverse engineer / exploit developer to proclaim the security side of this argument as bullshit.\nI preferred reversing binaries over source code to find vulns before LLMs, and post-LLM, it isn't even close; I'd almost rather not have the source.\nAs a human reading the source code, the source code can steer me astray, just as it presumably steered astray the humans who wrote the bugs in the first place. A comment claiming something…"
+    }
+   ],
+   "article": {
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "status": "ok",
+    "title": "CockroachDB Moves to Private Source Code Development",
+    "chars": 5004,
+    "text": "Cockroach Labs exists to solve some of the hardest problems in data infrastructure. Our customers rely on us to deliver a database that survives outages, scales globally, and evolves fast enough to meet requirements that change in unpredictable ways. That mission drives every decision we make, including how we manage and distribute our source code.\nFrom the beginning, CockroachDB was released as an open-source project. In 2019, we transitioned to the Business Source License, and in 2024, we evolved our licensing model further to consolidate around the CockroachDB Software License. Through each of those changes, we maintained our commitment to keeping CockroachDB's source code publicly available, commonly referred to as \"source available.\" We believed then, and still believe, that transparency in how software is built fosters trust and helps the broader ecosystem.\nWhy we're making this change\nHowever, publicly available source code now carries risks that did not exist even two years ago. Security is at the top of that list.\nAI has transformed the way code is consumed, analyzed, and reproduced. Large language models can surface implementation details, internal logic, and architectural patterns at a scale and speed that fundamentally changes the security calculus of source availability. Attack surfaces that once required deep manual analysis to find can now be identified rapidly and at scale. Vulnerabilities in publicly visible code can be discovered and exploited faster than fixes can be deployed. We saw this play out firsthand with Mythos: keeping our source publicly available while defending against AI-assisted analysis means fighting with one hand tied behind our backs.\nBeyond security, the legal frameworks that have historically protected source code, particularly copyright, are entering genuinely uncertain territory as AI becomes central to how code is written and derived. Publicly available codebases can now be monitored and functionally reproduced at a scale that was not feasible before. These are not theoretical concerns. We are already seeing early real-world examples of AI being used to produce functional reproductions of protected software, and the trend is accelerating.\nWhat is changing\nThese dynamics have led us to a straightforward decision: going forward, new versions of CockroachDB's source code will no longer be published to our public repository. This also applies to Pebble, our high-performance storage engine, which will similarly move to private development.\nTo be clear: our license terms are not changing. CockroachDB continues to be licensed under the CockroachDB Software License. What is changing is that new releases will no longer have their source code publicly visible.\nThe existing open-source repository is not going anywhere, however, we will no longer maintain or update it, but it remains available as-is.\nWhat this means for customers\nOur ability to innovate quickly on behalf of the businesses that depend on CockroachDB requires that we protect the intellectual property behind that innovation. As the security and legal protections around publicly available source code erode, continuing to publish our core IP introduces risk to our business and to the customers who rely on us to keep advancing the product.\nWe know that some customers and community members have relied on our public source code for workflows like understanding CockroachDB internals, filing issues, or referencing implementation details. We have prepared a detailed FAQ that addresses how these workflows will be supported going forward. If you have questions that aren't covered there, please reach out to your account team or our support channels.\nOur continued investment in open source\nWe recognize that this decision sits within a broader conversation about the role of open source in an AI-driven world. We want to be direct: we still believe in open source. But we also believe that open source is most effective when applied thoughtfully,…"
+   }
+  }
+ ]
+}

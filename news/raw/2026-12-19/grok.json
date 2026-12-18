@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-19",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-19.json",
+ "fetched_at": "2026-12-18T23:55:34+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 9,
+  "ok": 9,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Google launches Gemini Helium for high-volume coding and parallel subagents",
+   "category": "model_infra",
+   "event_time": "2026-12-18T16:00:00Z",
+   "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "facts": [
+    "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens.",
+    "In our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.",
+    "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/GoogleAI/status/2133964671229026316",
+     "official": true,
+     "author": "@GoogleAI",
+     "check": "ok",
+     "created_at": "2026-12-18T16:36:39Z",
+     "text": "Meet Gemini Helium — our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.\n\nBuilding on Gemini Hydrogen with stronger performance at lower latency and cost, Helium leads its class on the Artificial Analysis Intelligence Index and is built to work on its own or alongside our larger frontier models.\n\nHere’s what it delivers:\n\n— Fast, disciplined coding: Makes targeted edits with fewer reverts, excels at parallel subagent tasks, and completes coding turns up to 2x faster\n— Everyday agentic help: Delivers faster, better-grounded responses and serves as the default model for the new Gemini agent in @GeminiApp\n— Sharper knowledge work and automation: Leads its class on multi-step business workflows and turns dense, long-context documents into reliable deliverables",
+     "likes": 1515,
+     "retweets": 144,
+     "replies": 63,
+     "views": 75043
+    },
+    {
+     "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+     "official": true,
+     "author": "@GoogleDeepMind",
+     "check": "ok",
+     "created_at": "2026-12-18T16:33:49Z",
+     "text": "We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
+     "likes": 11497,
+     "retweets": 978,
+     "replies": 400,
+     "views": 1220800
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "OpenAI study finds researchers often cannot identify Codex research design decisions",
+   "category": "trend",
+   "event_time": "2026-12-18T20:01:49Z",
+   "primary_url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "facts": [
+    "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.",
+    "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+    "Codex disclosed just under half of the decisions it made in its final answer."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAI/status/2134016302587035725",
+     "official": true,
+     "author": "@OpenAI",
+     "check": "ok",
+     "created_at": "2026-12-18T20:01:49Z",
+     "text": "We believe in the importance of preserving human understanding as we develop frontier AI.\n\nEven today, it's not always easy for researchers to determine what choices Codex made.\n\nWe're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal usage and interviews with researchers and program managers. \n\nWe study how agents influence research design decisions, measure human comprehension of Codex sessions and internal systems, and explain how models are assisting humans making consequential decisions.\n\nThis work will help us develop better ways to measure and preserve human understanding as models play a greater role in research progress.\n\nhttps://openai.com/index/human-oversight-of-ai-research/",
+     "likes": 1532,
+     "retweets": 146,
+     "replies": 236,
+     "views": 206553
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Claude Code v2.1.353 makes MCP server skills generally available",
+   "category": "feature_update",
+   "event_time": "2026-12-18T20:34:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "facts": [
+    "Skills from MCP servers are now generally available",
+    "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+    "Added ctrl+x d to deny a blocked site or command and go on to the next prompt"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeCodeLog/status/2134029995257254052",
+     "official": false,
+     "author": "@ClaudeCodeLog",
+     "check": "ok",
+     "created_at": "2026-12-18T20:56:13Z",
+     "text": "Claude Code 2.1.353 further changes\n\nMetadata:\n• Bundle file size: +320.8 kB (+1.1%)\n• Prompt tokens: +312 (+0.5%)\n\nFiles:\n• metadata: https://github.com/marckrenn/claude-code-changelog/commit/4f691f76fcd8ecba85b191dac168f2426c85ca07/meta/metadata.md#diff-a08dfa163baef97ea4f56d29009ac65f5f7dbc46e3a58e80d7aa06a2a2520899L10-R10\n• prompt stats: https://github.com/marckrenn/claude-code-changelog/commit/4f691f76fcd8ecba85b191dac168f2426c85ca07/meta/prompt-stats.md#diff-fa8e31336ece71d159f37b6fd4ed0c61939849140bd5c08c7ca793b5b2ae7f58L1-R1\n\nMore details: https://github.com/marckrenn/claude-code-changelog/releases/tag/v2.1.353",
+     "likes": 3,
+     "retweets": 0,
+     "replies": 0,
+     "views": 993,
+     "reply_to": "@ClaudeCodeLog"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Claude Code v2.1.352 adds stacked branch code review and MCP parameter rules",
+   "category": "feature_update",
+   "event_time": "2026-12-17T18:35:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "facts": [
+    "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request",
+    "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)",
+    "Added sandbox.network.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeCodeLog/status/2133636408631816447",
+     "official": false,
+     "author": "@ClaudeCodeLog",
+     "check": "ok",
+     "created_at": "2026-12-17T18:52:15Z",
+     "text": "Claude Code CLI 2.1.352 changelog:\n\nNew features:\n• Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request\n• Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcpgithubcreate_pull_request(repo:acme*)\n• Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n• Added tabs to /diff for your session's repositories, such as one added with /add-dir, and /diff support for sessions started in a folder that holds several repositories\n• Added http://sandbox.network.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports\n• Added fast mode (/fast) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused\n• Added OTEL_LOG_TOOL_NAMES to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, skill_activated and plugin_loaded events\n• Added Rust to the /claude-api skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL\n• Added a warning at startup when CLAUDE_CONFIG_DIR starts with ~: it isn't expanded, so each project gets its own config folder\n• Added warnings to /doctor and claude doctor when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files\n\nFixes:\n• Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after /compact (regression in 2.1.349)\n• Fixed git commands asking every time below a home folder that is a git repository: the prompt now names a command that lets you trust that repository and end the questions (regression in 2.1.349)\n• Fixed builtin: not found lines…",
+     "likes": 9,
+     "retweets": 1,
+     "replies": 3,
+     "views": 2514,
+     "reply_to": "@ClaudeCodeLog"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "OpenAI Codex CLI 0.179.0 adds focus shortcut and stricter sandbox retry approvals",
+   "category": "feature_update",
+   "event_time": "2026-12-17T22:51:00Z",
+   "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "facts": [
+    "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft.",
+    "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable.",
+    "Require separate approval when retrying a sandboxed command without sandbox restrictions."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Codex_Changelog/status/2133699684711751878",
+     "official": false,
+     "author": "@Codex_Changelog",
+     "check": "ok",
+     "created_at": "2026-12-17T23:03:41Z",
+     "text": "🚀 Codex CLI 0.179.0 is out!\n\n🙈 Ctrl+X then o: hide sidebars, keep draft\n⌨️ Vim motions in select mode, Enter opens links\n📌 Pinned Cloud tasks in agents overview\n\nChangelog: https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+     "likes": 80,
+     "retweets": 2,
+     "replies": 2,
+     "views": 8664
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Claude Code Projects gain voice calls, higher storage, and improved notifications",
+   "category": "feature_update",
+   "event_time": "2026-12-18T20:34:13Z",
+   "primary_url": null,
+   "facts": [
+    "You can now talk to your projects! Start a call and ask for anything you’d type. Claude does the work while you keep talking and tells you what came back.",
+    "Projects now have 5x the storage on Max, Ultra, Team, and Enterprise, up from 10 GB to 50 GB each.",
+    "Notifications now tell you which thread they’re from and what it’s asking."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeDevs/status/2134024457635373324",
+     "official": true,
+     "author": "@ClaudeDevs",
+     "check": "ok",
+     "created_at": "2026-12-18T20:34:13Z",
+     "text": "We’ve been shipping lots of updates to Claude Code Projects over the past few weeks!\n\nHere are some of our favorites:",
+     "likes": 1769,
+     "retweets": 52,
+     "replies": 96,
+     "views": 120690
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Spotify shares Xirp 101 demo for managing multi-agent coding sessions",
+   "category": "tool_launch",
+   "event_time": "2026-12-18T12:23:31Z",
+   "primary_url": "https://portal.spotify.com/blog/introducing-xirp",
+   "facts": [
+    "Xirp brings your AI coding tools into one workspace that knows your code: shared sessions, institutional memory, and knowledge that builds up over time.",
+    "It's battle-tested at Spotify."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/SpotifyEng/status/2133900967263301836",
+     "official": true,
+     "author": "@SpotifyEng",
+     "check": "ok",
+     "created_at": "2026-12-18T12:23:31Z",
+     "text": "Juggling Claude, Codex, and a dozen agent sessions?\nXirp brings your AI coding tools into one workspace that knows your code: shared sessions, institutional memory, and knowledge that builds up over time. It's battle-tested at Spotify.\n\nWatch Xirp 101 with a live demo 👇\nhttps://hubs.li/Q04JgX7g0",
+     "likes": 87,
+     "retweets": 2,
+     "replies": 12,
+     "views": 11417
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "DecagonAI engineer demonstrates multi-round self-review skill in Claude Code",
+   "category": "case_study",
+   "event_time": "2026-12-18T22:23:22Z",
+   "primary_url": null,
+   "facts": [
+    "If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to have Claude review its own changes and fix what it finds before you take a look.",
+    "Here’s how Amy, an engineer at @DecagonAI, does this with a skill that runs for up to three rounds."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+     "official": true,
+     "author": "@ClaudeDevs",
+     "check": "ok",
+     "created_at": "2026-12-18T22:23:22Z",
+     "text": "If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to have Claude review its own changes and fix what it finds before you take a look.\n\nHere’s how Amy, an engineer at @DecagonAI, does this with a skill that runs for up to three rounds:",
+     "likes": 882,
+     "retweets": 31,
+     "replies": 45,
+     "views": 63961
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

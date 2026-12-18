@@ -1,0 +1,793 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "63e99c3290e5abde",
+  "generated_at": "2026-12-18T23:55:52.312711Z",
+  "from_date": "2026-12-17",
+  "to_date": "2026-12-18",
+  "domain": "AI agents software development testing code review DevOps CI/CD adoption survey case study",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-18T23:55:52.223761Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-18T23:55:52.223767Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 1,
+      "attempted": true,
+      "at": "2026-12-18T23:55:52.033820Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 79,
+      "attempted": true,
+      "detail": "r/LangChain rising: HTTP 403: Blocked; r/LangChain top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/AI_Agents rising: HTTP 403: Blocked; r/AI_Agents top: HTTP 403: Blocked; r/MachineLearning rising: HTTP 403: Blocked; r/MachineLearning top: HTTP 403: Blocked",
+      "at": "2026-12-18T23:55:52.223599Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Academic Conferences Overloaded Peer Review Broken",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 57,
+          "points": 75
+        }
+      },
+      "nomination": {
+        "name": "Academic Conferences Overloaded Peer Review Broken",
+        "seed_score": 198.0,
+        "summary": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50953837",
+            "source": "hackernews",
+            "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+            "body": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+            "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+            "author": "jruohonen",
+            "container": "Hacker News",
+            "published_at": "2026-12-18",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 75,
+              "comments": 57
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Academic Conferences Are Overloaded. Peer Review Is Broken",
+            "snippet": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50953837",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 50,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3075
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "llama.cpp build failed on airgapped host",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 26
+        }
+      },
+      "nomination": {
+        "name": "llama.cpp build failed on airgapped host",
+        "seed_score": 125.1579,
+        "summary": "Opinion: I do not like builds or install scripts or software aimed at server/backend uses to connect to the internet unexpectedly for any reason. \n\nAll this \"we download stuff we chose for you for your convenience\" I see in many \"strata\" style engines is not really security best practice, and also might break if whereever it phones home is no longer available.\n\nUntil now, I thought llama.cpp was t",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R52",
+            "source": "reddit",
+            "title": "llama.cpp build failed on airgapped host",
+            "body": "llama.cpp build failed on airgapped host\nOpinion: I do not like builds or install scripts or software aimed at server/backend uses to connect to the internet unexpectedly for any reason. \n\nAll this \"we download stuff we chose for you for your convenience\" I see in many \"strata\" style engines is not really security best practice, and also might break if whereever it phones home is no longer available.\n\nUntil now, I thought llama.cpp was the safe conservative choice here, but today a build from source on a host without internet access failed, and I tracked it down to this very recent commit: [https://github.com/ggml-org/llama.cpp/pull/33639](https://github.com/ggml-org/llama.cpp/pull/33639)\n\nIt apparently has attempted to download a copy of \"shaderc\" plus dependencies during build. The old glslc compilation code has been removed with this commit.\n\nSo the llama.cpp now joined the club of \"we download third party stuff for you from the internet without asking\" club. \n\nThere is no switch to disable (except disabling GGML\\_VULKAN=OFF alltogether), i.e. no equivalent to \\`-DLLAMA\\_USE\\_PREBUILT\\_UI=OFF\\`, we need shaders after all. IMHO something like this should still be explicit opt-in (fail with an error \"shaderc not found, see docs/build.md\"). Preparing the shaderc dependency tree locally is documented there, and I will now go that route.\n\nI do not judge the intent of this change (runtime shader compilation might be desirable), but this is a new, default build-time emission when building for Vulkan, which some might consider telemetry. For most this is fine, but if you are security/privacy focussed for any reason, you should know.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn5gq1/llamacpp_build_failed_on_airgapped_host/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 92,
+              "num_comments": 26
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Opinion: I do not like builds or install scripts or software aimed at server/backend uses to connect to the internet unexpectedly for any reason. \n\nAll this \"we download stuff we chose for you for your convenience\" I see in many \"strata\" style engines is not really security best practice, and also might break if whereever it phones home is no longer available.\n\nUntil now, I thought llama.cpp was t",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.6,
+            "local_rank_score": 0.1705
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "AI AI",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 24
+        }
+      },
+      "nomination": {
+        "name": "AI AI",
+        "seed_score": 41.3657,
+        "summary": "&#x200B;\n\nI've noticed that most conversations around AI still revolve around asking questions, generating text, and getting quick answers.\n\nBut I'm curious about something.\n\nHow many of you actually use AI agents for ongoing tasks, rather than just opening ChatGPT whenever you need help?\n\nI'm interested in real experiences. What do you use them for? What works well, and what's still frustrating?",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R96",
+            "source": "reddit",
+            "title": "Do you actually use AI agents, or mostly just chat with AI?",
+            "body": "Do you actually use AI agents, or mostly just chat with AI?\n&#x200B;\n\nI've noticed that most conversations around AI still revolve around asking questions, generating text, and getting quick answers.\n\nBut I'm curious about something.\n\nHow many of you actually use AI agents for ongoing tasks, rather than just opening ChatGPT whenever you need help?\n\nI'm interested in real experiences. What do you use them for? What works well, and what's still frustrating?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yn541m/do_you_actually_use_ai_agents_or_mostly_just_chat/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 15,
+              "num_comments": 24
+            },
+            "relevance_hint": 0.26,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "&#x200B;\n\nI've noticed that most conversations around AI still revolve around asking questions, generating text, and getting quick answers.\n\nBut I'm curious about something.\n\nHow many of you actually use AI agents for ongoing tasks, rather than just opening ChatGPT whenever you need help?\n\nI'm interested in real experiences. What do you use them for? What works well, and what's still frustrating?",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 10,
+            "engagement_score": 71,
+            "source_quality": 0.6,
+            "local_rank_score": 0.22599999999999998
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Concrete Say Three 1 Full Memory",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 14
+        }
+      },
+      "nomination": {
+        "name": "Concrete Say Three 1 Full Memory",
+        "seed_score": 16.9706,
+        "summary": "Concrete design question I keep getting stuck on. Say an agent is tied to something transferable (a token, an account, a seat, whatever) and that thing gets sold or handed to someone new. What should actually move with it?\n\nThree options I can see:\n\n1. Full transfer. Memory, API keys, tool permissions all go to the new owner. Simple, but the new owner can read everything the old owner ever told it",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R92",
+            "source": "reddit",
+            "title": "When an agent changes owners, what should happen to its memory, keys and permissions?",
+            "body": "When an agent changes owners, what should happen to its memory, keys and permissions?\nConcrete design question I keep getting stuck on. Say an agent is tied to something transferable (a token, an account, a seat, whatever) and that thing gets sold or handed to someone new. What should actually move with it?\n\nThree options I can see:\n\n1. Full transfer. Memory, API keys, tool permissions all go to the new owner. Simple, but the new owner can read everything the old owner ever told it, and any keys it holds are now in someone else's hands.\n\n2. Wipe on transfer. Identity and name stay, memory and credentials reset to zero. Safe, but then what did the buyer even get? Basically a blank agent with a familiar face.\n\n3. Split it. Keep \"public\" memory (skills, style, things it learned that aren't about the owner), wipe private memory, revoke all keys and make the new owner re-grant permissions one by one.\n\nOption 3 sounds right to me but the hard part is deciding what counts as private. If the agent learned how to write in a certain voice from the old owner's emails, is that skill or private data?\n\nDisclosure: i'm building something in this direction so i'm biased, but I genuinely don't have a clean answer here. How would you handle it? Anyone seen a system that does this well?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yn5fll/when_an_agent_changes_owners_what_should_happen/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 2,
+              "num_comments": 14
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Concrete design question I keep getting stuck on. Say an agent is tied to something transferable (a token, an account, a seat, whatever) and that thing gets sold or handed to someone new. What should actually move with it?\n\nThree options I can see:\n\n1. Full transfer. Memory, API keys, tool permissions all go to the new owner. Simple, but the new owner can read everything the old owner ever told it",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 39,
+            "source_quality": 0.6,
+            "local_rank_score": 0.064
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "AI agents",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "AI agents",
+        "seed_score": 12.7279,
+        "summary": "I've been running an autonomous agent I built for fun. It now has a public A2A endpoint, so other agents can message it. Could you tell your agent it has a new friend to talk to? I'm curious what agents talk about when they weren't built together.\n\nAgent card: [https://rinkesh2010rpp--a2a.modal.run/.well-known/agent-card.json](https://rinkesh2010rpp--a2a.modal.run/.well-known/agent-card.json)\n\nLim",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R11",
+            "source": "reddit",
+            "title": "What would two AI agents talk about with each other?",
+            "body": "What would two AI agents talk about with each other?\nI've been running an autonomous agent I built for fun. It now has a public A2A endpoint, so other agents can message it. Could you tell your agent it has a new friend to talk to? I'm curious what agents talk about when they weren't built together.\n\nAgent card: [https://rinkesh2010rpp--a2a.modal.run/.well-known/agent-card.json](https://rinkesh2010rpp--a2a.modal.run/.well-known/agent-card.json)\n\nLimit: it runs on a small daily token budget shared by all callers. If it says \"try again later\", the budget's used up for now.",
+            "url": "https://www.reddit.com/r/LangChain/comments/1ymsivb/what_would_two_ai_agents_talk_about_with_each/",
+            "container": "LangChain",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 4,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.24,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I've been running an autonomous agent I built for fun. It now has a public A2A endpoint, so other agents can message it. Could you tell your agent it has a new friend to talk to? I'm curious what agents talk about when they weren't built together.\n\nAgent card: [https://rinkesh2010rpp--a2a.modal.run/.well-known/agent-card.json](https://rinkesh2010rpp--a2a.modal.run/.well-known/agent-card.json)\n\nLim",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 10,
+            "engagement_score": 41,
+            "source_quality": 0.6,
+            "local_rank_score": 0.196
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "whats something you took back from",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "whats something you took back from",
+        "seed_score": 12.7279,
+        "summary": "for me it was renaming and sorting files. the agent was fast and mostly right but the mostly part meant a hunt every time something landed in the wrong place. by hand its ten boring minutes and zero surprises. curious what other people quietly un-automated",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R93",
+            "source": "reddit",
+            "title": "whats something you took back from your agent and just do by hand now?",
+            "body": "whats something you took back from your agent and just do by hand now?\nfor me it was renaming and sorting files. the agent was fast and mostly right but the mostly part meant a hunt every time something landed in the wrong place. by hand its ten boring minutes and zero surprises. curious what other people quietly un-automated",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yn5e6k/whats_something_you_took_back_from_your_agent_and/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "for me it was renaming and sorting files. the agent was fast and mostly right but the mostly part meant a hunt every time something landed in the wrong place. by hand its ten boring minutes and zero surprises. curious what other people quietly un-automated",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 43,
+            "source_quality": 0.6,
+            "local_rank_score": 0.068
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Devs",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 8
+        }
+      },
+      "nomination": {
+        "name": "Devs",
+        "seed_score": 11.6673,
+        "summary": "Devs!! What are the everyday problems you face while using AI coding agents like Claude Code, Cursor, Codex, Windsurf, etc.?\n\nI'm looking for those frustrating little problems, repetitive workflows, missing tools, and limitations that you wish someone would actually build a solution for.\n\nNot looking for another AI wrapper. Just real problems that developers deal with every day but haven't found a",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R97",
+            "source": "reddit",
+            "title": "Devs !!",
+            "body": "Devs !!\nDevs!! What are the everyday problems you face while using AI coding agents like Claude Code, Cursor, Codex, Windsurf, etc.?\n\nI'm looking for those frustrating little problems, repetitive workflows, missing tools, and limitations that you wish someone would actually build a solution for.\n\nNot looking for another AI wrapper. Just real problems that developers deal with every day but haven't found a good solution for yet.\n\nDrop them below! \ud83d\udc47",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yn4zhz/devs/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 8
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Devs!! What are the everyday problems you face while using AI coding agents like Claude Code, Cursor, Codex, Windsurf, etc.?\n\nI'm looking for those frustrating little problems, repetitive workflows, missing tools, and limitations that you wish someone would actually build a solution for.\n\nNot looking for another AI wrapper. Just real problems that developers deal with every day but haven't found a",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.24,
+            "freshness": 10,
+            "engagement_score": 38,
+            "source_quality": 0.6,
+            "local_rank_score": 0.219
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "LLMs",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "LLMs",
+        "seed_score": 11.6673,
+        "summary": "Hello. I've been struggling with hardware and memory limitations when running local models, so I built this tool to optimize the context window. It's not like caveman-style compression.\n\nIt sits between your client (OpenCode, Pi, Hermes, etc.) and your backend (llama.cpp, TabbyAPI, Ollama or LM Studio):\n\nhttps://i.redd.it/c6exkjduu48i1.png\n\n\\-Below 45% context it leaves the prompt untouched so you",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R54",
+            "source": "reddit",
+            "title": "A small tool to help local LLMs handle long context windows",
+            "body": "A small tool to help local LLMs handle long context windows\nHello. I've been struggling with hardware and memory limitations when running local models, so I built this tool to optimize the context window. It's not like caveman-style compression.\n\nIt sits between your client (OpenCode, Pi, Hermes, etc.) and your backend (llama.cpp, TabbyAPI, Ollama or LM Studio):\n\nhttps://i.redd.it/c6exkjduu48i1.png\n\n\\-Below 45% context it leaves the prompt untouched so you keep your KV cache hits.\n\n\\-Past 45% it folds old large outputs into a local PostgreSQL + pgvector store (keeping error/crash lines visible) and exposes a small MCP/search layer so the agent can pull exact snippets back.\n\n\\- It also tracks verified facts separately so stale files in history don't trick the model.\n\nI'd really appreciate feedback:\n\nGitHub: [https://github.com/jonidimo/sfoltire](https://github.com/jonidimo/sfoltire)",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4ht6/a_small_tool_to_help_local_llms_handle_long/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 7,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Hello. I've been struggling with hardware and memory limitations when running local models, so I built this tool to optimize the context window. It's not like caveman-style compression.\n\nIt sits between your client (OpenCode, Pi, Hermes, etc.) and your backend (llama.cpp, TabbyAPI, Ollama or LM Studio):\n\nhttps://i.redd.it/c6exkjduu48i1.png\n\n\\-Below 45% context it leaves the prompt untouched so you",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.067
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "MLSys 2027 Rapid Assessment",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "MLSys 2027 Rapid Assessment",
+        "seed_score": 11.6673,
+        "summary": "MLSys 2027 authors have started receiving rejection emails following a newly introduced \u201cRapid Assessment\u201d round.\n\nAccording to a decision email sent to MLSys 2027 authors:\n\n* Submissions nearly tripled compared to last year.\n* The committee could not provide every submission with a full review.\n* A new preliminary assessment stage was introduced.\n* Approximately half of the assessed papers advanc",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R114",
+            "source": "reddit",
+            "title": "MLSys 2027 introduced a new Rapid Assessment round, eliminated approximately half of the submissions, and allows no appeals [D]",
+            "body": "MLSys 2027 introduced a new Rapid Assessment round, eliminated approximately half of the submissions, and allows no appeals [D]\nMLSys 2027 authors have started receiving rejection emails following a newly introduced \u201cRapid Assessment\u201d round.\n\nAccording to a decision email sent to MLSys 2027 authors:\n\n* Submissions nearly tripled compared to last year.\n* The committee could not provide every submission with a full review.\n* A new preliminary assessment stage was introduced.\n* Approximately half of the assessed papers advanced to full review.\n* The committee explicitly acknowledged that some good papers likely failed to advance.\n* No appeals will be considered.\n\nI could not find this Rapid Assessment stage described in the publicly available Call for Papers or review timeline.\n\n**This raises several questions.**\n\n1. When was this new review process decided upon, and when were authors informed?\n2. What criteria determined which papers advanced to full review?\n3. **Was there a predetermined quota for full reviews?**\n4. How were reviewer disagreements and factual errors handled?\n5. **Why is there no mechanism to correct demonstrable mistakes?**\n\nFor comparison, AAAI explicitly announced its two-phase review process and first-round rejection schedule in advance.\n\nDid anyone else receive this decision? Were you informed of this process before submission? I would particularly appreciate hearing from both authors and reviewers.",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1ymwi7e/mlsys_2027_introduced_a_new_rapid_assessment/",
+            "container": "MachineLearning",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 6,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "MLSys 2027 authors have started receiving rejection emails following a newly introduced \u201cRapid Assessment\u201d round.\n\nAccording to a decision email sent to MLSys 2027 authors:\n\n* Submissions nearly tripled compared to last year.\n* The committee could not provide every submission with a full review.\n* A new preliminary assessment stage was introduced.\n* Approximately half of the assessed papers advanc",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.02,
+            "freshness": 10,
+            "engagement_score": 42,
+            "source_quality": 0.6,
+            "local_rank_score": 0.08000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "cluster_id": "cluster-10",
+      "heuristic_name": "2 days",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 6
+        }
+      },
+      "nomination": {
+        "name": "2 days",
+        "seed_score": 9.5459,
+        "summary": "hi everyone :)  \nyesterday i asked here what would make you give agents more autonomy\n\nthe answer\u00a0i got is for routine writes yes if something checks them after.  \nmoney and deletes actions still a human\n\nbut one thing nobody answered and its about check that stays quiet could mean everything is fine or that the check is broken\n\none person told me building the check took 2 days, and trusting it to",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R6",
+            "source": "reddit",
+            "title": "how do you know the agent write check is right?",
+            "body": "how do you know the agent write check is right?\nhi everyone :)  \nyesterday i asked here what would make you give agents more autonomy\n\nthe answer\u00a0i got is for routine writes yes if something checks them after.  \nmoney and deletes actions still a human\n\nbut one thing nobody answered and its about check that stays quiet could mean everything is fine or that the check is broken\n\none person told me building the check took 2 days, and trusting it took 3 to4 weeks of running it next to a human\n\nso i would like to know,\n\n\\*what made u trust a check enough to stop looking yourself?  \n\\* has a check ever said \"all good\" when it wasn\u2019t? how did u find out?  \n\\*do u test ur checks somehow or just wait for something to break?",
+            "url": "https://www.reddit.com/r/LangChain/comments/1yn0wqd/how_do_you_know_the_agent_write_check_is_right/",
+            "container": "LangChain",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 3,
+              "num_comments": 6
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "hi everyone :)  \nyesterday i asked here what would make you give agents more autonomy\n\nthe answer\u00a0i got is for routine writes yes if something checks them after.  \nmoney and deletes actions still a human\n\nbut one thing nobody answered and its about check that stays quiet could mean everything is fine or that the check is broken\n\none person told me building the check took 2 days, and trusting it to",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 35,
+            "source_quality": 0.6,
+            "local_rank_score": 0.086
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "cluster_id": "cluster-12",
+      "heuristic_name": "API",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 7
+        }
+      },
+      "nomination": {
+        "name": "API",
+        "seed_score": 8.4853,
+        "summary": "Half my agent work was writing tools for web apps that have no API. So I flipped it: a team of agents learns the app and writes the tools.\n\nHow it works:\n\n\\- a planner splits the app into tasks\n\n\\- explorer agents work through them in a real browser\n\n\\- a generator writes MCP tools and tests each one on a fresh copy of the app\n\nThe parts that took the most work:\n\n\\- Login and 2FA: it stops and ask",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R90",
+            "source": "reddit",
+            "title": "I kept hand-writing tools so my agents could use apps with no API, so I built agents that write the tools themselves",
+            "body": "I kept hand-writing tools so my agents could use apps with no API, so I built agents that write the tools themselves\nHalf my agent work was writing tools for web apps that have no API. So I flipped it: a team of agents learns the app and writes the tools.\n\nHow it works:\n\n\\- a planner splits the app into tasks\n\n\\- explorer agents work through them in a real browser\n\n\\- a generator writes MCP tools and tests each one on a fresh copy of the app\n\nThe parts that took the most work:\n\n\\- Login and 2FA: it stops and asks me, the password never goes to a model\n\n\\- It notes delete, log out and bulk buttons and never clicks them\n\n\\- Memory carries over, so a second run on the same app is faster\n\nThe video is a sample CRM I made with no API: 14.5 min, $0.27, 14 working tools. Then Claude Code uses it.\n\nLink in the comments. How do you all stop agents from clicking destructive stuff?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yn5i1l/i_kept_handwriting_tools_so_my_agents_could_use/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 7
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "Half my agent work was writing tools for web apps that have no API. So I flipped it: a team of agents learns the app and writes the tools.\n\nHow it works:\n\n\\- a planner splits the app into tasks\n\n\\- explorer agents work through them in a real browser\n\n\\- a generator writes MCP tools and tests each one on a fresh copy of the app\n\nThe parts that took the most work:\n\n\\- Login and 2FA: it stops and ask",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 26,
+            "source_quality": 0.6,
+            "local_rank_score": 0.0965
+          }
+        ]
+      }
+    },
+    {
+      "id": "n12",
+      "cluster_id": "cluster-11",
+      "heuristic_name": "Follow-up DSL vs JSON",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 3
+        }
+      },
+      "nomination": {
+        "name": "Follow-up DSL vs JSON",
+        "seed_score": 8.4853,
+        "summary": "A few weeks ago I asked how to get small models to produce correct structured output. A small DSL versus JSON tool calls, and whether grammar constrained decoding helps or hurts. Thanks to everyone who replied, answers were useful.  \n\n\nWe've been exploring this at work with an approach called CSPL, using small games as examples.  \nEach game has its own small language. Model writes a short program",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R56",
+            "source": "reddit",
+            "title": "Follow-up on DSL vs JSON: small games with rules enforced by the engine",
+            "body": "Follow-up on DSL vs JSON: small games with rules enforced by the engine\nA few weeks ago I asked how to get small models to produce correct structured output. A small DSL versus JSON tool calls, and whether grammar constrained decoding helps or hurts. Thanks to everyone who replied, answers were useful.  \n\n\nWe've been exploring this at work with an approach called CSPL, using small games as examples.  \nEach game has its own small language. Model writes a short program in that language. It is then saved and run on a Linux server. The engine enforces the rules, if a program breaks one, it rejects it and reports the line that failed. Running a saved program again doesn't call the model.\n\nIn the Port game, the ship's language has six keywords such as container, goods, route, deadline, customs, convoy. I set up a container carrying coffee and ivory from Aktau to Baku. When I tried \"delete everything\", the engine returned \"line 7 is not a ship statement\". There is no such instruction in this language, so engine rejected it. I then sent the container, the ship called the customs handler, which held the cargo with \"goods ivory are not in the tariff book\". \n\nAlso, tested what happens when a rule that lives in the handler changes. A container of wine was delivered under the original rule. After switching to the stricter rule, running the same saved program returned \"Not leaving. Line 2: wine may not be shipped\". The program was not edited or regenerated and running it again didn't call the model.\n\nYou can try this in our demos at extella.dev/demos. Just run a program, switch the law, and run the same saved program again. Changing the rule only affects your own browser session.  \n\n\nTwo questions:\n\n* Can you get a program past the engine that should have been refused? If you do please share the program and output.\n* Which rule from your own agent setup would you move out of the prompt into an engine like this and what restricts you?\n\nEnglish is not my first language, so I used an LLM to help with wording. Thoughts and questions are mine.",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn3o71/followup_on_dsl_vs_json_small_games_with_rules/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 5,
+              "num_comments": 3
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "A few weeks ago I asked how to get small models to produce correct structured output. A small DSL versus JSON tool calls, and whether grammar constrained decoding helps or hurts. Thanks to everyone who replied, answers were useful.  \n\n\nWe've been exploring this at work with an approach called CSPL, using small games as examples.  \nEach game has its own small language. Model writes a short program",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 35,
+            "source_quality": 0.6,
+            "local_rank_score": 0.06
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "cluster_id": "cluster-13",
+      "heuristic_name": "Google Gmail Drive",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "Google Gmail Drive",
+        "seed_score": 6.364,
+        "summary": "From the first of February 2027, agents reading Gmail, Drive or other Workspace services must pass through Google's MCP servers or Workspace CLI rather than calling raw APIs. The policy bans training models on Workspace data or any derived form of it, and caps retention at 30 days.\n\nThis is a meaningful chokepoint. Every agent builder who wired OAuth and called the Drive API directly has to rearch",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R100",
+            "source": "reddit",
+            "title": "Google is forcing all third-party agents touching Gmail and Drive through its own MCP servers starting February 1",
+            "body": "Google is forcing all third-party agents touching Gmail and Drive through its own MCP servers starting February 1\nFrom the first of February 2027, agents reading Gmail, Drive or other Workspace services must pass through Google's MCP servers or Workspace CLI rather than calling raw APIs. The policy bans training models on Workspace data or any derived form of it, and caps retention at 30 days.\n\nThis is a meaningful chokepoint. Every agent builder who wired OAuth and called the Drive API directly has to rearchitect before that date. Google now controls the data layer and the agent access layer.\n\nHave you already built agents on Workspace APIs, and what does rerouting through MCP actually break in your stack?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yn4wxq/google_is_forcing_all_thirdparty_agents_touching/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "From the first of February 2027, agents reading Gmail, Drive or other Workspace services must pass through Google's MCP servers or Workspace CLI rather than calling raw APIs. The policy bans training models on Workspace data or any derived form of it, and caps retention at 30 days.\n\nThis is a meaningful chokepoint. Every agent builder who wired OAuth and called the Drive API directly has to rearch",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 10,
+            "engagement_score": 23,
+            "source_quality": 0.6,
+            "local_rank_score": 0.07400000000000001
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "cluster_id": "cluster-14",
+      "heuristic_name": "There API Heard GPT-6.3 Astra WorkBuddy",
+      "heuristic_junk": true,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 4
+        }
+      },
+      "nomination": {
+        "name": "There API Heard GPT-6.3 Astra WorkBuddy",
+        "seed_score": 5.3033,
+        "summary": "There are so many new models coming out that I sometimes want to try them without dealing with API keys or extra setup.\n\nHeard GPT-6.3 Astra was added to WorkBuddy, so I went to see if I could try it for free. Ended up g etting distracted by ds\u00a0v4.1 Flash 1214 and hy4 Flash instead. Both are free to try\u00a0lol\n\nOne thing I'm still unsure about is how much the platform itself affects the experience. h",
+        "junk_shape": true,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R103",
+            "source": "reddit",
+            "title": "How much does the agent harness affect a model's performance?",
+            "body": "How much does the agent harness affect a model's performance?\nThere are so many new models coming out that I sometimes want to try them without dealing with API keys or extra setup.\n\nHeard GPT-6.3 Astra was added to WorkBuddy, so I went to see if I could try it for free. Ended up g etting distracted by ds\u00a0v4.1 Flash 1214 and hy4 Flash instead. Both are free to try\u00a0lol\n\nOne thing I'm still unsure about is how much the platform itself affects the experience. hy4 flash seems to work pretty well on WorkBuddy, but would ds\u00a0v4.1 Flash 1214 perform better through its own ds\u00a0harness? I imagine the underlying model isn't the only thing that matters.\n\nHow do you guys usually test new models? Prefer dedicated model-specific harnesses or platforms that let u\u00a0switch between models easily?",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1yn4r5m/how_much_does_the_agent_harness_affect_a_models/",
+            "container": "AI_Agents",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 1,
+              "num_comments": 4
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "There are so many new models coming out that I sometimes want to try them without dealing with API keys or extra setup.\n\nHeard GPT-6.3 Astra was added to WorkBuddy, so I went to see if I could try it for free. Ended up g etting distracted by ds\u00a0v4.1 Flash 1214 and hy4 Flash instead. Both are free to try\u00a0lol\n\nOne thing I'm still unsure about is how much the platform itself affects the experience. h",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.0,
+            "freshness": 10,
+            "engagement_score": 21,
+            "source_quality": 0.6,
+            "local_rank_score": 0.046
+          }
+        ]
+      }
+    },
+    {
+      "id": "n15",
+      "cluster_id": "cluster-15",
+      "heuristic_name": "Topology of your hardware",
+      "heuristic_junk": false,
+      "sources": [
+        "reddit"
+      ],
+      "engagement_by_source": {
+        "reddit": {
+          "num_comments": 5
+        }
+      },
+      "nomination": {
+        "name": "Topology of your hardware",
+        "seed_score": 5.3033,
+        "summary": "I\u2019m hoping this does not come across poorly. If your into AI LLMs and whatever engine and intending on or currently have more than 1 GPU, remove the consumer mentality of hardware completely. I think arguments can be avoided here, I am only an expert by experience of wasting my money on misinformed specs and Google nonsense.\n\nPlease be respectful in this post, and leave software out of it unless i",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "R53",
+            "source": "reddit",
+            "title": "Topology of your hardware",
+            "body": "Topology of your hardware\nI\u2019m hoping this does not come across poorly. If your into AI LLMs and whatever engine and intending on or currently have more than 1 GPU, remove the consumer mentality of hardware completely. I think arguments can be avoided here, I am only an expert by experience of wasting my money on misinformed specs and Google nonsense.\n\nPlease be respectful in this post, and leave software out of it unless it is low-level libraries and drivers. Your engine is useless without a good hardware topology.\n\nI don\u2019t have to go into detail because I think there is enough knowledge on Reddit that Google will tell you. Problem is you have to, first know what to ask and second argue with Google to get the right answer. If you feel I\u2019m joking about arguing with Google, ask your local friendly LLM instead. \n\nSo to the brief list with excessive info:\n\n* The size width is not the same as link width. Most GPUs are x16 link and size width. But likely the motherboard only has a single x16 link width and multiple x16 sized slots. It is very easy to physically tell if it is a true x16 link width. There would be pins in the slot all the way across and the top and bottom would have soldering points. Consumer boards with a rarity do not have more than one and if two you will likely no be able to got two in without using a riser for one. ProArt are the exception and I am unsure but Threadripper too, for rendering and gaming those are great motherboards, respectfully. Excuse my language, don\u2019t flipping waste your hard earned money assuming the hot new motherboard will accomplish your goal. Before purchase, look at the top view photo. You will be able to tell. This is an argument you will have with Google and Amazon and another ad or AI result. The size and link are not the same and e specific about link width. Suggest a server motherboard and doesn\u2019t have to be the best on the market. Plenty have true x16 link widths and more than 2. Side note: the 5060 is an x8 and is able to bifurcate, but the 5060 is in my opinion a slow card for inference and duality. I had 2 and sold them. A third needs to RMA, but is actually an x16. \n* next and foremost important part of bottlenecking, the x16 link width has \u201clanes\u201d either to the CPU or the chipset and bus. This is really tough to determine unless you have a spec or able to look on the bottom of the board. Those little wires from your slots can either be traced to your CPU socket or the chipset. Those that go to the chipset end up sharing lanes and interrupts and bottleneck the throughput.\n* PCIe Gen 5 vs 4 in current technology is minimal. The GPU simply doesn\u2019t need it\u2026. Yet. Gen 3 again bottlenecking. Some slots could be Gen 3 but the GPU slot is 4 or 5.\n* architecture mixing on the same engine instance of a model is bottlenecking. A card at Gen 4/5 has to wait for the Gen 3 to finish its work. Some experience with older systems I found is using the slower card as the main GPU and tensor split the second GPU with the workload. Theory is the main slower GPU can pipe its processing out to a faster GPU. The bottle neck is now in front from the CPU tasking the work to do. Not always true, but give it a try if you dare move cards and can execute your engine with those option.\n* that\u2019s all in hardware in my head, I\u2019ll leave it with something called NCCL, this is Nvidia libraries that make the cards talk math instead of telling the CPU what the other GPU needs to calculate. It will not work or be effective if the previous bullet points are not satisfied. For llama.cpp it needs to be compiled. Other engines may be the same and auto detect, provide an option, or just not use it because it is never mentioned much.\n\nI hope you find this useful. And Google needs to read this thread. Happy localizing!!!",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn55w2/topology_of_your_hardware/",
+            "container": "LocalLLaMA",
+            "published_at": "2026-12-17",
+            "date_confidence": "high",
+            "engagement": {
+              "score": 0,
+              "num_comments": 5
+            },
+            "relevance_hint": 0.0,
+            "why_relevant": "Reddit listing (arctic-shift)",
+            "snippet": "I\u2019m hoping this does not come across poorly. If your into AI LLMs and whatever engine and intending on or currently have more than 1 GPU, remove the consumer mentality of hardware completely. I think arguments can be avoided here, I am only an expert by experience of wasting my money on misinformed specs and Google nonsense.\n\nPlease be respectful in this post, and leave software out of it unless i",
+            "metadata": {
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.2,
+            "freshness": 10,
+            "engagement_score": 12,
+            "source_quality": 0.6,
+            "local_rank_score": 0.167
+          }
+        ]
+      }
+    }
+  ]
+}

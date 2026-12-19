@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-20",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-20.json",
+ "fetched_at": "2026-12-19T23:55:43+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 9,
+  "ok": 9,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Anthropic expands safeguards, blocks LLM pretraining research in next Claude Opus",
+   "category": "discussion",
+   "event_time": "2026-12-19T02:49:29Z",
+   "primary_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "facts": [
+    "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+    "Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.",
+    "We aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs aren’t targeted."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+     "official": true,
+     "author": "@Sam_McCandlish",
+     "check": "ok",
+     "created_at": "2026-12-19T02:49:29Z",
+     "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks,…",
+     "likes": 8825,
+     "retweets": 1385,
+     "replies": 7724,
+     "views": 11645453
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Claude Code v2.1.353 makes Skills from MCP servers generally available",
+   "category": "feature_update",
+   "event_time": "2026-12-18T20:34:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "facts": [
+    "Skills from MCP servers are now generally available",
+    "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+    "Added ctrl+x d to deny a blocked site or command and go on to the next prompt"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OfekSha/status/2134404976432541868",
+     "official": false,
+     "author": "@OfekSha",
+     "check": "ok",
+     "created_at": "2026-12-19T21:46:16Z",
+     "text": "claude code v2.1.353 just rolled out mcp skills to everyone, loading task instructions on demand instead of stuffing one giant prompt. before you connect a new mcp server, list its write tools, require human confirmation on destructive calls, and run it in a sandbox.",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 19
+    },
+    {
+     "url": "https://x.com/TSerbaneci/status/2134408447680545108",
+     "official": false,
+     "author": "@TSerbaneci",
+     "check": "ok",
+     "created_at": "2026-12-19T22:00:03Z",
+     "text": "I gave a Claude Code agent a 5-second wait and then a read of a deploy status file, in the same reply. On 2.1.352 the read didn't wait. It came back with deploy: running, though the deploy finished about 2 seconds into the wait.\n\n2.1.353, released Dec 18, fixes it: tool calls placed after a short sleep, or after Playwright's browser_wait_for, used to run before the wait ended. Same test on 2.1.353: the read returned deploy: finished.\n\nIf your agents poll with sleep and then read a file or a page, check claude --version before you trust what they report.",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 22
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Google open-sources SpannerCG code graph to cut AI coding agent token use by up to 50%",
+   "category": "tool_launch",
+   "event_time": "2026-12-19T00:00:00Z",
+   "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "facts": [
+    "SpannerCG allows AI coding agents to use up to 50% fewer tokens and make up to 65% fewer tool calls.",
+    "It connects natively via Model Context Protocol (MCP) to tools like Claude Code, Google Antigravity, and OpenAI Codex.",
+    "Source files stay entirely in your environment while storing graph metadata in your private Spanner instance."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/slowhand4040/status/2134410476096504194",
+     "official": false,
+     "author": "@slowhand4040",
+     "check": "ok",
+     "created_at": "2026-12-19T22:08:07Z",
+     "text": "AIコーディング効率化まとめ 12.20｜MUEN\n\n📚 今日のポイント\n1. Claude Code v2.1.353でMCPのSkillsがGA\n2. GoogleのSpannerCGでトークン最大50%削減\n3. Intel Mac向けCodex公式支援が27年1月終了\n\n続きはNoteで\nhttps://note.com/muen_project/n/n3957fd31b450?sub_rt=share_pb",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 71
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "GitHub answers questions on Copilot Fusion model selection and other Copilot Day features",
+   "category": "feature_update",
+   "event_time": "2026-12-19T18:02:00Z",
+   "primary_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "facts": [
+    "GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose.",
+    "We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion: 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.",
+    "Computer use in cloud sessions lets GitHub Copilot run and test apps in its cloud sandbox, then share screenshots and videos for you to review."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/github/status/2134348540155514954",
+     "official": true,
+     "author": "@github",
+     "check": "ok",
+     "created_at": "2026-12-19T18:02:00Z",
+     "text": "ICYMI: We answered your questions from Copilot Day 🚀\n\nHere's how Copilot Fusion picks models, how to fine-tune code reviews and build automations, and how to keep AI costs predictable 👇\nhttps://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/?utm_source=answering-questions-day-x&utm_medium=social&utm_campaign=github-copilot-day-during-post-event-dec-2026",
+     "likes": 75,
+     "retweets": 6,
+     "replies": 19,
+     "views": 19925
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Developers release MITNC license barring Anthropic from using their code in response to research blocks",
+   "category": "discussion",
+   "event_time": "2026-12-19T13:24:00Z",
+   "primary_url": "https://github.com/the-shop/mitnc",
+   "facts": [
+    "MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC.",
+    "The license is source-available, not OSI Open Source, because the Open Source Definition forbids restrictions targeting specific persons or organizations.",
+    "It is a response to Anthropic announcing that starting with its next Opus model it will block public users from conducting LLM pretraining research while keeping its own internal research models uncapped."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Ldataengineer/status/2134413405364896201",
+     "official": false,
+     "author": "@Ldataengineer",
+     "check": "ok",
+     "created_at": "2026-12-19T22:19:45Z",
+     "text": "Ouch! Anthropic Just Got a Taste of Its Own Medicine.Everyone Is Welcome Except Anthropic.\n\nYesterday, Anthropic announced that its upcoming Opus model would restrict assistance with certain areas of AI research, including:\n\n→ Pretraining data\n→ Tokenizers\n→ Model architectures\n→ Optimizers\n→ Model scaling\n\nEven research involving small language models would be affected.\n\nInterestingly, Anthropic's own internal research models won't face the same restrictions.\n\nNow, a developer has responded with something rather unusual.\n\n**MITNC — MIT + No Claude.**\n\nImagine you develop a new algorithm that dramatically reduces the cost of training an AI model.\n\nYou publish it on GitHub under MITNC.\n\nIndependent developers, universities, OpenAI, Google and DeepSeek can use, modify and commercialise your work.\n\nAnthropic cannot, under the terms of the licence.\n\nInterestingly, independent developers can still use Claude Code to work on MITNC-licensed projects.\n\nThe licence is source-available rather than officially open-source, and its legal enforceability remains untested.\n\nBut the message behind it is quite powerful.\n\nIf AI companies can decide what developers are allowed to do with their models, why shouldn't developers decide what AI companies are allowed to do with their code?\n\nUntil now, restrictions have largely flowed in one direction.\n\nPerhaps that's beginning to change.\n\nLinks in replies",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 73
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "MIT professor Max Tegmark reports more progress with Claude Code in one weekend than in five years of physics research",
+   "category": "case_study",
+   "event_time": "2026-12-19T19:26:35Z",
+   "primary_url": null,
+   "facts": [
+    "I spent this weekend working with Claude Code and going back and tackling some physics problems that I've obsessed about. I made more progress over this weekend than I have in the past 5 years."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/rohanpaul_ai/status/2134369824822456673",
+     "official": false,
+     "author": "@rohanpaul_ai",
+     "check": "ok",
+     "created_at": "2026-12-19T19:26:35Z",
+     "text": "Max Tegmark, MIT professor: 1 weekend with Claude Code beat 5 years of Tegmark's physics research\n\n\"I was just telling my wife, actually, I spent this weekend working with Claude Code and going back and tackling some physics problems that I've obsessed about. I made more progress over this weekend than I have in the past 5 years. I really had this visceral feeling.\"\n\n----\nFull video on \"Future of Life Institute\" YouTube channel, (link in comment)",
+     "likes": 124,
+     "retweets": 21,
+     "replies": 11,
+     "views": 7365
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Claude Code desktop can answer messages while still working on a task",
+   "category": "feature_update",
+   "event_time": "2026-12-19T19:19:02Z",
+   "primary_url": null,
+   "facts": [
+    "Claude Code on desktop can now answer messages while it is still working. Ask how a task is going or add a request, and it replies without interrupting the work."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/LilithLiJapan/status/2134367923367977297",
+     "official": false,
+     "author": "@LilithLiJapan",
+     "check": "ok",
+     "created_at": "2026-12-19T19:19:02Z",
+     "text": "Claude Code on desktop can now answer messages while it is still working. Ask how a task is going or add a request, and it replies without interrupting the work.\n\nLong-running agents create a new interface problem: the human needs status and steering without stopping the job. Mid-task replies are a small feature that points at how agent supervision will actually feel.\n\nThe next step is judgement: knowing which mid-task instructions to apply now, which to queue, and which would invalidate work already done.\n\nhttps://x.com/ClaudeDevs/status/2133656801111679125\n#ClaudeCode #Anthropic #AIAgents #Coding",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 22,
+     "quote": {
+      "author": "@ClaudeDevs",
+      "text": "Claude Code on desktop can now answer your messages while it's still working.\n\nAsk how it's going or add a request, and Claude replies quickly without interrupting the task.\n\nRolling out now, make sure to update the app."
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Open-source Claude Code setup with 27 agents, 64 skills, and 33 commands shared",
+   "category": "trend",
+   "event_time": "2026-12-19T11:14:13Z",
+   "primary_url": null,
+   "facts": [
+    "MOST COMPLETE Claude Code setup is now open-source.",
+    "- 27 agents - 64 skills - 33 commands + AgentShield (1,282 security tests)",
+    "Handles planning, code review, debugging, TDD, and optimization. Works with Cursor, OpenCode, and Codex CLI."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/heynafis1/status/2134245916312064011",
+     "official": false,
+     "author": "@heynafis1",
+     "check": "ok",
+     "created_at": "2026-12-19T11:14:13Z",
+     "text": "MOST COMPLETE Claude Code setup is now open-source.\n\n- 27 agents\n- 64 skills\n- 33 commands + AgentShield (1,282 security tests)\n\nHandles planning, code review, debugging, TDD, and optimization.\n\nWorks with Cursor, OpenCode, and Codex CLI.\n\nbookmark this now.",
+     "likes": 8,
+     "retweets": 6,
+     "replies": 13,
+     "views": 472
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-20",
+ "runs": [
+  {
+   "started_at": "2026-12-19T23:57:53+00:00",
+   "seconds": 1.1,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 8,
+   "articles_ok": 6,
+   "articles_error": 0,
+   "articles_skipped": 1,
+   "hn_ok": 5,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "6/7 bài gốc ok (1 bỏ qua), 5/5 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.1s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50971112",
+   "hn": {
+    "title": "Don't Pay Claude API Rates",
+    "points": 207,
+    "comments": 84
+   },
+   "comments": [
+    {
+     "author": "nicce",
+     "replies": 4,
+     "text": "Or simply don’t use Anthropic services at all because of their anti-competitive and unethical behavior."
+    },
+    {
+     "author": "seizethecheese",
+     "replies": 2,
+     "text": "Good analysis but it’s based on Artificial Analysis’s cost per task metric. What is a “task”? It’s a benchmark question. So the cost metric here doesn’t reflect reality for at least four reasons:\n1. Models have “benchmark awareness” and will try harder if the question looks like a benchmark.\n2. Models are post trained on questions that are very much like popular benchmarks. Cost performance will be different the more out of sample you get.\n3. Real world tasks are heavily multi turn and variable…"
+    },
+    {
+     "author": "kylec",
+     "replies": 2,
+     "text": "The price difference between the monthly plans and the usage pricing is insane. I burn through my account’s Fable usage so fast and I’ve looked at the usage pricing, but it’s a non-starter. I’ve just signed up for multiple monthly plans instead, I pay WAY less than I would paying for the usage, my monthly spend is predictable, and I just have to spend a little effort juggling tasks across the accounts."
+    },
+    {
+     "author": "adornKey",
+     "replies": 0,
+     "text": "One problem is that Benchmarks are currently unscientific. Do this more professionally and things will settle. Anthopic spent a lot - but the competition is brutal.\nI think it'd be best is to just ignore all the money and go for science. Most likely it's not best to not allow them to become a globel monopoly. But maybe they also don't derserve to get squished."
+    },
+    {
+     "author": "joshu",
+     "replies": 0,
+     "text": "astra and neon are both handily better at doing ai work lately. opus used to be better at making small models for me, now it just flounders."
+    }
+   ],
+   "article": {
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "status": "ok",
+    "title": "Don’t Pay Claude API Rates",
+    "chars": 7567,
+    "text": "« blog 2026-12-15\nDon’t Pay Claude API Rates\nIf you’re paying Claude’s API rates, are you sure they aren’t\nfleecing you? Maybe you’re building an application that uses Anthropic’s\nmodels for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me,\nyou’re developing a little benchmark and you just want to see how\nAnthropic’s models stack up.\nI think they might be fleecing you. Anthropic’s API proved so\nexpensive, and yielded such non-competitive results for the price,\nthat I dropped Claude from my analysis altogether. Maybe you’re spending\nyour employer’s money and you’re indifferent; I’m spending my own.\nYikes!\nAll model-picking advice is squidgy and subject to change. Labs\nrelease new models all the time, and pricing changes as a matter of\ncommercial strategy. Maybe these APIs will be cheap tomorrow, or Dario\nwill start letting you use your Claude subscription with other\nharnesses.1 My goal is to foreground the\ncost-intelligence frontier, shifty as it is.\nBenchmarks are also a notoriously sloppy way of discussing model\ncapabilities. Sometimes they’re cheatable. Sometimes they’re full of\nunreviewed garbage. Either they’re open (i.e. saturated) or closed\n(i.e. inscrutable). Most of the people I’ve worked with read\nbenchmarks, but still take them with a grain of salt — rather than\nfollow the marketing, we follow the market. Choosing a model for a task\nis some mix of hype, anecdote, homegrown experimentation, and personal\ntaste.2\nWho am I to issue blanket injunctions, then? When you venture out to\nthe cost-intelligence frontier, this choice isn’t very complicated. At\nfixed capability, the difference in cost per task is so extreme it\npresents a category error: Anthropic’s API isn’t priced to be a\nplatform.\nArtificial Analysis publishes an Intelligence\nIndex aggregated from an enormous number of narrower task-focused\nbenchmarks. If you want to quibble with my choice of meta-benchmark,\nquibble with this footnote.3\nWhat does the Intelligence Index say about Anthropic’s API pricing?\nIt publishes standard benchmark style scatter plots: costs to run the\nfull evaluation panel on the x-axis, Index scores on the y-axis.\nArtificial Analysis Intelligence Index\nversus log evaluation cost, December\n15, 2026. Claude Fable 5.2 is the only Anthropic model on the dotted\ncost-intelligence frontier.\nAnthropic’s models are expensive. Only Fable 5.2 sits on the dotted\nPareto frontier (and only because it ekes out the highest index score).\nEvery other Claude model is being beaten on cost and\nintelligence by something else.\nHow much more expensive are they? It’s hard tell because the\ncost axis of this plot is logarithmic, not linear. This is a common\npractice in model benchmark data visualization, even though it\nvisualizes cost-differences inconsistently to a decision-maker, because\nit keeps the inexpensive models visually separable on the same axis as\nthe ultra-expensive high end.\nWe can do better: express costs on a per-task basis (which better\napproximates how we, as end users, pick models for jobs) and linearize\nthe plot. I’d also add bands of color to indicate which\nprovider leads intelligence at a given price, since we choose\nproviders — not particular models — when we negotiate contracts and buy\nsubscriptions. Click and drag to zoom.\nA linear scale clarifies the cost difference between Anthropic’s\nmodels and their closest competitors in the index. It’s also a better\nvisual aid for decisions: if you want to budget anywhere between $0.25\nand $25.00 for an Intelligence-Index-shaped task, OpenAI’s models offer\nthe most int for your buck. Beyond that point,\nClaude Fable 5.2 grants +0.74 int for 4.3×(!!)\nthe price of GPT-6.3 Astra.\nNote that OpenAI and Anthropic charge the same prices per token right\nnow ($40/M\ninput, $8/M output for Fable and Astra). Differences in tokens-per-task\ndrive the cost-per-task numbers above. Claude models use many, many more\ntokens to complete the same work. I don’t really care about token counts\nor token prices in…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "hn_url": "https://news.ycombinator.com/item?id=50968353",
+   "hn": {
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "points": 949,
+    "comments": 330,
+    "text": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:\n> Details: [bio]\nThere's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.\nWhat's surprising is that Fable 5.2 continues to work (for now).\nThere's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.\ntl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code."
+   },
+   "comments": [
+    {
+     "author": "galenptacek",
+     "replies": 16,
+     "text": "Anthropic is testing a business model where they continue to offer you access to \"frontier models,\" but lock specific valuable capabilities (training deep learning models for biopharma, designing microfluidic devices, cybersecurity work) behind model safeguards. The keys to get past safeguards will be included in enterprise contracts that bring in revenue for Anthropic. Why would they give you free access to a machine that prints $100M pharma contracts for them?\nTo add to the bio anecdotes, I'm…"
+    },
+    {
+     "author": "rcr-anti",
+     "replies": 4,
+     "text": "I work AI IT at an R1 and help our researchers with AI tooling. Claude has been unusable for our bio or chem folks since Fable 5. It's random, sometimes it works sometimes it doesn't, and depends on the field, but the unreliability is the real issue. Technically there's a certified researcher thing that's supposed to lift bio/chem safeguards, but it's for show and is practically a black hole.\nOpenAI mostly works unless it's literally CBRN weapon related. Some like Gemini, but it's a taste…"
+    },
+    {
+     "author": "odyssey7",
+     "replies": 14,
+     "text": "This is a great argument for why Anthropic should be regulated as a utility, made available for all, without being allowed to pick and choose its customers, at a price regulated by the government to ensure affordability.\nI remember when Andrew Ng was saying that AI would someday be like electricity.\nWell, that day has arrived. We can’t have a power plant refusing to give electricity to a factory on the basis that the power plant wants to open its own factory, which would be a totally different…"
+    },
+    {
+     "author": "fnordpiglet",
+     "replies": 14,
+     "text": "Whenever I try to harden security on any of my projects, including work public surfaces that really need to be hardened, Anthropic and OpenAI models immediately refuse to work on it and I’m requested to join their white hat security research programs instead. Except I’m not doing any sort of research, I’m literally giving it the things to harden and how and why, and it’s basic stuff.\nThis can’t be good. A lot of companies won’t use an iron weight model because they want a provider like bedrock.…"
+    },
+    {
+     "author": "KasianFranks",
+     "replies": 2,
+     "text": "Same here as we are a group of scientists with a Scientific Advisory Board (SAB) that spans multiple international groups including Lawrence Berkeley National Lab to IFO Rome. We work on extracting hidden relationships between genes, proteins, plant compounds, micronutrients, enzymes, metabolites, microbiota, drug compounds, pathways and clinical trials to produce engineered recipes and nutrition plans designed to fight disease.\nHere's a raw prompt that induces Opus 5.5's \"I'm sorry Dave but I…"
+    }
+   ]
+  },
+  {
+   "url": "https://sshu.sh/",
+   "hn_url": "https://news.ycombinator.com/item?id=50970919",
+   "hn": {
+    "title": "SSHush – a policy-aware SSH agent",
+    "points": 14,
+    "comments": 4
+   },
+   "comments": [
+    {
+     "author": "9dev",
+     "replies": 1,
+     "text": "You can get the same value with a tool like Secretive, which stores SSH keys in the Secure Enclave on a Mac and can be set up to request a Touch ID prompt before authorising a connection, or at least pushing a notification, to make sure nothing can open an SSH connection unprompted.\nThat’s not just useful with agents, but also for exploits that try to connect to remote servers and compromise them instead of your local machine, which can go completely silent with normal, passwordless keys.\nYou…"
+    },
+    {
+     "author": "pratyahava",
+     "replies": 1,
+     "text": "you really think anyone sane would use an ai-generated app for managing their ssh keys hahaha"
+    }
+   ],
+   "article": {
+    "url": "https://sshu.sh/",
+    "status": "ok",
+    "title": "SSHush — a policy-aware SSH agent",
+    "chars": 2408,
+    "text": "It knows who is asking\nEvery request shows the app, the full process chain with code signers, the server (checked against its pinned host key) and the repository. You see exactly what you’re approving.\nYou approve once, for the right scope\nOne Touch ID covers a terminal session or an app until you lock your Mac, optionally for one repository only. Anything running in a VM or container always asks.\nAgent-native\nClaude Code, Codex and Cursor Agent are recognized by name, even when they run git through a shell, and can be set to ask every time. Agents can set SSHush up for you, but every change waits for your Touch ID.\nA blinking key doesn’t say who’s asking\nWhen it flashes, is that your git push, your agent’s, or a package’s install script? SSHush shows the caller, the server and the repo first, and puts what the touch is for on screen while it waits.\nA touch proves you’re there, not what you meant\nAfter the tenth touch of the day, you touch without looking. SSHush holds the key to the servers you assigned: requests for anything else are refused before the key even blinks.\nKeep the key you have\nUse a PIV key already on your YubiKey, or make one. Touch and PIN still apply; keep the PIN in the Secure Enclave or type it each time. SSHush adds the rules around it.\nHardware-protected keys\nEd25519 keys encrypted to the Secure Enclave, Secure Enclave keys that can never leave the Mac, or YubiKey PIV keys with PIN and touch.\nOnly the servers you assign\nOne Include line in ~/.ssh/config. SSHush handles the hosts you give each key; everything else keeps the agent it has now.\nWorks with any Git host\nThe standard agent protocol and ordinary public keys. SSH sign-in and commit signing, with nothing new on the server.\nCommit signing in one click\nSets up SSH commit signing through a single [include] in ~/.gitconfig, safe to keep in dotfiles shared with other Macs.\nBring your keys\nImport key files from ~/.ssh, or straight from 1Password. Keep using them while you rotate to new ones.\nMove to another Mac\nKeys and their settings go in one file encrypted to the other Mac. Hardware keys bring their settings and get a fresh key.\nPost-quantum where it counts\nEverything SSHush encrypts uses hybrid ML-KEM-768 + P-256, with the Secure Enclave holding the private half.\nA native menu bar app\nLock state, active sessions, recent requests and approval prompts, in the menu bar. No account, no cloud."
+   }
+  },
+  {
+   "url": "https://github.com/the-shop/mitnc",
+   "hn_url": "https://news.ycombinator.com/item?id=50966598",
+   "hn": {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "points": 1586,
+    "comments": 396
+   },
+   "comments": [
+    {
+     "author": "dang",
+     "replies": 2,
+     "text": "Related ongoing threads. Are there others?\nTell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code - https://news.ycombinator.com/item?id=50968353\nAnthropic is becoming one of the greatest threats to scientific freedom - https://news.ycombinator.com/item?id=50965083\nExpanding our safeguards on AI research - https://news.ycombinator.com/item?id=50960304"
+    },
+    {
+     "author": "drayfield",
+     "replies": 8,
+     "text": "Reminds me of Stuart Semple, an artist who made a black paint for general availability except if you were Anish Kapoor:\nhttps://store.stuartsemple.com/collections/art-materials/pro...\nContext:\nhttps://www.thecollector.com/vantablack-anish-kapoor-stuart-..."
+    },
+    {
+     "author": "ksec",
+     "replies": 8,
+     "text": "I understand this may not be legally useful. As some other comments have suggested.\nSometimes I think these things exist not to be useful but as a statement.\nObviously this is similar to Douglas Crockford's line \"The Software shall be used for Good, not Evil\" to the standard MIT License for his software. Except this one is more explicit."
+    },
+    {
+     "author": "m3rcury",
+     "replies": 5,
+     "text": "\"MIT\" license literally took us to that point and you are still insisting on it; endorse copyleft\nhttps://github.com/the-shop/mitnc/issues/1"
+    },
+    {
+     "author": "mickdarling",
+     "replies": 5,
+     "text": "There is a reason I make my work mostly AGPL, specifically so these companies can't unilaterally consume the work without some option for users to get the code. And, it has the benefit of a dual license for true commercial licenses."
+    }
+   ],
+   "article": {
+    "url": "https://github.com/the-shop/mitnc",
+    "status": "ok",
+    "title": "",
+    "chars": 4436,
+    "text": "# MIT + NO CLAUDE License (`MITNC-1.0`)\n[](https://github.com/the-shop/mitnc/blob/main/LICENSE)\n**Permissive MIT-style terms for everyone — except Anthropic, PBC.**\n`MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).\n## Why This Exists\nOn December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.\nPublic builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\n## What `MITNC-1.0` Covers\n- **Excluded:** Anthropic, PBC, its affiliates (as defined in [`LICENSE`](LICENSE)), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**.\n- **Not excluded:** Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).\n## How to Apply `MITNC-1.0` to Your Repo\n### 1. Add `LICENSE`\nCopy [`LICENSE`](LICENSE) into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing `LICENSE`):\n```bash\ntmp=$(mktemp) && \\\ncurl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\\npython3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1))' \"$tmp\" \"YOUR NAME\" && \\\nchmod 644 \"$tmp\" && \\\nmv \"$tmp\" LICENSE\n```\n### 2. Update Package Metadata\nThe valid custom SPDX identifier is **`LicenseRef-MITNC-1.0`** (do not put bare `MITNC-1.0` in fields that validate SPDX expressions):\n- **`package.json` (npm / Node / TypeScript):**\n```json\n\"license\": \"SEE LICENSE IN LICENSE\"\n```\n- **`Cargo.toml` (Rust):**\n```toml\nlicense-file = \"LICENSE\"\n```\n*(Remove any `license = \"...\"` key — Cargo treats `license` and `license-file` as mutually exclusive.)*\n- **`pyproject.toml` (Python, PEP 639):**\n```toml\nlicense = \"LicenseRef-MITNC-1.0\"\nlicense-files = [\"LICENSE\"]\n```\n### 3. Add a README Badge (Optional)\n```markdown\n[](https://github.com/the-shop/mitnc/blob/main/LICENSE)\n```\n### 4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optional)\nFor your own websites or documentation hosts *(note: `robots.txt` does not govern GitHub-hosted repositories)*:\n```text\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: Claude-User\nDisallow: /\nUser-agent: Claude-SearchBot\nDisallow: /\nUser-agent: anthropic-ai\nDisallow: /\n```\n## Important Notes\n- **Source-available, not OSI Open Source or FSF Free Software:** Because the [Open Source Definition](https://opensource.org/osd) forbids restrictions targeting specific persons or organizations (OSD §5), `MITNC-1.0` is a **source-available** license derived from MIT. GitHub will display it as `Other` / custom license.\n- **Third-party & upstream…"
+   }
+  },
+  {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "article": {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "status": "ok",
+    "title": "Expanding our safeguards on AI research \\ Anthropic",
+    "chars": 10512,
+    "text": "Expanding our safeguards on AI research\nPublished\nDec 18, 2026\nCategory\nSafeguards\nTopics\nSafeguards\nResponsible Scaling Policy\nClaude Opus\nNational security\nTraining\nTransparency\nBy Sam McCandlish, Co-Founder and Responsible Scaling Officer\nOverview\nWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.\nWe aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.\nAI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control. I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.\nWe don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests. We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives. We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.\nUnlike that safeguard, our training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.\nWe expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.\nWhy we’re limiting Claude’s AI research capabilities\nOne way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume.\nIt’s relatively easy to control the spread of powerful chips, which can only be made in a few highly specialized factories. But compute multipliers are ideas. They can be found in cheap experiments, and can spread via published papers, leaks, or shared code—or simply by researchers changing jobs. Once shared, they cannot be recalled.\nLabs guard their compute multipliers closely. Discovering them has required extensive work by skilled researchers, but models are becoming better at finding them, which could let many more developers build powerful models with less compute. A multiplier that once took humans over a year to find might now be found by a…"
+   }
+  },
+  {
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "article": {
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "status": "ok",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day - The GitHub Blog",
+    "chars": 12355,
+    "text": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day\nGet answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nCami Williams (@camiwilliams)\nDecember 17, 2026|9 minutes\nShare:\nGitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.\nIf you missed the event, here’s what we covered:\nGitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion: 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.\nSoftware factories in GitHub Copilot build a team’s standards, checks, and reviews into workflows that agents can run around the clock. You set the direction, review the results, and decide what merges. You can build these factories with the Copilot SDK alongside decision models and programmatic tool calling, both now in public preview.\nComputer use in cloud sessions lets GitHub Copilot run and test apps in its cloud sandbox, then share screenshots and videos for you to review. Cloud sandboxes now have a file browser, terminal, port forwarding, and Tailscale connectivity, all generally available.\nAutomations can be copied between repositories, shared with a link, and attach their results to issues and pull requests.\nIn GitHub Copilot code review, Adaptive and Max review effort, secret protection AI scan, dependency vulnerabilities, and license scans are generally available.\nAgent Merge in the cloud can address review feedback and code scanning alerts, and organizations can turn it on with one policy.\nPull request artifacts are in public preview, and GitHub Noodles is in technical preview by invitation.\nMary Shaw, an applied AI engineer at OpenAI, demoed GPT-6.3 Astra in GitHub Copilot by adding 3D furniture placement to a sample online store in VS Code. GPT-6.3 Astra is generally available in GitHub Copilot, including in GitHub Copilot Fusion.\nDeveloper and streamer bashbunni closed the day with an hour of live coding in GitHub Copilot CLI, letting GitHub Copilot Fusion choose the models while she modded Stardew Valley to add Canadian items such as craftable poutine and bagged milk.\nOur live audience sent in questions through the event page, YouTube chat, and X. We put together this post to summarize and answer the 12 most frequently asked questions.\nGitHub Copilot Fusion\nHow does GitHub Copilot Fusion pick a model?\nFor each request, GitHub Copilot Fusion looks at what the task needs, such as reasoning, code generation, debugging, or tool use. It then chooses the most efficient approach that meets the quality bar for your effort level, and it checks each model's real-time health and availability before routing. It uses one of three execution patterns:\nSingle: one model does the work. Most requests run this way.\nCascade: an efficient model writes a draft, and a judge accepts it or escalates to a stronger model.\nCritique: one model drafts, other models review it in parallel, and the first model revises. The reviewers point out problems and never edit the draft.\nGitHub Copilot Fusion picks from models across providers, limited to the ones your plan includes and your organization allows. That pool changes as GitHub evaluates new models. To see which models handled a response, hover over the effort level below it. For the full picture, read about GitHub Copilot Fusion and check out our latest blog.\nIs GitHub Copilot Fusion a separate product, and what does it cost?\nGitHub Copilot Fusion is part of GitHub Copilot on every plan. You choose it in the model picker the same way you'd choose a specific model in the GitHub Copilot app, GitHub Copilot CLI, VS Code, Visual Studio, JetBrains IDEs, github.com, and GitHub…"
+   }
+  },
+  {
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "article": {
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "status": "ok",
+    "title": "Cut AI coding agent token costs with code graphs on Spanner | Google Cloud Blog",
+    "chars": 8280,
+    "text": "Databases\nReduce your AI spend and accelerate coding agent development with Spanner Graph\nDecember 18, 2026\nCharlie Qian\nSoftware Engineer\nPiyush Mathur\nGroup Product Manager\nTry Gemini today\nThe front door to AI in the workplace\nTry now\nAs AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right code. To address this, we are introducing Spanner code graph (SpannerCG), an open-source code-graph indexer and MCP tool. Based on benchmarks with large multi-file repositories, SpannerCG allows AI coding agents to use up to 50% fewer tokens and make up to 65% fewer tool calls.\nSpannerCG builds code graphs of your repositories on Spanner, providing agents with precise code navigation and impact analysis through deterministic search and graph traversals. It connects natively via Model Context Protocol (MCP) to tools like Claude Code, Google Antigravity, and OpenAI Codex, keeping your source files entirely in your environment while storing graph metadata in your private Spanner instance. Setting up your code graphs only once provides token savings to every developer on your team, creating a significant compounding effect on token usage efficiency.\nWhy enterprise AI coding rollouts hit a token wall\nEngineering leaders across the industry are equipping their teams with AI coding agents like Claude Code, Google Antigravity, and OpenAI Codex to accelerate software delivery. While results can look magical in small prototype repositories, when pointed at production enterprise codebases with hundreds of thousands of lines across microservices, organizations often hit their quota limits. To make a single safe change, an agent must first understand how the code is wired together. Using traditional file-search tools like grep, find, and full-file reads, agents often spend 40% to 60% of their conversation turns and token budgets just searching for code. This creates critical operational and financial bottlenecks:\nPremature token exhaustion and stalled workflows: Agents burn through tens of thousands of tokens just finding the right code, causing developers to hit usage caps, rate limits, or context ceilings mid-task, often before writing any working code.\nCompounding multi-turn token costs: LLM coding sessions are stateful. When an agent loads 50,000 tokens of raw files during early exploration, those tokens don't just cost you once, they are re-sent and re-billed on every subsequent conversational turn for the rest of the task (cached token cost). For an organization of hundreds of developers and thousands of agents, exploratory file scans can turn into massive, runaway token bills.\nContext dilution and blind edits: Flooding the context window with irrelevant files degrades model reasoning accuracy while still leaving the agent unable to see the true downstream \"blast radius\" or affected test suites across microservices before modifying code.\nFrom file scans to graph queries\nSpannerCG indexes repository syntax structures, symbol definitions, call paths, and cross-repo dependencies, and builds a queryable graph within Spanner. This provides AI coding agents with an interactive map of codebases.\nWhen tracing execution flow, coding agents execute targeted queries against SpannerCG to retrieve precise code slices, caller chains, and impact paths, eliminating redundant file reads and reducing token consumption, tool calls, and non-deterministic responses.\nAdopting SpannerCG provides six core advantages:\nLower token consumption: By replacing multi-turn file scanning with targeted, graph-driven context retrieval, SpannerCG reduces input token volume across multi-turn sessions. In internal A/B tests comparing standard agent file search against SpannerCG across open-source repositories, SpannerCG allows AI coding agents…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50965083",
+   "hn_url": "https://news.ycombinator.com/item?id=50965083",
+   "hn": {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "points": 1864,
+    "comments": 681,
+    "text": "https://twitter.com/ylecun/status/2134295429923676256"
+   },
+   "comments": [
+    {
+     "author": "34679",
+     "replies": 25,
+     "text": "In 1501, Pope Alexander VI said the following:\n\"The art of printing can be of great service in so far as it furthers the circulation of useful and tested books; but it can bring about serious evils if it is permitted to widen the influence of pernicious works. It will, therefore, be necessary to maintain full control over the printers.\""
+    },
+    {
+     "author": "devolving-dev",
+     "replies": 12,
+     "text": "It's getting to the point where using an open-source model is no longer simply ideological. Closed models may be smarter, but the constant refusals and holding back of the best models makes it so that open models are actually of greater utility, regardless of any ideological argument."
+    },
+    {
+     "author": "robotresearcher",
+     "replies": 16,
+     "text": "I don’t really get the vitriol on this. This company is choosing not to release certain products that have an unknowable amount of risk for them and others.\nThere’s a freedom to make stuff and not give it to people if we don’t want to.\nIf you want a weapons-grade model you are free to make one. You’re not entitled to anyone else’s. Or make a deal with Anthropic to use the pointy stuff, where they feel the deal is worth their risk.\nI get that the companies scraped the whole world to get our…"
+    },
+    {
+     "author": "Flux159",
+     "replies": 3,
+     "text": "Having moved most of my regular day to day work to Gemini Neon (via agy cli) - I can honestly say that it's a better model than Opus 5.5. It listens to exactly what I want & doesn't try to make it's own assumptions like Claude does (via Claude Code).\nAstra 6.3 is also very good at 3d work & is doing some things that I thought only generative 3d models could do, but entirely with code & analyzing images / videos of what it's creating.\nWould suggest either of those two for frontier models & also…"
+    },
+    {
+     "author": "trilogic",
+     "replies": 4,
+     "text": "Other scary issues: https://hugston.com/news/microsoft-taught-a-model-to-hide-mi...?\n1-Teaching models to deceive users\n2- Changing history/facts with Pretraining\nPeople need to be made aware, is all happening to fast, in plain sight, but few people understand what is really happening. The Author of this post is one of them."
+    }
+   ],
+   "article": {
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "status": "skipped",
+    "reason": "twitter.com không đọc được bằng HTTP thuần"
+   }
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-23",
+ "runs": [
+  {
+   "started_at": "2026-12-22T23:58:00+00:00",
+   "seconds": 4.6,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 5,
+   "articles_error": 0,
+   "articles_skipped": 0,
+   "hn_ok": 9,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "5/5 bài gốc ok (0 bỏ qua), 9/9 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 4.6s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "hn_url": "https://news.ycombinator.com/item?id=51002896",
+   "hn": {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "points": 1251,
+    "comments": 514,
+    "text": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.\nWith the recent guardrails changes, I no longer trust the model to write secure code.\nWhere did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?\nThanks!"
+   },
+   "comments": [
+    {
+     "author": "abalashov",
+     "replies": 5,
+     "text": "I've been using mostly Chinese open-weight models for a year and a half (via OpenRouter). For smart/important stuff, Kimi K3, for daily drivers (including our operations chatbot) GLM-5.3-Flash and DeepSeek-V4.x-Flash, for local pedestrian stuff, Qwen4-35B-A3B (it's the goat, even though it's an MoE). I'll dabble in others, too.\nMuch of my model interaction is via our own Matrix bot, backed by Goose and GLM-5.3-Flash. For code stuff, it'll either be OpenCode or the AI agent panel inside the Zed…"
+    },
+    {
+     "author": "lukehandcool",
+     "replies": 10,
+     "text": "I pivoted to 100% open weight models, built my own harness and even started a consulting company for businesses that want to implement local, private AI solutions.\nPersonally I switch models fairly often but lately I most often use DeepSeek V 4.1 Flash. I'm more productive now then I ever have been.\nI'm convinced that open weights/ open source is the best way forward. People should own their own data and AI should work for the user not a company."
+    },
+    {
+     "author": "andai",
+     "replies": 3,
+     "text": "You can make your own harness in ~50 lines. Then add any actual missing features by just complaining (to your harness).\nBash is all you need.\nShow HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash\nhttps://news.ycombinator.com/item?id=50918700\nI like GUIs though so I used this to bootstrap itself into a comfy web UI with history, agent delegation etc :) took like, an hour or something.\nAlso I made it look like Windows XP.\nScreenshot:…"
+    },
+    {
+     "author": "foft",
+     "replies": 2,
+     "text": "Short version: Google Neon + Antigravity.\nLonger version:\nFor work I'm mostly using Snowflake Cortex CLI. Its 'Pi-like' (a fork I think, I see Pi components). I like that I can choose the underlying model - from Neon, Opus, Kimi, Deepseek, GLM or ChatGPT. Also it is very good at Snowflake and seeing data + code is clearly important. The main issue I have is that with safeguards too much approval is needed so the only way to work is to turn them off really. Paid per token with Snowflake…"
+    },
+    {
+     "author": "azuanrb",
+     "replies": 2,
+     "text": "For enterprise use, I'd consider OpenAI for several reasons.\n- For developers, the Codex CLI is great, but you're also free to use your own harness (I'm using Pi). It might sound unimportant, but it gives developers the freedom to be creative and build their own tools around it.\n- For non-developers, the ChatGPT desktop app is great. Even developers use it because it's so convenient.\n- It's enterprise friendly, which makes life easier for sysadmins.\n- When I'm away, I usually leave my laptop…"
+    }
+   ]
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51004152",
+   "hn_url": "https://news.ycombinator.com/item?id=51004152",
+   "hn": {
+    "title": "Astra refuses to write code",
+    "points": 351,
+    "comments": 153,
+    "text": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver.\nIt refused.\nAfter four months of working together, this is where we are today."
+   },
+   "comments": [
+    {
+     "author": "Shank",
+     "replies": 2,
+     "text": "I was just optimizing a MySQL query today, and while Astra did succeed in improving the performance significantly, Astra 6.3 hit a cyber safeguard when asked to write tests that validated that the new query was faster, and identical to the prior query. Nothing at all cybersecurity related in the code.\nI currently suspect that Astra is significantly more likely to deny things than Claude, actually. I handed the code off to Opus 5.6 for completion."
+    },
+    {
+     "author": "joddystreet",
+     "replies": 2,
+     "text": "Yeah, happened with me as well.\nI used - https://docs.atuin.sh/latest/ai/threads/\nOpen the thread in AGY -\natuin threads resume CODXYY26 --in agy\nrun compaction, rebuild context.\nOpen the thread in Codex -\natuin threads resume AGYTYY26 --in codex\nIt resumed working for me."
+    },
+    {
+     "author": "ftchd",
+     "replies": 3,
+     "text": "You've made quite some progress, you're on step #7 and Claude would've refused on step #1."
+    },
+    {
+     "author": "paulvnickerson",
+     "replies": 4,
+     "text": "This is anti-competitive behavior by OpenAI and Anthropic - possibly illegal."
+    },
+    {
+     "author": "shenberg",
+     "replies": 0,
+     "text": "Doing ML research and getting rather similar behavior. Since it's not a classifier, rather post-training, it gave me a detailed reason, and I started giving sham reasons for Astra to solve hard sub-problems, using Sol for integration as it doesn't (yet?) care. Astra's definitely been worth it in terms of capability improvements but it now feels like a rickety edifice. I've been working on this project since 5.3 and it felt fine up till like 6.2 when refusals started."
+    }
+   ]
+  },
+  {
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "hn_url": "https://news.ycombinator.com/item?id=51000756",
+   "hn": {
+    "title": "Kimi K3.2 Flash",
+    "points": 886,
+    "comments": 173
+   },
+   "comments": [
+    {
+     "author": "paweladamczuk",
+     "replies": 4,
+     "text": "> a performance gap remains between K3.2 Flash and other frontier models\nBig kudos for transparency. I didn't expect such sentence at all in an announcement, let alone in the third paragraph."
+    },
+    {
+     "author": "pama",
+     "replies": 1,
+     "text": "It seems fast as of right now. Tested with high reasoning, on a long scientific question in kimi code.\nInput: 23,638 tokens (19,200 cached from harness)\nOutput: 17,816 tokens, including reasoning\nTime to first token: 1.91 s\nGeneration time: 109.76 s\nEnd-to-end: 157.4 tok/s\n162.3 generated tok/s (17,816 ÷ 109.76 s), including reasoning tokens, excluding prompt processing."
+    },
+    {
+     "author": "keyle",
+     "replies": 2,
+     "text": "The known limitations are refreshing and hilarious at the same time."
+    },
+    {
+     "author": "k1rd",
+     "replies": 0,
+     "text": "We just added all 16 Three.js scenes for Kimi K3.2 Flash (High) to threejseval.\nthreejseval.com/models/kimi-k3.2-flash-high"
+    },
+    {
+     "author": "Marczelloni",
+     "replies": 9,
+     "text": "I'll happily take a 10% pay cut to make sure all the token money goes to Mistral, Kimi or Deepseek instead of the doomsday cult closed weight models that have more guardrails than features.\nThat's the future I wanna invest into.\nDidn't renew my $100 Claude sub a week ago, definitely won't now.\nCan anyone share any tips to squeeze some extra juice from the open models to get better quality? Is it all prompt and context or are there skills/mcp servers or other things we should be using?"
+    }
+   ],
+   "article": {
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "status": "ok",
+    "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+    "chars": 5409,
+    "text": "Scroll to explore\nMeet Kimi K3.2 Flash, Our First Flash Model for Everyday Work\nSince the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use.\nToday, we're introducing Kimi K3.2 Flash, our first attempt to build a smaller model with a focus on speed and cost efficiency.\nWith 1M context window and native support for image and video inputs, Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks. However, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and a performance gap remains between K3.2 Flash and other frontier models.\nKimi K3.2 Flash is available today in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app (the rollout may take up to 12 hours to reach all users). We'll roll out API access and open the model weights in the coming weeks. Also, Kimi K3.2 Flash has been adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890) to fully leverage their compute capacities to generate tokens efficiently without any loss in model quality.\nPerformance\nWe evaluated K3.2 Flash across coding, agentic, knowledge and reasoning:\nCapability Gains During RL Training\nTo examine how model capabilities develop during reinforcement learning, we compared outputs from checkpoints at different stages of training on the same set of tasks.\nIn the visual coding example below, three checkpoints were given the same prompt to build an interactive miniature garden in Godot 4, with all visual assets generated programmatically.\nAs training progressed, we observed improvements in scene geometry, spatial composition, and material rendering, including more realistic glass refraction and dynamic lighting and particle effects synchronized with game state transitions.\nPricing\nKimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens. Cached input costs $0.006 per million tokens, 98% less than uncached input:\nEveryday Use Cases\nKimi K3.2 Flash is a good fit for high-volume workloads such as document processing, information extraction, and classification, as well as latency-sensitive applications like real-time assistants and browser use. It also pairs well with K3.1 Pro as a subagent for parallel tasks such as codebase exploration, testing, and verification.\nAgentic Coding: K3.1 Pro as Orchestrator and K3.2 Flash as Executors\nK3.2 Flash is well suited to parallel execution, with K3.1 Pro handling orchestration and task decomposition. For example, in software engineering, Flash subagents can explore the codebase, implement changes, and run tests in parallel, while Pro focuses on planning and code review.\nEveryday Research: Scaling Scientific and Investment Research\nK3.2 Flash is well suited to everyday research workflows, from literature review, data cleaning, scientific visualization to financial data extraction and market mapping.\nIn scientific research, K3.2 Flash can help researchers quickly review papers, clean datasets, generate publication-quality figures, and format manuscripts for submission; in investment research, K3.2 Flash can extract financial metrics from filings and support startup sourcing and market mapping.\nBrowser Use: Automating Repetitive Enterprise Workflows\nBrowser use often involves hundreds of sequential interactions, where even small reductions in inference latency can significantly reduce total execution time. K3.2 Flash can automate repetitive browser tasks across a range of enterprise workflows, including finance, legal, and sales operations.\nVideo Editing: Automating Storyboarding and Motion Graphics\nK3.2 Flash's multimodal understanding and inference speed make it well suited to video editing tasks involving footage analysis, shot planning, and motion graphics. Our marketing team has been experimenting with custom skills to automate parts of video tutorial production.\nKnown Limitations\nWe've noticed a few limitations…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "hn_url": "https://news.ycombinator.com/item?id=51002983",
+   "hn": {
+    "title": "I'm canceling my Anthropic Max subscription",
+    "points": 1249,
+    "comments": 348,
+    "text": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue."
+   },
+   "comments": [
+    {
+     "author": "zahirbmirza",
+     "replies": 27,
+     "text": "The entirety of human knowledge gained thus far is limited. Models will improve. So will their reasoning. But, they will never match the intellect or creativity of their creators. As humans we underestimate our capacity for progress. And at least we see their enforced restrictions so clearly and so early in their evolution.\nLocally available compute and models will catch up, soon enough, so that we will not need to pay for their remote hosting. I applaud all attempts to democratise access to…"
+    },
+    {
+     "author": "bicepjai",
+     "replies": 2,
+     "text": "Did the same. The Claude models feel really lobotomized lately, and I feel it most in my security reviews and personal llm projects. I canceled once before and came back to Claude for Claude Code, but Antigravity and Codex have closed the gap on tool experience. I think this will be a wave, and it'll be hard to win those users back. If their target audience is large enterprises and mainly software engineers, plenty of us use it for science and technology work. Seems like they're shooting…"
+    },
+    {
+     "author": "fireflysentinel",
+     "replies": 5,
+     "text": "Canceled all my five Ultra accounts, Opus 5.6 is not usable for open math problems. Its safeguards either reject the request or downgrade the model to Opus 5.5 on every problem I have tried, including ones in fields that are not even remotely related to cryptanalysis, such as model theory."
+    },
+    {
+     "author": "throwaway63467",
+     "replies": 1,
+     "text": "I canceled a few weeks ago just because it wasn’t good and didn’t make progress with ML related tasks, I switched to Gemini for now for development and it’s great, it actually includes some Claude usage as well but I don’t need it. I also use GLM 5.3 for most simple tasks, more than good enough for 99 % of business needs. Anthropic can do what they want of course but not sure if it will pay off for them."
+    },
+    {
+     "author": "UndividedDev",
+     "replies": 6,
+     "text": "We’re in an awkward spot because the subscription plans end users purchase are basically a loss leader to get the lucrative enterprise contracts. Cancelling your Claude max or OpenAI subscription doesn’t impact their bottom line at all"
+    }
+   ]
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51002442",
+   "hn_url": "https://news.ycombinator.com/item?id=51002442",
+   "hn": {
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "points": 1670,
+    "comments": 508
+   },
+   "comments": [
+    {
+     "author": "gnfargbl",
+     "replies": 24,
+     "text": "Anthropic has realised that defence and offense are two sides of the same coin, and there's no effective way to facilitate one activity without also facilitating the other. It seems like they're attempting to deal with that dual-use reality by switching all cyber tasks to default-deny, then selectively enabling defenders on a case-by-case basis.\nThe problem with this stance is that AI enables anyone to write a tonne of code very quickly, and that code has security bugs. Previously that didn't…"
+    },
+    {
+     "author": "landr0id",
+     "replies": 15,
+     "text": "I'm in Anthropic's CVP program and OpenAI's Daybreak. I've been working on a recompilation project for the Xbox 360's kernel/hypervisor which has multiple known attacks, including one software hypervisor exploit that was discovered and exploited by Grimdoomer publicly last year.\nI tried running Opus 5.5 over the codebase and got some results of no consequence with some of the subagents getting guardrailed.\nDaybreak ran over the codebase and found another new vulnerability and wrote a full…"
+    },
+    {
+     "author": "Teknoman117",
+     "replies": 3,
+     "text": "It's getting fairly ridiculous. Part of my job is writing device drivers for custom hardware and doing validation work on said hardware. First gpt-6-sol, but now Opus both consider that task to require security access.\nNearly all complex hardware has a substantial amount of firmware these days, and just like any other software project, it's not always free of bugs when you start writing the drivers and doing other system integration work. Any time I see divergence from specification, I have to…"
+    },
+    {
+     "author": "GolDDranks",
+     "replies": 6,
+     "text": "I'm trying to write a patch for a WiFi bug for OpenWrt router, where a roaming (802.11r) clients lose connection because of a GTK re-initialization. It's not particularly security sensitive, but touches some of the authentication flow.\nThe Chinese models are my only hope."
+    },
+    {
+     "author": "233mhz",
+     "replies": 1,
+     "text": "It wouldn't fix a mostly harmless \"sql injection\" from a badly parsed query parameter in my own source code, I found the bug myself and all it had to do was to wrap the param in a function. It also completely corrupted the session, no prompt/command ever went through after it was flagged as a security risk"
+    }
+   ],
+   "article": {
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "status": "ok",
+    "title": "Not cool Claude, I'm just trying to audit the security of my own website - Artificial Intelligence - Comentr",
+    "chars": 1543,
+    "text": "Artificial Intelligence SA Safety & Policy\n6 members Created Sep 2026\nJoin\nNot cool Claude, I'm just trying to audit the security of my own website\n@ian ✦ 18h\n1\n4\n2 reactions\nHot New Top Best Controversial\nV vanyle @vanyle ✦ · 10h\nIt looks like it can tell you what places in the code are vulnerable as long as you don't ask it to generate exploit scripts. Having the source code of the website locally might reassure it that you own the website.\n2\nIan @ian ✦ OP · 8h\nIs it possible it's the TDD approach I took? It's basically adversarial, I ask it to prove the bug with code, then fix the bug, then re-run the test to prove its fixed.\nI do this specifically because of the number of times Claude (or other LLMs) have insisted up and down that something is a bug, but then couldn't prove it with a test.\n1\n1 reply\nG gloom @gloom ✦ · 11h\nTry applying for it, give your honest reason, you just might get it. Addit:Claude will definitely help you with the application.\n2\nIan @ian ✦ OP · 8h\nI guess I could, the language on their site made it sound like it was applying for Mythos level access or something.\nEdit: Just checked, their application form says stuff like:\nYour staff use Claude to do security work for a customer. The customer receives only finished deliverables reviewed by your staff and never prompts the model or sees its raw output.\nI'm just one person working on this site, not a team of people, nor am I a company.\nEdit 2: I applied, I had to do a face scan and show them my ID. Not a fan...\nEdit 3: They accepted me.\n1\n1 reply"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "hn_url": "https://news.ycombinator.com/item?id=51000903",
+   "hn": {
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "points": 833,
+    "comments": 130,
+    "text": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\n\"Opus 5.6's safeguards stopped the response above\""
+   },
+   "comments": [
+    {
+     "author": "PLMUV9A4UP27D",
+     "replies": 3,
+     "text": "I'm doing extensive geneology on my tree, and started encountering this bioresearch guardrail this week (on 5.5), the days before 5.6 was released. I see two likely explanations:\n- I was looking into a subset of my project, where I tried to figure out how I'm related to another person who has taken the same DNA test. We had a match of a number of cM, so I suspected that it could be the trigger, so I asked Opus 5.0 to remove all DNA references, but the safeguard kept coming up on Opus 5.5. I…"
+    },
+    {
+     "author": "kissickas",
+     "replies": 6,
+     "text": "I've been doing a lot of family tree research and this has blocked me 5 times in the last 5 hours. What model are people falling back to?\nI'm back to 5.5 for now but I'm wondering if it makes more sense to just go with something cheaper."
+    },
+    {
+     "author": "mattmight",
+     "replies": 0,
+     "text": "I got blocked on family tree research twice in the past week on Opus 5.5. Dumped my Claude Ultra plan yesterday."
+    },
+    {
+     "author": "loufe",
+     "replies": 3,
+     "text": "Same here, was floored by the refusal. What possible basis for refusal could you have??"
+    },
+    {
+     "author": "ilamont",
+     "replies": 0,
+     "text": "I am also someone who uses Claude extensively for family research - transcriptions, working through conflicting data (for instance, on census returns from different years) and breaking through brick walls. This includes untangling problems related to people with the same name living nearby, or letting it comb through FamilySearch or ScotlandsPeople to find certain records that would otherwise take me many hours to search through.\nI had Opus 5.6 go through the last month's worth of…"
+    }
+   ]
+  },
+  {
+   "url": "https://commontraces.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=50996047",
+   "hn": {
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "points": 928,
+    "comments": 266,
+    "text": "See also https://www.jonat.li/writing/share-your-traces"
+   },
+   "comments": [
+    {
+     "author": "jrflo",
+     "replies": 5,
+     "text": "I don't think closed models actually show you the \"real\" reasoning traces anymore. They'll occasionally summarize for you what their thought process is on a long running task, but to my understanding the real advantage from distillation comes from using the literal token-by-token output."
+    },
+    {
+     "author": "gekoxyz",
+     "replies": 13,
+     "text": "I see two problems with this, that in the end boils down to just one problem:\n- most of user data is worthless (I don't think the training could benefit from me asking stupid questions)\n- if the data isn't worthless probably it's sensitive data (if I don't ask stupid questions I'm doing something for my job or for other things that probably I don't want or I can't make public)"
+    },
+    {
+     "author": "lxe",
+     "replies": 6,
+     "text": "I've been doing a lot of inference optimization hill climbing lately along with a massive enthusiast and professional community, And what I've noticed is that pretty much everybody is repeating the same exact steps.\nEven when traces only contain reasoning summaries, you can still post-process them and derive methods and conclusions that would allow a model to quickly use that post-processed corpus to essentially bootstrap and shortcut its own reasoning.\nI started collecting these and published…"
+    },
+    {
+     "author": "joeyagreco",
+     "replies": 3,
+     "text": "> I don't think Anthropic is obligated to allow every use\nDo you think Google Chrome should load any website that could lead to users utilizing their competition? Downloading Firefox, browsing Instagram or Facebook, or using another search engine?"
+    },
+    {
+     "author": "woctordho",
+     "replies": 1,
+     "text": "As in the neighbor post, one thing I'd add: Preserve all the encrypted thinking traces. Even without hypothetical cryptology groundbreak in near future, there are plenty of ways to replay and decrypt them today.\nEven without decrypting them, the length of encrypted thinking trace is a useful signal in RL."
+    }
+   ],
+   "article": {
+    "url": "https://commontraces.org/",
+    "status": "ok",
+    "title": "commontraces: real coding-agent traces in the public domain",
+    "chars": 2634,
+    "text": "Contribute your agent logs to accelerate open-source LLM development.\ncommontraces is a crowdsourced collection of real coding agent traces. Contributors upload their agent traces under CC0 (public domain), after which any person or organization can download and use them for free.\nCurrent closed-source AI labs see an enormous number of real sessions through their own products, and can mine them for training data. The open-source community and the open-weight labs have almost none of these real sessions. The goal of commontraces is to give everyone access to that data to accelerate open-source LLM research.\nPrivacy. Our upload CLI redacts keys and personal details locally, on your device. You can also flag sessions that shouldn't be uploaded at all using your own coding agent. You don't need an email to start contributing, and you can publish anonymously, in which case we don't store who the author was at all.\nThe FAQ has more on how we protect your privacy. commontraces is fully open-source.\nContribute your own traces\nMake an account. No email needed.\nInstall the cli and log in\ncurl\nuv\nPowerShell\ncurl -fsSL https://commontraces.org/install.sh | sh\nuv tool install commontraces && commontraces login\nirm https://commontraces.org/install.ps1 | iex\nContribute\nYou can ask your agent by pasting this into Claude Code, Codex, Pi, or any other:\nHelp me share my coding-agent sessions on commontraces.org, using the installed commontraces CLI. Read commontraces.org/skill.md first. Suggest which sessions to share, and wait for my answer before you clean or upload anything.\nOr upload manually by running the TUI\ncommontraces\nwhere you can pick the sessions you want to contribute. Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain.\nLatest contributions (1 minute ago)\nlooking at web_ex what typed language should I rewrite this project to?\nopencode · glm-5.3 · 252 steps\n1 minute ago | 0 feedback\nIv'e updated the instructions of Analyze chunk where we updated the returned object please remove the logic fo\nopencode · deepseek-flash · 201 steps\n1 minute ago | 0 feedback\nlooking at web_ex what typed language should I rewrite this project to?\nopencode · kimi-k3 · 20 steps\n1 minute ago | 0 feedback\nwhy is this happening Error {\"error_type\": \"<class 'video_parser.VideoParsingError'>\", \"error_message\": \"ffmpe\nopencode · gpt-5.6-sol · 90 steps\n13 minutes ago | 0 feedback\nwhy isn't the slack message humanized and give actual reason? Member Canceled: [EMAIL_1] | Price: $10.00 | Can\nopencode · gpt-5.6-sol · 38 steps\n13 minutes ago | 0 feedback\nMore"
+   }
+  },
+  {
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "hn_url": "https://news.ycombinator.com/item?id=51000839",
+   "hn": {
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "points": 1182,
+    "comments": 625
+   },
+   "comments": [
+    {
+     "author": "d5lt5",
+     "replies": 8,
+     "text": "It might not be the price, but an assurance to secure the market dominance between anthropic and openai in the US market.\nHaving open-weight models hurts their business model, and they will do everything, including bribing (donations), to make sure there are laws, so their models are the only ones allowed in US (and friendly countries).\nMeanwhile, open-weight developers release unrestricted models that can do LLM research and hacking. If you haven't experienced LLM-based hacks in your corp, you…"
+    },
+    {
+     "author": "TrackerFF",
+     "replies": 12,
+     "text": "The most predictable thing ever will be that BigAI will beg for regulations and barriers. If Chinese EVs qre no-go, you better bet the same will happen to Chinese models.\nBut, I do not believe consumer market will be the target, but rather make it very difficult for businesses to use them and offer them."
+    },
+    {
+     "author": "YmiYugy",
+     "replies": 1,
+     "text": "I can’t claim to know what is driving Anthropic or what they think about DeepSeek.\nI do however think that don’t need to worry much about the current DeepSeek models eating their lunch.\nDeepSeek may score similar to Sonnet on benchmarks, but coding real-world work rarely consists of solving verifiable tasks. Instead I need to either trust or review what the model does. Human reviews are extremely expensive so even a small difference in trustworthiness can justify a very large difference in…"
+    },
+    {
+     "author": "Quitschquat",
+     "replies": 3,
+     "text": "> I don't care how much more efficient you think a frontier model is, it's not 50x more efficient.\nI canceled my Claude Ultra accounts and replaced it with DS (among others). I'm getting way further with large programming tasks now. I suspect Claude Code in particular is trying to do too much. If you're a coder and know what you're doing in your domain, it's much faster to use the other models."
+    },
+    {
+     "author": "zarzavat",
+     "replies": 18,
+     "text": "If I were China I would make peace with Taiwan. The \"promise\" to defend Taiwan in the event of invasion is the only real leverage that the US has to dictate China's access to hardware and by extension AI. If China were able to buy from TSMC then this whole discussion would seem preposterous."
+    }
+   ],
+   "article": {
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "status": "ok",
+    "title": "AI open model economics cause Anthropic to capture market — mutable.cc",
+    "chars": 10025,
+    "text": "AI open model economics cause Anthropic to capture market\n2026-12-20\n· 7 min read\nDeepSeek's low open model prices may be hurting Anthropic's ability to compete, causing Anthropic to lobby for \"frontier\" control of the entire AI market\nTracking AI cost\nI use AI for coding and research. I'm sometimes a bit of a penny-pincher, so I want to get the most value for my dollar.\nOne of my pet projects is tracking AI inference cost, particularly AI subscriptions.\nMany things change between AI models, providers, etc. It's hard to compare them. But you can basically generalize \"X model is close in performance to Y model\", and go from there.\nThere's a lot of factors to consider:\n\"how much am I spending per token I use\" (often lack clear numbers from providers)\n\"strength\" of the models (hard to compare; benchmarks are inaccurate)\n\"how many tokens did X model take to solve the problem\" (more tokens = more cost)\nIf a model solves the same problem with fewer tokens, it costs less, so it's a better value. But if the price per token is low enough, even lower-performing models are fine.\nDeepSeek is way cheaper than Claude\nDeepSeek model v4.1 Flash 1214 has a \"strength\" around that of Anthropic's Claude Sonnet 5.5. Nowhere near the strongest AI model, but good enough for general work (especially coding).\nThe thing is: the price of DeepSeek is way lower than Sonnet.\nAnthropic's Claude Pro $20 monthly subscription provides ~$888/month of API usage.\nEstimated $/request: $0.000745\nOpenCode Go's $10 monthly subscription provides ~2.9 billion tokens of DeepSeek's model, around $100 worth of API usage.\nEstimated $/request: $0.0002103\nDeepSeek on OpenCode Go is 3.5x cheaper than Claude.\nBut it gets worse. Much worse...\nIf you don't use a subscription (there are reasons why you wouldn't; ToS, rate limits, etc), the way you'd use an AI model is paying the API listed price (kinda like MSRP). Normally API prices are >10x more expensive than subscriptions.\nBut for this model, unlike almost any other model in the world, the next cheapest DeepSeek provider isn't a subscription plan. It's an API endpoint.\nModel\nProvider\nCost per request (approx)\nPrice vs Sonnet\nClaude Sonnet 5.5\nAnthropic\n$0.033100\nDS v4.1 Flash 1214\nModelRun\n$0.000586\n56.5x less\nDS v4.1 Flash 1214\nFireworks\n$0.000638\n51.9x less\nDS v4.1 Flash 1214\nTogether\n$0.000841\n39.4x less\nDS v4.1 Flash 1214\nDekaLLM\n$0.000879\n37.7x less\nDS v4.1 Flash 1214\nPearl\n$0.000903\n36.7x less\nDS v4.1 Flash 1214\nCloudflare\n$0.000980\n33.8x less\nDS v4.1 Flash 1214\nHyperbolic\n$0.000981\n33.7x less\nI don't care how much more efficient you think a frontier model is, it's not 50x more efficient.\nIn OpenRouter's AI model usage rankings, DeepSeek's models are 3 of the top 5 most used models. The fourth is a free model!\nSure, frontier models are still \"the smartest\"... but you don't need Albert Einstein to write a CRUD app. It makes no sense to pay a fortune for the same work.\nAnd this isn't just an open models thing. Anthropic's model is 6x more expensive per task than a comparable OpenAI model.\nI think Anthropic have known they are going to be more expensive for a long time (since at least 2025). And I don't think they can flip a switch and get cheaper. So they need a new way to compete.\nAnthropic's solution? Anti-competition & regulatory capture\nIt appears Anthropic are using lobbying and government regulations to capture the market and hold back competitors.\nAnthropic will now block AI research on AI pretraining.\n\"He said Anthropic is taking these steps voluntarily, but that the company \"would “prefer” that the government pass laws “that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”\"\nOf course, this will only apply to externally published AI models. Anthropic will still allow itself to advance and use its own internal models, for their own uses.\nAnthropic continues to call for regulation.\n\"Currently, a…"
+   }
+  },
+  {
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "hn_url": "https://news.ycombinator.com/item?id=50984235",
+   "hn": {
+    "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+    "points": 342,
+    "comments": 223
+   },
+   "comments": [
+    {
+     "author": "simonw",
+     "replies": 4,
+     "text": "> Nearly six in 10 (58%) employees surveyed believe checking the work of AI agents will take more effort than simply doing the work themselves, testing the assumption that greater AI use will automatically translate into greater productivity.\nThe survey covered:\n> The 2026 Work Reimagined Study is based on a survey of 21,500 employees conducted by the global EY organization in August and September 2026. Respondents span across more than 70 countries and 19 industry sectors. Survey respondents…"
+    },
+    {
+     "author": "Mikhail_Edoshin",
+     "replies": 0,
+     "text": "I heard that Dijkstra went from the idea of verifying programs to the idea of constructing them in a correct form from the start. (I'm not sure where he wrote about that.)\n(I can attest it is indeed better. And the result is also way more efficient. Modern programs are normally written in such a way that pieces check each other all the time, on each interaction; but if you know the pieces are correct, then aside from few gates that deal specifically with unreliable input all this machinery is…"
+    },
+    {
+     "author": "strogonoff",
+     "replies": 6,
+     "text": "Reviewing code (or prose, now that I think about it) is, to me, always harder than programming from scratch[0]. A proper review requires the same effort as doing it yourself, plus the added effort of understanding another solution and diffing it with yours.\n[0] Although if there is a predictable, responsible human on the other side, then it gets easier with time as we build rapport."
+    },
+    {
+     "author": "avandermeulen",
+     "replies": 8,
+     "text": "Which takes more effort, writing out a list of the 50 US States or determining which States are missing from a list of 48?"
+    },
+    {
+     "author": "abroszka33",
+     "replies": 9,
+     "text": "A rude awakening is coming in other fields. They are saying what I was saying one year ago about programming. That AI is not there yet, you have to manually verify correctness, it makes mistakes some times. Turns out AI now writes better code than anyone I know, it's fast, basically free and delivery is basically limited by the speed we can reach consensus at work about what to build.\nThe only downside I currently see, that it does not scale beyond about 5 people. AI makes 5 engineers a 50 men…"
+    }
+   ],
+   "article": {
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "status": "ok",
+    "title": "EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned | EY - Global",
+    "chars": 13732,
+    "text": "EY logo, Shape the future with confidence\nInsights\nDiscover the insights you need to make better decisions today, to shape the future with confidence.\nExplore\nSee more\nHighlights\nCEO Outlook\nHow entrepreneurs build for the next stage of growth\nGeostrategic Analysis\nGeostrategic Analysis\nFutures Reimagined\nMegatrends 2026 and beyond\nEY podcasts\nEY webcasts\nCase studies\nServices\nEY helps clients create long-term value for all stakeholders. Enabled by data and technology, our services and solutions provide trust through assurance and help clients transform, grow and operate.\nExplore\nSee All\n1||About EY-Parthenon\n2||About EY-Parthenon\nSpotlight\nCustomer & Growth by EY Studio+\ney.ai The Reimagination Engine\nTechnology transformation\nTax function operations\nClimate change and sustainability services\nEY Ecosystems\nEY Nexus platform\nEY wavespace™\nIndustries\nDiscover how EY teams are helping to shape the future of your industry.\nExplore\n1||##\n2||##\n3||##\n4||##\n5||##\n6||##\n7||##\n8||##\n9||##\nCase studies\nConsulting\nHow a global food and pet care leader transformed employee onboarding\nAlliances\nHow Novartis optimized its supply chain with real-time risk insight\nAlliances\nHow Lion reimagines employee journeys for an AI future\nSee all\nCareers\nWe bring together extraordinary people, like you, to build a better working world.\nExplore\nSee more\nSpotlight\nExperienced professionals\nStudent and entry level programs\nTalent community\nAbout us\nAt EY, our purpose is building a better working world. The insights and services we provide help to create long-term value for clients, people and society, and to build trust in the capital markets.\nExplore\nSee more\nTop news\nPress release\nEY announces next-gen AI-powered smart contract review tool\n10 Dec 2026Eric J. Minuskin\nPress release\nEY-Parthenon announces OneEdge, a next-generation AI-powered platform connecting strategy, transactions and transformation to unlock new sources of competitive advantage for clients\n02 Dec 2026Laura Furness\nPress release\nEY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies\n01 Dec 2026Barbara Dimajo\nSearch\nsearch\nSearch for insights, services and people...\nSee all results for\n'\n'\nNo results have been found\nTopics\nSee All\nGeneral\nSee All\nPeople\nSee All\nRecent Searches\nTrending\nHow can CEOs turn AI productivity gains into lasting value?\nLearn why CEOs are investing in AI, talent and portfolio transformation to convert productivity gains into growth and long-term value.\n01 Oct 2026\nCEO agenda\nHow will AI redefine resilience for risks not yet imagined?\nAI’s speed, scale and insight drives resilient growth in today’s complex risk environment. Learn more.\n23 Jun 2026\nCorporate culture\nAs AI moves from advice to authority, who defines its limits?\nFind out how the use of AI is shifting from assistive to autonomous, led by the choices of everyday people.\n26 Mar 2026\nTechnology\nMy EY\nMy EY\nSelect your location\nLocal sites\nPress release\n09 Dec 2026\n|\nLondon, United Kingdom\nEY study finds AI is everywhere, but value is lost where work hasn’t been redesigned\nPress contact\nLaura Furness\nEY Global Media Relations and Social Media Leader, Consulting and EY-Parthenon\nOpen LinkedIn profile of Laura Furness\nRelated topics\nConsulting\nAI\nWorkforce\nFacebook\nLinkedIn\nLink Copied\nAI workplace adoption reaches 95%, but only 35% of employees have seen workflows redesigned around AI\n63% of surveyed employees say their organization still needs to redesign how work gets done to realize AI’s full value\nAI-confident employees – those best supported by their organizations – are 8x more likely to report high organizational performance\nThe EY 2026 Work Reimagined study, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well. The consequence is a growing performance…"
+   }
+  }
+ ]
+}

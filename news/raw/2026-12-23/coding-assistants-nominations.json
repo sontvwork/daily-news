@@ -1,0 +1,523 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "c94b522308e41047",
+  "generated_at": "2026-12-22T23:55:46.367983Z",
+  "from_date": "2026-12-21",
+  "to_date": "2026-12-22",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-22T23:55:46.365259Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-22T23:55:46.365269Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-22T23:55:46.363097Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 9,
+      "attempted": true,
+      "at": "2026-12-22T23:55:46.365124Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Claude XSS Defense Access",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 508,
+          "points": 1670
+        }
+      },
+      "nomination": {
+        "name": "Claude XSS Defense Access",
+        "seed_score": 3267.0,
+        "summary": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51002442",
+            "source": "hackernews",
+            "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+            "body": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+            "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+            "author": "hoodied",
+            "container": "Hacker News",
+            "published_at": "2026-12-22",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1670,
+              "comments": 508
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Claude won't finish an XSS audit on my own website without \u201c",
+            "snippet": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51002442",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.37050000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Claude Code",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 514,
+          "points": 1251
+        }
+      },
+      "nomination": {
+        "name": "Claude Code",
+        "seed_score": 2647.5,
+        "summary": "Ask HN: Where did you move to from Claude Code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51002896",
+            "source": "hackernews",
+            "title": "Ask HN: Where did you move to from Claude Code",
+            "body": "Ask HN: Where did you move to from Claude Code",
+            "url": "https://news.ycombinator.com/item?id=51002896",
+            "author": "fnoef",
+            "container": "Hacker News",
+            "published_at": "2026-12-22",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1251,
+              "comments": 514
+            },
+            "relevance_hint": 0.15,
+            "why_relevant": "HN story about Ask HN: Where did you move to from Claude Code",
+            "snippet": "Ask HN: Where did you move to from Claude Code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51002896",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.15,
+            "freshness": 90,
+            "engagement_score": 90,
+            "source_quality": 0.8,
+            "local_rank_score": 0.41250000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 465,
+          "points": 468
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 1399.5,
+        "summary": "Ask HN: Are you going to stop using Claude at work?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51010756",
+            "source": "hackernews",
+            "title": "Ask HN: Are you going to stop using Claude at work?",
+            "body": "Ask HN: Are you going to stop using Claude at work?",
+            "url": "https://news.ycombinator.com/item?id=51010756",
+            "author": "iamdamian",
+            "container": "Hacker News",
+            "published_at": "2026-12-22",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 468,
+              "comments": 465
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Ask HN: Are you going to stop using Claude at work?",
+            "snippet": "Ask HN: Are you going to stop using Claude at work?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51010756",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 51,
+            "source_quality": 0.8,
+            "local_rank_score": 0.328
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Claude Opus 5.6 requires",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 266,
+          "points": 613
+        }
+      },
+      "nomination": {
+        "name": "Claude Opus 5.6 requires",
+        "seed_score": 1318.5,
+        "summary": "Claude Opus 5.6 requires data retention by default",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51009951",
+            "source": "hackernews",
+            "title": "Claude Opus 5.6 requires data retention by default",
+            "body": "Claude Opus 5.6 requires data retention by default",
+            "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+            "author": "borisjabes",
+            "container": "Hacker News",
+            "published_at": "2026-12-22",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 613,
+              "comments": 266
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Claude Opus 5.6 requires data retention by default",
+            "snippet": "Claude Opus 5.6 requires data retention by default",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51009951",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 45,
+            "source_quality": 0.8,
+            "local_rank_score": 0.32849999999999996
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Claude 5.6 Sonnet Opus Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 111,
+          "points": 698
+        }
+      },
+      "nomination": {
+        "name": "Claude 5.6 Sonnet Opus Anthropic",
+        "seed_score": 1213.5,
+        "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50999634",
+            "source": "hackernews",
+            "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+            "body": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+            "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+            "author": "acossta",
+            "container": "Hacker News",
+            "published_at": "2026-12-22",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 698,
+              "comments": 111
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Claude 5.6 Sonnet and Opus, provided Anthropic will let them",
+            "snippet": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50999634",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 24,
+            "source_quality": 0.8,
+            "local_rank_score": 0.30100000000000005
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Google Antigravity on Android and iOS",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 178,
+          "points": 541
+        }
+      },
+      "nomination": {
+        "name": "Google Antigravity on Android and iOS",
+        "seed_score": 762.6147,
+        "summary": "Google Antigravity on Android and iOS",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50994007",
+            "source": "hackernews",
+            "title": "Google Antigravity on Android and iOS",
+            "body": "Google Antigravity on Android and iOS",
+            "url": "https://antigravity.google/blog/antigravity-mobile/",
+            "author": "xnx",
+            "container": "Hacker News",
+            "published_at": "2026-12-21",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 541,
+              "comments": 178
+            },
+            "relevance_hint": 0.1,
+            "why_relevant": "HN story about Google Antigravity on Android and iOS",
+            "snippet": "Google Antigravity on Android and iOS",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50994007",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.1,
+            "freshness": 10,
+            "engagement_score": 29,
+            "source_quality": 0.8,
+            "local_rank_score": 0.119
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Astra refuses to write code",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 153,
+          "points": 351
+        }
+      },
+      "nomination": {
+        "name": "Astra refuses to write code",
+        "seed_score": 756.0,
+        "summary": "Astra refuses to write code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51004152",
+            "source": "hackernews",
+            "title": "Astra refuses to write code",
+            "body": "Astra refuses to write code",
+            "url": "https://news.ycombinator.com/item?id=51004152",
+            "author": "8lamaster8",
+            "container": "Hacker News",
+            "published_at": "2026-12-22",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 351,
+              "comments": 153
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Astra refuses to write code",
+            "snippet": "Astra refuses to write code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51004152",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 9,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2795
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Anthropic Claude AI models",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 134,
+          "points": 568
+        }
+      },
+      "nomination": {
+        "name": "Anthropic Claude AI models",
+        "seed_score": 744.5834,
+        "summary": "Anthropic to block Claude from being used to pretrain new AI models",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50984048",
+            "source": "hackernews",
+            "title": "Anthropic to block Claude from being used to pretrain new AI models",
+            "body": "Anthropic to block Claude from being used to pretrain new AI models",
+            "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+            "author": "pcvarmint",
+            "container": "Hacker News",
+            "published_at": "2026-12-21",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 568,
+              "comments": 134
+            },
+            "relevance_hint": 0.34,
+            "why_relevant": "HN story about Anthropic to block Claude from being used to pretrain new AI",
+            "snippet": "Anthropic to block Claude from being used to pretrain new AI models",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50984048",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.34,
+            "freshness": 10,
+            "engagement_score": 22,
+            "source_quality": 0.8,
+            "local_rank_score": 0.268
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "cluster_id": "cluster-9",
+      "heuristic_name": "Claude sabotaged latest Strata release",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 92,
+          "points": 409
+        }
+      },
+      "nomination": {
+        "name": "Claude sabotaged latest Strata release",
+        "seed_score": 531.3907,
+        "summary": "Claude sabotaged latest Strata release?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "50994725",
+            "source": "hackernews",
+            "title": "Claude sabotaged latest Strata release?",
+            "body": "Claude sabotaged latest Strata release?",
+            "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+            "author": "bens74",
+            "container": "Hacker News",
+            "published_at": "2026-12-21",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 409,
+              "comments": 92
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Claude sabotaged latest Strata release?",
+            "snippet": "Claude sabotaged latest Strata release?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=50994725",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.08349999999999999
+          }
+        ]
+      }
+    }
+  ]
+}

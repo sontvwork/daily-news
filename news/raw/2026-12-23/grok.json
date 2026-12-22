@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-23",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-23.json",
+ "fetched_at": "2026-12-22T23:55:31+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 7,
+  "posts": 7,
+  "ok": 7,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "category": "model_infra",
+   "event_time": "2026-12-21T00:00:00Z",
+   "primary_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+   "facts": [
+    "Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and they improve on Opus 5.5 and Sonnet 5.5 in coding and professional work.",
+    "Opus 5.6 can work for hours with little steering on complex jobs, like auditing a large codebase or tracing an outage to its root cause.",
+    "On the Claude Platform, use claude-opus-5-6 and claude-sonnet-5-6, at the same input and output token prices as the 5.5 models."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/claudeai/status/2135145214217965960",
+     "official": true,
+     "author": "@claudeai",
+     "check": "ok",
+     "created_at": "2026-12-21T22:47:42Z",
+     "text": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
+     "likes": 231,
+     "retweets": 13,
+     "replies": 30,
+     "views": 59968,
+     "reply_to": "@claudeai"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Claude Code v2.1.354 makes Opus 5.6 and Sonnet 5.6 the defaults",
+   "category": "feature_update",
+   "event_time": "2026-12-21T19:35:00Z",
+   "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "facts": [
+    "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+    "Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+    "Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/ClaudeCodeLog/status/2135100866994581575",
+     "official": false,
+     "author": "@ClaudeCodeLog",
+     "check": "ok",
+     "created_at": "2026-12-21T19:51:29Z",
+     "text": "Claude Code 2.1.354 is now available.\n\n160 CLI changes, 7 system prompt changes\n\nHighlights:\n• Opus 5.6 launches with 1M context and becomes the default Opus on most plans and providers\n• System prompt drops the general rule to ask first before hard-to-reverse or outward-facing actions\n• The new default Opus requires data retention unless the organization is confirmed for zero retention with it\n\nFull details in the thread ↓",
+     "likes": 291,
+     "retweets": 14,
+     "replies": 16,
+     "views": 29649
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "OpenAI launches Voyager program with GPT-Ada for partners",
+   "category": "model_infra",
+   "event_time": "2026-12-21T21:08:00Z",
+   "primary_url": "https://openai.com/index/voyager/",
+   "facts": [
+    "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+    "The first model we’re making available through Voyager is GPT-Ada.",
+    "It has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAI/status/2135495906405532006",
+     "official": true,
+     "author": "@OpenAI",
+     "check": "ok",
+     "created_at": "2026-12-22T22:01:14Z",
+     "text": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://openai.com/index/next-generation-game-development/",
+     "likes": 3666,
+     "retweets": 241,
+     "replies": 338,
+     "views": 246921
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Claude Code creator Boris Cherny declares software singularity",
+   "category": "trend",
+   "event_time": "2026-12-21T23:47:00Z",
+   "primary_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "facts": [
+    "We are entering the software singularity: the point at which software becomes faster to build than to plan.",
+    "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year.",
+    "At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/bcherny/status/2135160262756123032",
+     "official": false,
+     "author": "@bcherny",
+     "check": "ok",
+     "created_at": "2026-12-21T23:47:30Z",
+     "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://borischerny.com/ai/2026/12/21/software-singularity.html",
+     "likes": 8901,
+     "retweets": 885,
+     "replies": 419,
+     "views": 1190480
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Claude 3D Builds beta for designing physical objects",
+   "category": "tool_launch",
+   "event_time": "2026-12-21T00:00:00Z",
+   "primary_url": "https://claude.com/changelog/design-3d-parts-in-claude",
+   "facts": [
+    "Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.",
+    "Claude 3D Builds is available in beta on Pro, Max, and Ultra plans, on the web, in the desktop app, and on iOS and Android.",
+    "Export STL or 3MF files for 3D printing, or a STEP file for other CAD software."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/claudeai/status/2135497814029594905",
+     "official": true,
+     "author": "@claudeai",
+     "check": "ok",
+     "created_at": "2026-12-22T22:08:49Z",
+     "text": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://claude.ai/new/3d-builds\n\nWhat are you going to build?",
+     "likes": 121,
+     "retweets": 9,
+     "replies": 13,
+     "views": 28248,
+     "reply_to": "@claudeai"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Google Antigravity Remote Agents available on all individual plans",
+   "category": "feature_update",
+   "event_time": "2026-12-20T00:00:00Z",
+   "primary_url": "https://antigravity.google/docs/remote-agents/",
+   "facts": [
+    "Antigravity Remote Agents run your agent sessions and tools in an isolated, Google-managed cloud environment rather than on your local machine.",
+    "Because execution happens in the cloud, Remote Agents keep working on long-running tasks even when you close your browser, put your laptop to sleep, or switch between desktop and mobile devices.",
+    "Personal Google Accounts: Free, Google AI Plus, Google AI Pro, and Google AI Ultra."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/AI_DVD6/status/2135498867399385255",
+     "official": false,
+     "author": "@AI_DVD6",
+     "check": "ok",
+     "created_at": "2026-12-22T22:13:00Z",
+     "text": "🔥 兄弟萌！谷歌这回连电脑都给你省了！笔记本合上盖，AI 照样在云端给你写代码，免费账号也能用！\n\n谷歌的 AI 编程工具 Antigravity 正式推出了 Android 和 iOS 客户端。\n\n昨天刚给大家介绍了 Tarry，可以用手机遥控家里的电脑干活。今天谷歌自己下场了，还多给了你一种选择。\n\n拿个人 Google 账号就能用，安卓需要 Android 14 及以上，苹果需要 iOS 26 或 iPadOS 26 及以上。\n\n装好以后，有两种玩法：\n\n1️⃣ 遥控自己的电脑\n通过 Remote Control 配对电脑上的 Antigravity 或 CLI，出门在外也能指挥家里的 AI 干活。\n\n2️⃣ 直接用谷歌的云电脑\n选择 Remote Agents，接入 GitHub 项目，或者直接创建空项目，手机发句话就能开工，自己的电脑都不用开。\n\n3️⃣ 手机上验收成果\n查看代码改了哪些地方，给方案写批注，批准或拒绝执行命令。做的是网页，还能直接在手机上预览效果。\n\nAI 干完了，或者遇到问题需要你拍板，手机才会弹出通知。\n\n👇 官方下载入口和云端使用教程如下——\n\n🔗 Google Antigravity 手机版\n\n官方下载入口（Android / iOS）：\nhttps://discuss.ai.google.dev/t/google-antigravity-mobile-app-is-now-on-android-and-ios/216846\n\n云端 Agent 官方教程：\nhttps://antigravity.google/docs/remote-agents/?tab=mobile\n\n没有 GitHub 项目也可以玩。创建云端任务时选择 No project（安卓版叫 Empty project），试试这段提示词：\n「帮我做一个适合手机访问的个人作品集网站，包含个人介绍、作品展示和联系方式。采用极简设计，适配不同屏幕尺寸。完成后启动预览，检查页面布局和按钮是否正常。」\n\n💡 个人免费账号也能使用 Remote Agents，但不代表无限额度。想让 AI 定时在云端自动执行任务，免费版和 Google AI Plus 暂不支持，需要 Pro、Ultra 或符合条件的企业套餐。",
+     "likes": 3,
+     "retweets": 1,
+     "replies": 0,
+     "views": 353,
+     "quote": {
+      "author": "@AI_DVD6",
+      "text": "如果你还在用 Antigravity 一行一行地改代码，我建议你先把这篇帖子丢给它。\n\nGoogle 自己就在 GitHub 上埋了一座金矿！\n\n从产品设计、前端开发、数据库管理，到代码审查、浏览器调试，甚至组建一支能相互协作的 AI 工程团队。\n\n我从 20 个相关开源项目中，挑出了最值得收藏的 10 个。👇\n\n🧠 工程能力 · 开发规范\n\n① Agent Skills（⭐126k）\nGoogle 工程师 Addy Osmani 出品。把资深工程师从需求分析、制定计划到测试、审查、上线的工作流程，直接教给 AI。\nhttp://github.com/addyosmani/agent-skills\n\n② Google Skills（⭐26.4k）\nGoogle 官方技能库，让 AI 掌握 Google 旗下产品、云服务及相关技术的使用方法。\nhttp://github.com/google/skills\n\n③ Gemini Skills（⭐7.5k）\n让 AI 学会正确调用 Gemini API 和…"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Malicious agent skills flood skills.sh leaderboards",
+   "category": "discussion",
+   "event_time": "2026-12-21T00:00:00Z",
+   "primary_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "facts": [
+    "We found more than 8,000 skills that use this to drop a Windows information stealer, and, more importantly, a campaign that targets the place where people find skills: the skills.sh directory.",
+    "About 10,000 malicious skills in total, made up of 3,778 fake skills on 33 free surge.sh sites... and 6,247 skills in 488 GitHub -kit repositories.",
+    "Each skill tells the agent to run a script on install. The script unpacks a hidden payload that downloads and runs a Windows executable."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/bobopig57/status/2135088341729378508",
+     "official": false,
+     "author": "@bobopig57",
+     "check": "ok",
+     "created_at": "2026-12-21T19:01:43Z",
+     "text": "HOLY F*CK. If you use Claude Code, Cursor, Codex, or Gemini, STOP whatever you are doing and check your machine right now.\n\nRanks #1 through #3,237 on the \"skills․sh\" trending leaderboard just got completely hijacked by malware. Thousands of malicious AI agent skills, sitting right at the top, still live and unblocked.\n\nYou don't even have to visit the site to get wrecked. If you installed skills via CLI or casually asked your coding agent to fetch one, you might already be compromised. (h/t Korean dev DB Goyoung @db_goyoung for breaking this down.) Here is how the attack works, and how to check your PC in 10 seconds.\n\n1. Ranks #1 to #3,237 on the trending board are ALL fake\n\nDisclosed by JFrog on Dec 21 (\"LeaderboardCoup\"), at least 5,050 malicious skills flooded Vercel’s AI agent skill marketplace, skills․sh.\n\nHackers planted 3,778 skills across 33 free surge․sh hosts, plus 1,272 across 106 newly created \"-kit\" GitHub repos on Dec 21, faking over 101.4M installs. Why was it that easy? Because CLI tracking was broken: anyone could spam unauthenticated requests without logging in to pump install counts.\n\nAs a result, #1 through #3,237 on /hot were completely taken over by malware. Legitimate skills didn't even show up until #3,238.\n\nThe scariest part: typing `npx skills find react` in your terminal, or telling your AI \"find and install a React skill for me,\" puts the hacker's spoofed package (216K installs) ahead of Vercel's official one (186K installs).\n\n2. All 3 \"Safe\" security badges failed\n\nWe all look at a green \"Safe\" scanner badge and hit install without thinking twice, right? That trust is dead.\n\nskills․sh displays security badges from Gen, Socket, and Snyk:\n• Batch 1 (3,778 surge․sh skills): Never scanned, left as \"unscanned.\"\n• Batch 2 (1,272 GitHub skills): Gen caught 0 (marking 1,259 \"Safe\"). Socket caught 2. Snyk flagged 284, yet they stayed on the board. Some active malware literally got green \"Safe\" badges across all three scanners.\n\nWorse: someone…",
+     "likes": 7515,
+     "retweets": 864,
+     "replies": 533,
+     "views": 3833206
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "caf82d15e0df4c59",
+  "generated_at": "2026-12-24T23:56:00.223008Z",
+  "from_date": "2026-12-23",
+  "to_date": "2026-12-24",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-24T23:56:00.221599Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-24T23:56:00.221609Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-24T23:56:00.218373Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 5,
+      "attempted": true,
+      "at": "2026-12-24T23:56:00.221513Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "OpenAI Codex MIDI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 182,
+          "points": 427
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Codex MIDI",
+        "seed_score": 913.5,
+        "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51042083",
+            "source": "hackernews",
+            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "body": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "url": "https://github.com/openai/codex/issues/70477",
+            "author": "zacalot",
+            "container": "Hacker News",
+            "published_at": "2026-12-24",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 427,
+              "comments": 182
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about OpenAI Codex now refuses to compose original music via MIDI,",
+            "snippet": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51042083",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 54,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3115
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "OpenAI Daybreak",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 228,
+          "points": 560
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Daybreak",
+        "seed_score": 835.8002,
+        "summary": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51027707",
+            "source": "hackernews",
+            "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+            "body": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+            "url": "https://news.ycombinator.com/item?id=51027707",
+            "author": "stackghost",
+            "container": "Hacker News",
+            "published_at": "2026-12-23",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 560,
+              "comments": 228
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Tell HN: OpenAI is nerfing their models too, even with Daybr",
+            "snippet": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51027707",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1575
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "OpenAI Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 211,
+          "points": 342
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Codex",
+        "seed_score": 829.5,
+        "summary": "OpenAI has banned composing music in Codex",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51036911",
+            "source": "hackernews",
+            "title": "OpenAI has banned composing music in Codex",
+            "body": "OpenAI has banned composing music in Codex",
+            "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+            "author": "calebj0seph",
+            "container": "Hacker News",
+            "published_at": "2026-12-24",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 342,
+              "comments": 211
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about OpenAI has banned composing music in Codex",
+            "snippet": "OpenAI has banned composing music in Codex",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51036911",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 44,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3145
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Anthropic doesn't need you forever",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 361,
+          "points": 260
+        }
+      },
+      "nomination": {
+        "name": "Anthropic doesn't need you forever",
+        "seed_score": 658.67,
+        "summary": "Tell HN: Anthropic doesn't need you forever",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51025030",
+            "source": "hackernews",
+            "title": "Tell HN: Anthropic doesn't need you forever",
+            "body": "Tell HN: Anthropic doesn't need you forever",
+            "url": "https://news.ycombinator.com/item?id=51025030",
+            "author": "ianmatson",
+            "container": "Hacker News",
+            "published_at": "2026-12-23",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 260,
+              "comments": 361
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Tell HN: Anthropic doesn't need you forever",
+            "snippet": "Tell HN: Anthropic doesn't need you forever",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51025030",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 60,
+            "source_quality": 0.8,
+            "local_rank_score": 0.124
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Independent Assessment Anthropic Agent Control",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 201,
+          "points": 228
+        }
+      },
+      "nomination": {
+        "name": "Independent Assessment Anthropic Agent Control",
+        "seed_score": 455.0232,
+        "summary": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51019266",
+            "source": "hackernews",
+            "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+            "body": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+            "author": "myhandleisbest",
+            "container": "Hacker News",
+            "published_at": "2026-12-23",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 228,
+              "comments": 201
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Independent Assessment of Anthropic\u2019s Agent Control and Moni",
+            "snippet": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51019266",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.064
+          }
+        ]
+      }
+    }
+  ]
+}

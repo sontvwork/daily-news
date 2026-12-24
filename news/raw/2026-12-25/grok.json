@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-25",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-25.json",
+ "fetched_at": "2026-12-24T23:55:37+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:27:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 8,
+  "ok": 8,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Mistral releases improved harness for Vibe coding agent",
+   "category": "feature_update",
+   "event_time": "2026-12-24T14:56:04Z",
+   "primary_url": null,
+   "facts": [
+    "One week after Mistral 5, we are releasing a better harness for Vibe.",
+    "Nano: 31 → 42",
+    "Flash: 43 → 47",
+    "Scores on the Artificial Analysis Coding Agent Index."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/MistralAI/status/2136113685974421903",
+     "official": true,
+     "author": "@MistralAI",
+     "check": "ok",
+     "created_at": "2026-12-24T14:56:04Z",
+     "text": "Spare a thought for the coding agents who won't get the holidays off. \n\nOne week after Mistral 5, we are releasing a better harness for Vibe. \nNano: 31 → 42\nFlash: 43 → 47 \n\nScores on the Artificial Analysis Coding Agent Index.",
+     "likes": 4520,
+     "retweets": 353,
+     "replies": 286,
+     "views": 235697
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "OpenAI adds sound generation to ChatGPT and Codex",
+   "category": "feature_update",
+   "event_time": "2026-12-24T00:21:15Z",
+   "primary_url": "https://deploymentsafety.openai.com/sound",
+   "facts": [
+    "We’ve improved sound generation in ChatGPT and Codex.",
+    "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.",
+    "Sound generation is available on desktop and web for all paid ChatGPT plans."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAIDevs/status/2135893542556123305",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-24T00:21:18Z",
+     "text": "ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start.\n\nSound generation works across reasoning models, but is especially powerful with GPT-6.3 Astra which can see and hear your scene, sync sounds to visual cues, and refine everything from individual effects to an entire layered soundscape.",
+     "likes": 1237,
+     "retweets": 39,
+     "replies": 35,
+     "views": 166048,
+     "reply_to": "@OpenAIDevs"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Claude Code v2.1.358 improves Windows auto mode rm checks",
+   "category": "feature_update",
+   "event_time": "2026-12-24T12:45:00Z",
+   "primary_url": "https://code.claude.com/docs/en/changelog.md",
+   "facts": [
+    "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing"
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/uehaj/status/2136220806892134561",
+     "official": false,
+     "author": "@uehaj",
+     "check": "ok",
+     "created_at": "2026-12-24T22:01:44Z",
+     "text": "Claude Code CLI のチェンジログを追ってみます。（2026年12月25日）\n※主なものとして、新機能と改善だけを抜粋しています。不具合修正と挙動の変更は省いています。全項目は末尾の CHANGELOG を参照してください。\n\n■ 注目点\n・auto mode（Windows）：Git Bash で `cd out && rm -rf *` のように削除対象が明記されていない `rm` も、確認を求めたり拒否したりせずに auto mode がチェックするようになった。Windows で auto mode を使うときに、こうしたコマンドで作業が止まりにくくなる（v2.1.358）\n\n■ リリース\nv2.1.358（2026-12-24 12:45、日本時間）Windows の Git Bash での auto mode の `rm` チェックを改善\n\n■ 変更点（新機能と改善のみ）\n◆ v2.1.358\n・[改善] Windows: Git Bash で対象が明記されていない `rm`（例: `cd out && rm -rf *`）を、auto mode が確認要求や拒否ではなくチェックするように改善\n\n■ Sources\n・CHANGELOG: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\n・npm: https://www.npmjs.com/package/@anthropic-ai/claude-code",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 162
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "OpenAI adds three prebuilt Agents API templates for CI, code review and security",
+   "category": "feature_update",
+   "event_time": "2026-12-23T19:46:38Z",
+   "primary_url": null,
+   "facts": [
+    "Our engineers built internal agents to review pull requests and track down flaky tests.",
+    "We’re bringing what they learned to the Agents API beta with three prebuilt agents you can customize for CI diagnosis, code review, and security review."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-23T19:46:38Z",
+     "text": "Our engineers built internal agents to review pull requests and track down flaky tests.\n\nWe’re bringing what they learned to the Agents API beta with three prebuilt agents you can customize for CI diagnosis, code review, and security review.\n\nHere’s how we use agents at OpenAI:",
+     "likes": 1262,
+     "retweets": 83,
+     "replies": 182,
+     "views": 155609
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Factory acquires Composite to extend Droid agents beyond codebases",
+   "category": "funding",
+   "event_time": "2026-12-23T17:02:06Z",
+   "primary_url": "https://factory.com/news/composite",
+   "facts": [
+    "Today we’re excited to announce that Factory has acquired Composite.",
+    "Composite co-founder Charlie Deane and his team are joining Factory to help our Droids work across the entire computer, not just the codebase."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/factory/status/2135783027892732164",
+     "official": true,
+     "author": "@factory",
+     "check": "ok",
+     "created_at": "2026-12-23T17:02:09Z",
+     "text": "Read the full announcement here: https://factory.com/news/composite",
+     "likes": 10,
+     "retweets": 1,
+     "replies": 0,
+     "views": 2405,
+     "reply_to": "@factory"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "GitHub Copilot for JetBrains adds cron automations and assisted approvals",
+   "category": "feature_update",
+   "event_time": "2026-12-24T19:45:07Z",
+   "primary_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "facts": [
+    "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains.",
+    "You can use a cron trigger to schedule a task at specific times, and stop an active run from its run details.",
+    "Assisted approvals are now generally available for Copilot agent sessions."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/GHchangelog/status/2136186428954419257",
+     "official": true,
+     "author": "@GHchangelog",
+     "check": "ok",
+     "created_at": "2026-12-24T19:45:07Z",
+     "text": "Copilot for JetBrains now supports inline chat handoff, cron scheduling for automations, and starting remote sessions from either side of a connection.\n• Exclude internal hosts from custom HTTP proxy for direct access\n\nhttps://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+     "likes": 11,
+     "retweets": 1,
+     "replies": 0,
+     "views": 1303
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Greptile launches v6 code reviewer with higher bug catch rates",
+   "category": "tool_launch",
+   "event_time": "2026-12-23T19:00:00Z",
+   "primary_url": "https://www.greptile.com/blog/greptile-v6",
+   "facts": [
+    "Today, we're introducing Greptile v6, our most powerful code reviewer yet.",
+    "Greptile v6 Apex catches 83.3% of critical and severe bugs on Validation Bench with 81.5% precision.",
+    "At just $1 per review, Greptile v6 Base catches 69.8% of critical and severe bugs."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/LatentSpace/status/2136183398964322809",
+     "official": false,
+     "author": "@LatentSpace",
+     "check": "ok",
+     "created_at": "2026-12-24T19:33:05Z",
+     "text": "🆕 The Death of Human Code Review? — @greptile CEO @dakshgup\n\nFull episode: https://youtu.be/-qR0XiuQCDo\n\nGreptile's customers started letting AI merge their PRs before Greptile did.\n\nAs coding agents write more and more of our software, the bottleneck shifts from writing code to validating it. And the economics of code review change pretty dramatically when both the author AND the reviewer are agents.\n\nWe sat down with Daksh to talk about:\n\n• Going from a $20 Chat with Your Codebase app to a $750M AI code review company\n• How a customer accidentally figured out their product pivot before they did\n• Why false positives are SO much worse when coding agents implement every suggestion\n• Throwing away months of engineering work to rebuild Greptile as an agent\n• How to build a semantic cache for an entire codebase\n• The rise of Grep Loop — agents reviewing agents until they're happy with each other's work\n• YOLO merging, software factories, and where humans still belong in the loop\n\nSince we recorded, Greptile also shipped v6, catching 69.8% of severe and critical bugs at just $1 per review on their new Validation Bench.\n\nPlus the story behind THAT Greptile flash mob at AI Engineer World's Fair 🦎\n\n🎧 Audio + show notes: https://latent.space/p/greptile/",
+     "likes": 15,
+     "retweets": 1,
+     "replies": 15,
+     "views": 5451
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Boris Cherny shares updated Claude Code workflow emphasizing cloud and auto mode",
+   "category": "discussion",
+   "event_time": "2026-12-24T03:47:24Z",
+   "primary_url": null,
+   "facts": [
+    "Boris Cherny created Claude Code, and he barely uses the CLI anymore.",
+    "Use Projects to orchestrate subagents. You step in only when Claude needs help.",
+    "Run everything in the cloud. Agents can keep going for days with your laptop closed."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/hqmank/status/2135945410934120535",
+     "official": false,
+     "author": "@hqmank",
+     "check": "ok",
+     "created_at": "2026-12-24T03:47:24Z",
+     "text": "This might be how most people do AI coding in 2027.\n\nBoris Cherny created Claude Code, and he barely uses the CLI anymore. Here's how he works now:\n\n- Use Projects to orchestrate subagents. You step in only when Claude needs help.\n- Run everything in the cloud. Agents can keep going for days with your laptop closed.\n- Use auto mode to cut down on manual approvals.\n- Give Claude a way to check its work end to end, like a browser, a simulator, or a Docker container.\n- Automate recurring maintenance: dead code, flaky tests, stale docs.\n- Tell Claude what you want, but don't be too prescriptive.\n- Automate code reviews. He runs all of his in CI.\n- Set measurable goals and keep optimizing, like \"get this page to load in under 500ms.\"\n- Ask Claude for things you think are too hard. If it fails, try again in a month or two.\n\nMost of this works with other coding agents too.",
+     "likes": 11,
+     "retweets": 0,
+     "replies": 2,
+     "views": 2134,
+     "quote": {
+      "author": "@bcherny",
+      "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes. This is how I use Claude Code today."
+     }
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

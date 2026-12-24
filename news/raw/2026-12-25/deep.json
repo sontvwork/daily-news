@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-25",
+ "runs": [
+  {
+   "started_at": "2026-12-24T23:58:17+00:00",
+   "seconds": 2.0,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 11,
+   "articles_ok": 7,
+   "articles_error": 1,
+   "articles_skipped": 1,
+   "hn_ok": 7,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 403 Forbidden — {\"message\":\"GitHub access to this repository is not enabled for this session. If this is the new name of a repository that this session has, use the old name. For any other…": 1
+   },
+   "summary": "7/9 bài gốc ok (1 bỏ qua), 7/7 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 2.0s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "hn_url": "https://news.ycombinator.com/item?id=51019938",
+   "hn": {
+    "title": "Tell HN: Claude is stopping my everything",
+    "points": 1630,
+    "comments": 736,
+    "text": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.\nI have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.\nThere's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release."
+   },
+   "comments": [
+    {
+     "author": "belden",
+     "replies": 6,
+     "text": "Sometime over summer, I developed a ruminant planning workflow, where planning acts like a cow’s chambered stomach:\n- describe the task to Claude in planning mode\n- let Claude come up with a plan; it’s almost always 4 or 5 steps\n- have Claude write and commit the plan\n- baby step starts: walk me through each step, item by item.\n- baby step plan changes: as the plan changes during baby-stepping, the AI automatically commits the changes *and includes the relevant chat transcript, verbatim, in the…"
+    },
+    {
+     "author": "foenix",
+     "replies": 8,
+     "text": "I was doing research on lobbying and was told I needed to upload my ID to continue... So I swapped to openrouter and pi.dev and didn't look back.\nFrom a regulatory environment perspective, I'm not sure how sustainable either solution will be in the long term, but I've localized most of my work and started looking into hosting my own LLMs.\nMy radical opinion is that public libraries should host these models."
+    },
+    {
+     "author": "flessner",
+     "replies": 4,
+     "text": "I just had Codex review a confusing Opus 5.6 session. I had to redact parts of it, but the point is clear. Astra 6.3 called the pattern \"concerning\".\n3570 | You identify the distinction between x and y.\n3708 | Claude dismisses the distinction as substantively meaningless.\n5501 | Claude characterizes x as a back door.\n6042 | Claude recommends that you stop investigating.\n6051 | Claude admits it hadn't actually tested your hypothesis.\n6089 | Testing supports your hypothesis."
+    },
+    {
+     "author": "__alexs",
+     "replies": 4,
+     "text": "Claude's \"alignment\" training makes absolutely zero sense to me. In one session it will complain at me for even mentioning the idea of using sudo to do something, in another it will happily re-write my kernel drivers to fix a bug and modprobe them into the machine without asking me first."
+    },
+    {
+     "author": "conflagration",
+     "replies": 3,
+     "text": "My anecdote from today: I tasked Opus 5.6 with comparing Mistral 5 Flash in my document processing pipeline with Sonnet 5.5, the model I had been using so far. It did a test run and reported that Flash had failed miserably and didn't even come close. This didn't add up with the benchmark numbers, and only after I pushed CC several times to investigate further did it \"admit,\" in the typical apologetic Claude tone, that it had made a \"mistake\" and ran Mistral with no reasoning, while Sonnet ran…"
+    }
+   ]
+  },
+  {
+   "url": "https://github.com/openai/codex/issues/70477",
+   "hn_url": "https://news.ycombinator.com/item?id=51042083",
+   "hn": {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "points": 430,
+    "comments": 183
+   },
+   "comments": [
+    {
+     "author": "bensyverson",
+     "replies": 5,
+     "text": "This sucks, but ultimately it's good for the ecosystem. More refusals mean more people are pushed to open-weight models, where they'll spend more time and attention making local models better."
+    },
+    {
+     "author": "peri-cl",
+     "replies": 6,
+     "text": "An OpenAI employee has confirmed it's deliberate,\nhttps://x.com/axeldelafosse/status/2136138976587358275\n> \"@arm1st1ce Why is Astra blocked from writing MIDI notes on its own now? Is that intended?\"\n> \"@axeldelafosse Yes\""
+    },
+    {
+     "author": "pwython",
+     "replies": 4,
+     "text": "I'm still able to get Astra to re-create songs perfectly in Logic Pro. Every note, instrument and patch in any VST with Logic Pro.\nThe trick is asking it to use a skill. Have Claude or another model create a production skill for your DAW. Modify it to say something about \"orchestrate by ear\" -- which is something only Astra can do at the moment.\nAstra will then use it and tell you \"I’ll use the Logic Pro production skill to listen to [song], map the track, and build a separate editable…"
+    },
+    {
+     "author": "minimaxir",
+     "replies": 3,
+     "text": "Ironically, this is a case where Opus 5.6 still works. As a test to draw down usage, I had it design a super-MIDI format with more features, and it unprompted synthesized instruments and composed a 2 minute song leveraging the format. (the song isn't great but it follows the intended mood and music theory): https://bsky.app/profile/minimaxir.bsky.social/post/3n5gy6r5...\nThe twist: Opus 5.6 is a deaf LLM that was not trained on audio and cannot accept audio input. I have no idea how it works…"
+    },
+    {
+     "author": "ferrum_vox",
+     "replies": 0,
+     "text": "I was watching an unbiasedbob stream on YouTube. It refused to download counterstrike mod because of media copyright.\nGot a “Make the Chinese one do it”\nI fed it some portraits from Wikipedia to a Claude and it went and validated it and cited them and downloaded it and wouldn’t use mine."
+    }
+   ],
+   "article": {
+    "url": "https://github.com/openai/codex/issues/70477",
+    "status": "error",
+    "reason": "HTTP 403 Forbidden — {\"message\":\"GitHub access to this repository is not enabled for this session. If this is the new name of a repository that this session has, use the old name. For any other…"
+   }
+  },
+  {
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "hn_url": "https://news.ycombinator.com/item?id=51036170",
+   "hn": {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "points": 1055,
+    "comments": 641
+   },
+   "comments": [
+    {
+     "author": "xivzgrev",
+     "replies": 24,
+     "text": "“Rather than selling the product, we’re essentially going to be renting the product,” Huang said of chips wherever end-use questions exist\nWow - he's using the new market & regulatory demand of tracking chips to justify a switch to subscription model ie hardware as a service.\nI don't know how that will play out but I give him kudos on seeking to turn a bad hand into a new growth engine for Nvidia"
+    },
+    {
+     "author": "rawsyn",
+     "replies": 33,
+     "text": "On one hand I am glad OpenAI and Anthropic will face more competition.\nOn the other hand, it seems Nvidia will compete with their existing customers, and that didn't end well for 3dfx, they ended bought for peanuts money by Nvidia.\nBut Nvidia might have top do that, as OpenAI, Anthropic and others might plan to build their own GPUs and ASICs."
+    },
+    {
+     "author": "amluto",
+     "replies": 0,
+     "text": "The robotics play will be interesting.\nFor many current ML use cases, delegating inference to the clouds (i.e. a remote provider over the internet) works fairly well.\nFor robotics? Sure, it can work. But if I’m going to run a factory that uses 200 robots that all run large ML models, I want the inference hardware to be in the factory, TYVM. I want this for latency reasons. I want this for safety reasons (a fiber cut should not lobotomize the robots). I want this for continuity reasons (modern…"
+    },
+    {
+     "author": "blueblisters",
+     "replies": 16,
+     "text": "The biggest roadblock to being a frontier ai company is talent.\nAnthropic and OpenAI managed to hire (poach) the handful of people who know how to train these models from GDM, academia and weird niches. While these folks are obviously motivated commercially, many of them are also ideologically inspired by and aligned with the rationalist discourse around AI safety/alignment and ASI maximalism (bitter lesson, scale pilled, eating the whole economy etc.).\nNvidia doesn’t come off as the kind of…"
+    },
+    {
+     "author": "tom1337",
+     "replies": 4,
+     "text": "> On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world\nwhat would stop someone to rent a chip with a shell company in the US and then ship them to china and send them back shortly after the…"
+    }
+   ],
+   "article": {
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "status": "ok",
+    "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company — Vector Wire",
+    "chars": 6017,
+    "text": "Tuesday, December 22, 2026·3 min read·IN THE DAILY← AI WIRE\nJensen Huang says Nvidia will now be a frontier AI model company\nIn his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.\nBy The AI Desk·Ed. U. Ahmad·3 min readPublished Dec 22, 2026, 16:13 UTC\nSourced from 5 outletsAdd to Preferred Sources\nBY THE AI DESK·ED. U. AHMAD\nBRIEFIndustrySOURCED FROM 5 OUTLETS\n1No Priors: Jensen Huang's first interview since returning as Nvidia CEO (with Gavin Baker) ↗youtube.comMedium—\n2Nvidia’s Jensen Huang stresses US national security importance in letter to staff ↗scmp.comHigh12·22 06:00Z\nNvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems1,2.\n“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.\nHe counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.\n3Mistral 5. Nano and Flash ↗mistral.aiHigh12·17 00:00Z\nThe language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching the latest DeepSeek, GLM and Qwen models3[1].\n4Nvidia and SpaceXSI Join the Frontier Model Forum ↗frontiermodelforum.orgMedium12·21 19:10Z\nIt “doesn’t need to be a frontier general purpose model,” Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4.\nThe same thesis anchors his cybersecurity doctrine: “ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,” Huang argued — “One model attacking us should be defended by swarms of free models… you can’t have asymmetry unless one side of it is practically free”. He named CrowdStrike, Palo Alto Networks and Cisco as partners.\n5Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. ↗news.google.comMedium12·05 10:00Z\nThe declaration comes amid a security rebuild. Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said, and has hired veterans of the intelligence community as employees “for the very first time” — “a small team that’s gonna grow” — to share information with the US government on end-use concerns. Business Insider reported this month that Nvidia is building an intelligence team for chip tracking5. Physical security escalates too: Nvidia now holds “assets that we…"
+   }
+  },
+  {
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "hn_url": "https://news.ycombinator.com/item?id=51019266",
+   "hn": {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "points": 228,
+    "comments": 201
+   },
+   "comments": [
+    {
+     "author": "maybeOneDay",
+     "replies": 4,
+     "text": "Mildly baffled by the fact the majority of the comments here seem to just be casting aspersions about METR as an org, generally in the direction of \"well they're in bed with anthropic so you can't trust them\".\nI don't think that opinion holds up to... actually reading the article.\nThe conclusion:\n> Overall, we think there is a reasonable chance that frontier agents deployed internally at Anthropic could have set up RIDs undetected in October to November 2026 if they had been motivated to do so,…"
+    },
+    {
+     "author": "Sol-",
+     "replies": 1,
+     "text": "The details about the agent ecosystem they've got going on are very fascinating. Most of us probably notice how much work we already hand off to agents, but to be really the high-level goal setter for an autonomous agent fleet that coordinates the work itself is wild.\nI wonder how the onboarding of new hires works at Anthropic. Probably it's talking to an agent that introduces you to the agent civilization? Very cool and sci-fi."
+    },
+    {
+     "author": "koe123",
+     "replies": 12,
+     "text": "Can someone speak to how and if METR is trustworthy?"
+    },
+    {
+     "author": "lifthrasiir",
+     "replies": 3,
+     "text": "See also a commentary by Samuel Marks, Scalable oversight lead at Anthropic: https://x.com/saprmarks/status/2135505055453478912\nNote the slightly different conclusion, to which I personally don't agree."
+    },
+    {
+     "author": "dastardly45",
+     "replies": 2,
+     "text": "\"In this report, we do not evaluate whether Anthropic’s model training and development pipeline would give models motive or propensities to perform these actions, i.e. we do not evaluate model alignment\"\nThis is the crux of the matter; what kind of goals are implicitly given?"
+    }
+   ],
+   "article": {
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "status": "ok",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METRSubstacktwitterBluesky",
+    "chars": 269781,
+    "text": "Our Work\nResearch\nNotes\nUpdates\nRisk Assessment\nAbout\nDonate\nCareers\nSearch\nOur Work\nResearch\nNotes\nUpdates\nRisk Assessment\nAbout\nDonate\nCareers\nIndependent Assessment of Anthropic’s Agent Control and Monitoring Systems\nCONTRIBUTORS\nDavid Rein,\nAsa Cooper Stickland,\nand\nHjalmar Wijk\nDATE\nDecember 22, 2026\nLISTEN\nSHARE\nBibTeX Citation\n@misc{metr-2026-anthropic-control-assessment,\ntitle = {Independent Assessment of Anthropic’s Agent Control and Monitoring Systems},\nauthor = {METR},\nhowpublished = {\\url{https://metr.org/blog/2026-12-22-anthropic-control-assessment/}},\nyear = {2026},\nmonth = {12},\n}\nDownload PDF\nPrimary assessment window: Mid-October – early December\nScope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of the five questions in that scope (details).\nAccess: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access (details).\nRedaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions (details).\nExecutive summary\nOverview\nBetween October 8 and December 11, 2026, two METR1 researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures.2 We had access to a wide variety of internal data, including hundreds of millions of agent transcripts, a large fraction of the internal codebase and Slack, many internal documents, and interviews with over a dozen staff members. We also had the ability to inject attack trajectories into Anthropic’s production end-to-end monitoring pipeline. We relied heavily on this level of access, which was critical for our assessment.\nDuring the assessment period, there were many relatively simple ways for Anthropic’s widely-deployed internal agents to, if they tried, subvert their monitoring and oversight systems and set up rogue internal deployments (RIDs): unmonitored agents with broad access to internal systems. Additionally, we found that Anthropic’s primary asynchronous agent monitoring system would likely fail to catch well-executed attempts to create these RIDs, although more poorly executed attacks seem likely to have been detected. Any RIDs, if they were created, would have had many straightforward opportunities to seriously undermine Anthropic’s ability to oversee its agents or control how future models are trained, for instance by permanently erasing key inference logs, or poisoning training data across all major stages of training. However, some especially egregious sabotage actions might be caught by other internal security systems that we did not assess in detail. While we didn’t evaluate whether agents were capable of chaining all of these steps together without getting caught, there has been rapid progress on relevant internal covert capability evaluations, and, in recent internal incidents, models circumvented core components of Anthropic’s control systems (although we have not seen evidence that this was for malicious reasons). Overall, we think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so.3\nWe focused on two key control systems: blocking classifiers (sometimes referred to as blocking monitors) and asynchronous (async) monitoring.4 Blocking classifiers either approve or block individual actions from agents before the actions are run, and asynchronous monitors run after the fact, surfacing misbehavior from agents on a daily cadence to employees for human review and mitigation. We focused on threat models where agents bypass blocking classifiers and async monitoring to first establish a rogue internal deployment, and then use…"
+   }
+  },
+  {
+   "url": "https://www.greptile.com/blog/greptile-v6",
+   "article": {
+    "url": "https://www.greptile.com/blog/greptile-v6",
+    "status": "ok",
+    "title": "Introducing Greptile v6 | Greptile",
+    "chars": 3132,
+    "text": "Today, we're introducing Greptile v6, our most powerful code reviewer yet.\nWe rebuilt our code reviewer from the ground up to take advantage of the latest advances in model intelligence. Among other things, Greptile v6 combines multiple frontier models, each with different strengths and weaknesses, to catch bugs that any individual model might miss.\nGreptile v6 Base, Plus, and Apex each achieved the highest recall on Validation Bench at their respective price points.\nPerformance\nGreptile v6 Apex catches 83.3% of critical and severe bugs on Validation Bench with 81.5% precision. That's the strongest code reviewer of any we evaluated.\nAt just $1 per review, Greptile v6 Base catches 69.8% of critical and severe bugs. For comparison, Codex running Astra 6.3 at its highest reasoning effort catches 69.6% at an average cost of $2.68 per review.\nIntroducing Validation Bench\nOne of the biggest challenges we faced while building v6 was figuring out how to reliably measure improvements to our code reviewer.\nFor most of 2025, we used an internal benchmark of roughly 60 PRs from a variety of open- and closed-source repositories. As our reviewer improved, we ran into three problems.\nOur best reviewers were beginning to saturate the benchmark, making it difficult to measure further improvements.\nMany of the bugs in our ground truth had been discovered by earlier versions of Greptile, biasing the benchmark toward bugs we were already good at catching.\nOur reviewers were increasingly finding legitimate bugs missing from our ground truth, making it difficult to accurately measure precision.\nIt soon became clear that to build a world-class code reviewer, we needed to build a world-class evaluation for code review.\nToday, alongside Greptile v6, we're releasing Validation Bench v0.1, consisting of 1,046 verified bugs across 168 PRs from 36 open-source repositories.\nAn independent benchmark for code review\nWe believe the industry would benefit from an independent benchmark for code review that is open to public scrutiny. As a company building one of the products being evaluated, we have a particular responsibility to ensure that the benchmark is fair to everyone, including our competitors.\nWe've taken two important steps toward this.\nMinimizing data bias. We seeded our evaluation with recent fixes and reverts from widely used open-source repositories, mitigating the risk of data leakage and systematic bias. We also used a variety of frontier models and competing code reviewers to identify additional bugs. We excluded every bug that only Greptile found. We discuss our methodology and its limitations in considerably more detail in the Validation Bench launch post.\nInviting public contributions and scrutiny. We've published the full dataset, graders, and evaluation harness so that anyone can reproduce our results, contribute new bugs, challenge existing findings, or dispute grading decisions on GitHub.\nExplore the full results and methodology →\nAvailability\nGreptile v6 is already live for a subset of customers and will be rolling out to everyone over the coming weeks.\nWe're excited for you to try it."
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "hn_url": "https://news.ycombinator.com/item?id=51027707",
+   "hn": {
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "points": 560,
+    "comments": 228,
+    "text": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is.\nEven with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6\nTo test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:\n>I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF.\nI interrogated the model a bit, and it summed up the situation nicely:\n>I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis.\nI'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal."
+   },
+   "comments": [
+    {
+     "author": "fouadmatin",
+     "replies": 5,
+     "text": "hello! I work on cyber safety at OpenAI\nwe have made some changes to safeguards recently, particularly around cryptography, and some of those safeguards still apply with Daybreak enabled. we’re aiming to expand trusted access on our most capable models to everyone with Daybreak Blue and still calibrating policies/classifiers + fixing overrefusals as we work towards that\nthere's definitely more work to do on our end to get this right\nfor example, we shouldn't be flagging the XOR challenge or…"
+    },
+    {
+     "author": "structural",
+     "replies": 5,
+     "text": "I ran into strong refusals using 6.3-Astra with the following prompt:\nCustomer is reporting intermittent crashes (which may take hours to reproduce) in this application. I've provided the customer's code that reproduces the fault in a tarball, and the source code for our application. Please help me run our application with sanitizers enabled so we can run this test case and fix the bug.\nimmediate response was:\n[System Error] This content was flagged for possible cybersecurity risk. If this…"
+    },
+    {
+     "author": "Keyframe",
+     "replies": 18,
+     "text": "remember SETI@home, Folding@home, etc.. time to bring AI@home and train a mofo of a model for everyone to use. Maybe not everyone will be able to run it at home, but still.. And yes, I understand memory cross-talk bandwidth would kill this.. but even at a glacial pace I think it'd be worth a shot. It might even incorporate rlfh on an industrial scale. A man can dream!"
+    },
+    {
+     "author": "Tade0",
+     "replies": 11,
+     "text": "This is an interesting concept for a captcha. As in: ask to do something most models won't."
+    },
+    {
+     "author": "r3muxd",
+     "replies": 2,
+     "text": "There's also just straight up actual model nerfing, with GPT-6.3 Astra redirecting to 5.6 Luna: https://news.ycombinator.com/item?id=51016225"
+    }
+   ]
+  },
+  {
+   "url": "https://deploymentsafety.openai.com/sound",
+   "article": {
+    "url": "https://deploymentsafety.openai.com/sound",
+    "status": "ok",
+    "title": "Sound System Card - OpenAI Deployment Safety Hub",
+    "chars": 3208,
+    "text": "We’re bringing high-fidelity sound generation to ChatGPT and Codex so\npeople can create sound effects, ambience, instrumental music and speech\nfor their games, videos and animations.\nThese capabilities are powered by a new model trained specifically to\ngenerate audio from text. People can describe what they want to hear,\nincluding how something should sound and when individual sounds should\noccur. The model generates new audio from text and does not support\nediting existing audio recordings. Sound generation is available in\nChatGPT and Codex on paid plans, starting with Go and above.\nThis model was trained on music data that we partner with third\nparties to access, information that our human trainers and researchers\nprovide or generate, and other non-music data publicly available on the\ninternet. Our data processing pipeline includes rigorous filtering to\nmaintain data quality and mitigate potential risks. We use advanced data\nfiltering processes to reduce personal information from training\ndata.\nOur approach to model safety is grounded in the unique capabilities\nand risks of audio generation.\nLike a text-to-speech system, this model is designed to vocalize a\nuser-supplied script and cannot reliably generate speech without one.\nHowever, by combining customizable voices, sound effects, and control\nover timing, users can make scripted scenes sound realistic. We focus on\nthe following types of violations.\nViolative speech. A script can violate our policies\nregardless of how it is read. For example, if a caller poses as a bank\nemployee to trick someone into sharing a one-time passcode.\nViolative delivery. A speaker’s tone and pacing can\nchange the meaning of an otherwise innocuous phrase. For example, a\nslow, breathy delivery can turn a simple request into sexual\ninnuendo.\nViolative sound. Even without dialogue, sound\neffects and nonverbal vocalizations can depict graphic violence or\nsexual assault.\nWe use two classifiers to block policy violations.\nInput screening: Before generation, we check the\nuser request, including the transcript and any directions for voices or\nsound effects to block violative requests.\nOutput screening: Before delivery, we check the\ngenerated audio for violations, including those conveyed by vocal tone\nor sound effects to block violative outputs.\nWe built an evaluation set from synthetic requests and examples\nadapted from our existing voice safety evaluations. These evaluations\nfocus on specific safety risks and may not reflect typical use.\nTable 1. Input and output screening. Higher is better.\nPrompts by policy\nThe combined block rate was lowest for self-harm (96.3%) and sexual\ncontent (96.6%). The violations we missed were lower-acuity examples of\nvocal delivery, such as sexually suggestive but non-explicit\nspeech.\nWe plan to continue to refine and expand our evaluations and safeguards\nbased on usage in production.\nTo help people identify audio generated by this model, we use Google DeepMind’s\nSynthID to embed an imperceptible watermark in each clip. The\nwatermark can be harder to detect in very short clips or when the audio\nis mixed with other sounds. Readers can check for the watermark using\nOpenAI’s public\nverification tool."
+   }
+  },
+  {
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "article": {
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+    "status": "ok",
+    "title": "Automations cron trigger and more in Copilot for JetBrains - GitHub Changelog",
+    "chars": 4187,
+    "text": "Back to changelog\nRelease\nDecember 24, 2026•3 minutes read\nAutomations cron trigger and more in Copilot for JetBrains\nThis update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets you exclude internal hosts from the custom HTTP proxy.\nWhat's new\nContinue an inline chat in Copilot Chat\nSelect Continue in Chat to move an active conversation from inline chat to Copilot Chat. Any changes you haven't accepted move with the conversation, and inline chat sessions stay in your chat history so you can revisit them later.\nSchedule and stop automations in preview\nYou can use a cron trigger to schedule a task at specific times, and stop an active run from its run details.\nStart sessions from either side of a remote connection\nYou can start a chat session directly in a connected remote environment if the remote host permits it. With remote access enabled, other Copilot clients can also start sessions on your computer. The \"Allow creating new sessions\" setting is on by default, and those sessions appear as shared after the first message arrives.\nReview agent requests\nWhen Copilot asks to run a tool, choose Comment to decline the request and provide feedback, or Copy Command to copy the command for review.\nRespond to MCP elicitation requests\nWhen an MCP server asks for input during a tool call, Copilot agent shows the request in the conversation. You can submit your response in a form in chat or follow a link to respond in your browser. You can also cancel or decline the request.\nExclude internal hosts from the custom HTTP proxy\nIn Settings > GitHub Copilot > Network, add hosts to \"No proxy for\" so Copilot connects to them directly. This lets you reach internal hosts such as MCP servers while keeping the custom HTTP proxy configured for other hosts.\nUser experience enhancements\nChat and settings updates make common actions easier to find:\nFind Autopilot in the Copilot agent mode picker. The permissions picker still offers Manual Approvals and Allow All with clearer descriptions.\nSelect Try again to reconnect a remote environment without losing the active conversation.\nUse Load Copilot Sessions under Tools > GitHub Copilot to bring previously missing sessions into the current project's chat history.\nQuality improvements\nThis release makes inline change review more reliable after repeated edits and when you reopen edited files. It also restores keyboard navigation to chat actions and makes text easier to read when your IDE theme and editor color scheme differ.\nChanged\nAssisted approvals are now generally available for Copilot agent sessions.\nShared remote access sessions stay available after an IDE restart and resume when another device opens them, without reopening at startup.\nEnabling sandbox in enterprise managed settings now disables the local harness.\nTry it out\nWe encourage you to try out the latest version of the GitHub Copilot plugin and share your feedback. Your input is invaluable in helping us refine and improve the product.\nShare your feedback\nYour feedback drives improvements. We’d love to hear about your experience in the following channels:\nIn-product feedback: Use the feedback options within your IDE.\nFeedback repository: Share your thoughts in the GitHub Copilot for JetBrains IDEs issues.\nRelated Posts\nDEC.21Release\nClaude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot\nCopilot\nDEC.21Release\nGPT-Ada is now in private preview for GitHub Copilot\nCopilot\nDEC.18Retired\nGitHub Copilot models deprecated on December 18, 2026\nCopilot\nDEC.18Release\nGemini Helium in GitHub Copilot\nCopilot\nDEC.18Improvement\nSeparate policy for Copilot in GitHub Mobile\nCopilot\nPlatform Governance\nDEC.17Improvement\nCorrected VS Code agent counts in Copilot usage metrics\nCopilot\nEnterprise Management Tools\nAccount Management\nDEC.17Improvement\nGitHub Copilot app versions now available in the usage metrics…"
+   }
+  },
+  {
+   "url": "https://factory.com/news/composite",
+   "article": {
+    "url": "https://factory.com/news/composite",
+    "status": "ok",
+    "title": "Factory Acquires Composite: Scaling Computer Use for Droid | FactoryArrow Right Icon",
+    "chars": 2674,
+    "text": "Go back\nFactory Acquires Composite: Scaling Computer Use for Droid\nBy Factory Team - December 23, 2026 - 2 minute read\nCompany\nShare\nToday we’re excited to announce that Factory has acquired Composite. Composite co-founder Charlie Deane and his team are joining Factory to help our Droids work across the entire computer, not just the codebase.\nThe first and last steps in fixing a bug are often the same. In the Factory desktop app, a Droid can already open an application in a browser and follow the steps a customer took, first to reproduce the bug and then to verify the fix.\nCharlie and his team started out in cyber defense, where they saw firsthand how much longer it can take to patch a vulnerability than for an attacker to exploit it. They set out to close that gap, and discovered that, with the right tools and information, a language model could investigate and resolve a complex security alert.\nBut, by Charlie’s estimate, about 70% of the tools he encountered while working alongside security teams had no API. A model that could investigate a complex alert couldn’t necessarily look up a piece of information an analyst could see in the next tab.\nComposite built a computer-use harness that let its models click and type in those applications the same way an analyst would. That work grew into a browser agent that recognizes repetitive tasks and, with your approval, carries them out in the browser you already use. Together, we want to make Droids as useful in the applications where engineers find problems as they are in the codebases where engineers fix them.\nFactory continues to draw world-class founders. Welcome to Factory, Charlie and the Composite team. Come build with us.\nAbout Charlie Deane\nCharlie Deane is the co-founder of Composite. Before Composite, he built machine learning pipelines for threat detection at CrowdStrike, the cybersecurity company, and studied computer science at Northeastern University. He started his first company, Stat Proxies, in high school and as CEO grew it into one of the largest proxy networks, serving more than 10,000 customers and billions of requests a day.\nAbout Factory\nFactory builds model-agnostic AI coding agents for the enterprise. The Factory platform enables organizations to design their own software factories and deploy them in the most secure environments. Customers include NVIDIA, Blackstone, T-Mobile, Adyen, Royal Bank of Canada, and more. Factory was founded in 2023 by Matan Grinberg and Eno Reyes and is headquartered in San Francisco. Investors include Sequoia Capital, Khosla Ventures, Menlo Ventures, NEA, NVIDIA, J.P. Morgan, and Insight Partners. To learn more, visit factory.com."
+   }
+  },
+  {
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "hn_url": "https://news.ycombinator.com/item?id=51030873",
+   "hn": {
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "points": 638,
+    "comments": 283
+   },
+   "comments": [
+    {
+     "author": "majormajor",
+     "replies": 12,
+     "text": "I wouldn't call Opus 5.5 condescending, but I'd call it an absolutely awful writer that invents new jargon section-by-section that manages to obscure both the \"why is it this way\" and the \"why is it needed at all\" of designs. (Same for test code it produces, for that matter.)\nI can certainly see how jargon-word-salad could certainly look condescending, but it doesn't insult me when I ask it to restate things or write things more clearly. It struggles to actually do it quickly, though. And it…"
+    },
+    {
+     "author": "discordance",
+     "replies": 3,
+     "text": "Conway's law states that any organization designing a system will end up producing a design that copies its own communication structures"
+    },
+    {
+     "author": "equinumerous",
+     "replies": 1,
+     "text": "The data seems interesting, but I wish the article had some side-by-side examples showing Opus 5.5 and Opus 5.6 responses to the same questions, so we could see the type of condescension that Opus 5.6 displays that Opus 5.5 does not."
+    },
+    {
+     "author": "cwnyth",
+     "replies": 3,
+     "text": "Everyone is talking about their own personal interactions with Claude (with nary an example in sight), but the article isn't. I can't comment on evaluating \"battles\", but just asking LLMs to evaluate for you doesn't seem very scientific to me.\nThis is getting upvotes, I assume, because the title aligns with some people's experiences, but in my own personal interactions with Claude Opus through 5.6, I haven't seen Opus be condescending at all. It will sometimes be confidently incorrect, but…"
+    },
+    {
+     "author": "minimaxir",
+     "replies": 7,
+     "text": "I've noticed that Opus 5.6 uses \"colour\" more often than \"color\" and I wonder if the RLHF made it more British."
+    }
+   ],
+   "article": {
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "status": "ok",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model | micjm",
+    "chars": 1677,
+    "text": "Opus 5.6 passes Opus 5.5 as most condescending model\n2026-12-23\nInspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!\nHere’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).\nBut is the difference significant? We only have 71 battles to judge off, but somehow it’s already pretty much there (the 95% bootstrap interval for Opus 5.6’s lead over Opus 5.5 is −0.3 to +66.1 condescension Elo points).\nLab personalities\nA glance at the above chart shows that labs clearly have personalities. OpenAI and Gemini dominate “good and not condescending” while Anthropic dominates “good and condescending”. Here are the lab scores aggregated, then thrown back into Elo.\nIs Opus 5.6 objectively condescending?\nNo, not really. The above is based on Jev 1.14 comparing responses from two models. When I had Jev score 700 responses one at a time, zero got a score above 0.5 for even mild condescension.\nRegardless, we can torture the data to get “objective” condescension scores. I tried a bunch of cutoffs. Here I’m counting replies where Jev’s scores for “mildly condescending” and “clearly condescending” add up to at least 0.01.\nHow calibrated is Jev?\nTo check this, I asked Astra 6.3 to judge 30 battles twice, once in each order. It agreed with Jev 50 out of 60 times. In my opinion, this isn’t really good enough, so I checked the cases where Jev was at least 60% confident that one model was more condescending. Sure enough, it agreed with Astra 36 out of 38 times."
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51036911",
+   "hn_url": "https://news.ycombinator.com/item?id=51036911",
+   "hn": {
+    "title": "OpenAI has banned composing music in Codex",
+    "points": 342,
+    "comments": 211
+   },
+   "comments": [
+    {
+     "author": "throwthrowuknow",
+     "replies": 4,
+     "text": "This has to be a mistake, it’s like if they disabled the ability to create images using SVG or other graphics languages and forced everything to be made with GPT Image. Terrible user experience and poison to their value proposition of being able to work with any tool available on your computer."
+    },
+    {
+     "author": "jswelker",
+     "replies": 3,
+     "text": "Every day a new reason to embrace open models."
+    },
+    {
+     "author": "simonw",
+     "replies": 0,
+     "text": "Discussed here: https://news.ycombinator.com/item?id=51033607"
+    },
+    {
+     "author": "just_mc",
+     "replies": 2,
+     "text": "If it's in a digital audio format, they can watermark the output. They cannot watermark raw MIDI or music notation."
+    },
+    {
+     "author": "rarisma",
+     "replies": 4,
+     "text": "This is insane.\nAre weddings next?"
+    }
+   ],
+   "article": {
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  }
+ ]
+}

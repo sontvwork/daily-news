@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "45457c23b3d764c0",
+  "generated_at": "2026-12-24T23:55:56.525375Z",
+  "from_date": "2026-12-23",
+  "to_date": "2026-12-24",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-24T23:55:56.523970Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-24T23:55:56.523977Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-24T23:55:56.523070Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 4,
+      "attempted": true,
+      "at": "2026-12-24T23:55:56.523906Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Claude is stopping my everything",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 736,
+          "points": 1630
+        }
+      },
+      "nomination": {
+        "name": "Claude is stopping my everything",
+        "seed_score": 2509.522,
+        "summary": "Tell HN: Claude is stopping my everything",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51019938",
+            "source": "hackernews",
+            "title": "Tell HN: Claude is stopping my everything",
+            "body": "Tell HN: Claude is stopping my everything",
+            "url": "https://news.ycombinator.com/item?id=51019938",
+            "author": "cik",
+            "container": "Hacker News",
+            "published_at": "2026-12-23",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1630,
+              "comments": 736
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Tell HN: Claude is stopping my everything",
+            "snippet": "Tell HN: Claude is stopping my everything",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51019938",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.1835
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "OpenAI Codex MIDI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 182,
+          "points": 427
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Codex MIDI",
+        "seed_score": 913.5,
+        "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51042083",
+            "source": "hackernews",
+            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "body": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "url": "https://github.com/openai/codex/issues/70477",
+            "author": "zacalot",
+            "container": "Hacker News",
+            "published_at": "2026-12-24",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 427,
+              "comments": 182
+            },
+            "relevance_hint": 0.13,
+            "why_relevant": "HN story about OpenAI Codex now refuses to compose original music via MIDI,",
+            "snippet": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51042083",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.13,
+            "freshness": 90,
+            "engagement_score": 3,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3125
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "OpenAI Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 211,
+          "points": 342
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Codex",
+        "seed_score": 829.5,
+        "summary": "OpenAI has banned composing music in Codex",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51036911",
+            "source": "hackernews",
+            "title": "OpenAI has banned composing music in Codex",
+            "body": "OpenAI has banned composing music in Codex",
+            "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+            "author": "calebj0seph",
+            "container": "Hacker News",
+            "published_at": "2026-12-24",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 342,
+              "comments": 211
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about OpenAI has banned composing music in Codex",
+            "snippet": "OpenAI has banned composing music in Codex",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51036911",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2835
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Claude 5.6 kills guaranteed JSON outputs",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 187,
+          "points": 593
+        }
+      },
+      "nomination": {
+        "name": "Claude 5.6 kills guaranteed JSON outputs",
+        "seed_score": 827.3149,
+        "summary": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51022703",
+            "source": "hackernews",
+            "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+            "body": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+            "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+            "author": "cromka",
+            "container": "Hacker News",
+            "published_at": "2026-12-23",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 593,
+              "comments": 187
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Claude 5.6 kills guaranteed JSON outputs and bills you when",
+            "snippet": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51022703",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 10,
+            "engagement_score": 17,
+            "source_quality": 0.8,
+            "local_rank_score": 0.09400000000000001
+          }
+        ]
+      }
+    }
+  ]
+}

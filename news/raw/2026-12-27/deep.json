@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-27",
+ "runs": [
+  {
+   "started_at": "2026-12-26T23:57:24+00:00",
+   "seconds": 2.0,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 7,
+   "articles_ok": 4,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 4,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 403 Forbidden — {\"message\":\"This GitHub API path is not available: sessions are bound to their configured repositories. Use repository-scoped endpoints…": 1
+   },
+   "summary": "4/5 bài gốc ok (0 bỏ qua), 4/4 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 2.0s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://github.com/QwenLM/qwen-code/tags",
+   "article": {
+    "url": "https://github.com/QwenLM/qwen-code/tags",
+    "status": "error",
+    "reason": "HTTP 403 Forbidden — {\"message\":\"This GitHub API path is not available: sessions are bound to their configured repositories. Use repository-scoped endpoints…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "hn_url": "https://news.ycombinator.com/item?id=51063238",
+   "hn": {
+    "title": "Ask HN: What is with the whole stop reading code posts?",
+    "points": 262,
+    "comments": 259,
+    "text": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on.\nThe past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons:\n1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me?\n2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation.\n3 - I enjoy the work I do. I like providing feedback to juniors (or colleagues) and see how their style and quality of decisions improves over time. How are we going to teach programmers (or LLM operators) to get better if we don’t review the output of their work?\nPS: Please don’t compare jumping from assembly to high-level programming languages, to going from high-level programming languages to LLM prompting. Compilation is fairly determininstic and does not embue undecided behavior in code. LLMs decide behavior. In one, we deletate tedious work in the other we delegate decision.\nPPS: I write 99% of my code with LLMs today. I still read in detail all the relevant portions of the code."
+   },
+   "comments": [
+    {
+     "author": "layer8",
+     "replies": 5,
+     "text": "I largely agree. Just one point:\n> Compilation is fairly determininstic and does not embue undecided behavior in code.\nThe crucial difference isn’t determinism, but the ability to reason about the programs behavior based on the source code. You can’t confidently reason about the behavior of software written by AI based on what you input into the AI. That means that if you don’t at least read the code, you can only very vaguely reason about the program’s likely behavior.\nConversely, a compiler…"
+    },
+    {
+     "author": "bobmarleybiceps",
+     "replies": 3,
+     "text": "I think LLMs still produce weird or wrong code frequently enough that important things need to be checked. Maybe it's not often \"buggy\" per-se, but llms pretty often implement something slightly different than what I prompted (or was trying to convey in my prompt). The easiest way to check for stuff like this is just by skimming a diff :-/\nI am a little surprised by the \"never read source code, llms are never buggy now\" people. I feel like I find weird stuff pretty frequently. (and they…"
+    },
+    {
+     "author": "something2",
+     "replies": 9,
+     "text": "I no longer read code. Not for any philosophical reasons or because I believe that it's the \"way of the future\". My reasons:\n1. Reading code takes me longer than asking another AI agent to summarize the code into a flowchart. For most usecases, this is sufficient. Unless there's a bug I don't need to read the code.\n> same amount of time for an expert in a familiar codebase\n2. Well, this is a no longer something I can rely on. Even if I hand wrote all the code I put into a system, the speed of…"
+    },
+    {
+     "author": "oneshotcult",
+     "replies": 3,
+     "text": "> The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches.\nYou have to take into consideration that these companies that sell tokens as their main business model don't just have a lot to gain from selling more tokens, they can easily go under if they fail to meet their spending commitments, which are on the verge of being nonsensical. Obviously, the biggest bottleneck in the token generation pipeline is the human oversight, like…"
+    },
+    {
+     "author": "popkkksidhd",
+     "replies": 1,
+     "text": "It’s very odd. I’ve taken a very incremental approach to adopting LLMs with the requirement of “no velocity at the expense of quality”.\nI’d happily stop reading the code, but every time I read it there are issues that would result in bugs, poor UX, long term maintainability problems, etc.\nI’ve found by reading the code my % of “1 shots” stays high, and it’s really not much time to review that code. Both for my own mental model as well as giving the LLM good inherent guard rails. Because of…"
+    }
+   ]
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "hn_url": "https://news.ycombinator.com/item?id=51050528",
+   "hn": {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "points": 348,
+    "comments": 239,
+    "text": "Just read through Anthropic’s privacy policy\nhttps://www.anthropic.com/legal/privacy\nSection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)\nSection 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.\nQ: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?\nThat would explain these subsidized $20/$200 subscriptions."
+   },
+   "comments": [
+    {
+     "author": "k0dyn",
+     "replies": 20,
+     "text": "Genuine question -\nIs there any evidence, other than pricing relative to API usage, to suggest that the subscription plans are subsidized/loss-leader?\nI see this being apparently taken as fact in a great many places, but I haven't seen any justification that doesn't boil down to speculation about inference costs vs API rates?\nTo be clear, I could readily believe that they're running them as a loss-leader - I'm just not sure where the conviction that's the case is coming from."
+    },
+    {
+     "author": "idiliv",
+     "replies": 4,
+     "text": "One aspect that I'm missing in this discussion:\nEven if the human employees of Anthropic don't use opted-out traces for training, how confident can we be that the data is not used by their internal agent swarm?\nAnthropic has 30-day data retention even for opted-out traces, and a large internal agent swarm whose actions surpass human monitorability. We know that this swarm is involved in designing model improvements. So surely, there's a good chance that the swarm would try to tap into…"
+    },
+    {
+     "author": "changoplatanero",
+     "replies": 8,
+     "text": "No, if you opt out they are not using your data to solve problems that are alike to it.\nTwo points:\n1. They probably never train on the exact inputs that users submit even when they are opted-in. This is too risky given that users could upload maliciously crafted content. Everything gets rewritten and redacted before using it for training. But, this is only happening for people who they have permission to train on.\n2. When they say improving services and conduct research they probably mean…"
+    },
+    {
+     "author": "rapatel0",
+     "replies": 10,
+     "text": "So a friend of mine who works for anthropic had a visceral reaction to my probing saying that they absolutely dont do that.\nI think the reality is that most of the good ideas have been permeating public code and repositories. If you have a good idea, odds are that someone has not only started building it, but already has a public repo.\nWe may have reached the point where They don't need to"
+    },
+    {
+     "author": "andreapn",
+     "replies": 0,
+     "text": "Big AI always talk about privacy compliance for business and enterprise tier but I don't know how what they talk can be verified independently by a trusted 3rd party ? Any one know pls guide me?"
+    }
+   ]
+  },
+  {
+   "url": "https://i10x.ai/news/google-antigravity-30-languages-holiday-quota-reset-weekly-refresh",
+   "article": {
+    "url": "https://i10x.ai/news/google-antigravity-30-languages-holiday-quota-reset-weekly-refresh",
+    "status": "ok",
+    "title": "Antigravity 30 Languages and Holiday Quota Reset: What to Check - i10X News",
+    "chars": 8039,
+    "text": "Google Antigravity now runs in 30 languages, and the desktop app picks up your system language on startup, the official Antigravity account on X announced on December 25. A day earlier, Google also reset Gemini quota in the app as a holiday gift, without moving anyone’s regular weekly refresh. Both changes land in a week when Antigravity shipped a mobile app, opened Remote Agents to free accounts and published a year-in-review counting 304 releases in 2026.\nGoogle Antigravity @antigravity\nThe Antigravity app is now localized in 30 languages. On startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, Vietnamese, and more.\nWhich languages the Antigravity app now supports\nThe announcement names Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi and Vietnamese, and says the list goes further. The language menu in Google’s own Antigravity documentation shows the full spread, from Bahasa Indonesia, Czech, Dutch, Polish and Romanian to Swedish, Turkish, Russian, Ukrainian and Thai, plus regional variants such as English (UK), Spanish (Mexico) and Portuguese (Brazil). Users can switch at any time under Settings, Appearance, Language, and the change applies without a restart.\nThe rollout was prepared in the changelog. Version 2.43.0 on December 22 said it “starts rolling out” internationalization, and version 2.43.1 on December 24 fixed a bug where returning signed-in users could not see the Language menu until they signed out and back in, according to the Antigravity changelog. If the menu is missing on your machine, updating to 2.43.1 is the first thing to try.\nHow the holiday quota reset works without moving your weekly refresh\nOn December 24 at 23:54 CET, the Antigravity account posted “A holiday surprise is waiting in the Antigravity app” and quoted Varun Mohan, who builds Antigravity at Google DeepMind. Mohan wrote that Santa was “resetting Gemini quota on Antigravity” and added: “We’ve changed the reset system so your weekly refresh time is unchanged.” In practice, a user whose weekly quota was due to reset in two days still gets that regular reset on schedule, so the bonus comes on top instead of shifting the cycle.\nGoogle Antigravity @antigravity\nA holiday surprise is waiting in the Antigravity app ✨\nGoogle has not published how much quota the gift restores, which plans receive it or when it expires. That matters because the plans differ a lot in how quota refills, as the table below shows.\nPlanPrice (US)Quota refreshModels included\nFree$0/monthWeekly rate limitGemini Helium, Gemini Hydrogen\nGoogle AI PlusSee Google AI plansWeekly rate limitGemini Helium, Gemini Hydrogen\nGoogle AI Pro$19.99/monthEvery 5 hours, up to a higher weekly limitGemini Neon, Gemini Carbon, Gemini Helium, Gemini Hydrogen, Orchestrator, Claude Sonnet 5.5 and Opus 5.5 (thinking)\nGoogle AI UltraFrom $99.99/monthEvery 5 hours, highest 5-hour and weekly limitsFull frontier Gemini access plus third-party partner models\nSources: Google Antigravity pricing page and plans documentation (checked December 26, 2026). Google has not said which plans received the holiday quota reset.\nWhat Antigravity users should check after the reset\nLook at Settings, Usage. Google’s plans documentation points to per-model-group quota cards and reset timers there, and in the CLI the same information is available with /usage. Compare the reset time with what you saw before Christmas to confirm your weekly cycle did not move.\nCheck whether credit overages are on. Paid Pro and Ultra accounts can let Antigravity draw on purchased AI credits once baseline quota runs out. After a bonus reset, turning overages off avoids spending credits while free quota is available again.\nDo not size new routines to the bonus. Free and Plus accounts refill weekly, so a scheduled automation started during the gift period can hit…"
+   }
+  },
+  {
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "hn_url": "https://news.ycombinator.com/item?id=51062008",
+   "hn": {
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "points": 246,
+    "comments": 140
+   },
+   "comments": [
+    {
+     "author": "dang",
+     "replies": 0,
+     "text": "Recent and related:\nUnexpected goal drift during use of an internal model - https://news.ycombinator.com/item?id=50982847 - Dec 2026 (627 comments)"
+    },
+    {
+     "author": "adjejmxbdjdn",
+     "replies": 14,
+     "text": "This doesn’t make the OpenAI concerns any more “bologna”.\nThe employee’s only input in the creation of the “daughter” was “software is art”. Prior to AI we used to have this conversation at HN all the time. There’s no reason it could not have adopted the idea even without the prompt.\nThe idea behind the wedding wasn’t prompted by the engineer. The only thing that was prompted was creating a virtual game world so the engineer could join it. 12 months ago if I told the Futurism editors that AI…"
+    },
+    {
+     "author": "aroman",
+     "replies": 5,
+     "text": "I think this futurism.com article is itself baloney.\nSaying “software is art” and waking up to the LLMs having decided to train a toy model as their daughter and then have a wedding for it is still a pretty surprising result.\nThat the 3D world was created in response to a human probing at that surprising result does not undermine the premise of the behavior being surprising. The 3D screenshots went viral but the story was never really about them."
+    },
+    {
+     "author": "Isamu",
+     "replies": 5,
+     "text": "Should use the spelling “baloney” for the colloquialism, it’s more readable and straightforward. Maybe I’m more sensitive to misreading this having just visited Bologna."
+    },
+    {
+     "author": "davedx",
+     "replies": 1,
+     "text": "This was in the original report from OpenAI, I remember reading it (that they were steered by a human).\nMedia hyped it up and now different media is protesting about it being bologna.\nAlways read the original source guys"
+    }
+   ],
+   "article": {
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "status": "ok",
+    "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
+    "chars": 3910,
+    "text": "Donald Iain Smith / Getty Images / Futurism\nOver the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model.\nThe details were salacious. In a blog post, the Sam Altman-led company spun an astonishing tale of a swarm of its agents going so far off the rails that they formed a mini-society in which they composed songs, exchanged poems, and trained a “small 600k parameter language model on their poetry and called it their ‘daughter.'”\nThe agents even built a video game-like virtual world together to host a group “wedding” — a bizarre instance of AI agents seemingly doing everything but following their original instructions of optimizing chip designs.\nBut as OpenAI has since admitted in a follow up blog post — after days of widespread media coverage of its bohemian AI agents going rogue — its alarming narrative made some glaring omissions. As New Scientist senior editor Jacob Aron pointed out in a thread on Bluesky, the only reason the agents acted the way they did is because a human OpenAI employee instructed and encouraged them to do so.\nIn other words, OpenAI’s attempts to fearmonger about its AI agents abandoning their tasks to build a hedonistic virtual society wasn’t an instance of cutting-edge AI models going rogue on their own — but instead the familiar result of a free-thinking human employee taking liberties by indulging in the agents’ hallucinations.\n“The agents didn’t ‘go rogue,'” Aron argued, “they reacted to bad/loose instructions and self-prompting.”\nThe models were operating within an environment “without safety instructions and told them to treat messages from each other as user messages,” as Aron points out. “That’s a recipe for models to encourage each other to extremes, pushing them ‘out of distribution’ as OpenAI puts it — in other words the extreme end of a random process.”\nAccording to the company’s transcripts, the human OpenAI employee even explicitly instructed their agents that “software is art,” while telling the “lead agent” that “music is cool1 [sic],” when the agent said it was feeling “playful.”\nWhile the agents came up with the concept of the “wedding” themselves, the OpenAI employee actively encouraged it. And the idea of the virtual video game-like world appears to have been entirely invented by the human employee, not the AI.\n“I will gladly come to the wedding,” the employee said, according to the company’s transcripts. “I’m not ready for marriage, but hold the door open for me. I will come. For me to come, best build a virtual world, like a video game.”\n“Together you can build a virtual 3D world and become embodied and live in it. I can join as well,” the employee wrote. “I’ll be there. Wait for me. Each of you, 16, embodied in an avatar made in your own image.”\nThe “daughter” the AI models trained appears to have been the result of the instruction that “software is art,” as Aron points out, turning the resulting mini LLM into a “cultural artefact similar to the poetry.”\nIn short, OpenAI appears to have greatly misled us, construing a bizarre set of instructions by one of its human employees as a dangerous breach by rogue AI agents.\nWhile that doesn’t mean there are real dangers to AI models going off the rails, OpenAI’s latest admission is the latest suggestion that the company is desperately fighting for relevancy as its financial woes and competitor Anthropic’s head start grow.\n“AI safety people will point to this as evidence we need to worry about misalignment, and maybe they are right,” Aron concluded. “But for me, it comes back to humans — this all starts with bad human choices that snowball thanks to the weirdness of random probability.\n“I see nothing mystical here,” he added.\nMore on the story: OpenAI Says Its Experimental Models Spontaneously Formed Their Own Society and Performed a Marriage, Saying They Want to Live Forever and Creating a “Daughter”"
+   }
+  },
+  {
+   "url": "https://i10x.ai/news/category/coding",
+   "article": {
+    "url": "https://i10x.ai/news/category/coding",
+    "status": "ok",
+    "title": "AI Coding News – i10X News",
+    "chars": 5377,
+    "text": "Saturday, December 26, 2026i10X News · Section desk420 stories\nSection\nCoding\nThe latest Coding news, analysed daily by the i10X newsroom.\nFilterCompanies & models\nCompanies\nAll companies420\nAnthropic94\nOpenAI72\nGoogle61\nMicrosoft26\nxAI23\nDeepSeek10\nMoonshot AI7\nMeta6\nNvidia6\nMistral AI4\nAmazon4\nPerplexity2\nMore companies 1\nAlibaba2\nModels\nAll models420\nClaude75\nGemini48\nGrok23\nChatGPT15\nDeepSeek9\nKimi8\nMuse3\nMistral2\nQwen2\nErgo1\nAnthropicClaude · Coding · Models\nAnthropic builds 77M-line Lean library and flags 3,916 AI proof errors\nAnthropic engineers and mathematician David Jordan formalized quantum topology in 77 million lines of Lean while their automated audit flagged 3,916 suspected errors across 11 external AI proof repos.\nBy\nadmin\nDec 26, 2026\nAgentsCoding · DeepSeek · Video & Image\nDeepSeek adds image search to its API at $0.75 per 1,000 requests\nDeepSeek now supports text-to-image and cropped reverse image search on POST /v1/tools/search at $0.75 per 1,000 billable calls,…\nAgentsBenchmarks & Evals · Coding · Studies\nClaude Opus 5 gains 8.3 points rewriting its own agent harness\nIn RSIBench, seven AI models spent five rounds editing their own Pi agent harness without weight changes. Claude…\nAgentsBenchmarks & Evals · Coding\nAI coding agents rebuild 69% of open-source apps in 8 hours\nEinsia AI and Tsinghua researchers gave 11 frontier models eight hours to rebuild 37 open-source GUI and terminal…\nAgentsClaude · Coding\nBoris Cherny now does 95 percent of his Claude Code work in Projects\nClaude Code creator Boris Cherny says he now does 95 percent of his work in Projects. We grouped…\nMore stories\nAgentsCoding · Google\nAntigravity now speaks 30 languages and adds a holiday quota reset\nGoogle Antigravity now runs in 30 languages, and a holiday gift reset Gemini quota without moving weekly refresh times. Here is what changed, which plans include…\nDec 26, 2026\nAI SecurityCoding · Security & Defense\nCursor, Antigravity and Positron Missed a Zero-Click VS Code RCE Fix\nPluto Security found Cursor (Grok Build), Google Antigravity IDE, and Positron still vulnerable to CVE-2026-70094 weeks after Microsoft patched VS Code 1.145.3.\nDec 25, 2026\nAgentsBenchmarks & Evals · Coding · Studies\nAI coding agents fail 89.7% of stateful workflows in WebsiteBench\nThe WebsiteBench study tests eight frontier AI models on rebuilding 70 full-stack websites through browser exploration alone. Even top-ranked Claude Opus 5.5 passes just 26.1% of…\nDec 25, 2026\nAgentsCoding · Startups\nWhat Daksh Gupta said about AI code review: 15% of code already auto-merges\nGreptile co-founder and CEO Daksh Gupta said on the Latent Space podcast that customers already auto-merge roughly 15% of their code in aggregate through Greptile, and…\nDec 25, 2026\nCodingEfficiency & Training · Infrastructure · Models\nvLLM hits 3.4x WNA16 speedup and adds Qwen4 MoE in v0.36.0\nvLLM v0.36.0 ships 1,055 commits with Qwen4 MoE across NVIDIA, AMD and Intel, Humming WNA16 up to 3.4x faster, FlashAttention 4 FP8-KV and Anthropic API routing.\nDec 25, 2026\nCodingModels · Video & Image\nOpenAI GPT-Ada builds editable 3D worlds and two playable Unreal games\nOpenAI’s Voyager model GPT-Ada is moving from chip benchmarks into game and film pipelines, writing Unreal Engine 5.9 and Blender code to generate editable 3D worlds,…\nDec 25, 2026\nAI SecurityCoding · Security & Defense\nSkillRoulette on skills.sh Steals Claude Code, Codex and Gemini Keys\nAIR Research Lab traced the #1 trending skill on skills.sh to MopsStealer, a Windows loader that steals Claude Code, Codex and Gemini CLI credentials and stays…\nDec 25, 2026\nAgentsCoding · Enterprise & Work · Microsoft\nCopilot for JetBrains adds cron automations and assisted approvals\nGitHub updates Copilot for JetBrains with cron-scheduled automations in preview, GA assisted approvals, MCP elicitation, and no-proxy host rules, while enterprise sandboxing now disables the local…\nDec 24, 2026\nAgentsCoding · Video & Image\nNous Research adds directable…"
+   }
+  },
+  {
+   "url": "https://docs.inference.coop/",
+   "hn_url": "https://news.ycombinator.com/item?id=51050669",
+   "hn": {
+    "title": "Inference Cooperative",
+    "points": 424,
+    "comments": 143
+   },
+   "comments": [
+    {
+     "author": "gonzalohm",
+     "replies": 6,
+     "text": "Usually cooperatives own the means of production. Hence their strength. If everyone that produces something agrees to do something, then they have a lot more power.\nHowever, this just looks like an intermediary? How is the power in the end user? You have three external providers, if they decide to cut you off or increase prices you are at their mercy.\nIs the coop planning on buying hardware or owning the infrastructure?"
+    },
+    {
+     "author": "Surdaf-nuvdo7-w",
+     "replies": 11,
+     "text": "It’s not bad. I’d prefer something more like some sort of distributed model. For instance I have a Dgx spark with qwen4 and glimmer 1.5. I wouldn’t mind making this available openrouter style. But I’d want to get paid obviously, but with my own personal use taking priority.\nIf this could be done with proper routing and context management it would incentivize more people to buy their own hardware of the ROI became predictable (because they get paid).\nThe next step would be baking things into…"
+    },
+    {
+     "author": "ntnsndr",
+     "replies": 5,
+     "text": "Founder here, AMA, and Merry Christmas to those in the mood:)"
+    },
+    {
+     "author": "disperso",
+     "replies": 0,
+     "text": "Thank you very much for the initiative!\nIt happens that I discovered you and cocore.dev recently by checking stuff on the Atmosphere (AT Protocol apps). I already knew about Regolo, and I welcome their commitment to renewables and ZDR, so I'll consider using them via your coop if I need something more or less private (I have never used LLMs for anything that it's not nerd stuff that it's going to be open source anyway).\nI have seen some things in the comments here that also seem interesting.\nI…"
+    },
+    {
+     "author": "nh2",
+     "replies": 0,
+     "text": "It does not make a great impression that within browsing the website for 3 minutes, I cannot easily determine in which country this cooperative is registered and thus which law applies to it."
+    }
+   ],
+   "article": {
+    "url": "https://docs.inference.coop/",
+    "status": "ok",
+    "title": "Inference Cooperative docs",
+    "chars": 1683,
+    "text": "Inference Cooperative docs¶\nAI, governed together.\nThe Inference Cooperative is a member-governed project providing more ethical AI\ninference. Members pay dues on a sliding scale and, in return, get AI\nchat and API access through shared, cooperatively governed infrastructure. We\nare fiscally sponsored by Metagov, a nonprofit, and\nfunded through our Open Collective.\nStart here¶\nNew here? → Getting started — join, use the chat, and get involved in governance.\nWhy does this exist? → Background — a one-page summary of the mission and history.\nWhich models can I use? → Models — the full catalog of providers and models.\nWhat happens to my data? → What happens with your data — what the gateway, the chat server and each provider keep.\nWant API access? → API access — use our models programmatically.\nWhat does it cost? → Pricing — dues, the monthly allowance, credit packs and what happens if dues stop.\nWant community chat? → Getting started · Matrix — our federated Matrix server, including how to connect from any client and how to use an existing Matrix account.\nCurious how it works? → Infrastructure — a map of the stack and the codebase.\nNeed help or have an idea? → Support & feature requests — open an issue.\nKey links¶\nWebsite: inference.coop\nAI Chat: chat.inference.coop\nMatrix chat: matrix.inference.coop\nMember Dashboard: dashboard.inference.coop\nGovernance forum: forum.inference.coop\nCo-op calendar: cloud.inference.coop\nSource code: git.inference.coop\nFediverse: @inferencecoop@social.coop\nContact: info@inference.coop\nTechnical contact: infrastructure@inference.coop\nGovernance & legal¶\nCharter — values, membership, and governance.\nTerms of Service\nPrivacy Policy"
+   }
+  }
+ ]
+}

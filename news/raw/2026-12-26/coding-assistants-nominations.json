@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "1277b60bc5cd2883",
+  "generated_at": "2026-12-25T23:55:56.196450Z",
+  "from_date": "2026-12-24",
+  "to_date": "2026-12-25",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-25T23:55:56.195208Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-25T23:55:56.195215Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 5,
+      "attempted": true,
+      "at": "2026-12-25T23:55:56.195083Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-25T23:55:56.195145Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "OpenAI Codex MIDI",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 231,
+          "points": 515
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Codex MIDI",
+        "seed_score": 791.2525,
+        "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51042083",
+            "source": "hackernews",
+            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "body": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "url": "https://github.com/openai/codex/issues/70477",
+            "author": "zacalot",
+            "container": "Hacker News",
+            "published_at": "2026-12-24",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 515,
+              "comments": 231
+            },
+            "relevance_hint": 0.13,
+            "why_relevant": "HN story about OpenAI Codex now refuses to compose original music via MIDI,",
+            "snippet": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51042083",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.13,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.20950000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "OpenAI Codex",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 221,
+          "points": 352
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Codex",
+        "seed_score": 607.7583,
+        "summary": "OpenAI has banned composing music in Codex",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51036911",
+            "source": "hackernews",
+            "title": "OpenAI has banned composing music in Codex",
+            "body": "OpenAI has banned composing music in Codex",
+            "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+            "author": "calebj0seph",
+            "container": "Hacker News",
+            "published_at": "2026-12-24",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 352,
+              "comments": 221
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about OpenAI has banned composing music in Codex",
+            "snippet": "OpenAI has banned composing music in Codex",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51036911",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 10,
+            "engagement_score": 82,
+            "source_quality": 0.8,
+            "local_rank_score": 0.16549999999999998
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Anthropic use opted-out Claude RL environments",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 162,
+          "points": 238
+        }
+      },
+      "nomination": {
+        "name": "Anthropic use opted-out Claude RL environments",
+        "seed_score": 600.0,
+        "summary": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51050528",
+            "source": "hackernews",
+            "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+            "body": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+            "url": "https://news.ycombinator.com/item?id=51050528",
+            "author": "dmitriisn",
+            "container": "Hacker News",
+            "published_at": "2026-12-25",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 238,
+              "comments": 162
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Ask HN: Does Anthropic use opted-out Claude traces to build",
+            "snippet": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51050528",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 55,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3255
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Windows 3.1 OS/2",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 52,
+          "points": 159
+        }
+      },
+      "nomination": {
+        "name": "Windows 3.1 OS/2",
+        "seed_score": 316.5,
+        "summary": "Windows 3.1 source code from OS/2 leaked",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51046210",
+            "source": "hackernews",
+            "title": "Windows 3.1 source code from OS/2 leaked",
+            "body": "Windows 3.1 source code from OS/2 leaked",
+            "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+            "author": "khangaroo",
+            "container": "Hacker News",
+            "published_at": "2026-12-25",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 159,
+              "comments": 52
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Windows 3.1 source code from OS/2 leaked",
+            "snippet": "Windows 3.1 source code from OS/2 leaked",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51046210",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.264
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "OpenAI Codex code",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 76,
+          "points": 200
+        }
+      },
+      "nomination": {
+        "name": "OpenAI Codex code",
+        "seed_score": 292.7422,
+        "summary": "Did OpenAI just ban Codex from composing music through code?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51033607",
+            "source": "hackernews",
+            "title": "Did OpenAI just ban Codex from composing music through code?",
+            "body": "Did OpenAI just ban Codex from composing music through code?",
+            "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+            "author": "yawnxyz",
+            "container": "Hacker News",
+            "published_at": "2026-12-24",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 200,
+              "comments": 76
+            },
+            "relevance_hint": 0.14,
+            "why_relevant": "HN story about Did OpenAI just ban Codex from composing music through code?",
+            "snippet": "Did OpenAI just ban Codex from composing music through code?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51033607",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.14,
+            "freshness": 10,
+            "engagement_score": 22,
+            "source_quality": 0.8,
+            "local_rank_score": 0.138
+          }
+        ]
+      }
+    }
+  ]
+}

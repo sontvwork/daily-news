@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-26",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-26.json",
+ "fetched_at": "2026-12-25T23:55:39+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:26:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 7,
+  "posts": 6,
+  "ok": 6,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "OpenAI Codex Christmas usage reset announced by Tibo",
+   "category": "feature_update",
+   "event_time": "2026-12-25T19:39:35Z",
+   "primary_url": null,
+   "facts": [
+    "Tibo Sottiaux posted that the Codex usage reset would land before 1pm PST on December 25.",
+    "The post received over 8900 likes and nearly 900000 views within hours."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/thsottiaux/status/2136547424890200433",
+     "official": true,
+     "author": "@thsottiaux",
+     "check": "ok",
+     "created_at": "2026-12-25T19:39:35Z",
+     "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+     "likes": 10661,
+     "retweets": 601,
+     "replies": 2950,
+     "views": 1443382,
+     "reply_to": "@thsottiaux"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Ollama v0.40.26 ships experimental native coding agent via ollama run -x",
+   "category": "tool_launch",
+   "event_time": "2026-12-24T04:43:00Z",
+   "primary_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "facts": [
+    "v0.40.26 adds a native agent runtime, and ollama run -x can save and load chats as JSON.",
+    "The experimental agent can read, edit and write files and run shell commands when launched with -x inside a project directory."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/asifrazzaq1988/status/2136541239550120414",
+     "official": false,
+     "author": "@asifrazzaq1988",
+     "check": "ok",
+     "created_at": "2026-12-25T19:15:01Z",
+     "text": "Ollama now ships its own coding agent. Run it with one flag: ollama run -x\n\nTL;DR from @ollama v0.40.26:\n→ Experimental agent reads and edits files, runs tests, and iterates.\n→ Works with any local or cloud model that supports tool calling.\n→ --auto mode: a reviewer model approves risky actions first.\n→ The reviewer is the same local model if it has 128K context.\n→ For cloud models, the reviewer is @deepseek_ai V4.1 Flash.\n→ Chats can now be saved and loaded as JSON.\n\nWhy it matters: a full local coding loop with no extra installs. Watch the defaults: shell commands run unsandboxed, and --yolo allows every tool.\n\nRelease notes: https://github.com/ollama/ollama/releases/tag/v0.40.26\n\nGet the daily AI dev TL;DR in your inbox → https://ainews.beehiiv.com/subscribe",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 4,
+     "views": 116
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "OpenAI publishes prebuilt Code Review and CI Diagnosis agents on Agents API",
+   "category": "feature_update",
+   "event_time": "2026-12-23T00:00:00Z",
+   "primary_url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis",
+   "facts": [
+    "The CI diagnosis agent takes a repository and the ID of a completed GitHub Actions run, fetches logs for failed or timed-out jobs, and finds the first relevant error.",
+    "It checks whether that error occurred in earlier runs under similar conditions and suggests what to check next."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-23T19:46:38Z",
+     "text": "Our engineers built internal agents to review pull requests and track down flaky tests.\n\nWe’re bringing what they learned to the Agents API beta with three prebuilt agents you can customize for CI diagnosis, code review, and security review.\n\nHere’s how we use agents at OpenAI:",
+     "likes": 1313,
+     "retweets": 87,
+     "replies": 202,
+     "views": 182876
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Dify 1.21.1 adds beta plugin to build apps from Claude Code or Codex",
+   "category": "feature_update",
+   "event_time": "2026-12-25T00:00:00Z",
+   "primary_url": "https://docs.dify.ai/en/cli/connect-over-mcp",
+   "facts": [
+    "Dify 1.21.1 beta plugin connects a local Claude Code or Codex session to a self-hosted workspace so users can describe, review, test and approve Workflow or Chatflow apps.",
+    "MCP agents now get per-agent OAuth scopes for read-only or read-write access limited to one workspace or all."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/BlazerLiu/status/2136517328234070043",
+     "official": false,
+     "author": "@BlazerLiu",
+     "check": "ok",
+     "created_at": "2026-12-25T17:40:00Z",
+     "text": "the canvas-versus-terminal war in agent tooling is ending in a merger.\n\ndify 1.21.1 ships a beta plugin and difyctl CLI that connect local claude code or codex sessions to a dify workspace, so you can draft, test and approve workflow and chatflow apps from the terminal instead of only dragging boxes on a canvas. there's also point-and-talk canvas editing for the visual side.\n\ni think this is where all of these platforms land. visual builders are good for seeing a workflow. coding agents are good for changing one precisely, reviewing the diff, and repeating it. forcing people to pick one surface was always artificial.\n\nthe approval step before publishing is the detail to keep. generation is cheap now. knowing what changed before it goes live is the product.",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 16
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Google Antigravity holiday Gemini quota reset without shifting weekly refresh",
+   "category": "feature_update",
+   "event_time": "2026-12-24T22:51:24Z",
+   "primary_url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+   "facts": [
+    "Santa is in town with gifts, resetting Gemini quota on Antigravity.",
+    "We’ve changed the reset system so your weekly refresh time is unchanged."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/_mohansolo/status/2136233307503525904",
+     "official": true,
+     "author": "@_mohansolo",
+     "check": "ok",
+     "created_at": "2026-12-24T22:51:24Z",
+     "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+     "likes": 16499,
+     "retweets": 760,
+     "replies": 1721,
+     "views": 1354686
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Anthropic Holiday 2026 doubles Claude and Claude Code usage on eligible plans",
+   "category": "feature_update",
+   "event_time": "2026-12-21T19:00:00Z",
+   "primary_url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+   "facts": [
+    "From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans.",
+    "It applies in Claude Code as well as Claude on web, desktop and mobile."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Darwin ships agent chat tagging Claude, Codex or OpenCode on issues",
+   "category": "tool_launch",
+   "event_time": "2026-12-25T22:26:11Z",
+   "primary_url": null,
+   "facts": [
+    "Tag Claude, Codex or OpenCode on an issue; the agent runs on your own computer on the subscription you already pay for.",
+    "The team watches it live, you can switch agents on the same issue, and it ends in a pull request in your name."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/khairrishi/status/2136589348724416719",
+     "official": false,
+     "author": "@khairrishi",
+     "check": "ok",
+     "created_at": "2026-12-25T22:26:11Z",
+     "text": "Just shipped agent chat in Darwin.\n\nTag Claude, Codex or OpenCode on an issue. The agent runs on your own computer, on the subscription you already pay for.\n\nYour team watches it live. You can switch agents on the same issue. It ends in a pull request in your name.",
+     "likes": 3,
+     "retweets": 0,
+     "replies": 4,
+     "views": 253
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

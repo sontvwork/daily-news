@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-26",
+ "runs": [
+  {
+   "started_at": "2026-12-26T00:00:30+00:00",
+   "seconds": 1.8,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 8,
+   "articles_ok": 5,
+   "articles_error": 1,
+   "articles_skipped": 1,
+   "hn_ok": 4,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 404 Not Found — 404: Not Found": 1
+   },
+   "summary": "5/7 bài gốc ok (1 bỏ qua), 4/4 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.8s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://news.ycombinator.com/item?id=51053188",
+   "hn_url": "https://news.ycombinator.com/item?id=51053188",
+   "hn": {
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "points": 147,
+    "comments": 96
+   },
+   "comments": [
+    {
+     "author": "CoolestBeans",
+     "replies": 0,
+     "text": "Is this not a side effect of running out of human data to train against? Model collapse isn't the only risk of training on synthetic data. It can also amplify behavior quirks as sibling and predecessor model output becomes ground truth for subsequent models."
+    },
+    {
+     "author": "dchuk",
+     "replies": 2,
+     "text": "I worked on a fairly in depth genealogy research project turned into a printed 120 page book for my in laws for Christmas over the last week, and the safeguards were triggered constantly with both opus 5.6 and 5.5, forcing me to rely on opus 5 for most of it. It was typical birth death location race ethnicity type data, there was zero reason their dumb ass safeguards should have been triggered.\nEnded up switching over to antigravity to wrap things up and sanity check the work. Super annoying."
+    },
+    {
+     "author": "wrs",
+     "replies": 3,
+     "text": ">...you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\nAbsolutely can confirm that Fable, and now Opus 5.6 even more so, loves to keep track of my \"rulings\" and apply them in the most pedantic way, and I learned I do have to periodically stop and clean out the redundant codifications it fills the docs folder with."
+    },
+    {
+     "author": "Crowberry",
+     "replies": 0,
+     "text": "I had it generate a gift card PDF for my relative this Christmas. Opus 5.6 refused to insert the logo of the company the card was for.. even after agreeing that it was harmless and would make sense to do, it just refused."
+    },
+    {
+     "author": "mullingitover",
+     "replies": 1,
+     "text": "I frankly think that the 'guardrails' here a fig leaf for their longer term market segmentation/extortion plans.\nAnthropic's (and likely every other model provider's) plan, imo, is to break out certain more lucrative activities and force users into contracts at higher rates, at whatever prices the market will bear. I think they look at people using their models for this stuff, and not paying significant markups, as leaving money on the table.\nInfosec, medical research, crypto, and all the other…"
+    }
+   ],
+   "article": {
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "status": "skipped",
+    "reason": "twitter.com không đọc được bằng HTTP thuần"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "hn_url": "https://news.ycombinator.com/item?id=51050528",
+   "hn": {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "points": 239,
+    "comments": 162,
+    "text": "Just read through Anthropic’s privacy policy\nhttps://www.anthropic.com/legal/privacy\nSection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)\nSection 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.\nQ: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?\nThat would explain these subsidized $20/$200 subscriptions."
+   },
+   "comments": [
+    {
+     "author": "k0dyn",
+     "replies": 12,
+     "text": "Genuine question -\nIs there any evidence, other than pricing relative to API usage, to suggest that the subscription plans are subsidized/loss-leader?\nI see this being apparently taken as fact in a great many places, but I haven't seen any justification that doesn't boil down to speculation about inference costs vs API rates?\nTo be clear, I could readily believe that they're running them as a loss-leader - I'm just not sure where the conviction that's the case is coming from."
+    },
+    {
+     "author": "idiliv",
+     "replies": 4,
+     "text": "One aspect that I'm missing in this discussion:\nEven if the human employees of Anthropic don't use opted-out traces for training, how confident can we be that the data is not used by their internal agent swarm?\nAnthropic has 30-day data retention even for opted-out traces, and a large internal agent swarm whose actions surpass human monitorability. We know that this swarm is involved in designing model improvements. So surely, there's a good chance that the swarm would try to tap into…"
+    },
+    {
+     "author": "changoplatanero",
+     "replies": 8,
+     "text": "No, if you opt out they are not using your data to solve problems that are alike to it.\nTwo points:\n1. They probably never train on the exact inputs that users submit even when they are opted-in. This is too risky given that users could upload maliciously crafted content. Everything gets rewritten and redacted before using it for training. But, this is only happening for people who they have permission to train on.\n2. When they say improving services and conduct research they probably mean…"
+    },
+    {
+     "author": "rapatel0",
+     "replies": 9,
+     "text": "So a friend of mine who works for anthropic had a visceral reaction to my probing saying that they absolutely dont do that.\nI think the reality is that most of the good ideas have been permeating public code and repositories. If you have a good idea, odds are that someone has not only started building it, but already has a public repo.\nWe may have reached the point where They don't need to"
+    },
+    {
+     "author": "andreapn",
+     "replies": 0,
+     "text": "Big AI always talk about privacy compliance for business and enterprise tier but I don't know how what they talk can be verified independently by a trusted 3rd party ? Any one know pls guide me?"
+    }
+   ]
+  },
+  {
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "article": {
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "status": "error",
+    "reason": "HTTP 404 Not Found — 404: Not Found"
+   }
+  },
+  {
+   "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+   "article": {
+    "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+    "status": "ok",
+    "title": "Google Antigravity resets Gemini quota as holiday surprise9to5Google Logo9to5Mac LogoDrone DJ Logo9to5Google Logo",
+    "chars": 2115,
+    "text": "Apps & Updates\nGemini\nAntigravity\nGoogle Antigravity resets Gemini quota as holiday surprise\nAbner Li | Dec 24 2026 - 4:28 pm PT\n1 Comment\nAs a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity.\nGiven that “Santa is in town with gifts,” Google Antigravity on Thursday afternoon reset the Gemini quota. There’s some nuance here as Google has “changed the reset system so your weekly refresh time is unchanged.”\n…if your quota was supposed to reset in a couple [of] days, it still will.\nOnce available, a Santa hat should appear in the top-left corner of the prompt box. Tapping reveals a “holiday reset, on us” message.\nMeanwhile, the Antigravity team yesterday published a “2026 Year in Review.” Presented in the style of Recap/Wrapped stories, the review notes that Antigravity saw 304 total releases across 44 weeks with a 32-week shipping streak. Antigravity is 401 days old following the November 18, 2025 launch.\nAdvertisement - scroll for more content\nGoogle specifically highlights five landmark launches:\nMay 19: Introducing Google Antigravity 2.0\nAugust 20: Introducing IDE extensions\nNovember 10: Gemini Carbon and /swarm\nNovember 24: Bringing MCP Apps to Antigravity\nDecember 21: Antigravity on Android and iOS\nSpeaking of the last big launch, Google updated the Play Store listing to note that the “mobile app is temporarily unavailable in the EEA, UK, and CH.” The company is “working to expand availability and appreciate[s] your patience.”\nFTC: We use income earning auto affiliate links. More.\nYou’re reading 9to5Google — experts who break news about Google and its surrounding ecosystem, day after day. Be sure to check out our homepage for all the latest news, and follow 9to5Google on Twitter, Facebook, and LinkedIn to stay in the loop. Don’t know where to start? Check out our exclusive stories, reviews, how-tos, and subscribe to our YouTube channel\nCheck out 9to5Google on YouTube for more news:\nComments\nGuides\nGemini\nAntigravity\nAuthor\nAbner Li\ntechnacity\nEditor-in-chief. Interested in the minutiae of Google and Alphabet. Tips/talk: abner@9to5g.com"
+   }
+  },
+  {
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "hn_url": "https://news.ycombinator.com/item?id=51036170",
+   "hn": {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "points": 1269,
+    "comments": 748
+   },
+   "comments": [
+    {
+     "author": "xivzgrev",
+     "replies": 32,
+     "text": "“Rather than selling the product, we’re essentially going to be renting the product,” Huang said of chips wherever end-use questions exist\nWow - he's using the new market & regulatory demand of tracking chips to justify a switch to subscription model ie hardware as a service.\nI don't know how that will play out but I give him kudos on seeking to turn a bad hand into a new growth engine for Nvidia"
+    },
+    {
+     "author": "rawsyn",
+     "replies": 34,
+     "text": "On one hand I am glad OpenAI and Anthropic will face more competition.\nOn the other hand, it seems Nvidia will compete with their existing customers, and that didn't end well for 3dfx, they ended bought for peanuts money by Nvidia.\nBut Nvidia might have top do that, as OpenAI, Anthropic and others might plan to build their own GPUs and ASICs."
+    },
+    {
+     "author": "amluto",
+     "replies": 1,
+     "text": "The robotics play will be interesting.\nFor many current ML use cases, delegating inference to the clouds (i.e. a remote provider over the internet) works fairly well.\nFor robotics? Sure, it can work. But if I’m going to run a factory that uses 200 robots that all run large ML models, I want the inference hardware to be in the factory, TYVM. I want this for latency reasons. I want this for safety reasons (a fiber cut should not lobotomize the robots). I want this for continuity reasons (modern…"
+    },
+    {
+     "author": "blueblisters",
+     "replies": 20,
+     "text": "The biggest roadblock to being a frontier ai company is talent.\nAnthropic and OpenAI managed to hire (poach) the handful of people who know how to train these models from GDM, academia and weird niches. While these folks are obviously motivated commercially, many of them are also ideologically inspired by and aligned with the rationalist discourse around AI safety/alignment and ASI maximalism (bitter lesson, scale pilled, eating the whole economy etc.).\nNvidia doesn’t come off as the kind of…"
+    },
+    {
+     "author": "tom1337",
+     "replies": 4,
+     "text": "> On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world\nwhat would stop someone to rent a chip with a shell company in the US and then ship them to china and send them back shortly after the…"
+    }
+   ],
+   "article": {
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "status": "ok",
+    "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company — Vector Wire",
+    "chars": 6017,
+    "text": "Tuesday, December 22, 2026·3 min read·IN THE DAILY← AI WIRE\nJensen Huang says Nvidia will now be a frontier AI model company\nIn his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.\nBy The AI Desk·Ed. U. Ahmad·3 min readPublished Dec 22, 2026, 16:13 UTC\nSourced from 6 outletsAdd to Preferred Sources\nBY THE AI DESK·ED. U. AHMAD\nBRIEFIndustrySOURCED FROM 6 OUTLETS\n1No Priors: Jensen Huang's first interview since returning as Nvidia CEO (with Gavin Baker) ↗youtube.comMedium—\n2Nvidia’s Jensen Huang stresses US national security importance in letter to staff ↗scmp.comHigh12·22 06:00Z\nNvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems1,2.\n“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.\nHe counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.\n3Mistral 5. Nano and Flash ↗mistral.aiHigh12·17 00:00Z\nThe language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching the latest DeepSeek, GLM and Qwen models3[1].\n4Nvidia and SpaceXSI Join the Frontier Model Forum ↗frontiermodelforum.orgMedium12·21 19:10Z\nIt “doesn’t need to be a frontier general purpose model,” Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4.\nThe same thesis anchors his cybersecurity doctrine: “ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,” Huang argued — “One model attacking us should be defended by swarms of free models… you can’t have asymmetry unless one side of it is practically free”. He named CrowdStrike, Palo Alto Networks and Cisco as partners.\n5Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. ↗news.google.comMedium12·05 10:00Z\nThe declaration comes amid a security rebuild. Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said, and has hired veterans of the intelligence community as employees “for the very first time” — “a small team that’s gonna grow” — to share information with the US government on end-use concerns. Business Insider reported this month that Nvidia is building an intelligence team for chip tracking5. Physical security escalates too: Nvidia now holds “assets that we…"
+   }
+  },
+  {
+   "url": "https://docs.dify.ai/en/cli/connect-over-mcp",
+   "article": {
+    "url": "https://docs.dify.ai/en/cli/connect-over-mcp",
+    "status": "ok",
+    "title": "Connect Your Coding Agent over MCP - Dify Docs",
+    "chars": 11486,
+    "text": "MCP\nConnect Your Coding Agent over MCP\nLet your coding agent run, build, and change your Dify apps over MCP\nYour coding agent can work with your Dify apps over the Model Context Protocol (MCP): add your Dify server to the agent once and install nothing on your machine.\nOver MCP, your agent runs only Workflow and Chatflow apps. For other app types, or for scripts and CI jobs, use the CLI instead. To expose one published app as its own MCP server for AI tools to call, see MCP Server.\nConnect Your Coding Agent\nYour agent can sign in directly through your browser (requires Dify 1.21.1 or later). Use an access token instead on a server before Dify 1.21.1, on a machine without a browser (such as a CI job or remote server), or when you want a shared agent to run apps for your team over MCP rather than act as your account.\nSign In Through Your Browser\nConnect with an Access Token\nOn your Account page, under Agent access via MCP, select your coding agent (or Other) and follow the commands or settings shown there.\nStart the sign-in from your agent. A Dify page opens in your browser.\nChoose which workspaces and access level to grant, and click Allow. You’re sent back to your agent, and it’s connected.\n1\nGet a Token\nUse a personal access token for an agent that works as you, with the scopes for what you’ll ask it to do.\nUse a workspace access token for an agent that only finds and runs apps for your team, rather than as one member.\n2\nAdd Dify to Your Agent\nIn your agent’s MCP settings, add a server with:\nURL: your server’s MCP URL from Agent access via MCP on your Account page (on Dify 1.21.0, use the address you open Dify at followed by /openapi/v1/mcp, such as https://dify.example.com/openapi/v1/mcp).\nTransport: HTTP, which some agents call Streamable HTTP.\nHeader: Authorization, set to Bearer followed by your token.\nFor example, in Claude Code, with the token in the DIFY_TOKEN environment variable:\nclaude mcp add --transport http dify https://dify.example.com/openapi/v1/mcp \\\n--header \"Authorization: Bearer $DIFY_TOKEN\"\nKeep the token out of the chat itself, where anything you type passes through your agent’s model.\nCheck the Connection\nAsk your agent to list your Dify apps. If it can’t connect, see Troubleshooting.\nIf apps you expect are missing from the list, check that their Service API access is turned on, and that they’re in a workspace you allowed (for browser sign-in) or within the token’s scope (for an access token).\nChoose What Your Agent Can Reach 1.21.1\nWhen your agent signs in through your browser, choose what it can access:\nWhich workspaces it can reach: only the workspace you’re in now, or all your workspaces.\nAccess: Read-only or Read and write.\nPick Read-only if you only want your agent to look things up: it can see your apps, their settings, and the list of their runs. It can’t open a run’s details, run apps, change anything, or read API keys.\nTo have it run, build, or change apps, pick Read and write.\nEither way, your agent can never do more than you can do in Dify yourself.\nSee or Disconnect Your Agents 1.21.1\nAgents you’ve signed in through your browser appear under Connected agents in Agent access via MCP on your Account page, along with their workspace and when their sign-in ends if unused.\nBy default, an agent stays signed in as long as it’s used at least once every 30 days (on a self-hosted server, adjustable with OAUTH_REFRESH_TOKEN_IDLE_DAYS).\nTo cut an agent off, click Disconnect. It stops working immediately, and it can sign in again later.\nYou can have up to 50 agents signed in at once.\nWhat Your Agent Can Do\nAsk in plain words. Your agent finds the Dify operations it needs on its own.\nRun Apps\nThe app must be published, with its Service API access turned on. If your agent signed in through your browser, running an app also needs read-and-write access.\nAsk your agent to run a Workflow or Chatflow app with the inputs you give it. For example:\nRun the Daily Report workflow with the topic \"Q4 sales\" and show…"
+   }
+  },
+  {
+   "url": "https://docs.inference.coop/",
+   "hn_url": "https://news.ycombinator.com/item?id=51050669",
+   "hn": {
+    "title": "Inference Cooperative",
+    "points": 263,
+    "comments": 99
+   },
+   "comments": [
+    {
+     "author": "gonzalohm",
+     "replies": 4,
+     "text": "Usually cooperatives own the means of production. Hence their strength. If everyone that produces something agrees to do something, then they have a lot more power.\nHowever, this just looks like an intermediary? How is the power in the end user? You have three external providers, if they decide to cut you off or increase prices you are at their mercy.\nIs the coop planning on buying hardware or owning the infrastructure?"
+    },
+    {
+     "author": "Surdaf-nuvdo7-w",
+     "replies": 8,
+     "text": "It’s not bad. I’d prefer something more like some sort of distributed model. For instance I have a Dgx spark with qwen4 and glimmer 1.5. I wouldn’t mind making this available openrouter style. But I’d want to get paid obviously, but with my own personal use taking priority.\nIf this could be done with proper routing and context management it would incentivize more people to buy their own hardware of the ROI became predictable (because they get paid).\nThe next step would be baking things into…"
+    },
+    {
+     "author": "ntnsndr",
+     "replies": 4,
+     "text": "Founder here, AMA, and Merry Christmas to those in the mood:)"
+    },
+    {
+     "author": "kookster",
+     "replies": 0,
+     "text": "I’m a member, though haven’t put in enough time contributing to the coop. The group moves quickly but fairly and I’m really impressed. Really worth exploring if you’re looking for a more nuanced approach to AI. It feels to me like coops are the evolution of the OSS movement, and a better way to avoid getting reverse centaured."
+    },
+    {
+     "author": "singpolyma3",
+     "replies": 0,
+     "text": "BTW greenpt no longer claims 100% renewable"
+    }
+   ],
+   "article": {
+    "url": "https://docs.inference.coop/",
+    "status": "ok",
+    "title": "Inference Cooperative docs",
+    "chars": 1683,
+    "text": "Inference Cooperative docs¶\nAI, governed together.\nThe Inference Cooperative is a member-governed project providing more ethical AI\ninference. Members pay dues on a sliding scale and, in return, get AI\nchat and API access through shared, cooperatively governed infrastructure. We\nare fiscally sponsored by Metagov, a nonprofit, and\nfunded through our Open Collective.\nStart here¶\nNew here? → Getting started — join, use the chat, and get involved in governance.\nWhy does this exist? → Background — a one-page summary of the mission and history.\nWhich models can I use? → Models — the full catalog of providers and models.\nWhat happens to my data? → What happens with your data — what the gateway, the chat server and each provider keep.\nWant API access? → API access — use our models programmatically.\nWhat does it cost? → Pricing — dues, the monthly allowance, credit packs and what happens if dues stop.\nWant community chat? → Getting started · Matrix — our federated Matrix server, including how to connect from any client and how to use an existing Matrix account.\nCurious how it works? → Infrastructure — a map of the stack and the codebase.\nNeed help or have an idea? → Support & feature requests — open an issue.\nKey links¶\nWebsite: inference.coop\nAI Chat: chat.inference.coop\nMatrix chat: matrix.inference.coop\nMember Dashboard: dashboard.inference.coop\nGovernance forum: forum.inference.coop\nCo-op calendar: cloud.inference.coop\nSource code: git.inference.coop\nFediverse: @inferencecoop@social.coop\nContact: info@inference.coop\nTechnical contact: infrastructure@inference.coop\nGovernance & legal¶\nCharter — values, membership, and governance.\nTerms of Service\nPrivacy Policy"
+   }
+  },
+  {
+   "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+   "article": {
+    "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+    "status": "ok",
+    "title": "Holiday 2026 usage promotion | Claude Help Center",
+    "chars": 4286,
+    "text": "From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans. It's a limited-time thank-you. The 2x applies by itself. Plans that started before December 21 at 10am PT also get one limit reset to use.\nWho gets it?\nPeople on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if they subscribe during the offer. People with a seat on a Team or seat-based Enterprise plan whose organization was created before then, even if they join during the offer. It can take a few minutes to show. App Store and Google Play subscribers are included. Free plans, usage-based Enterprise plans, HIPAA-enabled Enterprise organizations, and Enterprise plans for government agencies, public schools and public universities aren't included. We may close the offer to new subscribers early. We may leave out accounts flagged for possible abuse. If you think we got it wrong, contact Support. If you switch between Pro, Max and Ultra, you keep the offer. If you move to a Team plan after that time, you may lose it.\nHow does it work?\nDuring the offer, what you use counts half as much toward your five-hour and weekly limits. Your limits don't reset automatically when it starts, but you can use your reset if you have one. What you've already used stays on your usage bar, and it fills half as fast from there. If you're at a limit, it resets as usual. The reset is only for plans that started, and seats added, before December 21 at 10am PT. If you move to or from a Team plan, or your plan ends and you buy it again, you may lose it. Use your reset by December 24 at 11:59pm PT. Find it in Settings > Usage on web, desktop or mobile. If you have usage credits turned on, you may not be offered your reset when you reach a limit. You can use it in Settings > Usage. It clears your five-hour and weekly usage, Fable's included, and your usual reset times don't change. It expires if you don't use it. HIPAA-enabled organizations don't get the reset. If you move to a smaller plan, you can't use it. Verified Ultra accounts have no five-hour limit, so the offer applies to their weekly limit.\nWhere does it apply?\nEverywhere your plan's limits apply, including Claude on web, desktop and mobile, and Claude Code. It doesn't apply to the API, usage credits or other credits. It also doesn't apply when you use Claude or Claude Code through Amazon Bedrock, Claude Platform on AWS, Google Cloud or Microsoft Foundry.\nWhat about Fable?\nOn Max, Ultra and premium seats on Team and seat-based Enterprise plans, Fable use counts half too. On Pro and standard seats, Fable still runs on usage credits, which this offer doesn't cover.\nExtra guest passes\nMax subscribers get 1 extra guest pass and Ultra subscribers get 2, if they've subscribed for at least 31 days, pay on the web and aren't billed in the EU, UK, Switzerland, Norway, Iceland, Liechtenstein, South Korea, Brazil, Israel, India or Indonesia. They arrive over the first few days. If you move from Pro to Max or Ultra during the offer, you get that plan's extra passes too. If you cancel and buy again, the 31 days start over. Each gives a friend who's new to paid Claude 7 days of Pro. After that it renews at Pro's regular price where they live, unless they cancel. If your friend goes on to pay for a plan, you get $10 in usage credits, which expire one year after you get them. The Guest Pass Terms apply.\nWhat happens when it ends?\nYour usage counts at its usual rate again from January 3 at 4pm PT.\nTerms\nThis offer, including the reset, has no cash value, can't be transferred, and may be removed for fraud, abuse or violation of our terms. We may end or change it early. If we do, we'll tell you in the app.\nClaude Code holiday stickers\nClaude Code's holiday letter offers a free sticker pack with Pro, Max, Ultra or Team, including trials and new subscribers. Brilliant, a separate company, takes orders and ships the…"
+   }
+  }
+ ]
+}

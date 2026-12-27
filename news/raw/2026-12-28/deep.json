@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-28",
+ "runs": [
+  {
+   "started_at": "2026-12-27T23:56:34+00:00",
+   "seconds": 1.3,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 7,
+   "articles_ok": 6,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 3,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "CHANGELOG.md không có mục rust-v0.181.0-alpha.24": 1
+   },
+   "summary": "6/7 bài gốc ok (0 bỏ qua), 3/3 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 1.3s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+   "article": {
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục rust-v0.181.0-alpha.24"
+   }
+  },
+  {
+   "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+   "article": {
+    "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+    "status": "ok",
+    "title": "Claude Status - Some Claude Code on the web and Claude Cowork sessions unresponsive",
+    "chars": 1607,
+    "text": "Some Claude Code on the web and Claude Cowork sessions unresponsive\nIncident\nReport for Claude\nResolved\nThe issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session.\nPosted Dec 27, 2026 - 13:14 UTC\nUpdate\nClaude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share of sessions that were active between 10:54 and 11:30 UTC on December 27 may have missing or damaged files, including files written since. If you used a session then, we recommend checking your files and continuing in a new session. Please don't delete or archive the old one.\nPosted Dec 27, 2026 - 12:13 UTC\nMonitoring\nThe upstream cloud provider issue affecting Claude Code and Claude Cowork is recovering, and most sessions are working normally again. Some people may find that recent files in their cloud sessions are missing or damaged. We're continuing to monitor.\nPosted Dec 27, 2026 - 11:37 UTC\nInvestigating\nWe are investigating an issue causing some existing Claude Code on the web and Claude Cowork sessions to become unresponsive. We will provide an update as soon as possible.\nPosted Dec 27, 2026 - 11:21 UTC\nThis incident affected: Claude Code and Claude Cowork.\n← Current Status\nPowered by Atlassian Statuspage"
+   }
+  },
+  {
+   "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
+   "article": {
+    "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
+    "status": "ok",
+    "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates - InfoQ",
+    "chars": 4329,
+    "text": "InfoQ Homepage\nNews\nGoogle Enhances AI-Assisted Android Development with Android CLI and Skills Updates\nMobile\nGoogle Enhances AI-Assisted Android Development with Android CLI and Skills Updates\nDec 27, 2026\n2\nmin read\nby\nSergio De Simone\nFollow us on\nYoutube232K Followers\nLinkedin26K Followers\nInstagramNew\nRSS19K Readers\nX57.1k Followers\nFacebook21K Likes\nBlueskyNew\nListen to this article - 0:00\nAudio ready to play\nYour browser does not support the audio element.\n0:00\n0:00\nReading list\nGoogle has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance.\nNew capabilities supported by the Android CLI include Compose previews rendering, enabling fast export of Jetpack Compose previews to PNG files without requiring an IDE or an emulator; Firebase Crashlytics integration, enabling retrieval of production crashes, ANRs, sample events, stack backtraces, and heap dumps; remote device discovery and reservation; Device Hub integration, enabling to mirror and control physical Android devices; gesture-based UI interaction, supporting action such as tapping, scrolling, swiping, etc.; performance profiling, enabling to capture system traces, JVM heap dumps, and to manage profiling sessions; and artifact analysis, enabling to inspect APK, AAB, AAR, and JAR files while reducing output token consumption.\nGoogle has also extended the suite of skills available on its Android skills repository:\nEven the most capable models aren't trained on yesterday's API releases or every platform change. Android skills close that gap by grounding it in official, evaluation-backed guidance from developer.android.com.\nNew and updated skills cover permissions and JNI security, Jetpack Compose performance optimization, iOS-to-Android migration, Wear OS and Glance widgets, Android XR hardware, ML Kit GenAI embeddings and decision-making, and more. Google highlights the Jetpack Compose performance optimization skill, which has been adopted by the Google Photos and Google Health teams to catch invalidation scopes and backwards writes:\nYour phone gets about eight milliseconds to draw a frame— miss it and you’ll definitely notice. Subtle pitfalls like non-lambda modifiers reading frequently changing state or accidental backwards writes are an easy way for AI-generated UI code to trigger unnecessary recompositions and drop frames.\nCommenting on the new release on LinkedId, user Prikshit K Chaudhary remarked that Compose Preview rendering is a key feature, as:\nan agent can only confirm that the UI code compiles. A rendered preview gives it an actual screen to compare against the design before marking the change complete.\nHe also argues that Crashlytics access requires stricter access control, since crash reports can contain user identifiers.\nWith this release, the Android CLI is also available as an official plugin for Google Antigravity, Claude Code, and OpenAI's Codex, simplifying its integration into existing AI-assisted development workflows.\nAndroid CLI is an agent-first command-line interface that provides structured commands and outputs, enabling AI agents to interact directly with the Android toolchain without unnecessary trial and error. It works across terminals, AI agents, and CI pipelines, supporting tools such as Antigravity, Claude Code, and Codex.\nAbout the Author\nSergio De Simone\nShow moreShow less\nThis content is in the Mobile topic\nRelated Topics:\nDevelopment\nAI coding agents\nJetpack Compose\nMobile\nAndroid\nGoogle\nRelated Editorial\nRelated Sponsors\nPopular across InfoQ\nKiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week\nHashiCorp Suspends HCP Terraform after CI Credential Theft\nOpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation\nInfoQ Software Architecture and Design Trends Report - 2026\nSystem Design in…"
+   }
+  },
+  {
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "hn_url": "https://news.ycombinator.com/item?id=51062875",
+   "hn": {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "points": 1167,
+    "comments": 463
+   },
+   "comments": [
+    {
+     "author": "bastawhiz",
+     "replies": 18,
+     "text": "The chart here suggests that GPT-5 and Qwen 3.8 27b are roughly equivalent, and that sort of comparison is what backs up the assertion in the title. That's just...not right. Qwen 3.8 27b isn't bad, but it's a long stretch from what GPT-5 gave us: smaller context window, more prone to context collapse, fiddly function calling, getting caught in loops, etc.\nThis is based on their own benchmark, ECI [0]. From reading about it, it seems like an aggregate of other benchmarks. That feels misguided:…"
+    },
+    {
+     "author": "SwellJoe",
+     "replies": 13,
+     "text": "If the RAMpocalypse hadn't happened because of the frontiers, many of us would have 128GB laptops, and Mistral 5 Nano would fit comfortably. And, serious devs would have 512GB desktops and several flash models would come into play. Those are more realistic replacements for the frontiers, with a much smaller lag.\nThe reason so many small open models are in that 30B range is because it's what fits in the GPUs and MacBooks that people actually have, and at a quantization that isn't…"
+    },
+    {
+     "author": "inventor7777",
+     "replies": 3,
+     "text": "I simply don’t understand how people think ~35B models are anywhere even close to GPT-Sol.\nTake a recent task, for example. I was flashing a Govee smart outdoor outlet, and the download strap pins are hard to get to. I wondered if I could find an exploit to bypass GoveeShell, so I asked 6.0 Sol to help. (Before the cybersecurity craziness). It was making really good progress and making very smart decisions. Then the Daybreak prompt stopped it. So I turned to Qwen3.8 and then Qwen3.6 and they…"
+    },
+    {
+     "author": "mjorgers",
+     "replies": 5,
+     "text": "To be fair, I own a pretty powerful 128gb RAM M3 Max Macbook Pro, but running Mistral 5 Nano through omlx has been a real game changer. Definitely as powerful, or even more so than GPT-6 Luna. Here are some benchmarks on how the model runs on my machine [1]. I'm currently using it through Opencode.\nThe main limitation with pre M5 Macs is prompt processing. This is the most noticeable when running compaction with something like Pi, because it runs a prompt saying \"summarize the following…"
+    },
+    {
+     "author": "ariwilson",
+     "replies": 8,
+     "text": "I can attest to Glimmer 1.5 being a huge jump over even Qwen4 35B in my private coding benchmark. Sorry I haven't had time to publish the benchmark yet as I've been on Christmas break (I need to write the insights) but here's the performance I saw:\nhttps://starscreen.org/uploads/1798152058997-1-annotated-179...\nComparison to Qwen4 35B (published): https://fairbake.dev/signature/agents/qwen4-35b-a3b\nA more fun benchmark: I built 3 different mobile minigolf games with Opus 5.6, Glimmer 1.5, and…"
+    }
+   ],
+   "article": {
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "status": "ok",
+    "title": "Laptop-sized open models match frontier 11 months later | Epoch AI",
+    "chars": 20148,
+    "text": "Data Insight\nDec. 22, 2026\nFrontier AI performance arrives in laptop-sized open models approximately 11 months later\nBy Avery Yen\nSince January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI).\nMotivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider.\nWe ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use.\nTable\nRecord-setting open-weight models under 40 billion parameters on the ECI\nModelOrganizationRelease dateParameters (billions)ECI score\nphi-3-small 7.4BMicrosoft2024-04-237.4116.1\nGemma 2 27BGoogle DeepMind2024-06-2427.0119.0\nPhi-4Microsoft Research2024-12-1214.0129.7\nQwQ-32BAlibaba2025-03-0532.5136.4\nQwen3-32BAlibaba2025-04-2932.8136.7\nQwen3-30B-A3B-Thinking (Jul 2025)Alibaba2025-07-3030.0138.1\nQwen3.5-35B-A3BAlibaba2026-02-2435.0143.9\nGemma 4 31B ITGoogle DeepMind2026-04-0231.0145.9\nQwen3.6 27BAlibaba2026-04-2227.0146.7\nQwen 3.8 27BAlibaba2026-08-1427.0150.7\nInkling 2 MiniThinking Machines2026-11-2026.4151.0\nMuse Glimmer 1.5Meta AI2026-12-1830.0156.3\nRecord-setting models of any kind on the ECI\nModelOrganizationRelease dateECI score\nGPT-4 Turbo (Nov 2023)OpenAI2024-01-25125.0\nClaude 3 OpusAnthropic2024-02-29125.9\nGPT-4 Turbo (Apr 2024)OpenAI2024-04-09126.3\nGPT-4o (May 2024)OpenAI2024-05-13128.6\nClaude 3.5 SonnetAnthropic2024-06-20130.0\no1-miniOpenAI2024-09-12135.2\no1OpenAI2024-12-17141.1\nClaude 3.7 SonnetAnthropic2025-02-24141.3\nGemini 2.5 Pro (Mar 2025)Google DeepMind2025-03-31144.3\no3OpenAI2025-04-16146.9\no3-proOpenAI2025-06-10147.3\nGPT-5OpenAI2025-08-07150.0\nGPT-5 ProOpenAI2025-10-07151.5\nGemini 3 ProGoogle DeepMind2025-11-18152.7\nGPT-5.2 ProOpenAI2025-12-11157.2\nGPT-5.4 ProOpenAI2026-03-05160.3\nGPT-5.5 ProOpenAI2026-04-23163.0\nClaude Fable 5Anthropic2026-06-09163.6\nClaude Opus 5Anthropic2026-07-24164.3\nClaude Fable 5.1Anthropic2026-09-01166.2\nGPT-6 AstraOpenAI2026-09-03169.4\nClaude Fable 5.2Anthropic2026-11-09172.1\nGPT-6.3 AstraOpenAI2026-12-11174.8\nGPT-AdaOpenAI2026-12-21177.4\nTrend lines and 90% confidence bands\nSeriesDateTrend (ECI score)90% confidence band lower (ECI score)90% confidence band upper (ECI score)Beyond fitted range\nFrontier models2024-01-25123.79123.00124.56no\nFrontier models2024-02-01124.12123.34124.88no\nFrontier models2024-03-01125.49124.75126.21no\nFrontier models2024-04-01126.95126.25127.63no\nFrontier models2024-05-01128.37127.70129.01no\nFrontier models2024-06-01129.83129.20130.44no\nFrontier models2024-07-01131.25130.65131.82no\nFrontier models2024-08-01132.71132.14133.25no\nFrontier models2024-09-01134.18133.64134.69no\nFrontier models2024-10-01135.59135.08136.08no\nFrontier models2024-11-01137.06136.57137.52no\nFrontier models2024-12-01138.47138.01138.93no\nFrontier models2025-01-01139.94139.48140.38no\nFrontier models2025-02-01141.40140.95141.83no\nFrontier models2025-03-01142.72142.28143.15no\nFrontier models2025-04-01144.19143.74144.61no\nFrontier models2025-05-01145.60145.16146.04no\nFrontier models2025-06-01147.07146.61147.51no\nFrontier models2025-07-01148.48148.01148.94no\nFrontier models2025-08-01149.94149.46150.42no\nFrontier models2025-09-01151.41150.89151.91no\nFrontier models2025-10-01152.82152.28153.35no\nFrontier models2025-11-01154.29153.71154.84no\nFrontier models2025-12-01155.70155.09156.28no\nFrontier models2026-01-01157.17156.51157.78no\nFrontier models2026-02-01158.63157.94159.28no\nFrontier models2026-03-01159.95159.22160.63no\nFrontier models2026-04-01161.42160.64162.13no\nFrontier models2026-05-01162.83162.02163.58no\nFrontier models2026-06-01164.30163.44165.08no\nFrontier models2026-07-01165.71164.81166.53no\nFrontier models2026-08-01167.18166.22168.04no\nFrontier…"
+   }
+  },
+  {
+   "url": "https://allinfoai.com/antigravity-remote-agents/",
+   "article": {
+    "url": "https://allinfoai.com/antigravity-remote-agents/",
+    "status": "ok",
+    "title": "Antigravity Remote Agents Can Now Deploy Apps for All Users | AllInfo AI",
+    "chars": 9043,
+    "text": "Antigravity Remote Agents Can Now Deploy Apps for All Users\nDecember 27, 2026 by Mr Rabi Behera\nGoogle Antigravity remote agents can deploy your app to a live web address, and Google now says every user can do it. On 26 December 2026 (just after midnight on 27 December in India), Varun Mohan, who leads Antigravity at Google, posted that “all Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud”. Earlier that evening, the official @antigravity account showed a cloud agent shipping a full web app to a .cloud.run URL with hosting, a database and sign in set up for you. Until now, however, this was a paid plan feature. It matters because the agent goes from prompt to public link without your laptop, and because Google’s own help page still names fewer eligible plans. Here is what changed, who can use it today and how to try it safely.\nGet AI updates first\nFree tips, tools and news on WhatsApp and Telegram.\nWhatsApp\nTelegram\nPart of the official @antigravity post, 26 December 2026 (time shown in India Standard Time). Screenshot from X. See the post on X.\nWhere Antigravity remote agents stand after 26 December\nRemote agents are Antigravity sessions that run in a Google managed cloud machine instead of on your computer. As a result, you can close the laptop and the agent keeps working. First, Google opened them to Free, Google AI Plus and Pro trial users on 20 December, and then it launched Antigravity apps for Android and iOS on 21 December.\nThe deploy step itself is not brand new. A feature called Google Cloud: Antigravity Apps already let agents on eligible paid plans deploy to Cloud Run and hand back a working HTTPS link by 21 December. What is new on 26 December is Mohan’s statement that all users can now deploy from remote agents. According to the Antigravity Apps documentation, the setup also adds:\nFirst, a Cloud Firestore database with rules that limit each user to their own data\nGoogle Sign In through Firebase Auth, with the redirect addresses set up for you\nAn optional PostgreSQL database through Firebase SQL Connect\nA custom name on the .cloud.run domain at no extra cost\nIn addition, Google published a holiday virtual fireplace walkthrough on 24 December that builds and publishes a small app this way.\nWho can deploy from Antigravity remote agents today\nHere is the catch, though. Mohan’s post says all users. However, when we read the documentation on 27 December, it still listed a narrower group. Therefore, we put both side by side so you can check your own account.\nAccountRemote agents (cloud runs)Deploy with Antigravity Apps, per docs on 27 DecPer Mohan’s post, 26 Dec\nFree personal accountYes, since 20 DecNo, listed as not availableYes\nGoogle AI PlusYes, since 20 DecNo, listed as not availableYes\nGoogle AI Pro (paid)YesYesYes\nGoogle AI UltraYesYesYes\nWork accounts (Gemini Team, Workspace pay as you go)Yes, if an admin turns it onNoNot stated\nGemini EnterpriseNoNoNot stated\nSo the safe reading is simple. Pro and Ultra users are covered by both sources, for example. Free and Plus users, on the other hand, should open the Apps panel and see whether the Connect button works for them, because the docs may simply lag behind the rollout.\nStarter Tier vs a billed project\nEligible accounts get a no cost Google Cloud Starter Tier project created for them. It needs no credit card. However, it has firm limits. In fact, the table below comes from Google’s documentation.\nFeatureNo cost Starter TierStandard Google Cloud billing\nLive appsUp to 10, shared with Google AI StudioNormal project quotas\nCredit cardNot neededBilling account needed\nWeb addressHTTPS .cloud.run domainSame, plus your own custom domain\nScalingOne region, scales to zero, 1 instance per serviceMulti region, full autoscaling\nDatabasesFirestore, Firebase Auth, PostgreSQL via SQL ConnectAll Google Cloud services\nIn particular, two limits stand out. First, one instance per service limits how much traffic an app can absorb,…"
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "hn_url": "https://news.ycombinator.com/item?id=51074534",
+   "hn": {
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "points": 166,
+    "comments": 187
+   },
+   "comments": [
+    {
+     "author": "jascha_eng",
+     "replies": 6,
+     "text": "> we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited\nSo using it to strengthen cryptography is okay? Because that's what I think cryptography research is doing when they try to break existing schemes.\nThe math behind it never changes so either it was weak from the start and people just didn't know or it was strong. If anything figuring out which of the two it is,…"
+    },
+    {
+     "author": "zx-81",
+     "replies": 4,
+     "text": "\"[prevent using Gemini to] reduce the gap between computational complexity classes in ways that impact cryptography\"\nThis is big. Reducing complexity classes = finding faster algorithms for hard problems. Almost every hard problem could also be used for cryptography, so this reads like a very general de Facto ban on using AI to find faster algorithms for hard problems."
+    },
+    {
+     "author": "bradleyjg",
+     "replies": 5,
+     "text": "Security through obscurity is not security."
+    },
+    {
+     "author": "lousken",
+     "replies": 1,
+     "text": "Considering US gov was involved I am starting to wonder who has the final say in all this"
+    },
+    {
+     "author": "bagacrap",
+     "replies": 2,
+     "text": "It all comes down to the false positive rate. For cyber, ime, Gemini has had the fewest false positives of the frontier labs."
+    }
+   ],
+   "article": {
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "status": "ok",
+    "title": "",
+    "chars": 16125,
+    "text": "�\b\u0000\u0000\u0000\u0000\u0000\u0002���v\u001bG�����\"�}nY>�\u00041\u000fjQU�<ȧ��-Y.�n-v\u0012H\u0002)&\u0006#\u0001Rt��ꇸ_������G&�\u00188��$\u0017,\u0013HdFF��S�ر#���\nۓ�Q��&���#}z�8H��N\u0018����\u0004���N�~�����s���_=�����/^\n���w ��Q?�\u0004^�\u0017��p�;�\n����p0 \u0007�ݭ(�\n;�p��&#?�e\u001a������\n�G�$:���WN�Τ\u0007$'Q;���v4�&Q\u0010�I;���R���\n�~�{\u0012����x���$�P�Wa'j\u0007����g�I0\b�$J�$8\n��`�I�����6�S��?���y�\u000e��8����ϣA�ю��Q\n���8<�\u0015��Ý\n���:����s\u0018\u000f��L\u001b�\u0017\u001a��\n�4�w��\no\nƻ�`0\n\u0000%�w��P�j\n���h��&�Л&�7<�`\u0015؇�08�c�\u0012�g*�vt�\n\u0007�^���v/�I��N����h\u0012\n��bc��Ԗ7\u001a\u000fG�xr�;�>L1�X߭\u0002�o�>d��{��(`d�v�,�`;\u0007��қq��7��/~�<�a�óҋ''/:U�>�5��/� ������˗��_���I�y������\u000e~�\nD���|�u��$���w_%�o{����w�ݟZ{?�V�7g�?�������7{���r���ꕢ?�\u0007S|���� tWx~�\n\u0017�H�Ix ~_\"b�����<ʧ�e�\nƓ����KI�,\u0001T.��~��\u001boJՇ���\n��,\u0017k�?\u0016�\u000f����i�\u000fG��8Jza�`\u0012���������(Z_��!B������5\u0002�L��`|v\u0010\u0007�nx`4s*gr\u001aM&��a\u001bm����k\n������R�Q�������e�[�\u0010\n͝�\"���*��\u0014�X=v�ސ���$�ދ�\u0014Uz�(0N��{�P�� �;\u0006�A�\u0004d7\u0018�b\nI��\n���bi�\n�&��\u0018����`\u0014%������I�FL \u0001��&4�\bM���� +uP~ЪwF�\u0011��\u0003\u0000�?\u0019N�=_o�m�2Mӌ5��$�5Lv+����È1���{\u0000�$<�\u0001�T_��70A\n��&\u0018��7,�&�$'�A�Jƫ�2�?�K�\u0018Z�%\n5J��!�\n�IS�j��I2\nG�h�(?i\u0015�\u0004�h��׿�\n��������\u0014�:Hw�IR��QЏ�]'�|\n�?~\u0013�� \u000eGɯۧ�����B�T�n��*\u0016��D�(\u000e�v��`��\u0005�n29c(�l��x(;xn-�=\u0004j�@`�\n3|\u001b����Y�p\u0018'�o��������}����\u0017_����\u0006\u0007�B�X�櫴]��;Gɭ��\u0016O3�]�`;�x\u001a��(\n'X\u0014N� \u0006��w\n�\np�yL�q�\u0012#X;+<�ط\n'0;��D����P-\nU*��E�^��|�n��8\u000e'�d�#��)s��i!\u0007G���\u000f̙Vn\u0017\nD\u000e�/3(\u0019T'6at�|5�\u0007� �\u001738=�\nf~�\u000f�p`�s\u0001_����\ntP���\u0010K7l���� ��%��Ixvq\u0019�\n�w�6�Ey:\n!_Ѽ�\u0014��'��ۧ�n8^[f�e�_?\u001bN'��p���3C2�%}�� �_B�\u00022S�\u0005�\u000eR������y�\u000f��\u00033�=͛���i��\n�6�=G�\u0019�]F�\u0007_t£`\u001aC��잷󿽯\u0007\u0001DJ\u0019�\u0013�z�{'��Z�u��>���t��3\u0019����c^��\u0012W=��r�+�?�}\u0019��'c�\u0001vs|�\u0014���\u0007i�\u0002遜\u0010��L�\nѠ\nO����f�|�ȥw%H�:ߵ���\n8�\u000e�p\u001a�\u0007�f=�?�\u0003���1�����\u0007��m�?g�y^����ev��\n�<2��xxjn\nk����p�Gd�Z��Em�\u000e����0�\u0017P��^�X�0S@��M��:���\n��6�N��\u0012+ |�I�c4�eJ,\n����L�/�L� V)`h�\b�t\n\"Pz�\b�Yo�\\�b6��\u0015���G;�)�Ǐ��d?Ⱥ���ܑ�\n>�i \u0018��]|\n��\u001aL\n8�(.��:�L�\u0014��do�`\nN'!\u0002>wa~\u0001�F\nC����� �{;;\n�N��^��(�N�ag�K������'ž\n�4�w����ŇA�؛)���\b+\u0018��!V�J�\u0015�a:X-)�d`<�'/r�œ`��9�˻�\ng�A��F\n�n{\u0002mۋ��h�\u0015�;�[�w^����/�o�����^a4Mz\u000f�\u0012��\u00056\n�}��\u001b���W\n�\u000f�\u0014.���y�e��T��' �w�%3\u0015�؛!X�\ne�\u0000\u0003Wi8I��<9{\u0013t_��z�|��b\u000e0W���wJ6}��\u0019�e�v$�������\u0011x?8\n�_x��C����G�\u0001�\u0017)�\u0005ͻB��\nڼ\u0006G����\u0015���~�`��\b�8D�\bC�?� W\u0003\u0011\nDb&��#\u0019\u0018G�Q0�?_�g���[x���G9y\u0012��\n����r��-���/S\u0005\u0000�S����pbÈ�������u�7}��W\u0017��o^~����\u0007��'aCn� ��9��?-\u0004�B�l;y)�;\u0007�8��d|6\u001bBg�S6���_g��p��$�?ȵ�v�7�h��y\u000frxC����0I4�������w\u0014D���2 \u0006���{`����V�\"p\u0006�\u0003T��n�W�S\"^VV<\u0015GL\u0000��\u0010���N0>�bNR�\u000e�\\�\u0014�\n��p�\u0007���\u000e��q�\u0015o{�)`ȡ�C���sV\u000f\u0002x���\u000f�x�V��'f%�9� �B3>��/\nVO�80<�\u001a��F8�\u0003�\n׿\u0014f��\u000e�+�\\Ӳ�N�Ϥ�0\u000e��\u0013iZ�3��\\��pxs�-�\u001bt:\u000f�3+���!�����\u000eK��\u0016�\u000e���t�\nb>> }-��#s�w����\u0016�2\n���p:2�\n\\��ǏX��%����\u0016�5�*Q���7U\u0007�m���kt�7\u0019�q�Zz��N��\u0011���Ǐ�h0�\u0002�\u0017u:�`W\n&m\u0003 ����̸�2�\u000fǞ+����\u00057� ��%V�d��V\u0018�;,\n\u0014w(@��Q��j�\n&��*zE�\\��-\u000fm�J�ɘ���\u0011^\u0000��z^gw�y�^���\u001a ���W���������c�UhV�R\u0019���5��E�uI[8tz��\u001a�Z�+5��oy�b���?5�Y[�j�Ը^c\n��5�J@��_jų�헋^�F����Z+{��5z�6�G��\u001a\u0013����\u0011ŠM\u0019��\u0000,�h�\u0013j=���q����\u0004�\u001aqͷ'���k���OG9�@j��RP>�\u0001�V�0�Xg1�\u001a�k��\n���!J��^����B��7\n�J�Uh���*�j��\u0005����\u000f�k�R��.�\n`������J\n.��R�\\�I��.T\u001a~�R�\\\u0017��e�n�ц�:�_N���k���I��BY�5Z~ի��\u0004��Ǐv�+4���[u.Z\u0015�ҵ됚��4G\nz�앚��YE((��ş\n�����ʵZA��'\u0018����y�\n�4�\u0001: �<��\n\u0005`��)X�r[\b��I��${:�bV��ׯS�\u001aڳ3�NB�9�u\u0007�(\u0015@։��>)�����*�j�\u0010��D6�Iگ\n7\u0016��6e�\\W�\u0016��hg\u0014���:�\u0015j \u0003\u0006, 6'�g(�-\u0018F#�\u001a���t 8�\u0012L��\u0004d=n�e���S\u0015o[�� ߿�����&�p��TY�@��)�\u0015��\n՞\\�?�\"\u0016$�\u0018���l8��k�b��G�r吗�\n\u00122'q������j$�\u001a��\u0002or���\u0018\u0004�\n\"X�x@C:�_���\u0019�\u0011\u0011\n�i�\u0011�{������k��\u0001\u0002�\u0017�i�ZF����\u0018{��'�)�\u0006\nT�\u0010B\"Yj�\u0018\u000e���LS\u0017\u0004�>Mɴ{[�\u0000 ֯��G�� o�0�\u0015�\u0017�X��e\n��\b4\u0002�=����|4��b\u0015��A����O�PF�a�\u0015���l��\"��Z�y� 5�_�Y���:h! \u0004���թb%@'����ix\u0003�j\u0005�\u0017t|����=\u0003\np�\u0018��e/��6�P��\u000e\u0018ҟ�\n�@P��1>�C��$�,�b���F�jt\n��J �(P�\u0016�C� ,���\u0019\u0013���/j1L�e�P_� u7��L���\u0007V�,˰T��_\nf*T}N\u000f���\u001a���B\u0005�a�T*oK �:��_\u0002�\u0007��\\\u000f����������T�\u0006�\n�ʭm��\nW���j��䪹]-���\u0015x��z��F�/B\u0011\u0016\u000fku�Z��\u0012 �G��F�{JM\n�,�T;\u0017MUY�mCa�\u0015K۰\u001a0l�\n<�F���O�˅F�j�j��\u0006\u0000\n\u001a�SUn��F�'O�\u0002\u001a���J\u0003\n<-��(��ࡃU\u0015�W\u0007p��_0O�^�VY\u000f+z�*(�\u0001W��\u000eN4}���\u0002�].{m�J�Z��l��\u0001��=CI�{@�z��\n���\u0000h�ʕ\u0003U8�M\n�\u001a�\n�n��%�\u0015���e=5�M�9��Hq��l��j�b\u0015 ��&P�7��bAK9\u0007w\u0019\u0011q06$G��j*Vw��2�\u001apE�h�!�T9\u000fQ\u0017���\u0007=Ȧ�`���\u0012?\bb�\u0014��r� 6Z\u001a��\n\u0002�\b+����\u0006*<-Xi��Zr\n���M\u0003\u0015V�uG��cc\u0005\u0007�1�AM�\u0019�b\u001a\u0007m\n�rHl�Ǽ\n�\n�E�\u0018@…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51062875",
+   "hn_url": "https://news.ycombinator.com/item?id=51062875",
+   "hn": {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "points": 1167,
+    "comments": 463
+   },
+   "comments": [
+    {
+     "author": "bastawhiz",
+     "replies": 18,
+     "text": "The chart here suggests that GPT-5 and Qwen 3.8 27b are roughly equivalent, and that sort of comparison is what backs up the assertion in the title. That's just...not right. Qwen 3.8 27b isn't bad, but it's a long stretch from what GPT-5 gave us: smaller context window, more prone to context collapse, fiddly function calling, getting caught in loops, etc.\nThis is based on their own benchmark, ECI [0]. From reading about it, it seems like an aggregate of other benchmarks. That feels misguided:…"
+    },
+    {
+     "author": "SwellJoe",
+     "replies": 13,
+     "text": "If the RAMpocalypse hadn't happened because of the frontiers, many of us would have 128GB laptops, and Mistral 5 Nano would fit comfortably. And, serious devs would have 512GB desktops and several flash models would come into play. Those are more realistic replacements for the frontiers, with a much smaller lag.\nThe reason so many small open models are in that 30B range is because it's what fits in the GPUs and MacBooks that people actually have, and at a quantization that isn't…"
+    },
+    {
+     "author": "inventor7777",
+     "replies": 3,
+     "text": "I simply don’t understand how people think ~35B models are anywhere even close to GPT-Sol.\nTake a recent task, for example. I was flashing a Govee smart outdoor outlet, and the download strap pins are hard to get to. I wondered if I could find an exploit to bypass GoveeShell, so I asked 6.0 Sol to help. (Before the cybersecurity craziness). It was making really good progress and making very smart decisions. Then the Daybreak prompt stopped it. So I turned to Qwen3.8 and then Qwen3.6 and they…"
+    },
+    {
+     "author": "mjorgers",
+     "replies": 5,
+     "text": "To be fair, I own a pretty powerful 128gb RAM M3 Max Macbook Pro, but running Mistral 5 Nano through omlx has been a real game changer. Definitely as powerful, or even more so than GPT-6 Luna. Here are some benchmarks on how the model runs on my machine [1]. I'm currently using it through Opencode.\nThe main limitation with pre M5 Macs is prompt processing. This is the most noticeable when running compaction with something like Pi, because it runs a prompt saying \"summarize the following…"
+    },
+    {
+     "author": "ariwilson",
+     "replies": 8,
+     "text": "I can attest to Glimmer 1.5 being a huge jump over even Qwen4 35B in my private coding benchmark. Sorry I haven't had time to publish the benchmark yet as I've been on Christmas break (I need to write the insights) but here's the performance I saw:\nhttps://starscreen.org/uploads/1798152058997-1-annotated-179...\nComparison to Qwen4 35B (published): https://fairbake.dev/signature/agents/qwen4-35b-a3b\nA more fun benchmark: I built 3 different mobile minigolf games with Opus 5.6, Glimmer 1.5, and…"
+    }
+   ],
+   "article": {
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "status": "ok",
+    "title": "Laptop-sized open models match frontier 11 months later | Epoch AI",
+    "chars": 20148,
+    "text": "Data Insight\nDec. 22, 2026\nFrontier AI performance arrives in laptop-sized open models approximately 11 months later\nBy Avery Yen\nSince January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI).\nMotivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider.\nWe ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use.\nTable\nRecord-setting open-weight models under 40 billion parameters on the ECI\nModelOrganizationRelease dateParameters (billions)ECI score\nphi-3-small 7.4BMicrosoft2024-04-237.4116.1\nGemma 2 27BGoogle DeepMind2024-06-2427.0119.0\nPhi-4Microsoft Research2024-12-1214.0129.7\nQwQ-32BAlibaba2025-03-0532.5136.4\nQwen3-32BAlibaba2025-04-2932.8136.7\nQwen3-30B-A3B-Thinking (Jul 2025)Alibaba2025-07-3030.0138.1\nQwen3.5-35B-A3BAlibaba2026-02-2435.0143.9\nGemma 4 31B ITGoogle DeepMind2026-04-0231.0145.9\nQwen3.6 27BAlibaba2026-04-2227.0146.7\nQwen 3.8 27BAlibaba2026-08-1427.0150.7\nInkling 2 MiniThinking Machines2026-11-2026.4151.0\nMuse Glimmer 1.5Meta AI2026-12-1830.0156.3\nRecord-setting models of any kind on the ECI\nModelOrganizationRelease dateECI score\nGPT-4 Turbo (Nov 2023)OpenAI2024-01-25125.0\nClaude 3 OpusAnthropic2024-02-29125.9\nGPT-4 Turbo (Apr 2024)OpenAI2024-04-09126.3\nGPT-4o (May 2024)OpenAI2024-05-13128.6\nClaude 3.5 SonnetAnthropic2024-06-20130.0\no1-miniOpenAI2024-09-12135.2\no1OpenAI2024-12-17141.1\nClaude 3.7 SonnetAnthropic2025-02-24141.3\nGemini 2.5 Pro (Mar 2025)Google DeepMind2025-03-31144.3\no3OpenAI2025-04-16146.9\no3-proOpenAI2025-06-10147.3\nGPT-5OpenAI2025-08-07150.0\nGPT-5 ProOpenAI2025-10-07151.5\nGemini 3 ProGoogle DeepMind2025-11-18152.7\nGPT-5.2 ProOpenAI2025-12-11157.2\nGPT-5.4 ProOpenAI2026-03-05160.3\nGPT-5.5 ProOpenAI2026-04-23163.0\nClaude Fable 5Anthropic2026-06-09163.6\nClaude Opus 5Anthropic2026-07-24164.3\nClaude Fable 5.1Anthropic2026-09-01166.2\nGPT-6 AstraOpenAI2026-09-03169.4\nClaude Fable 5.2Anthropic2026-11-09172.1\nGPT-6.3 AstraOpenAI2026-12-11174.8\nGPT-AdaOpenAI2026-12-21177.4\nTrend lines and 90% confidence bands\nSeriesDateTrend (ECI score)90% confidence band lower (ECI score)90% confidence band upper (ECI score)Beyond fitted range\nFrontier models2024-01-25123.79123.00124.56no\nFrontier models2024-02-01124.12123.34124.88no\nFrontier models2024-03-01125.49124.75126.21no\nFrontier models2024-04-01126.95126.25127.63no\nFrontier models2024-05-01128.37127.70129.01no\nFrontier models2024-06-01129.83129.20130.44no\nFrontier models2024-07-01131.25130.65131.82no\nFrontier models2024-08-01132.71132.14133.25no\nFrontier models2024-09-01134.18133.64134.69no\nFrontier models2024-10-01135.59135.08136.08no\nFrontier models2024-11-01137.06136.57137.52no\nFrontier models2024-12-01138.47138.01138.93no\nFrontier models2025-01-01139.94139.48140.38no\nFrontier models2025-02-01141.40140.95141.83no\nFrontier models2025-03-01142.72142.28143.15no\nFrontier models2025-04-01144.19143.74144.61no\nFrontier models2025-05-01145.60145.16146.04no\nFrontier models2025-06-01147.07146.61147.51no\nFrontier models2025-07-01148.48148.01148.94no\nFrontier models2025-08-01149.94149.46150.42no\nFrontier models2025-09-01151.41150.89151.91no\nFrontier models2025-10-01152.82152.28153.35no\nFrontier models2025-11-01154.29153.71154.84no\nFrontier models2025-12-01155.70155.09156.28no\nFrontier models2026-01-01157.17156.51157.78no\nFrontier models2026-02-01158.63157.94159.28no\nFrontier models2026-03-01159.95159.22160.63no\nFrontier models2026-04-01161.42160.64162.13no\nFrontier models2026-05-01162.83162.02163.58no\nFrontier models2026-06-01164.30163.44165.08no\nFrontier models2026-07-01165.71164.81166.53no\nFrontier models2026-08-01167.18166.22168.04no\nFrontier…"
+   }
+  }
+ ]
+}

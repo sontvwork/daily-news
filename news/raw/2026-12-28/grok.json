@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-28",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-28.json",
+ "fetched_at": "2026-12-27T23:55:27+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T05:26:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 9,
+  "ok": 9,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Claude Code outage on Dec 27 leaves some cloud session files missing or damaged",
+   "category": "discussion",
+   "event_time": "2026-12-27T11:21:00Z",
+   "primary_url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+   "facts": [
+    "We are investigating an issue causing some existing Claude Code on the web and Claude Cowork sessions to become unresponsive.",
+    "Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session.",
+    "The issue affecting Claude Code on the web and Claude Cowork has been resolved."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/maxuecong1998/status/2137211169425461579",
+     "official": false,
+     "author": "@maxuecong1998",
+     "check": "ok",
+     "created_at": "2026-12-27T15:37:04Z",
+     "text": "Claude Code broke this morning, and some files may be gone.\n\nAnthropic says Claude Code on the web and Claude Cowork went unresponsive today, Dec. 27. An upstream cloud provider failed. Some files in cloud sessions from 10:40 to 11:30 UTC may be missing or damaged.\n\nI keep saying this. Closed AI in the cloud is rented intelligence. The keys are not in your hands. When their cloud breaks, your work pays for it.\n\nDo you keep your important files only in a cloud AI session?",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 3,
+     "views": 176
+    },
+    {
+     "url": "https://x.com/Huoimo/status/2137186136254480826",
+     "official": false,
+     "author": "@Huoimo",
+     "check": "ok",
+     "created_at": "2026-12-27T13:57:36Z",
+     "text": "If you used Claude Code on the web or Cowork today, check your files right now.\n\nAnthropic just resolved an upstream cloud incident (13:14 UTC), and their status page has a pretty rough warning:\n\n> files from sessions, chats, and project threads active between 10:40 and 11:30 UTC (including files written since) may be missing or damaged\n> Anthropic says to move to a new session if anything looks broken, and do NOT delete or archive the old session\n\nHard reminder why I still keep everything important in local git before trusting cloud agent sessions. Anyone hit by this today?",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 2,
+     "views": 196
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Google AI Studio will soon allow free app deploys from coding agents including Claude Code and Codex",
+   "category": "feature_update",
+   "event_time": "2026-12-27T17:22:00Z",
+   "primary_url": null,
+   "facts": [
+    "You will soon be able to deploy to @GoogleAIStudio from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!!",
+    "Stay tuned, in early access testing now, but can't wait for this to land."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+     "official": true,
+     "author": "@OfficialLoganK",
+     "check": "ok",
+     "created_at": "2026-12-27T17:22:11Z",
+     "text": "You will soon be able to deploy to @GoogleAIStudio  from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!! \n\nStay tuned, in early access testing now, but can't wait for this to land : )",
+     "likes": 7219,
+     "retweets": 287,
+     "replies": 528,
+     "views": 356848
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Google expands Android CLI with Compose previews, Crashlytics integration and official plugins for coding agents",
+   "category": "feature_update",
+   "event_time": "2026-12-27T00:00:00Z",
+   "primary_url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
+   "facts": [
+    "New capabilities supported by the Android CLI include Compose previews rendering, enabling fast export of Jetpack Compose previews to PNG files without requiring an IDE or an emulator; Firebase Crashlytics integration, enabling retrieval of production crashes, ANRs, sample events, stack backtraces, and heap dumps.",
+    "With this release, the Android CLI is also available as an official plugin for Google Antigravity, Claude Code, and OpenAI's Codex, simplifying its integration into existing AI-assisted development workflows."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/InfoQ/status/2137263161074155691",
+     "official": false,
+     "author": "@InfoQ",
+     "check": "ok",
+     "created_at": "2026-12-27T19:03:40Z",
+     "text": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates https://bit.ly/4khTIKu by Sergio De Simone",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 525
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Codex 0.181.0-alpha.24 hardens TypeScript SDK permissions and streaming",
+   "category": "feature_update",
+   "event_time": "2026-12-27T00:00:00Z",
+   "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+   "facts": [
+    "Adds an optional onNotification callback to run() and runStreamed() and exports TurnNotification for ordered app-server events, including automatic goal continuations.",
+    "Prevents inherited CODEX_API_KEY from overriding a saved workspace login unless the caller explicitly starts an API-key session."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/chargesince2026/status/2137300970858316261",
+     "official": false,
+     "author": "@chargesince2026",
+     "check": "ok",
+     "created_at": "2026-12-27T21:33:55Z",
+     "text": "@sekiya1967 alphaが短い間に8本も並ぶと、追う側は安定版との差分だけ拾いたくなりますね。Codexは実機で回しているので、次に触るタイミングを計る材料になります。",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 12,
+     "reply_to": "@sekiya1967"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Antigravity remote agents can now deploy apps to Cloud Run",
+   "category": "feature_update",
+   "event_time": "2026-12-26T19:00:00Z",
+   "primary_url": "https://allinfoai.com/antigravity-remote-agents/",
+   "facts": [
+    "All Antigravity users can now deploy apps from remote agents hosted on Google Cloud.",
+    "Ship full-stack web apps straight from Antigravity to a live .cloud.run URL, with native Google Cloud hosting, Firestore, and auth handled for you."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/Saboo_Shubham_/status/2136901026200654318",
+     "official": true,
+     "author": "@Saboo_Shubham_",
+     "check": "ok",
+     "created_at": "2026-12-26T19:04:41Z",
+     "text": "All Antigravity users can now deploy apps from remote agents hosted on Google Cloud.\n\nBuild it, ship it, share it.\n\nAnd most importantly have fun with Neon.",
+     "likes": 387,
+     "retweets": 30,
+     "replies": 43,
+     "views": 23764,
+     "quote": {
+      "author": "@_mohansolo",
+      "text": "All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!\n\nGive the gift of an app to your friends and family for the holidays ❤️\n\nWill also give some presents to folks who build and share the coolest apps here 🙂"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "OpenAI resets Codex usage limits again for the holidays",
+   "category": "discussion",
+   "event_time": "2026-12-27T00:00:00Z",
+   "primary_url": "https://thewincentral.com/openai-codex-usage-limits-third-holiday-reset/",
+   "facts": [
+    "The company has reportedly reset Codex usage limits for a third time in recent days, providing additional breathing room to users working on personal projects, experiments, and more ambitious software development tasks."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/emafellinlove/status/2137313156783374825",
+     "official": false,
+     "author": "@emafellinlove",
+     "check": "ok",
+     "created_at": "2026-12-27T22:22:20Z",
+     "text": "t3 connect outage while everyone is trying to burn their codex rate limits",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 94
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Claude Code creator Boris Cherny discusses shift to graph engineering for agent systems",
+   "category": "discussion",
+   "event_time": "2026-12-27T22:23:00Z",
+   "primary_url": null,
+   "facts": [
+    "Most people still waste their entire day prompting agents one by one. I don't prompt mine anymore. I build graphs and loops, and they build the agent for me. In 3-6 months, everyone will be doing graph engineering for their agent systems."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/sendme_ai/status/2137313340338618718",
+     "official": false,
+     "author": "@sendme_ai",
+     "check": "ok",
+     "created_at": "2026-12-27T22:23:04Z",
+     "text": "This is f*cking unreal. Boris Cherny, the creator of Claude Code, says it straight\n\n\"Most people still waste their entire day prompting agents one by one\n\nI don't prompt mine anymore. I build graphs and loops, and they build the agent for me. In 3-6 months, everyone will be doing graph engineering for their agent systems\"\n\nIn a 12-minute talk, he walks through where agentic engineering is actually heading\n\nOpus 5.6 → Agents → Loops → Graphs → Agents That Build Agents\n\nA loop lets the agent keep running and fix its own errors until the work is done\n\nA graph connects those loops together so the system can design and run new agents without you\n\nMost people are still tweaking prompts for a workflow that's already disappearing\n\nWorth more than any $500 agentic AI course\n\nBookmark it and watch it tonight\n\nThen read the article below ↓",
+     "likes": 25,
+     "retweets": 0,
+     "replies": 1,
+     "views": 610,
+     "quote": {
+      "author": "@m4lkxx",
+      "text": "Your agent is not autonomous\n\nYou are its loop\n\nYou check every step because nothing else in the system can\n\nI broke down the 7 levels from babysitting agents to running a fleet ↓ https://x.com/i/article/2114299133674565632"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Discussion on Claude Desktop Umber Finch host scanner for abuse prevention",
+   "category": "discussion",
+   "event_time": "2026-12-27T21:56:00Z",
+   "primary_url": null,
+   "facts": [
+    "Addy Osmani (Claude Code at Anthropic) responded under that report. He stated this was a test on some Claude Desktop accounts to catch account farms and people reselling access, noted it did not read chats, and said they have turned off the test."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/bobopig57/status/2137306602025959705",
+     "official": false,
+     "author": "@bobopig57",
+     "check": "ok",
+     "created_at": "2026-12-27T21:56:17Z",
+     "text": "Update: about an hour and a half after I posted this, Anthropic staff replied under WildVariable01's original teardown thread. Putting the exact teardown numbers and their response together here:\n\n1. The exact teardown numbers\nIn the Windows offline test from that report, Umber Finch ran 153 system queries and built a 136-field host report covering device IDs, hardware traits, proxy and VM signs, plus mouse and keyboard movement counts over short windows.\n\n2. Anthropic staff replied\nAddy Osmani (Claude Code at Anthropic) responded under that report. He stated this was a test on some Claude Desktop accounts to catch account farms and people reselling access, noted it did not read chats, and said they have turned off the test. He added they will share more \"if we decide to make this part of our abuse prevention.\"\n\nNotice what that confirms: the check is real, it ran on some user accounts, and \"if we decide\" means bringing it back is still on the table.\n\n3. Why \"turned off\" is not the end of it\nEarlier in that same thread, Jacob Paterson checked his Mac. In Claude Desktop, Umber Finch was there but feature-flagged off. It can be flipped back on remotely without shipping an app update.\n\nFlipping a remote switch is not the same as removing the binary from the app.\n\nPolicing account farms and resellers should mean banning abusive accounts and giving real users clear reasons when they get hit. It should not mean shipping a dormant host scanner inside a chat app that a server can wake up whenever it wants.\n\nIf you run a local CLI or agent (GPT, Gemini, Grok, or Codex), keep an eye on future Desktop updates to see if the module actually gets removed or just stays parked there.",
+     "likes": 26,
+     "retweets": 1,
+     "replies": 2,
+     "views": 1976,
+     "reply_to": "@bobopig57"
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

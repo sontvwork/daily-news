@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "96db155fe62c04c3",
+  "generated_at": "2026-12-28T23:56:00.834900Z",
+  "from_date": "2026-12-27",
+  "to_date": "2026-12-28",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-28T23:56:00.832900Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-28T23:56:00.832909Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-28T23:56:00.829070Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 6,
+      "attempted": true,
+      "at": "2026-12-28T23:56:00.832814Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Anthropic Claude Desktop",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 750,
+          "points": 2829
+        }
+      },
+      "nomination": {
+        "name": "Anthropic Claude Desktop",
+        "seed_score": 5368.5,
+        "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51080837",
+            "source": "hackernews",
+            "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "body": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+            "author": "stefan_",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 2829,
+              "comments": 750
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Anthropic engineer confirms putting a trojan in Claude Deskt",
+            "snippet": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51080837",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.364
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 514,
+          "points": 1743
+        }
+      },
+      "nomination": {
+        "name": "Anthropic",
+        "seed_score": 3385.5,
+        "summary": "Anthropic is stealing researchers' work and banning their accounts?",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51086611",
+            "source": "hackernews",
+            "title": "Anthropic is stealing researchers' work and banning their accounts?",
+            "body": "Anthropic is stealing researchers' work and banning their accounts?",
+            "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+            "author": "helsinkiandrew",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1743,
+              "comments": 514
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Anthropic is stealing researchers' work and banning their ac",
+            "snippet": "Anthropic is stealing researchers' work and banning their accounts?",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51086611",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 90,
+            "engagement_score": 83,
+            "source_quality": 0.8,
+            "local_rank_score": 0.34700000000000003
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Linux man-pages",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 231,
+          "points": 484
+        }
+      },
+      "nomination": {
+        "name": "Linux man-pages",
+        "seed_score": 1072.5,
+        "summary": "Linux man-pages are no longer maintained due to lack of funding",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51093501",
+            "source": "hackernews",
+            "title": "Linux man-pages are no longer maintained due to lack of funding",
+            "body": "Linux man-pages are no longer maintained due to lack of funding",
+            "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+            "author": "LawnGnome",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 484,
+              "comments": 231
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Linux man-pages are no longer maintained due to lack of fund",
+            "snippet": "Linux man-pages are no longer maintained due to lack of funding",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51093501",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 42,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2995
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Anthropic Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 422,
+          "points": 585
+        }
+      },
+      "nomination": {
+        "name": "Anthropic Claude",
+        "seed_score": 1068.0848,
+        "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51079241",
+            "source": "hackernews",
+            "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+            "body": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+            "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+            "author": "rot33",
+            "container": "Hacker News",
+            "published_at": "2026-12-27",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 585,
+              "comments": 422
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Anthropic engineer: \"Claude should be allowed to kill in som",
+            "snippet": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51079241",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 56,
+            "source_quality": 0.8,
+            "local_rank_score": 0.11350000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Anthropic HN Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 107,
+          "points": 335
+        }
+      },
+      "nomination": {
+        "name": "Anthropic HN Claude",
+        "seed_score": 663.0,
+        "summary": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51080871",
+            "source": "hackernews",
+            "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+            "body": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+            "url": "https://news.ycombinator.com/item?id=51080871",
+            "author": "frontierlabs",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 335,
+              "comments": 107
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about Anthropic trying to hide submissions on HN wrt kill authorit",
+            "snippet": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51080871",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 90,
+            "engagement_score": 20,
+            "source_quality": 0.8,
+            "local_rank_score": 0.2775
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Fraude Anthropic Wall of Shame",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 47,
+          "points": 243
+        }
+      },
+      "nomination": {
+        "name": "Fraude Anthropic Wall of Shame",
+        "seed_score": 435.0,
+        "summary": "Fraude \u2013 Anthropic Wall of Shame",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51093899",
+            "source": "hackernews",
+            "title": "Fraude \u2013 Anthropic Wall of Shame",
+            "body": "Fraude \u2013 Anthropic Wall of Shame",
+            "url": "https://edison-land.github.io/fraude/?lang=en",
+            "author": "hdjY28",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 243,
+              "comments": 47
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Fraude \u2013 Anthropic Wall of Shame",
+            "snippet": "Fraude \u2013 Anthropic Wall of Shame",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51093899",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.277
+          }
+        ]
+      }
+    }
+  ]
+}

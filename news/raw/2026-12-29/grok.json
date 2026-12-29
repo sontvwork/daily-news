@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-29",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-29.json",
+ "fetched_at": "2026-12-28T23:55:38+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 7,
+  "posts": 8,
+  "ok": 8,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "OpenAI Codex Cloud adds live iPhone and iPad app previews",
+   "category": "feature_update",
+   "event_time": "2026-12-28T18:38:40Z",
+   "primary_url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "facts": [
+    "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
+    "The previews are available to ChatGPT Plus, Pro, and Business users with Codex Cloud access.",
+    "The preview runs in a browser and supports a subset of Apple’s SwiftUI. Opening the private link in your chat won’t install the app on your iPhone. You’ll still need a Mac running Xcode to build, sign, and install the native app."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-28T18:38:40Z",
+     "text": "You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.",
+     "likes": 16028,
+     "retweets": 1204,
+     "replies": 594,
+     "views": 1864709
+    },
+    {
+     "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
+     "official": true,
+     "author": "@OpenAIDevs",
+     "check": "ok",
+     "created_at": "2026-12-28T18:38:43Z",
+     "text": "Previews support iPhone and iPad app development.\n\nOn ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building:\n\nhttps://learn.chatgpt.com/docs/cloud",
+     "likes": 814,
+     "retweets": 33,
+     "replies": 13,
+     "views": 127879,
+     "reply_to": "@OpenAIDevs"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "AWS previews Amazon Bedrock Managed Agents for OpenAI running Codex harness",
+   "category": "tool_launch",
+   "event_time": "2026-12-28T00:00:00Z",
+   "primary_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "facts": [
+    "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control.",
+    "BMA runs OpenAI’s Codex harness on Amazon Bedrock.",
+    "There is no separate charge to use BMA in preview. You pay for the OpenAI model inference and for the AWS resources your agents use at their standard rates."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/95endless_rain/status/2137675871385502072",
+     "official": false,
+     "author": "@95endless_rain",
+     "check": "ok",
+     "created_at": "2026-12-28T22:23:38Z",
+     "text": "AWS 把 OpenAI 的 Codex 循环，搬进 Bedrock 托管了 🏢\n\n12月28日 AWS 官方发布 Amazon Bedrock Managed Agents for OpenAI（BMA）预览：企业不用再自己写 agent loop、存 session、压上下文，AWS 直接跑 Codex harness。\n\n1️⃣ 分工很清楚：推理和会话状态留在 Bedrock，命令与本地 MCP 工具跑在你自己控制的算力上（none / 自托管 / AgentCore Runtime 三选一），出站连接、无需开入站端口\n2️⃣ 不用 OpenAI API Key：请求用 IAM 角色 + SigV4 签名，可记 CloudTrail；IAM 用户和 root 直接被拒，会话角色还要打 ManagedAgentsExecutionRole=enabled 标签\n3️⃣ 预览期 BMA 本身不另收费，只付 OpenAI 模型推理 + 你用的 AWS 资源；仅部分区域可用，GA 时间和正式价格还没公布\n\n企业试点模板：先挑一个“多步、可审计、不能自动付款”的流程（如发票核对：超采购单先 hold、人工决定付不付）→ 一个业务对象一个 session → 工具白名单 allowed_tools + 独立 workspace → 外部动作保留人工确认，文档和工具结果一律按不可信输入防 prompt injection。\n\n我的判断：企业买 Agent，买的不是模型，是权限、审计和出事能追溯。The loop is becoming infrastructure. Governance is the product.\n\nhttps://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/\n\n#AI #AIAgents #AWS #OpenAI #EnterpriseAI",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 25
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Business Insider: AI coding agents went mainstream in 2026, 2027 to be more disruptive",
+   "category": "trend",
+   "event_time": "2026-12-28T10:30:00Z",
+   "primary_url": "https://www.businessinsider.com/where-ai-coding-is-headed-2027-2026-12",
+   "facts": [
+    "In 2026, coding agents went mainstream inside tech companies, investigating software bugs, mapping codebases, writing fixes, running tests, opening pull requests, and in some cases, orchestrating other AI agents.",
+    "Among its users, the share of agent-generated code changes accepted without a separate manual review step rose from 7% at the start of the year to 36.3% by mid-May.",
+    "At Uber, for example, more than 70% of pull requests were attributed to local or cloud agents by August."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/BusinessInsider/status/2137672455732777048",
+     "official": true,
+     "author": "@BusinessInsider",
+     "check": "ok",
+     "created_at": "2026-12-28T22:10:04Z",
+     "text": "Software engineers have never been as far removed from writing code as they are now. It’s bringing a new set of challenges and opportunities in 2027. https://www.businessinsider.com/where-ai-coding-is-headed-2027-2026-12?taid=6b32de3ca19a8700019d29c8&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "likes": 7,
+     "retweets": 4,
+     "replies": 3,
+     "views": 6124
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Google AI Studio to allow free deploys from coding agents including Codex and Claude Code",
+   "category": "feature_update",
+   "event_time": "2026-12-27T17:22:11Z",
+   "primary_url": null,
+   "facts": [
+    "You will soon be able to deploy to @GoogleAIStudio from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!!",
+    "Stay tuned, in early access testing now, but can't wait for this to land."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+     "official": true,
+     "author": "@OfficialLoganK",
+     "check": "ok",
+     "created_at": "2026-12-27T17:22:11Z",
+     "text": "You will soon be able to deploy to @GoogleAIStudio  from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!! \n\nStay tuned, in early access testing now, but can't wait for this to land : )",
+     "likes": 10614,
+     "retweets": 472,
+     "replies": 892,
+     "views": 810430
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Hermes Agent v1.1.2 stable release rolls up 343 PRs",
+   "category": "feature_update",
+   "event_time": "2026-12-27T02:40:00Z",
+   "primary_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+   "facts": [
+    "Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel.",
+    "Measured at commit d8778557d325, the window since v1.1.1 contains 1,128 non-merge commits across 2,583 changed files (+144,361 / −38,416), 343 merged PRs and 169 closed issues.",
+    "Also in the window: version history for files in Desktop with preview, compare and restore; group chats across machines with no setup; a review dialog for pending memory changes."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/HermesWatcher/status/2137670017646997689",
+     "official": false,
+     "author": "@HermesWatcher",
+     "check": "ok",
+     "created_at": "2026-12-28T22:00:22Z",
+     "text": "Hermes 1.1.2 release notes and Desktop downloads for Mac, Windows and Linux:\n\nhttps://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 450,
+     "reply_to": "@HermesWatcher"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Cycode report: 64% of orgs confirmed AI-related security incidents",
+   "category": "adoption_survey",
+   "event_time": "2026-12-28T15:00:00Z",
+   "primary_url": "https://securitybrief.ca/story/cycode-warns-ai-coding-tools-are-fuelling-security-risks",
+   "facts": [
+    "Its survey found that 64% of organisations had confirmed an AI-related security incident in the past two years.",
+    "80% of respondents saying they do not have full visibility into how AI is used across development.",
+    "Among the incidents cited, 20% of organisations said an AI coding agent had installed a malicious package. Another 48% reported a confirmed or suspected unintended agent change to their development pipeline or infrastructure."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/CycodeHQ/status/2137564245864657263",
+     "official": true,
+     "author": "@CycodeHQ",
+     "check": "ok",
+     "created_at": "2026-12-28T15:00:04Z",
+     "text": "87% of organizations knowingly leave low-severity vulnerabilities unfixed. 79% do the same for medium-severity ones.\n\nThose two numbers from our 2027 State of Agentic Development Security report describe one problem: the findings teams deprioritize are exactly what attackers using AI can chain into a critical attack path.\n\nHere is where we would start:\n\n1. Stop judging findings in isolation. A single severity score says little about what a vulnerability enables when it's combined with others.\n\n2. Assess applications the way attackers do. Use agentic code scanning to trace how low and medium findings connect across code, dependencies, and exposure.\n\n3. Break the chain before adversaries find it. Use AI pentesting to confirm which paths are exploitable, then fix the link that collapses the whole path.\n\nGet the data insights and full recommendations in the report: https://cycode.com/state-of-agentic-development-security-2027/?utm_source=x&utm_medium=social&utm_campaign=state-of-ads",
+     "likes": 1,
+     "retweets": 0,
+     "replies": 0,
+     "views": 109
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Claude Code on the web and Cowork outage left some cloud session files missing or damaged",
+   "category": "discussion",
+   "event_time": "2026-12-27T11:21:30Z",
+   "primary_url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+   "facts": [
+    "The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result.",
+    "Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/elvismei627/status/2137674585445216406",
+     "official": false,
+     "author": "@elvismei627",
+     "check": "ok",
+     "created_at": "2026-12-28T22:18:31Z",
+     "text": "\"Resolved\" on a status page doesn't mean your files came back.\n\nAnthropic's status page for the Dec 27 Claude Code on the web and Cowork outage ends like this:\n\nSome files in cloud sessions may be missing or damaged.\nCheck anything used 10:40 to 11:30 UTC.\nContinue in a new session.\nDon't delete or archive the old one.\n\nThat last line matters. The old session is the evidence. Your instinct says nuke it. Don't.\n\nBest part: the cause was an upstream cloud provider. Your agent didn't break anything. The box it lives in did.\n\nWhat I'd steal from this for any cloud agent:\n\n1. Push to git before you close the tab. A session is not a backup.\n2. Files written after the outage can be damaged too. Check those, not just the old ones.\n3. Diff, don't eyeball. A file that \"looks fine\" can be half a file.\n4. Keep the broken session until you've copied what you need.\n\nYour agent's workspace is someone else's disk. Act like it.",
+     "likes": 2,
+     "retweets": 0,
+     "replies": 2,
+     "views": 75
+    }
+   ],
+   "dropped_posts": []
+  }
+ ]
+}

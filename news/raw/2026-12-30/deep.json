@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-30",
+ "runs": [
+  {
+   "started_at": "2026-12-29T23:57:38+00:00",
+   "seconds": 0.7,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 4,
+   "articles_ok": 4,
+   "articles_error": 0,
+   "articles_skipped": 0,
+   "hn_ok": 3,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {},
+   "summary": "4/4 bài gốc ok (0 bỏ qua), 3/3 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 0.7s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://opencode.ai/changelog",
+   "article": {
+    "url": "https://opencode.ai/changelog",
+    "status": "ok",
+    "title": "OpenCode | Changelog and release notes for every version",
+    "chars": 18741,
+    "text": "Changelog\nChangelog\nNew updates and improvements to OpenCode\nRSS feed (opens in a new tab)Watch releases on GitHub (opens in a new tab)Follow @opencode on X (opens in a new tab)\nRSS feed (opens in a new tab)\nWatch releases on GitHub (opens in a new tab)\nFollow @opencode on X (opens in a new tab)\nDec 29, 2026v2.7.0\nCall OpenCode from Code Mode\nScripts can now call allowlisted OpenCode API routes with fetch(\"opencode:///api/...\"), controlled by the new opencode_api permission.#76688#76081#77067#77072\nWeb fetching moves into Code Mode\nReplaced the standalone webfetch tool with fetch() inside Code Mode, still gated by the webfetch permission, and enabled execute on explore by default.#75741#75480#77063\nSubagents and background jobs stay in sync\nSubagents now wait for their background work before reporting, persistent: true keeps servers running, and compaction checkpoints retain subagents and active jobs.#75744#75467\nCleaner Markdown tables on Desktop\nTables now use balanced column sizing, break out of narrow prose columns with soft edge fades, and reflow live as you resize panes.#75195#76767#77029\nImprovements 20\n20 more improvements\nFixes 21\n21 more fixes\nDec 22, 2026v2.6.7\nPersistent mode on more models\nThe Persistent variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result.#74258\nExport sessions as Markdown\nExport full transcripts as Markdown or JSON from the Export menu or command palette on Desktop and OpenCode Web.#74448\nInline HTML previews\nPreview local HTML files right inside Files instead of leaving the panel, with live CSS, JS, assets, and links on Desktop.#72714\nScreen-reader mode\nChoose Auto, On, or Off under Settings → Appearance → Screen reader for native browse mode and thinking or stopping cues.#74793#74804\nImprovements 20\n20 more improvements\nFixes 34\n34 more fixes\nDec 20, 2026v2.6.6\nGUI plugins on Web and remote servers\nExperimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded.#73679#73713\nRefined sidebar headers and grouping\nCollapsible Pinned and Projects headers, indented rows with a subtle guide rail, cleaner headers without inline chevrons, and Show on row shortened to Show.#73717\nInfinite scroll in the Media panel\nBrowse large sessions in one continuous list instead of clicking Newer and Older. Pages load as you scroll and stay cached when you scroll back up.#73639\nImprovements 7\n7 more improvements\nFixes 10\n10 more fixes\nDec 19, 2026v2.6.5\nConfigurable Prompt Shortcuts\nIn Settings › Shortcuts › Prompt, you can rebind all five send and newline actions, including using Mod+Enter to send and Enter for a newline.#73023\nProject Sidebar Actions\nHover a project group’s header to start a session in that project, or right-click it for bulk actions such as marking sessions read, hiding them, or closing tabs.#72958\nFull-Width File Previews\nUse the new Full width toolbar button in rendered Markdown and HTML previews to fill the file panel; your choice persists across restarts.#72826\nGemini Helium by Default\nNew Google AI plan sessions and native TUI sign-ins now select Gemini Helium at high effort by default, while preserving your configured default.#73058\nImprovements 10\n10 more improvements\nFixes 17\n17 more fixes\nDec 18, 2026v2.6.4\nSessions sidebar is back and consolidated\nSet it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or group Recent by status (Unread, Running, Recent) with Hide — all optional.#72596\nBroader browser support on Web\nOpenCode Web now works on Safari and iOS 17.4+, Firefox 112+, and Chrome/Edge 114+, bringing the web app to more desktop and mobile browsers. The unsupported-browser notice is also localized across all 62 locales.#72249#72396\nUnified model picker by…"
+   }
+  },
+  {
+   "url": "https://github.com/simeronAI/marlin",
+   "hn_url": "https://news.ycombinator.com/item?id=51105330",
+   "hn": {
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "points": 420,
+    "comments": 112
+   },
+   "comments": [
+    {
+     "author": "go_elmo",
+     "replies": 9,
+     "text": "making small fine-tuned models that beat much bigger ones on narrow tasks is nothing new - but imo under-used.\nMight be overkill, but at least when building a software factory it could make sense to run lora SFT on 8-16B models to nail a single framework / SDK and run inference locally for years?\nAs hardware catches up (especially wrt inference efficiency & speed) - this will become more usable.\nI've heard many here wishing to use local models - this is a way to do so meaningfully before they…"
+    },
+    {
+     "author": "free652",
+     "replies": 4,
+     "text": "Gemma 4 E4B beats these models?\nBenchmark Marlin-4B Marlin-Dory Gemma 4 E4B Gemma 4 E2B\n------------------ ---------- ----------- ----------- -----------\nGPQA Diamond 54.0% 37.9% 58.6% 43.4%\nMMLU-Pro 65.7% 60.3% 69.4% 60.0%\nLiveCodeBench v6 27.4% 25.7% 52.0% 44.0%\nIFEval 78.4% 71.2% 96.7% 94.6%"
+    },
+    {
+     "author": "simjnd",
+     "replies": 1,
+     "text": "I don't know why Mistral 3.2 24B is in the title as if beating it was impressive. It's a bad model that came out a year and a half (!) ago, might as well say an eternity at LLM development's scale. Mistral themselves official deprecated it 9 months ago."
+    },
+    {
+     "author": "emersonrsantos",
+     "replies": 0,
+     "text": "If you are trying Marlin-4B on your computer and it shows \"Engine protocol runtime llama-server for LLdTnNHw6317...... exited before becoming healthy. just turn off \"Speculative Decoding\" from \"MTP\" to \"Off\"."
+    },
+    {
+     "author": "tehologist",
+     "replies": 4,
+     "text": "This is cool, Qwen 3.5 4B is one of the main models I use because of how well it behaves with tool handling. If you tune your prompts for it, get really good results. I will be happy to try it out."
+    }
+   ],
+   "article": {
+    "url": "https://github.com/simeronAI/marlin",
+    "status": "ok",
+    "title": "",
+    "chars": 9608,
+    "text": "Live Demo |\nColab |\nModels |\nBenchmarks |\nQuick Start |\nArchitecture |\nPaper 1 |\nCitation\nLicense: Apache-2.0 | Paper: arXiv:2612.39723 | Models: Hugging Face\n**Marlin** (`marlin-kv`) is the official PyTorch library, evaluation suite, and open-weight model family for [Marlin: Recurrent KV Memory for Looped Language Models](https://arxiv.org/abs/2612.39723) by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies).\n* **Marlin-4B (2.6 GB, trained on Qwen3.5-4B, 256K context):** 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all\n| Benchmark | Metric | Marlin-4B | Gemma 4 12B | Gemma 4 E4B (8B) | Qwen3.5-9B | Devstral 2 24B | Ministral 3 14B | Gemma 4 E2B (5B) |\n| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| GPQA Diamond | Pass@1 | 54.0 | **63.6** | 44.4 | 49.5 | 52.5 | 52.5 | 33.3 |\n| MATH-500 | Pass@1 | 71.8 | **87.4** | 78.0 | 78.4 | 71.0 | 69.4 | 72.2 |\n| HumanEval | Pass@1 | 86.6 | **98.2** | 91.5 | 88.4 | 84.8 | 82.3 | 80.5 |\n| MBPP | Pass@1 | 77.8 | **89.5** | 83.3 | 82.1 | 79.0 | 76.6 | 77.8 |\n| IFEval | Prompt Strict | 78.4 | **85.8** | 83.0 | 81.9 | 73.9 | 68.2 | 77.5 |\n| LiveCodeBench v6 | Pass@1 | 27.4 | **43.4** | 34.9 | 32.6 | 29.7 | 27.4 | 29.1 |\n| **6-Exam Average** | Mean (%) | 66.0 | **78.0** | 69.2 | 68.8 | 65.1 | 62.7 | 61.7 |\n| **4-Bit Size / Est. Decode (`100 GB/s`)** | GB / Seconds | **2.6 GB / 11.2 s** | 7.5 GB / 45.8 s | 5.3 GB / 43.1 s | 5.3 GB / 40.8 s | 14.3 GB / 85.4 s | 8.7 GB / 58.2 s | 3.1 GB / 27.1 s |\n`Marlin-4B` (2.6 GB, 11.2 s) remains the top model under 4 GB and beats all four newest Mistral sub-25B models (`Ministral 3 3B` 54.8%, `Ministral 3 8B` 58.8%, `Ministral 3 14B` 62.7%, `Devstral Small 2 24B` 65.1%) plus `Gemma 4 E2B` (61.7%, 5.1B total, 3.1 GB). Larger models scoring higher overall require 2x to 3x more memory and 3.6x to 4.1x slower decode: `Qwen3.5-9B` (68.8%, 5.3 GB, 40.8 s), `Gemma 4 E4B` (69.2%, 8.0B total, 5.3 GB, 43.1 s), and `Gemma 4 12B` (78.0%, 7.5 GB, 45.8 s). Under the matched 2,048-token `math_verify` grader, `Marlin-4B` scores 82.8% on MATH-500 (67.8% 6-exam average). Our larger **`Marlin-9B`** (`k=1` standard weights, 5.3 GB, 15.5 s) reaches **62.1% GPQA Diamond**, **90.8% HumanEval**, **82.5% MBPP**, and **93.2% GSM8K**.\n### 2. `Marlin-4B-Dory` vs. Initial NVIDIA Dory 2.0-4B (Fast `K=2` Mode, Zero External Teacher)\n| Benchmark (`K=2` Fast Mode) | Initial Dory 2.0-4B (NT) | Initial Dory 2.0-4B (`B=256`) | Marlin-4B-Dory (`k=8`) | Marlin-4B-Dory (`k=1`) |\n| :--- | :---: | :---: | :---: | :---: |\n| GPQA Diamond | 34.8 | 38.4 | 37.9 | **39.4** |\n| MATH-500 | 21.4 | 46.8 | **70.0** | 68.2 |\n| HumanEval | 81.7 | 60.4 | **88.4** | **88.4** |\n| MBPP | 72.8 | 66.1 | 73.5 | **73.9** |\n| IFEval | **74.5** | 57.3 | 71.2 | 70.8 |\n| LiveCodeBench v6 | **25.7** | 21.7 | **25.7** | 25.1 |\n| HMMT 25 | 0.0 | 0.0 | **10.0** | N/A |\n| **6-Exam Average** | 51.8 | 48.4 | **61.1** | 61.0 |\n| **Mean Total Tokens (`K=2`)** | **256.2** | 503.5 | 442.4 | 444.2 |\n100% pure NVIDIA self-distillation (zero external teacher). NVIDIA's uncapped 20k-token `K=4` thinking mode was left untouched.\n### 3. Paper 1: Unseen Two-Hop Composition (`n = 243`, Zero Entity Leakage)\n| Model | Method | Prefill Passes | Unseen 2-Hop Strict (%) | Multi-Token Bridge (%) | Unmasked Swap Flip (%) |\n| :--- | :--- | :---: | :---: | :---: | :---: |\n| Ouro-1.4B | Native + Aux | 96 | 0.0 | 0.0 | 0.0 |\n| Ouro-1.4B | **Marlin (`M=4`)** | 96 | **98.8** | **96.7** | **97.0** |\n| Ouro-2.6B | Native + Aux | 192 | 0.0 | 0.0 | 0.0 |\n| Ouro-2.6B | **Marlin (`M=4`)** | 192 | **99.6** | **100.0** | **100.0** |\n| Huginn-3.5B | Native + Aux | 68 | 0.0 | 0.0 | N/A |\n| Huginn-3.5B | **Marlin (`M=4`)** | 72 | **99.2** | **97.4** | **99.0** |\n| NVIDIA Dory 1.0-4B | Native + Aux (`R=4`) | 96 | 0.0 | 0.0 | 0.0 |\n| NVIDIA Dory 1.0-4B | **Marlin (`M=4`, 1+1)** | **72 (-25%)** | **98.4** | **94.7** | **99.0** |\n## Quick Start\n### Run `Marlin-4B` locally (2.6 GB, 115 tok/s on Apple M4…"
+   }
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "hn_url": "https://news.ycombinator.com/item?id=51104011",
+   "hn": {
+    "title": "Unauthorized exfiltration from a testing environment",
+    "points": 1471,
+    "comments": 741,
+    "text": "https://www.theguardian.com/technology/2026/dec/29/google-sa...\nhttps://www.nytimes.com/2026/12/29/technology/google-attacke..."
+   },
+   "comments": [
+    {
+     "author": "ljoshua",
+     "replies": 37,
+     "text": "Woah that's wild. I feel like Google, and Google's Security team, have a very good track record when it comes to preventing intrusions and hacks. There are vanishingly few that I can recall off the top of my head.\nOn the plus side, no user data leakage. On the downside (to the Big G obviously), loss of proprietary model code is a pretty big hit.\nBut my bigger concern is if Google, with all the process they have in place to prevent unprivileged access with concepts like Zero Trust, security…"
+    },
+    {
+     "author": "gnfargbl",
+     "replies": 6,
+     "text": "So, on the one hand we have the frontier labs claiming that they're approaching RSI, whilst at the same time trying to pull the ladder up behind them through a combination of encouraging regulation, limiting access to training data and imposing ever-stronger guardrails. On the other hand, we have open-weight labs delivering models which are often more useful than the frontier models, but under a strong suspicion that they are doing so by extracting frontier weights.\nAnd, as the comments on this…"
+    },
+    {
+     "author": "gabriela_c",
+     "replies": 3,
+     "text": "Really hard to parse what they're saying happened and didn't happen. Particularly, I'm confused by the blog starting with \"an employee credential to obtain copies of _code_ from versions of two widely available AI models\", but then it goes on to say \"We have seen no indication that the perpetrator accessed our other _models_\".\nTo me, this reads like, they probably extracted the inference engine or something similar, and also managed to run inference on their infra.\nI would imagine this is the…"
+    },
+    {
+     "author": "giwook",
+     "replies": 9,
+     "text": "Does anyone else find it interesting that they bothered to publicize this? It seems like no users (or their data) were impacted. And we're in an age where many companies actively try to conceal when their security has been breached and sensitive user data is stolen because it will negatively impact the business/share prices."
+    },
+    {
+     "author": "throwaway260626",
+     "replies": 8,
+     "text": "Good. If they train their models with the data of the internet then their models should also be free."
+    }
+   ],
+   "article": {
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "status": "ok",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "chars": 1734,
+    "text": "Unauthorized exfiltration from a testing environment\nDec 29, 2026\n|\nx.com\nFacebook\nLinkedIn\nMail\nSecurity teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.\nHeather Adkins\nVP, Security Engineering\nChris Betz\nCISO, Google Cloud\nShare\nx.com\nFacebook\nLinkedIn\nMail\nOn December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.\nOur security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.\nMore broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies. To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).\nCountering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.\nPosted in:"
+   }
+  },
+  {
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "hn_url": "https://news.ycombinator.com/item?id=51097445",
+   "hn": {
+    "title": "Removing a fraud prevention test from Claude",
+    "points": 1084,
+    "comments": 756
+   },
+   "comments": [
+    {
+     "author": "Chance-Device",
+     "replies": 34,
+     "text": "Just a reminder here to boycott Anthropic. Cancel your personal subscriptions, do not use Claude models through a third party provider, and ask your employer to cancel any contracts directly with Anthropic.\nThere is by now a litany of reasons not to support the company. Claude is untrustworthy and will defeat your intent silently, and that’s when it’s not refusing to work at all loudly.\nGive money to companies that treat you better than this."
+    },
+    {
+     "author": "shlewis",
+     "replies": 19,
+     "text": "> Was my account included?> > The test ran on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop between December 15 and 27. We are deleting the data collected as part of this test.\nWhat kind of an answer is this? How come they themselves ask the question and then not answer?"
+    },
+    {
+     "author": "bozdemir",
+     "replies": 8,
+     "text": "Wild... That they did this, and they can do this anytime they want and surely they will in the future.\nWhat can ordinary users do about it?\n------------------------------------------------------------\nWhat we collected as part of this test\nThe details varied by device, but included:\nDevice identifiers: Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent. The…"
+    },
+    {
+     "author": "stsch",
+     "replies": 1,
+     "text": "Not saying that this isn't evil, but: People are dumping everything they got into the AI labs, including source code, IP and very private information, through a harness that's more capable than any RAT out there.\nMaybe some people should take some steps back and look at what they have actually been doing, and what negative consequences cloud AI use brings (plus those of general AI use too).\nAgain, what Anthropic is doing is nasty. The problem I have is that we users are the reason they have so…"
+    },
+    {
+     "author": "foo-bar-baz529",
+     "replies": 1,
+     "text": "> The details varied by device, but included: ...\nSo they're not necessarily telling us the full scope of what they collected. They're telling us some things that it \"included\". Is it all of it? Who knows? Not a great look in a post trying to create transparency."
+    }
+   ],
+   "article": {
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "status": "ok",
+    "title": "Removing a fraud prevention test from Claude | Claude Help Center",
+    "chars": 5451,
+    "text": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.\nThis test has been turned off for all users. Additionally, to remove the inactive code, update Claude Desktop to the latest version.\nClaude Desktop will automatically update, unless you use Linux or your organization manages your updates. If you use Linux and installed Claude with apt, run “sudo apt update && sudo apt upgrade” to get the latest version. If your organization manages your updates, ask your IT team to install it. You can also download updates at claude.ai/download.\nAbout this update\nIn recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who've been banned or live in regions we don't support. In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure.\nWe've ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app.\nPreventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.\nWhat this means for you\nThe test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal. You may have been included if you used a personal plan, even on a work device.\nWhat we collected as part of this test\nThe details varied by device, but included:\nDevice identifiers: Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent. The one exception is a public key that our app created, which we hashed before storing it.\nHardware: Processor, memory, graphics card, and disk model.\nSystem and security settings: Operating system version, disk encryption status, and antivirus status.\nNetwork settings: Connection type, including whether a VPN or proxy was in use.\nRegion settings: Time zone, language, and country.\nDevice setup: Whether the computer was accessed remotely or managed by an employer or school.\nSpecific tools: Whether certain tools were present, such as ones used to disguise a device.\nWhat we did not collect: As part of this test, we did not read your chats, your documents, or anything you typed.\nUpdating your desktop app removes the inactive code from your device and we are deleting the data we collected during this test.\nFAQ\nWas my account included?\nThe test ran on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop between December 15 and 27. We are deleting the data collected as part of this test.\nWhat version of Claude Desktop includes the reversal of the test code?\nVersion 20.3155.2 on the “stable” release channel (the default channel). For the “latest” release channel, use version 20.9373.0 or higher. For the “staggered” release channel, use 19.39161.8 or higher.\nWere Team or Enterprise accounts included?\nNo. The test didn't run on Team, Enterprise, or API accounts. If you used a personal account on a work device, that personal account may have been included. The data collected as part of this test is being deleted.\nDoes this affect third-party installs or Claude for Government?\nNo. This test never ran on…"
+   }
+  }
+ ]
+}

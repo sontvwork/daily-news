@@ -1,0 +1,471 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "ca7e076bf03aa2c8",
+  "generated_at": "2026-12-29T23:55:47.287660Z",
+  "from_date": "2026-12-28",
+  "to_date": "2026-12-29",
+  "domain": "AI coding assistants Codex Antigravity Claude Code Cursor",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-29T23:55:47.286128Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-29T23:55:47.286133Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 8,
+      "attempted": true,
+      "at": "2026-12-29T23:55:47.285972Z"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "auth-failed",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/ChatGPTCoding rising: HTTP 403: Blocked; r/ChatGPTCoding top: HTTP 403: Blocked; r/LocalLLaMA rising: HTTP 403: Blocked; r/LocalLLaMA top: HTTP 403: Blocked; r/singularity rising: HTTP 403: Blocked; r/singularity top: HTTP 403: Blocked; r/PromptEngineering rising: HTTP 403: Blocked; r/PromptEngineering top: HTTP 403: Blocked",
+      "at": "2026-12-29T23:55:47.286070Z",
+      "fix_hint": "doctor"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Anthropic Claude Desktop",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 807,
+          "points": 3066
+        }
+      },
+      "nomination": {
+        "name": "Anthropic Claude Desktop",
+        "seed_score": 4107.9368,
+        "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51080837",
+            "source": "hackernews",
+            "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "body": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+            "author": "stefan_",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 3066,
+              "comments": 807
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Anthropic engineer confirms putting a trojan in Claude Deskt",
+            "snippet": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51080837",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.17700000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "Removing Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 756,
+          "points": 1084
+        }
+      },
+      "nomination": {
+        "name": "Removing Claude",
+        "seed_score": 2760.0,
+        "summary": "Removing a fraud prevention test from Claude",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51097445",
+            "source": "hackernews",
+            "title": "Removing a fraud prevention test from Claude",
+            "body": "Removing a fraud prevention test from Claude",
+            "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+            "author": "matthieu_bl",
+            "container": "Hacker News",
+            "published_at": "2026-12-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1084,
+              "comments": 756
+            },
+            "relevance_hint": 0.09,
+            "why_relevant": "HN story about Removing a fraud prevention test from Claude",
+            "snippet": "Removing a fraud prevention test from Claude",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51097445",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.09,
+            "freshness": 90,
+            "engagement_score": 83,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3665
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 394,
+          "points": 884
+        }
+      },
+      "nomination": {
+        "name": "Claude",
+        "seed_score": 1917.0,
+        "summary": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51104148",
+            "source": "hackernews",
+            "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+            "body": "I'm starting to feel like I need a lawyer present when talking to Claude",
+            "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+            "author": "mudil",
+            "container": "Hacker News",
+            "published_at": "2026-12-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 884,
+              "comments": 394
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about I'm starting to feel like I need a lawyer present when talki",
+            "snippet": "I'm starting to feel like I need a lawyer present when talking to Claude",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51104148",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 90,
+            "engagement_score": 73,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3435
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "cluster_id": "cluster-4",
+      "heuristic_name": "Check Claude Desktop",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 383,
+          "points": 1125
+        }
+      },
+      "nomination": {
+        "name": "Check Claude Desktop",
+        "seed_score": 1599.4755,
+        "summary": "Check if Claude Desktop's hidden device check ran on your computer",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51093851",
+            "source": "hackernews",
+            "title": "Check if Claude Desktop's hidden device check ran on your computer",
+            "body": "Check if Claude Desktop's hidden device check ran on your computer",
+            "url": "https://github.com/LayoutXML/Umber-Finch-check",
+            "author": "prototo3",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 1125,
+              "comments": 383
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Check if Claude Desktop's hidden device check ran on your co",
+            "snippet": "Check if Claude Desktop's hidden device check ran on your computer",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51093851",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 10,
+            "engagement_score": 76,
+            "source_quality": 0.8,
+            "local_rank_score": 0.15300000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "cluster_id": "cluster-5",
+      "heuristic_name": "Anthropic removes Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 243,
+          "points": 622
+        }
+      },
+      "nomination": {
+        "name": "Anthropic removes Claude",
+        "seed_score": 1297.5,
+        "summary": "Anthropic removes Claude feature that silently scanned your devices",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51101985",
+            "source": "hackernews",
+            "title": "Anthropic removes Claude feature that silently scanned your devices",
+            "body": "Anthropic removes Claude feature that silently scanned your devices",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "author": "frabjoused",
+            "container": "Hacker News",
+            "published_at": "2026-12-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 622,
+              "comments": 243
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Anthropic removes Claude feature that silently scanned your",
+            "snippet": "Anthropic removes Claude feature that silently scanned your devices",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51101985",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 90,
+            "engagement_score": 62,
+            "source_quality": 0.8,
+            "local_rank_score": 0.339
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "cluster_id": "cluster-6",
+      "heuristic_name": "Anthropic HN Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 116,
+          "points": 345
+        }
+      },
+      "nomination": {
+        "name": "Anthropic HN Claude",
+        "seed_score": 488.9643,
+        "summary": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51080871",
+            "source": "hackernews",
+            "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+            "body": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+            "url": "https://news.ycombinator.com/item?id=51080871",
+            "author": "frontierlabs",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 345,
+              "comments": 116
+            },
+            "relevance_hint": 0.07,
+            "why_relevant": "HN story about Anthropic trying to hide submissions on HN wrt kill authorit",
+            "snippet": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51080871",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.07,
+            "freshness": 10,
+            "engagement_score": 44,
+            "source_quality": 0.8,
+            "local_rank_score": 0.11450000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "cluster_id": "cluster-7",
+      "heuristic_name": "Morris Worm 38 years",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 80,
+          "points": 380
+        }
+      },
+      "nomination": {
+        "name": "Morris Worm 38 years",
+        "seed_score": 487.9037,
+        "summary": "The recovery of the Morris Worm's original source code, after 38 years",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51095312",
+            "source": "hackernews",
+            "title": "The recovery of the Morris Worm's original source code, after 38 years",
+            "body": "The recovery of the Morris Worm's original source code, after 38 years",
+            "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+            "author": "WaluigiBSOD",
+            "container": "Hacker News",
+            "published_at": "2026-12-28",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 380,
+              "comments": 80
+            },
+            "relevance_hint": 0.05,
+            "why_relevant": "HN story about The recovery of the Morris Worm's original source code, afte",
+            "snippet": "The recovery of the Morris Worm's original source code, after 38 years",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51095312",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.05,
+            "freshness": 10,
+            "engagement_score": 41,
+            "source_quality": 0.8,
+            "local_rank_score": 0.0985
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "cluster_id": "cluster-8",
+      "heuristic_name": "Japan engineer behind QR Go",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 10,
+          "points": 113
+        }
+      },
+      "nomination": {
+        "name": "Japan engineer behind QR Go",
+        "seed_score": 184.5,
+        "summary": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51106581",
+            "source": "hackernews",
+            "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+            "body": "Japan engineer behind QR code drew inspiration from Go board games with father",
+            "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+            "author": "giuliomagnifico",
+            "container": "Hacker News",
+            "published_at": "2026-12-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 113,
+              "comments": 10
+            },
+            "relevance_hint": 0.04,
+            "why_relevant": "HN story about Japan engineer behind QR code drew inspiration from Go board",
+            "snippet": "Japan engineer behind QR code drew inspiration from Go board games with father",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51106581",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.04,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.251
+          }
+        ]
+      }
+    }
+  ]
+}

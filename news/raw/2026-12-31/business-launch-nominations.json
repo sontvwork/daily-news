@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "kind": "discovery-nominations",
+  "bundle_id": "d1abdac1b8051ea2",
+  "generated_at": "2026-12-30T23:55:50.308305Z",
+  "from_date": "2026-12-29",
+  "to_date": "2026-12-30",
+  "domain": "AI developer tools funding acquisition raises launch announces pricing OpenAI Anthropic Google Cursor Cognition",
+  "tier": "deep",
+  "mock": false,
+  "warnings": [],
+  "source_status": {
+    "digg": {
+      "source": "digg",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-30T23:55:50.307335Z",
+      "fix_hint": "doctor"
+    },
+    "x": {
+      "source": "x",
+      "state": "skipped-unconfigured",
+      "items_returned": 0,
+      "attempted": false,
+      "detail": "Source is not configured for discovery.",
+      "at": "2026-12-30T23:55:50.307342Z",
+      "fix_hint": "doctor"
+    },
+    "reddit": {
+      "source": "reddit",
+      "state": "schema-drift",
+      "items_returned": 0,
+      "attempted": true,
+      "detail": "r/all rising: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/rising/; r/all top: Unrecognized response (Reddit r/all listing schema drift: HTTP 2xx with no post cards): https://www.reddit.com/r/all/top/?t=week",
+      "at": "2026-12-30T23:55:50.305128Z",
+      "fix_hint": "doctor"
+    },
+    "hackernews": {
+      "source": "hackernews",
+      "state": "ok",
+      "items_returned": 3,
+      "attempted": true,
+      "at": "2026-12-30T23:55:50.307268Z"
+    }
+  },
+  "context": {
+    "enrichment_source_boundary": null,
+    "requested_sources": null,
+    "lookback_days": 1
+  },
+  "nominations": [
+    {
+      "id": "n1",
+      "cluster_id": "cluster-1",
+      "heuristic_name": "Anthropic",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 362,
+          "points": 775
+        }
+      },
+      "nomination": {
+        "name": "Anthropic",
+        "seed_score": 1205.9706,
+        "summary": "Why Anthropic is a bad company",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51107845",
+            "source": "hackernews",
+            "title": "Why Anthropic is a bad company",
+            "body": "Why Anthropic is a bad company",
+            "url": "https://osano.ai/words/anthropic-is-evil",
+            "author": "arlogilbert",
+            "container": "Hacker News",
+            "published_at": "2026-12-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 775,
+              "comments": 362
+            },
+            "relevance_hint": 0.08,
+            "why_relevant": "HN story about Why Anthropic is a bad company",
+            "snippet": "Why Anthropic is a bad company",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51107845",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.08,
+            "freshness": 10,
+            "engagement_score": 100,
+            "source_quality": 0.8,
+            "local_rank_score": 0.17700000000000002
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "cluster_id": "cluster-2",
+      "heuristic_name": "SpaceX used Anthropic AI Grok",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 355,
+          "points": 413
+        }
+      },
+      "nomination": {
+        "name": "SpaceX used Anthropic AI Grok",
+        "seed_score": 1152.0,
+        "summary": "SpaceX used Anthropic AI to train Grok",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51121955",
+            "source": "hackernews",
+            "title": "SpaceX used Anthropic AI to train Grok",
+            "body": "SpaceX used Anthropic AI to train Grok",
+            "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "author": "mraniki",
+            "container": "Hacker News",
+            "published_at": "2026-12-30",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 413,
+              "comments": 355
+            },
+            "relevance_hint": 0.25,
+            "why_relevant": "HN story about SpaceX used Anthropic AI to train Grok",
+            "snippet": "SpaceX used Anthropic AI to train Grok",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51121955",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.25,
+            "freshness": 90,
+            "engagement_score": 0,
+            "source_quality": 0.8,
+            "local_rank_score": 0.3875
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "cluster_id": "cluster-3",
+      "heuristic_name": "Anthropic removes Claude",
+      "heuristic_junk": false,
+      "sources": [
+        "hackernews"
+      ],
+      "engagement_by_source": {
+        "hackernews": {
+          "comments": 265,
+          "points": 661
+        }
+      },
+      "nomination": {
+        "name": "Anthropic removes Claude",
+        "seed_score": 982.1713,
+        "summary": "Anthropic removes Claude feature that silently scanned your devices",
+        "junk_shape": false,
+        "worthiness": null,
+        "items": [
+          {
+            "item_id": "51101985",
+            "source": "hackernews",
+            "title": "Anthropic removes Claude feature that silently scanned your devices",
+            "body": "Anthropic removes Claude feature that silently scanned your devices",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "author": "frabjoused",
+            "container": "Hacker News",
+            "published_at": "2026-12-29",
+            "date_confidence": "high",
+            "engagement": {
+              "points": 661,
+              "comments": 265
+            },
+            "relevance_hint": 0.06,
+            "why_relevant": "HN story about Anthropic removes Claude feature that silently scanned your",
+            "snippet": "Anthropic removes Claude feature that silently scanned your devices",
+            "metadata": {
+              "hn_url": "https://news.ycombinator.com/item?id=51101985",
+              "top_comments": [],
+              "comment_insights": []
+            },
+            "local_relevance": 0.06,
+            "freshness": 10,
+            "engagement_score": 35,
+            "source_quality": 0.8,
+            "local_rank_score": 0.099
+          }
+        ]
+      }
+    }
+  ]
+}

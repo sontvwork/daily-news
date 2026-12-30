@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-31",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2026-12-31.json",
+ "fetched_at": "2026-12-30T23:55:32+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 8,
+  "ok": 8,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "NYT: SpaceX engineers used Claude outputs to train Grok; Musk responds",
+   "category": "discussion",
+   "event_time": "2026-12-30T18:14:00Z",
+   "primary_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "facts": [
+    "The New York Times reported that SpaceX engineers used Anthropic's Claude outputs to train Grok for more than a year, with one project collecting about 100,000 coding examples.",
+    "Elon Musk stated he cut off Anthropic access at SpaceX and Tesla over a dispute regarding 'tainted data' and that the examples were microscopic relative to ~130 trillion training tokens.",
+    "Musk said the dispute was resolved rapidly and Tesla signed a long-term usage agreement with Anthropic last week."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/elonmusk/status/2138338069463912780",
+     "official": true,
+     "author": "@elonmusk",
+     "check": "ok",
+     "created_at": "2026-12-30T18:14:58Z",
+     "text": "The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  \n\nRegarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. \n\nI was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off. \n\nIt simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!\n\nThis is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs and no one will be able to do anything with it. An obvious absurdity.\n\nThe dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.",
+     "likes": 30725,
+     "retweets": 3097,
+     "replies": 1058,
+     "views": 1663899,
+     "reply_to": "@SERobinsonJr"
+    },
+    {
+     "url": "https://x.com/juleshyman/status/2138297650638418155",
+     "official": false,
+     "author": "@juleshyman",
+     "check": "ok",
+     "created_at": "2026-12-30T15:34:22Z",
+     "text": "Anthropic cut off SpaceX access to Claude after engineers were allegedly distilling Claude to train Grok. \nhttps://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?searchResultPosition=1",
+     "likes": 140,
+     "retweets": 60,
+     "replies": 29,
+     "views": 75767
+    },
+    {
+     "url": "https://x.com/synthwavedd/status/2138305556473319664",
+     "official": false,
+     "author": "@synthwavedd",
+     "check": "ok",
+     "created_at": "2026-12-30T16:05:47Z",
+     "text": "Wow. According to a new NYT report released today:\n\n- For over a year, \"hundreds of workers\" worked on distilling Claude models to train Grok\n- When Anthropic noticed last month, execs complained to SpaceX, who then pulled the plug on Claude access at SpaceX & Tesla entirely\n- xAI repeatedly found new ways to circumvent Anthropic's anti-distillation measures, like using personal accounts and API proxies like Blackbox AI\n- The distillation team was aiming to collect \"one million step-by-step examples of Anthropic’s A.I. completing coding tasks\"",
+     "likes": 6494,
+     "retweets": 588,
+     "replies": 299,
+     "views": 961233
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Qwen Code v0.35.0 adds Swarm orchestration and mid-turn message interruption",
+   "category": "feature_update",
+   "event_time": "2026-12-30T05:02:00Z",
+   "primary_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+   "facts": [
+    "Qwen Code v0.35.0 adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages.",
+    "Managed Agent sessions now offer Send now and Send all now for queued messages, interrupting the in-flight model stream to deliver them mid-turn.",
+    "Adds daemon-first multi-session Swarm orchestration and a live Web Shell Swarm panel gated behind the default-off experimental.swarm setting, plus controlled reversible workspace install and rollback for learned SKILL.md drafts. No known breaking changes."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/rwteefzsdu/status/2138372126365065452",
+     "official": false,
+     "author": "@rwteefzsdu",
+     "check": "ok",
+     "created_at": "2026-12-30T20:30:18Z",
+     "text": "Qwen Code 0.35.0 makes learned SKILL.md drafts auditable and reversible when installed in a workspace. An agent that learns new procedures should also let you inspect and undo what it learned.\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 8
+    },
+    {
+     "url": "https://x.com/LKLrai/status/2138366798537916876",
+     "official": false,
+     "author": "@LKLrai",
+     "check": "ok",
+     "created_at": "2026-12-30T20:09:08Z",
+     "text": "NEW: QWEN CODE v0.35.0 — Swarm orchestration is here, but it ships off by default. Multi-session agents, a live panel, no daemon restart to enable it.\nSource: QwenLM/qwen-code releases, Dec 30, 2026 https://github.com/QwenLM/qwen-code/releases/",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 6
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "Five coding agent habits to drop in 2027 based on published research",
+   "category": "discussion",
+   "event_time": "2026-12-30T15:03:00Z",
+   "primary_url": null,
+   "facts": [
+    "Across 40 test projects, agents followed outdated rules in CLAUDE.md or AGENTS.md 90% of the time; Codex rewrote existing code to match them in 20 of 80 runs.",
+    "On easy tasks every effort level solved, the highest reasoning setting cost up to 42x the lowest; starting low and raising only after failure matched or beat always using the top setting.",
+    "On random tasks, parallel subagents raised test pass rates by only 1 to 5 points at up to 3.8x the cost."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/amitesh_eng/status/2138289773722878292",
+     "official": false,
+     "author": "@amitesh_eng",
+     "check": "ok",
+     "created_at": "2026-12-30T15:03:04Z",
+     "text": "5 coding agent habits I'd drop in 2027, based on published research (References in the first comment):\n\n1. Leaving old rules in CLAUDE.md or AGENTS.md\nAcross 40 test projects, agents followed the outdated file 90% of the time. Codex even rewrote existing code to match it in 20 of 80 runs.\nInstead: update the file whenever your conventions change, and keep only what the agent can't learn from the code.\n\n2. Maxing out reasoning on every task\nOn easy tasks that every effort level solved, the highest setting cost up to 42x the lowest. Starting low and raising effort only after a failure matched or beat always using the top setting.\nInstead: start at your default and save high effort for hard problems.\n\n3. Asking for subagents by default\nOn random tasks, parallel subagents raised test pass rates by only 1 to 5 points, at up to 3.8x the cost.\nInstead: use them for big, hard jobs where one agent stalls.\n\n4. Telling the agent to explore several approaches first\nThat used 2.4x to 7.4x more reasoning across six open models, with similar success. On Claude Code it was 2.5x.\nInstead: ask for options only when you actually want to compare them.\n\n5. Keeping one chat going for the whole project\nClaude Code, Codex and Cursor all recommend starting a new chat for a new task.\nInstead: one chat per task. If two corrections fail, start over with a better prompt.\n\nWhich of these are you still doing?",
+     "likes": 23,
+     "retweets": 0,
+     "replies": 34,
+     "views": 1177
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Microsoft Research Freehand harness outscores first-party coding agents on frontier models",
+   "category": "trend",
+   "event_time": "2026-12-30T11:30:00Z",
+   "primary_url": "https://github.com/microsoft/FreeHand",
+   "facts": [
+    "Freehand gives the model a ~200-word prompt, one bash tool, and control over its own context via an editable transcript file.",
+    "Across 11 settings with frontier models it outscored Codex, Claude Code, and Gemini CLI by 5.1 points on average at lower cost.",
+    "With weaker models the first-party harnesses still led."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/AnalyticsVidhya/status/2138130459867398474",
+     "official": false,
+     "author": "@AnalyticsVidhya",
+     "check": "ok",
+     "created_at": "2026-12-30T04:30:00Z",
+     "text": "Microsoft just released an AI coding agent harness with only one tool. With frontier models, it outscored Claude Code and Codex in every reported setting.\n\nFull breakdown with hands-on tests by Riya Bansal:\nhttps://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent/?utm_source=social&utm_medium=linkedin-av\n\nWhat FreeHand does differently:\n🔹 One bash tool instead of 20+ preset tools\n🔹 Timeouts and memory left to the model\n🔹 A cost, token and time meter after every turn\n\nReported results (Claude Opus 5.5):\n📊 Terminal-Bench 4: 61.9% at $3.38 vs Claude Code's 54.9% at $4.91\n📊 OSWorld 2.1: 80.1% at $2.09 vs 74.9% at $7.49\n\nBefore you switch:\n⚠️ Weaker models do better with official harnesses\n⚠️ No sandbox, so run it in Docker or a VM\n\n#AIAgents #GenerativeAI #Microsoft #AICoding",
+     "likes": 4,
+     "retweets": 2,
+     "replies": 12,
+     "views": 525
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "OpenAI opens curated Codex plugin examples repository",
+   "category": "tool_launch",
+   "event_time": "2026-12-30T10:00:00Z",
+   "primary_url": "https://github.com/openai/plugins",
+   "facts": [
+    "OpenAI maintains openai/plugins as a curated reference repository of example Codex plugins.",
+    "Each plugin includes a .codex-plugin/plugin.json manifest and can bundle skills, MCP servers, app connectors, and hooks.",
+    "The default marketplace is at .agents/plugins/marketplace.json."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Google discloses Gemini 4 model code copied from testing environment",
+   "category": "discussion",
+   "event_time": "2026-12-30T00:00:00Z",
+   "primary_url": "https://thecontext.dev/en/briefing/2026-12-30/",
+   "facts": [
+    "Google’s security team disclosed that on December 24 and 25 an attacker exploited a vulnerability involving an employee credential and obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon in a testing environment.",
+    "Google said it found no sign of model tampering, insider involvement, or unauthorized access to customer or training data."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Developer workflow tips: start new chats per task and update agent rules files",
+   "category": "trend",
+   "event_time": "2026-12-30T15:00:00Z",
+   "primary_url": null,
+   "facts": [
+    "Claude Code, Codex and Cursor all recommend starting a new chat for a new task.",
+    "Agents followed outdated rules files 90% of the time in tests."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/amitesh_eng/status/2138289773722878292",
+     "official": false,
+     "author": "@amitesh_eng",
+     "check": "ok",
+     "created_at": "2026-12-30T15:03:04Z",
+     "text": "5 coding agent habits I'd drop in 2027, based on published research (References in the first comment):\n\n1. Leaving old rules in CLAUDE.md or AGENTS.md\nAcross 40 test projects, agents followed the outdated file 90% of the time. Codex even rewrote existing code to match it in 20 of 80 runs.\nInstead: update the file whenever your conventions change, and keep only what the agent can't learn from the code.\n\n2. Maxing out reasoning on every task\nOn easy tasks that every effort level solved, the highest setting cost up to 42x the lowest. Starting low and raising effort only after a failure matched or beat always using the top setting.\nInstead: start at your default and save high effort for hard problems.\n\n3. Asking for subagents by default\nOn random tasks, parallel subagents raised test pass rates by only 1 to 5 points, at up to 3.8x the cost.\nInstead: use them for big, hard jobs where one agent stalls.\n\n4. Telling the agent to explore several approaches first\nThat used 2.4x to 7.4x more reasoning across six open models, with similar success. On Claude Code it was 2.5x.\nInstead: ask for options only when you actually want to compare them.\n\n5. Keeping one chat going for the whole project\nClaude Code, Codex and Cursor all recommend starting a new chat for a new task.\nInstead: one chat per task. If two corrections fail, start over with a better prompt.\n\nWhich of these are you still doing?",
+     "likes": 23,
+     "retweets": 0,
+     "replies": 34,
+     "views": 1177
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Expo Exact framework designed for coding agents, tested with Claude Code",
+   "category": "case_study",
+   "event_time": "2026-12-29T21:00:00Z",
+   "primary_url": "https://blog.logrocket.com/building-a-timer-with-expos-exact-and-claude-code/",
+   "facts": [
+    "Exact is an app framework from Expo that starts from the agent’s side, with Contract as a small strictly typed language for UIs.",
+    "A developer used Claude Code with a single prompt to build a focus timer app that ran on web, macOS, and iOS Simulator."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  }
+ ]
+}

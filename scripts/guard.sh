@@ -22,7 +22,7 @@ cd "$ROOT"
 source config/news.env
 if [[ -f .env.local ]]; then set -a; source .env.local; set +a; fi
 
-SECRET_VARS=(GCHAT_WEBHOOK_URL SCRAPECREATORS_API_KEY XAI_API_KEY BRAVE_API_KEY XQUIK_API_KEY
+SECRET_VARS=(GCHAT_WEBHOOK_URL GCHAT_ALERT_WEBHOOK_URL SCRAPECREATORS_API_KEY XAI_API_KEY BRAVE_API_KEY XQUIK_API_KEY
              EXA_API_KEY SERPER_API_KEY PARALLEL_API_KEY PERPLEXITY_API_KEY OPENROUTER_API_KEY)
 # Mẫu file có ngày được phép xoá khi quá hạn (khớp DATED_FILES trong news.py). Nhóm 1 = ngày.
 DATE_RE='^[0-9]{4}-[0-9]{2}-[0-9]{2}$'

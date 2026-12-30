@@ -4,8 +4,11 @@
 #   notify.sh success <DATE>                    # tiêu đề + 1–3 dòng tóm tắt (y hệt trang chủ) + link bài trên Pages
 #   notify.sh failure <DATE> <STEP> <DETAIL>    # báo lỗi ngắn kèm bước bị fail
 #
-# Env: GCHAT_WEBHOOK_URL (secret), DRY_RUN=1 (chỉ in payload), NOTIFY_PREFIX (vd "[TEST] ").
-# Thiếu GCHAT_WEBHOOK_URL → tự dry-run và exit 3 để người gọi biết là chưa gửi được.
+# Hai kênh tách biệt: success → kênh team (GCHAT_WEBHOOK_URL), failure → kênh cảnh báo (GCHAT_ALERT_WEBHOOK_URL).
+# Lỗi KHÔNG BAO GIỜ rơi về kênh team.
+#
+# Env: GCHAT_WEBHOOK_URL, GCHAT_ALERT_WEBHOOK_URL (secret), DRY_RUN=1 (chỉ in payload), NOTIFY_PREFIX (vd "[TEST] ").
+# Thiếu webhook của kênh cần gửi → tự dry-run và exit 3 để người gọi biết là chưa gửi được.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -14,7 +17,7 @@ cd "$ROOT"
 source config/news.env
 if [[ -f .env.local ]]; then set -a; source .env.local; set +a; fi
 
-SECRET_VARS=(GCHAT_WEBHOOK_URL SCRAPECREATORS_API_KEY XAI_API_KEY BRAVE_API_KEY XQUIK_API_KEY
+SECRET_VARS=(GCHAT_WEBHOOK_URL GCHAT_ALERT_WEBHOOK_URL SCRAPECREATORS_API_KEY XAI_API_KEY BRAVE_API_KEY XQUIK_API_KEY
              EXA_API_KEY SERPER_API_KEY PARALLEL_API_KEY PERPLEXITY_API_KEY OPENROUTER_API_KEY)
 
 # Xoá mọi thứ trông như secret khỏi chuỗi chi tiết lỗi, gộp khoảng trắng, cắt 300 ký tự.
@@ -32,19 +35,20 @@ sanitize() {
 
 pretty_date() { local d="$1"; echo "${d:8:2}/${d:5:2}/${d:0:4}"; }
 
-send() {
-  local text="$1" payload
+send() {  # <tên biến chứa webhook> <nội dung>
+  local var="$1" text="$2" payload url
+  url="${!var:-}"
   payload="$(jq -n --arg text "$text" '{text: $text}')"
-  if [[ "${DRY_RUN:-0}" == 1 || -z "${GCHAT_WEBHOOK_URL:-}" ]]; then
-    echo "[DRY-RUN] Google Chat payload:"
+  if [[ "${DRY_RUN:-0}" == 1 || -z "$url" ]]; then
+    echo "[DRY-RUN] Google Chat payload (\$$var):"
     echo "$payload"
-    [[ -z "${GCHAT_WEBHOOK_URL:-}" && "${DRY_RUN:-0}" != 1 ]] && { echo "notify.sh: thiếu GCHAT_WEBHOOK_URL — chưa gửi" >&2; return 3; }
+    [[ -z "$url" && "${DRY_RUN:-0}" != 1 ]] && { echo "notify.sh: thiếu $var — chưa gửi" >&2; return 3; }
     return 0
   fi
   local body rc=0; body="$(mktemp)"
   printf '%s' "$payload" > "$body"
   # URL webhook đi qua config trên stdin (-K -) để không lộ trong argv/process list.
-  printf 'url = "%s"\n' "$GCHAT_WEBHOOK_URL" \
+  printf 'url = "%s"\n' "$url" \
     | curl -K - -sS -o /dev/null -w 'Google Chat HTTP %{http_code}\n' --fail --retry 3 --retry-all-errors \
         --max-time 20 -H 'Content-Type: application/json; charset=UTF-8' --data-binary @"$body" || rc=$?
   rm -f "$body"
@@ -64,7 +68,7 @@ case "$mode" in
     [[ ${#lines[@]} -ge 1 && ${#lines[@]} -le 3 ]] || { echo "notify.sh: summary phải có 1–3 dòng" >&2; exit 2; }
     text="${NOTIFY_PREFIX:-}*$TITLE*"
     for line in "${lines[@]}"; do text+=$'\n'"$line"; done
-    send "$text"$'\n'"🔗 ${PAGES_BASE_URL%/}/$link"
+    send GCHAT_WEBHOOK_URL "$text"$'\n'"🔗 ${PAGES_BASE_URL%/}/$link"
     ;;
   failure)
     step="${3:-unknown}"; detail="$(sanitize "${4:-}")"
@@ -75,10 +79,10 @@ case "$mode" in
       watchdog) note="Không thấy bản tin hôm nay trên main." ;;
       *)        note="Chưa push gì lên main." ;;
     esac
-    send "$(printf '%s🚨 *%s — LỖI*\nBước: %s\nChi tiết: %s\n%s' "${NOTIFY_PREFIX:-}" "$TITLE" \
+    send GCHAT_ALERT_WEBHOOK_URL "$(printf '%s🚨 *%s — LỖI*\nBước: %s\nChi tiết: %s\n%s' "${NOTIFY_PREFIX:-}" "$TITLE" \
       "$step" "${detail:-(không có)}" "$note")"
     ;;
   *)
-    sed -n '2,8p' "$0" >&2; exit 2
+    sed -n '2,11p' "$0" >&2; exit 2
     ;;
 esac

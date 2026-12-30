@@ -14,8 +14,8 @@ Claude Code Routine (07:00 VN = cron 0 0 * * * UTC, cloud)
   → Claude gộp ứng viên last30days + Grok, đọc sâu (scripts/deepread.py), viết news/YYYY-MM-DD.md (tiếng Việt; follow-up là các tin đầu) + 1–3 dòng tóm tắt
   → scripts/publish.sh: xoá bản tin quá 30 ngày + follow-up đã xử lý → feed.xml (library feed) + trang card (theme/) → guard → commit "news: DATE" → push main
       → GitHub Actions deploy news/ lên Pages → kiểm tra link live → Google Chat
-  (lỗi ở bất kỳ bước nào → Google Chat báo bước bị fail)
-GitHub Actions watchdog 08:30 VN: chưa có bản tin hôm nay → Google Chat
+  (lỗi ở bất kỳ bước nào → kênh cảnh báo riêng, báo bước bị fail)
+GitHub Actions watchdog 08:30 VN: chưa có bản tin hôm nay → kênh cảnh báo
 Reply vào session routine "ngày mai báo cáo về X" → skill news-followup → scripts/followup.sh
   → followups/<DUE>-<slug>.json, commit "followup: add DUE slug", push main
 ```
@@ -39,9 +39,9 @@ Reply vào session routine "ngày mai báo cáo về X" → skill news-followup 
 | `scripts/news.py`                   | `validate`, `prune` (xoá bản tin quá hạn), `site` (feed.xml + render trang + kiểm tra link), `link`, `summary`, `verify-live` |
 | `scripts/site_render.py` + `theme/` | Renderer riêng: template`index.html`, `brief.html`, `404.html`, `style.css` (card dashboard, light/dark)           |
 | `scripts/guard.sh`                  | Hàng rào an toàn: chỉ cho phép thay đổi trong`news/` (+ commit `followup:` đúng 1 file), không xoá (trừ bản tin quá hạn, follow-up đã xử lý), không lộ secret |
-| `scripts/publish.sh`                | Cách duy nhất để commit/push; mọi lỗi đều gửi Google Chat                                                  |
+| `scripts/publish.sh`                | Cách duy nhất để commit/push; mọi lỗi đều gửi kênh cảnh báo                                                  |
 | `scripts/dev.sh`                    | Chạy lại ở local để test (`build`, `notify`): không commit/push, guard chỉ cảnh báo, Google Chat mặc định dry-run |
-| `scripts/notify.sh`                 | Google Chat webhook (`jq` + `curl`), hỗ trợ `DRY_RUN=1`                                                           |
+| `scripts/notify.sh`                 | Gửi webhook Google Chat: tin tóm tắt → team, lỗi → kênh cảnh báo                                                           |
 | `news/`                             | Site root:`YYYY-MM-DD.md`, `raw/YYYY-MM-DD/`, `index.html`, `404.html`, `feed.xml`, `briefs/`, `assets/style.css` (bản copy từ `theme/`) |
 | `ROUTINE_PROMPT.md`                 | Prompt dán vào routine                                                                                            |
 | `ROUTINE_SETUP.md`                  | Cấu hình routine (tên, lịch, environment) — trỏ đến `ROUTINE_PROMPT.md`                                          |
@@ -49,6 +49,13 @@ Reply vào session routine "ngày mai báo cáo về X" → skill news-followup 
 ## Setup từ đầu
 
 ### 1. Google Chat incoming webhook
+
+Cần **hai** webhook ở hai Space khác nhau:
+
+- `GCHAT_WEBHOOK_URL`: Space của team, chỉ nhận tin tóm tắt.
+- `GCHAT_ALERT_WEBHOOK_URL`: Space của người vận hành, nhận tin lỗi. Thiếu biến này thì tin lỗi không được gửi.
+
+Làm cho từng Space:
 
 1. Mở Space nhận tin → tên Space → **Apps & integrations** → **Webhooks** → **Add webhook**.
 2. Đặt tên, chọn icon rồi **Save** và copy URL (dạng `https://chat.googleapis.com/v1/spaces/.../messages?key=...&token=...`).
@@ -60,7 +67,7 @@ Reply vào session routine "ngày mai báo cáo về X" → skill news-followup 
 2. **Settings → Pages → Build and deployment → Source: GitHub Actions**. Workflow `.github/workflows/pages.yml` deploy thư mục `news/` mỗi lần có push vào `main` chạm `news/**`.
 3. **Không** bật branch protection hay ruleset cho `main`. Nếu bật, routine sẽ bị từ chối push.
 4. Mọi commit trên `main` phải do chính tài khoản sở hữu routine author (xem mục 6). Repo này đặt `user.email` cục bộ là email noreply của `sontvwork`.
-5. **Settings → Secrets and variables → Actions → New repository secret**: `GCHAT_WEBHOOK_URL` = URL webhook. Workflow watchdog dùng secret này.
+5. **Settings → Secrets and variables → Actions → New repository secret**: `GCHAT_ALERT_WEBHOOK_URL` = URL webhook kênh cảnh báo. Workflow watchdog dùng secret này.
 
 ### 3. Quyền GitHub cho routine
 
@@ -76,7 +83,8 @@ Cài [Claude GitHub App](https://github.com/apps/claude) cho repo, hoặc chạy
 
     ```
     SETUP_COMPLETE=true
-    GCHAT_WEBHOOK_URL=<url webhook>
+    GCHAT_WEBHOOK_URL=<url webhook kênh team>
+    GCHAT_ALERT_WEBHOOK_URL=<url webhook kênh cảnh báo>
     XAI_API_KEY=<key>                 # tuỳ chọn: bật nguồn X qua Grok x_search (trả phí, console.x.ai)
     XQUIK_API_KEY=<key>               # tuỳ chọn: bật nguồn X qua xquik.com (thay cho XAI_API_KEY)
     SCRAPECREATORS_API_KEY=<key>      # tuỳ chọn: dự phòng Reddit/YouTube khi IP cloud bị chặn (không phải nguồn X)
@@ -98,6 +106,7 @@ Cài [Claude GitHub App](https://github.com/apps/claude) cho repo, hoặc chạy
 
   ```bash
   printf 'GCHAT_WEBHOOK_URL=%s\n' '<url>' > .env.local && chmod 600 .env.local   # bỏ bước này để dry-run
+  printf 'GCHAT_ALERT_WEBHOOK_URL=%s\n' '<url>' >> .env.local                  # kênh nhận tin lỗi
   printf 'XAI_API_KEY=%s\n' '<key>' >> .env.local                               # tuỳ chọn: bật nguồn X (hoặc XQUIK_API_KEY)
   bash scripts/research.sh preflight
   # Mở Claude Code trong repo và yêu cầu: "Làm theo prompt trong ROUTINE_PROMPT.md"

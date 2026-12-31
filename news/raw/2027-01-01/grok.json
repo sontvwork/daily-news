@@ -1,0 +1,199 @@
+{
+ "date": "2027-01-01",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2027-01-01.json",
+ "fetched_at": "2026-12-31T23:55:27+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:26:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 8,
+  "posts": 5,
+  "ok": 5,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "OpenAI admits Codex desktop bug sent local Git diffs even with analytics off",
+   "category": "discussion",
+   "event_time": "2026-12-31T18:33:28Z",
+   "primary_url": "https://github.com/openai/codex/issues/71902",
+   "facts": [
+    "In June, a bug in the Codex app caused it to send local code changes after a turn to servers even when analytics was turned off.",
+    "The code that handles Git diffs after a turn took a different path from the rest of analytics and missed the relevant checks.",
+    "OpenAI disabled the feature and deployed a server-side change to discard these events."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/thsottiaux/status/2138705110570336332",
+     "official": true,
+     "author": "@thsottiaux",
+     "check": "ok",
+     "created_at": "2026-12-31T18:33:28Z",
+     "text": "On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+     "likes": 9514,
+     "retweets": 489,
+     "replies": 1409,
+     "views": 1012766
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Google Antigravity ships four updates including remote conversation forking and interactive MCP Apps",
+   "category": "feature_update",
+   "event_time": "2026-12-29T20:14:09Z",
+   "primary_url": "https://antigravity.google/docs/changelog/",
+   "facts": [
+    "Enhanced File Viewer from remote agents is now in the Antigravity app.",
+    "Remote conversation forking on the web allows splitting an active remote session into a fresh copy.",
+    "Interactive MCP Apps in remote web chats let users interact with live dashboards instead of raw JSON or text."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/antigravity/status/2138005673271075090",
+     "official": true,
+     "author": "@antigravity",
+     "check": "ok",
+     "created_at": "2026-12-29T20:14:09Z",
+     "text": "Four new updates are live across web and desktop in Antigravity. It is easier to inspect files, test ideas in parallel, and keep your tools synced:\n\n- Enhanced File Viewer from remote agents, now in the Antigravity app\n- Remote conversation forking on the web\n- Interactive MCP Apps in remote web chats\n- Synced plugins across desktop and web\n\nAvailable now for personal Google Accounts on the web and in the latest Antigravity app. Enhanced File Viewer is also live for Workspace and Enterprise plans in the Antigravity app.\n\nQuick look at what is live 🧵",
+     "likes": 3614,
+     "retweets": 234,
+     "replies": 226,
+     "views": 426981
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "MarkTechPost ranks Codex CLI first and Claude Code last among 15 AI coding agent harnesses",
+   "category": "trend",
+   "event_time": "2026-12-30T00:00:00Z",
+   "primary_url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "facts": [
+    "Codex CLI ranks 1st with lowest cost per solved task at $0.94 and a sandbox by default.",
+    "Claude Code finished 15th with cost per solved task of $1.55 and pass rate of 58.9%.",
+    "The score weights cost per solved task most heavily at 40 points."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "Google AI Studio to allow free deployment from any coding agent including Codex and Claude Code",
+   "category": "feature_update",
+   "event_time": "2026-12-27T17:22:11Z",
+   "primary_url": "https://techorcoffee.com/blog/google-ai-studio-will-host-codex-and-claude-apps-free",
+   "facts": [
+    "Logan Kilpatrick said developers will soon deploy to Google AI Studio from the coding agent of their choice completely for free.",
+    "Named agents include Antigravity, Codex, Claude Code and Open Code.",
+    "The feature is in early access testing."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+     "official": true,
+     "author": "@OfficialLoganK",
+     "check": "ok",
+     "created_at": "2026-12-27T17:22:11Z",
+     "text": "You will soon be able to deploy to @GoogleAIStudio  from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!! \n\nStay tuned, in early access testing now, but can't wait for this to land : )",
+     "likes": 11101,
+     "retweets": 492,
+     "replies": 986,
+     "views": 904921
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "CodeRabbit discloses $53.3 million sale of securities in SEC Form D",
+   "category": "funding",
+   "event_time": "2026-12-28T00:00:00Z",
+   "primary_url": "https://app.fundz.net/fundings/coderabbit-funding-round-97ef7b",
+   "facts": [
+    "CodeRabbit filed an SEC Form D reporting $53.3 million sold of a $60 million offering.",
+    "The first sale was on 16 December 2026 with 19 investors.",
+    "This follows an earlier August 2026 filing reporting $143 million sold."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/StarterNoise/status/2137599001394294961",
+     "official": false,
+     "author": "@StarterNoise",
+     "check": "ok",
+     "created_at": "2026-12-28T17:18:11Z",
+     "text": "@coderabbitai sold $53.3M in new equity, per an SEC Form D filed today. No lead, round name or valuation disclosed; 19 investors are in. The San Francisco startup makes AI code review software and says it passed $100M in ARR in November.\n\nLink below👇",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 1,
+     "views": 43,
+     "reply_to": "@coderabbitai"
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Codex users discuss rate limit reset as New Year gift amid 5-hour quota complaints",
+   "category": "discussion",
+   "event_time": "2026-12-31T22:20:41Z",
+   "primary_url": null,
+   "facts": [
+    "Users highlight the 5-hour limit as the biggest problem for Codex.",
+    "A reset is described as the best New Year gift for Codex users."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/shownotover/status/2138762291546046966",
+     "official": false,
+     "author": "@shownotover",
+     "check": "ok",
+     "created_at": "2026-12-31T22:20:41Z",
+     "text": "🚨 codex users!!!!\n\nReset incoming!!! ✅✅✅\n\nTHE BIGGEST PROBLEM is the 5-hour limit\n\nplus users (me) can't use the quota to the fullest 😭",
+     "likes": 24,
+     "retweets": 4,
+     "replies": 14,
+     "views": 2432,
+     "quote": {
+      "author": "@thsottiaux",
+      "text": "5pm PST"
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Google Antigravity CLI reaches version 1.6.7 with ongoing updates",
+   "category": "feature_update",
+   "event_time": "2026-12-31T00:00:00Z",
+   "primary_url": "https://releasealert.dev/github/google-antigravity/antigravity-cli",
+   "facts": [
+    "Antigravity CLI 1.6.7 is listed as Stable on Dec 31, 2026.",
+    "Previous version 1.6.6 was released on Dec 30, 2026."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 8,
+   "title": "Amplifying reports Claude Code leading visible agent output on public GitHub",
+   "category": "trend",
+   "event_time": "2026-12-31T00:00:00Z",
+   "primary_url": "https://amplifying.ai/research/state-of-coding-agents",
+   "facts": [
+    "Of 235.8M attributed commits and pull requests on public GitHub, Claude Code accounts for 83%.",
+    "The top three agents (Claude Code, Cursor, and Replit Agent) account for 94%."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  }
+ ]
+}

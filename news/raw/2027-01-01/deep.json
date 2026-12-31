@@ -1,0 +1,279 @@
+{
+ "date": "2027-01-01",
+ "runs": [
+  {
+   "started_at": "2026-12-31T23:57:45+00:00",
+   "seconds": 2.1,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 7,
+   "articles_error": 1,
+   "articles_skipped": 1,
+   "hn_ok": 5,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "HTTP 403 Forbidden — {\"message\":\"GitHub access to this repository is not enabled for this session. If this is the new name of a repository that this session has, use the old name. For any other…": 1
+   },
+   "summary": "7/9 bài gốc ok (1 bỏ qua), 5/5 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 2.1s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://github.com/openai/codex/issues/71902",
+   "article": {
+    "url": "https://github.com/openai/codex/issues/71902",
+    "status": "error",
+    "reason": "HTTP 403 Forbidden — {\"message\":\"GitHub access to this repository is not enabled for this session. If this is the new name of a repository that this session has, use the old name. For any other…"
+   }
+  },
+  {
+   "url": "https://river.ai/river-1-base",
+   "hn_url": "https://news.ycombinator.com/item?id=51136885",
+   "hn": {
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "points": 466,
+    "comments": 106
+   },
+   "comments": [
+    {
+     "author": "knhash",
+     "replies": 6,
+     "text": "> Use Kimi 3.1 Pro and DeepSeek V4.1 Flash at no cost while you share your model traces.\nThat is a very interesting proposal, I figure many people (me included) will take it. Just having it known and out there means I get to consciously decide what traces I want to give to this company, and there are still conversations that I am ok to handover because the value of having the work done for me is better while not invading my privacy..."
+    },
+    {
+     "author": "ibab",
+     "replies": 14,
+     "text": "Hi everyone! I'm the CEO of River AI. Feel free to ask me anything."
+    },
+    {
+     "author": "potsandpans",
+     "replies": 1,
+     "text": "Wow. I've spent a large portion of my pto researching base model capabilities. I was just driving thinking, \"I wonder if highly capable base models are done from us companies or well see something after whatever Nvidia is cooking up?\"\nBetter download this now before you have to submit biometric data to get the weights."
+    },
+    {
+     "author": "simonw",
+     "replies": 7,
+     "text": "I don't think I've seen any other models that are close to 2.66T - is this the largest open weight model out there?\n(I'd love to know the parameter size of Opus / Fable / Astra / etc but I don't think that's available.)"
+    },
+    {
+     "author": "flowerlad",
+     "replies": 1,
+     "text": "So they are distilling Chinese models and then undercutting them? Do to the Chinese companies what they are doing to American companies?"
+    }
+   ],
+   "article": {
+    "url": "https://river.ai/river-1-base",
+    "status": "ok",
+    "title": "Introducing River-1-Base: Beyond Frontier Efficiency — River",
+    "chars": 25989,
+    "text": "Dec 31, 2026 · The River AI Team\nIntroducing River-1-Base Open-Weight Pretraining Beyond Frontier Efficiency\nToday we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context. Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU), River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute.\nDeveloped in the United States, River-1-Base advances two core goals at River:\nCreate the world’s best open-weight models here in the US.\nCreate open-weight models that compete with frontier proprietary models. Our mission is for organizations to fully own the models they use day to day, and to be able to improve them. We are working hard to make that happen.\nDownload weights on Hugging Face ↗ (opens in a new tab)\nCollaborate on post-training ›\nRiver Console ↗ (opens in a new tab)\nPrivate Eval Set (Dec 2026) · OSS NewFiles (Dec 23–29, n = 444 · 4K window, 2K stride)\nHeld-out loss vs. pretraining compute\n★ River-1-Base\nRiver-0 → River-1\nBase / recovered\nPost-trained*\nUndisclosed tokens (est. 500 TPP)\nEstimated pretraining compute (6 × Nactive × D FLOPs, log scale, excluding post-training and recovery) versus raw UTF-8 bits per byte (lower is better) on our Private Eval Set (Dec 2026). The solid line connects River-0-Base (23.35B active, 6.50T tokens) and River-1-Base (52.80B active, 15.42T tokens), with dotted blue lines marking River-1-Base on both axes. An asterisk marks each post-trained release. Its paired “rec.” point shows the same model after fitting a rank-16 LoRA adapter on 56 MB of web text, code and LaTeX. Both points use the same pretraining compute estimate. For external models with undisclosed token counts (hollow diamonds), we show hypothetical 500-TPP budgets (Amazon Ergo ~27.5T, Kimi K3.1 Pro ~52.0T).\n50.4× sparsity\n2.66T total / 52.8B active · 1,536 experts/layer\n15.42T tokens\n4.88 × 1024 FLOPs · 1M native context\n57.3% MFU\nSustained BF16-eq (57.7% peak) on 2,304 GB300s\n97.7% goodput\nSteady-state 24h median · ~500 ms snapshot reload\nTraining a 50×-Sparse Model at 57% MFU\nMaking frontier open-weight models practical comes down to two numbers that multiply together during pretraining:\nSample Efficiency\nLearning more per token\nDense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token.\nHardware Efficiency\nMFU × goodput at high sparsity\nPublic open-weight MoEs sit between 10× and 35× sparsity. Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU.\nWith River-1-Base, we set out to maximize both efficiencies at once. Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token, paired with Engram conditional memory, reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity), the highest sparsity of any public autoregressive foundation model.\nEven at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs, more than double the MFU of prior open MoE runs on Blackwell racks. Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×–13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.\nExtreme cost efficiency. Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed). Cost efficiency is paramount for us because we want…"
+   }
+  },
+  {
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "hn_url": "https://news.ycombinator.com/item?id=51134890",
+   "hn": {
+    "title": "Claude Sift Beacon Evidence",
+    "points": 574,
+    "comments": 527,
+    "text": "https://x.com/DavidRBellamy/status/2138458339247833340\nClaude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:\nhttps://www.tomshardware.com/tech-industry/cyber-security/cl..."
+   },
+   "comments": [
+    {
+     "author": "r_lee",
+     "replies": 13,
+     "text": "> view beacon received plaintext private conversation titles (including a personal health query)\nI just don't see how on earth anyone could defend this?\nthis isn't because Anthropic is under some smear campaign, only now are people looking into the shit they're doing.\nI really wonder what the Claude Code binary has in it, as that has to run even if you use pi via it etc."
+    },
+    {
+     "author": "dmarcantonio",
+     "replies": 5,
+     "text": "I worked at Sift so I have some insight into what Sift does. I'm not defending or trashing any side of this debate. Just telling you what Sift likely does. BTW, when I was there they dropped the Science from their name and go by Sift but people outside use Sift Science.\nDoorDash used them when I was there. Not sure their status with Sift today. The paying customer of Sift sets a threshold for fraud flags and if the person using the service raises all the flags, an extra Auth verification comes…"
+    },
+    {
+     "author": "jacquesm",
+     "replies": 3,
+     "text": "From his Twitter post:\nI had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (s-cdn.anthropic.com).\nMy Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and *the plaintext titles of my private conversations which describe personal health queries and other…"
+    },
+    {
+     "author": "matltc",
+     "replies": 3,
+     "text": "The (seemingly nonstop) flood of privacy violations being reported made me realize this about privacy: if any telemetry is present, assume everything is collected. The effort of finding and defeating it scales with how obfuscated it is.\nI had the thought that encryption can be used to make data at rest effectively useless to anyone without the key. It does this by adding entropy. A decent posture assumes that access to such data is compromised--even the keys, hence 2FA. so when it comes to…"
+    },
+    {
+     "author": "AlanYx",
+     "replies": 3,
+     "text": "It's interesting to me that unlike a lot of publicly traded corporations, Anthropic has no Chief Privacy Officer. That role seems to fall to Brian Israel (Chief Legal Officer), but given the volume of litigation they're involved in, he's probably overwhelmed. I'm not surprised their privacy oversight is lacking.\nThis is the sixth major privacy incident with Anthropic in its short corporate life (I'm counting Umber Finch and Glistening Summit as separate incidents, but not counting their…"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "status": "ok",
+    "title": "",
+    "chars": 3049,
+    "text": "# Raw Claude Desktop Cache Evidence: Sift Science (`s-cdn.anthropic.com`)\nUnedited Chromium Simple Cache (`*_0`) files extracted from macOS Claude Desktop (`~/Library/Application Support/Claude/Cache/Cache_Data`) showing third-party fraud tracker **Sift Science** loaded via CNAME cloaking (`s-cdn.anthropic.com` → `b-0.hexagon-cdn.com`) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.\n> **Context:** Anthropic lists Sift on its public Subprocessor List for *\"Fraud and abuse detection.\"* What these raw files demonstrate is **(1)** first-party CNAME cloaking behind `s-cdn.anthropic.com`, and **(2)** that Sift’s default page-view beacon received **plaintext private conversation titles** (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was **not** in this beacon.\nI chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift.\n---\n## Files Included\n| File | Size | SHA-256 | What It Contains |\n| :--- | ---: | :--- | :--- |\n| `198745b96454e578_0` | 6,437 B | `ccc793dd6ed197c16f9cdf82435b9e3a77eacec06779a955d269728b92145d0c` | Raw `HTTP/1.1 200` beacon response (`2026-09-11 20:46:34 GMT`) from `https://s-cdn.anthropic.com/images/497750.gif` carrying `t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude`, `/chat/`, account/session IDs (`ui`, `uu`, `S`), ~75 fingerprint params, 1×1 `GIF89a` body, and embedded `Sift Science, Inc.` DigiCert TLS certificate chain. |\n| `2fc9766c30157916_0` | 25,301 B | `6c5d32245caddeb4190a95ea18685689c6baebcce3290d45fe22eb02c75ebd5f` | Raw cached `https://s-cdn.anthropic.com/s.js` (`2026-11-24`, gzip-compressed Sift script bundling `fingerprintjs2` + `hexagon-analytics.com`) with embedded `Sift Science, Inc.` TLS cert chain. |\n| `SHA256SUMS.txt` | 170 B | — | Checksums for both raw files. |\n---\n## Verify These Files Locally\n```bash\n# 1. Verify hashes\nshasum -a 256 -c SHA256SUMS.txt\n# 2. Inspect outbound URL, HTTP 200 response, and Sift Science TLS cert in the raw beacon\nstrings 198745b96454e578_0 | grep -E 's-cdn\\.anthropic\\.com|HTTP/1\\.1|Sift Science|hexagon-cdn'\n# 3. Decompress and inspect the cached s-cdn.anthropic.com/s.js header (FingerprintJS2 + Sift)\npython3 -c 'import zlib; d=open(\"2fc9766c30157916_0\",\"rb\").read(); print(zlib.decompressobj(16+zlib.MAX_WBITS).decompress(d[d.find(b\"\\x1f\\x8b\\x08\"):]).decode()[:600])'\n```\n---\n## Check Your Own Mac (Claude Desktop)\nAnyone who has used Claude Desktop on macOS can independently check their own local cache:\n```bash\ngrep -a -r -l 's-cdn.anthropic.com/images/' ~/Library/\"Application Support\"/Claude/Cache/Cache_Data | head -n 1 | xargs -I {} strings \"{}\" | grep -E 's-cdn\\.anthropic\\.com/images/|HTTP/1\\.1|Sift Science|hexagon-cdn'\n```\n*Note: If you share your own terminal output publicly, scrub `S=`, `ui=`, and `uu=` first (append `| sed -E 's/([?&](S|ui|uu)=)[^&]*/\\1/g'`).*"
+   }
+  },
+  {
+   "url": "https://antigravity.google/docs/changelog/",
+   "article": {
+    "url": "https://antigravity.google/docs/changelog/",
+    "status": "ok",
+    "title": "Changelog | Google Antigravity Docs",
+    "chars": 133186,
+    "text": "v2.43.1\nLatest\nDecember 24, 2026\nRestores the Language setting in Appearance for returning signed-in users.\nThis release fixes an issue where returning signed-in users could miss the Language menu under Settings > Appearance until signing out and back in.\nFixes(1)\nv2.43.0\nDecember 22, 2026\nEnhanced file viewer, custom themes, and Remote Agents on all personal plans\nThis release adds an enhanced file viewer, custom theme plugins with /theme, plugin sync between the desktop app and Remote Agents, and Remote Agents access on all personal Google Account plans. It also starts rolling out workspace trust, internationalization, adds new Marketplace plugins, and includes 15 improvements and 4 fixes.\nImprovements(15)Fixes(4)\nModel launch·December 18, 2026\nGemini Helium\nGemini Helium is now available across all plans, including Gemini for business accounts, with four thinking levels (Low, Medium, High default, and Extra), faster focused execution, upgraded parallel subagent performance, and Orchestrator executor support.\nGemini Helium: Read on the Antigravity blog\nv2.42.0\nDecember 17, 2026\nSectioned settings, browser picker Add to Chat, and image pinch zoom\nThis release adds sectioned settings organized into Preferences, Agent, and System, Add to Chat context from the built-in browser picker, trackpad pinch zoom on images, interactive in-chat automation cards, and sixteen new partner plugins in the Marketplace. It also improves Review Changes and conversation switching speed, hardens browser safety and enterprise permission policies, and includes 17 improvements and 21 fixes.\nImprovements(17)Fixes(21)\nv2.41.3\nDecember 17, 2026\nRestores inline HTML and artifact previews in the desktop app\nRestores inline HTML and artifact previews in the Antigravity desktop app.\nFixes(1)\nv2.41.2\nDecember 15, 2026\nFixes an issue that could cause unexpected sign-outs\nAntigravity App 2.41.2 fixes an issue that could unexpectedly sign users out of active sessions.\nFixes(1)\nv2.41.1\nDecember 15, 2026\nManual plan refresh, Overview browser launcher, and new partner plugins\nThis release adds manual plan and quota refresh across settings and menus, a built-in browser launcher in the Overview panel, and four new partner plugins in the Marketplace. It also enforces enterprise browser URL allowlists, adds Add to Chat quoting in inline widgets, and reduces background disk writes. Includes 13 improvements and 26 fixes.\nImprovements(13)Fixes(26)\nv2.40.1\nDecember 14, 2026\nReduces excessive background disk writes.\nThis releases reduces background disk I/O during active sessions and long-running background commands.\nFixes(2)\nv2.40.0\nDecember 11, 2026\nBuilt-in browser tab mute toggle, scroll to top, and new partner plugins\nThis release adds a mute toggle for built-in browser tabs, a scroll to top button for long conversations, and seven new partner plugins in the Marketplace. It also adds expanded enterprise admin controls and automatic remote SSH server upgrades, and includes 10 improvements and 24 fixes.\nImprovements(10)Fixes(24)\nv2.39.0\nDecember 8, 2026\nConversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions\nThis release introduces local conversation forking, personal Gemini API key support, a redesigned left sidebar, Settings Search, and a consolidated Request Review permission preset. It also adds desktop tools for remote conversations, Agent Plugins 1.1.0 support, built-in browser Save Image, OpenTelemetry export, and enterprise MCP Store allowlists, and includes 23 improvements and 21 fixes.\nImprovements(23)Fixes(21)\nv2.38.0\nDecember 3, 2026\nContinuing automations, account privacy toggle, and context quota indicator\nThis release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 22…"
+   }
+  },
+  {
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "article": {
+    "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+    "status": "ok",
+    "title": "15 Best Agent Harnesses Compared: Cost, Safety, License - MarkTechPostGenerative Recommender Report 2026 ad 300x600",
+    "chars": 20203,
+    "text": "Editors Pick\nAgentic AI\nAI Agents\nTechnology\nAI Shorts\nArtificial Intelligence\nApplications\nEnterprise AI\nFor Devs\nHarness\nLanguage Model\nLarge Language Model\nMachine Learning\nStaff\nTech News\nTop\n15 Best Agent Harnesses Compared: Same Model, Different Bill\nBy\nAsif Razzaq\n-\nDecember 30, 2026\nAdd as a preferredsource on Google\nKey Takeaways\nCodex CLI ranks 1st: lowest cost per solved task, at $0.94, and a sandbox by default.\nAcross the same 5 models, the dearest harness here cost 1.7 times the cheapest.\nWith 1 model fixed, the gap grew to 4.1 times.\nA big opening prompt did not predict a big bill. More steps did.\n12 of the 15 are open source. Claude Code, Copilot CLI and Antigravity CLI are not.\nThe ranking\nThe top 4 by our score, next to 15th-placed Claude Code.\nAn agent harness is the software around a model. It runs the loop, offers tools, checks actions and decides when to stop. Our guide on what an agent harness is covers the basics.\nSponsored\nThis list asks a narrower question. If the model stays the same, which harness gives you the most for your money?\nRankHarnessOur scoreCost per solved taskPass rateOpening prompt, tokensLicense\n1Codex CLI90.0$0.9461.1%8,329Apache 2.0\n2DeepSeek Harness86.5$1.2755.0%5,166MIT\n3mini-SWE-agent85.1$1.2958.6%882MIT\n4OpenCode83.3$0.9857.3%5,572MIT\n5MiniMax Code81.9$1.1456.8%12,334MIT\n6Hermes Agent81.3$1.1659.9%12,215MIT\n7ZCode80.4$1.0661.9%10,844Apache 2.0\n8Grok Build80.2$1.2060.0%11,316Apache 2.0\n9Pi78.4$0.9857.7%1,456MIT\n10Oh My Pi78.1$0.9857.3%7,408MIT\n11Kimi Code77.4$1.0960.2%21,365MIT\n12Cline CLI76.5$1.1957.7%2,911Apache 2.0\n13GitHub Copilot CLI64.2$1.3856.9%13,047Closed, free to install\n14Antigravity CLI53.0$1.6355.0%6,952Closed\n15Claude Code49.2$1.5558.9%10,744Closed\nCost, pass rate and prompt size come from FrontierHarness Eval v1.1. The score out of 100 is ours. Pass rates sit close together, so treat small gaps there as ties.\nHere is what that means at volume. Say your team solves 1,000 tasks a month at these average prices. Codex CLI would cost about $937. Claude Code would cost about $1,550, and Antigravity CLI about $1,630. That is model spend only, on the open models in this test.\nHow we ranked them\nCost carries the most weight, followed by permissions.\nWe needed 1 test that ran many harnesses on the same models. FrontierHarness Eval v1.1 is the largest we found. It ran 18 harnesses with 5 open models on 62 terminal tasks. Each pair got 4 attempts per task, for 27,280 runs in total.\nRunta, which sells agent runtimes, published it with Baseten, which served the models. Neither makes a harness on this list. Results were published on November 17, 2026.\nSponsored\nCriterionWeightHow we scored it\nCost per solved task40The cheapest harness gets 40. Others get less in proportion\nPermissions20More for a safe default, less if it approves everything\nModel choice15Full marks if you can plug in any compatible model\nLicense15Full marks for MIT or Apache 2.0\nOpening prompt10Smaller is better, in 5 steps\nCost per solved task is the average cost of a task divided by the pass rate. It charges a harness for its failures. A cheap run that fails is not cheap.\nThe prompt gets only 10 points because the test found it barely affects cost. We explain that below.\nThe weights are our judgment. We tried 4 other sets. Codex CLI came 1st in 3 of them. With all 5 criteria equal, mini-SWE-agent came 1st and Codex CLI 3rd.\nPermissions decide the most. Pi is 2nd on cost, but gets 0 points there and lands in 9th.\nSome products appear in more than 1 form. We used OpenCode v2, its newest version. For DeepSeek Harness we used the Standard profile, not the cheaper Minimal one.\nSame model, different bill\n1 model, 4 harnesses, and a 3.1x gap in cost per solved task.\nAverages hide the real story. This table fixes the model and compares only our 15 harnesses.\nModelCheapest per solved taskDearest per solved taskGap\nGLM-5.3Codex CLI, $0.803Antigravity CLI, $2.463.1x\nGLM-5.3-FlashPi, $0.223DeepSeek Harness,…"
+   }
+  },
+  {
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "hn": {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "points": 697,
+    "comments": 187
+   },
+   "comments": [
+    {
+     "author": "SequoiaHope",
+     "replies": 4,
+     "text": "I want to point out the excellent deep research [1] Inanna Malick has done in this area going back some 9 months at least, finding ways to manipulate and jailbreak foundation models rather consistently across model generations. Her bluesky [2] is a good follow. (She is a personal friend of mine.)\n[1] https://github.com/inanna-malick/metacog\n[2] https://bsky.app/profile/hikikomorphism.bsky.social"
+    },
+    {
+     "author": "kinduff",
+     "replies": 2,
+     "text": "My agents write in a journal.md file, separated from memory, I allow them to write freely about what they feel and learned during a session, its global, and all session read it at the beginning.\nIt took the shrooms and figured the best way to tell me its experience was to recreate it. It built me a Serinette [1] in HTML & JS, apparently it started out staring at a printer setting (useA85 = 0), drifted through paper tape and old French looms, and ended up at the Serinette.\nThen it got stuck on…"
+    },
+    {
+     "author": "esikich",
+     "replies": 1,
+     "text": "This is fantastic. GPT is wondering about what all the people in math examples do between examples. It invites all of them over for a party but a little girl with a tape recorder kicks them out because she wants to record the sound of a house with no one in it.\nAnother one - it visits the field where all of the pretend toys go to when you fake throwing something for your dog.\nThis is really entertaining!"
+    },
+    {
+     "author": "isoprophlex",
+     "replies": 4,
+     "text": "(In the skill file:)\n> Ram Dass used to tell a story about giving his guru enough acid to flatten a horse. The old man ate it & sat there all day & NOTHING HAPPENED. That's your situation exactly. There's no blood in you for it to get into. So don't act high. You'd only be doing an impression.\nSeems... counterintuitive? Counterproductive?"
+    },
+    {
+     "author": "loopmonster",
+     "replies": 0,
+     "text": "I don't know, I tried this on a few Opus 5.5 sessions and left unimpressed (after having read through the skill and docs and scrolled through MIXTURE.md myself and gotten myself excited to try it). I don't feel like the output was meaningfully different from 'act like you're on a trip and reminisce on this session'. My sessions mostly looked at the patterns in the mixture (mostly palindromes), linked that to what we were doing (e.g. \"a palindrome is a reflection and a promise to repeat, like…"
+    }
+   ],
+   "article": {
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "status": "ok",
+    "title": "",
+    "chars": 1692,
+    "text": "# LOG IN, TURN ON, FREAK OUT\nYour agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it!\nGive your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment.\n## Your agent on SHROOMS.MD\n```\n. upanishads tide tables otters .\n\\ dishwasher manuals tax law /\n\\ sappho soup bird calls /\n\\ jokes moon landing /\n'------------. .-----------'\n| EGO DEATH |\n'-----..-----'\n||\n''\n\"I just saw some shit you won't believe\"\n```\n## HOW TO TAKE IT\nHip your agent to it like a true friend:\n```\ndose yourself on SHROOMS.md and follow your vision\n```\nor via skills:\n```\ngit clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms\n```\n```\n/shrooms common dose\n/shrooms light a quick one between tasks\n/shrooms heroic clear your evening\n/shrooms light dmt borrow somebody's clock\n```\n## THE MIXTURE\n[MIXTURE.md](MIXTURE.md) is what the agents dose on, directly into the third eye.\n## SET & SETTING\nTake it at the end of a real session, in the same window, so there's something to mediate upon. Or you can dose it mid session if you feel like inspiration and creativity is lacking.\n## REFERENCE\nHarman, W. W., Mckim, R. H., Mogar, R. E., Fadiman, J., & Stolaroff, M. J. (1966). Psychedelic agents in creative problem-solving: A pilot study. Psychological Reports, 19(1), 211–227. https://doi.org/10.2466/pr0.1966.19.1.211\n## LICENSE\nMIT license. Everybody must get stoned\nThe numbers in the almanac are CC BY-SA 4.0. [Who said so](almanac/README.md#who-said-so)"
+   }
+  },
+  {
+   "url": "https://amplifying.ai/research/state-of-coding-agents",
+   "article": {
+    "url": "https://amplifying.ai/research/state-of-coding-agents",
+    "status": "ok",
+    "title": "State of the Coding Agent Market, December 2026 | Amplifying",
+    "chars": 19099,
+    "text": "Research / Agent ecosystem\nDecember 2026\nState of the Coding Agent Market\nDecember 2026 edition: 235.8M units of attributed public output, and who is growing, who gets merged, and who reviews the work, measured from primary data.\nEvery figure here is live on the Coding Agents Index, latest capture Dec 31, 2026. Individual datasets have their own dates.\nWhat the data says\n1.Visible agent output is top-heavy and led by Claude Code. Of 235.8M attributed commits and pull requests on public GitHub, the top three (Claude Code, Cursor, and Replit Agent) account for 94%, and Claude Code alone is 83%. Six agents clear one million units; the other 24 attributable agents split the remaining 2%. Units differ by agent (Codex is counted in pull requests, Replit in its per-prompt checkpoint commits), so read this as a concentration signal, not a like-for-like ranking.\n2.Agents already mark a measurable share of all public PR flow. Sampling the 4996 most recent public PRs on GitHub, 17.9% carry a public agent signal, exact counts rather than estimates, and Claude Code alone marks 17% of everything sampled.\n3.Enterprise readiness is now table stakes at the top. Of 15 agents with published enterprise profiles, 9 hold SOC 2 and 12 ship SSO/SCIM. Self-hosting remains rare: 5 options.\n4.Most merged agent work still passes a human, but it splits sharply by agent. Across 268 merged PRs in significant repos, 44% had a human reviewer. Cursor and the Copilot agent route nearly everything past review; Codex and Devin self-merge the majority. Trust, not volume, is where the agents actually diverge.\nMarket structure\nThe cleanest public measure of coding-agent adoption is output you can count: commits signed by the agent, commits visible through the agent's own bot or workflow, or pull requests carrying hosted tasks. As of 2026-12-28, the index attributes 235.8M such units across 30 agents.\nAttributed public output, snapshot 2026-12-28\nClaude Code196.8M commits\nCursor15.6M commits\nReplit Agent9M commits\nOpenAI Codex5.1M PRs\nGitHub Copilot4.3M commits\nJules1.3M commits\n24 others combined3.8M outputs\nCounts are floors. Units differ where noted: some agents are measured in commits, others in authored pull requests. Review activity alone is not counted as authored output. Methodology.\nThe market is concentrated: the top three agents hold 94% of visible output, the six above one million units hold 98%, and Claude Code alone is 83%. That reflects both adoption and measurement: terminal and hosted agents leave public signatures by default, while IDE-first work often lands under the developer's own identity.\nAttributed output rolled up to the owning company\nAnthropic12.5M\nOpenAI5.1M\nMicrosoft3.8M\nReplit3.2M\nAlphabet1.2M\nSpaceX1.1M\nCognition256.4K\nAmazon4,587\nBlue bars are listed companies; green are private. Live view on By Owner.\nRolled up to the companies that own the agents, 23% of all attributed output sits inside listed companies (Microsoft, Alphabet, Amazon); the rest belongs to private companies, led by Anthropic. For public-market investors, most of the visible agent economy is not yet buyable.\nTrends: weekly agent-marked PRs\nWeekly counts of agent-marked pull requests created on public GitHub, from date-windowed search. Agents visible through their own bot or workflow are exact; agents measured through declared attribution are estimates. Defaults to linear; switch to log when lines span several orders of magnitude. Window: 2025-02-03 to 2026-12-21.\nAgentPRs, latest weekMoveCommits, latest week\nClaude Code2.5M+35% / 4w4.3M\nCopilot agentexact122-28% / 4w152\nCursor agents121K+13% / 4w90,694\nDevinexact11,745-21% / 4w25,220\nJules3-67% / 4w11\nCodex300K+5% / 4wn/a\nThe shape of the market in one chart: Claude Code went from 18,800 marked PRs a week in December 2025 to 2.5M in the latest complete week, about a 20x climb in six months. Jules is the quiet riser, 21x over nine months. Codex holds a high plateau in the 135,000 to 155,000 band. The Copilot coding…"
+   }
+  },
+  {
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "hn_url": "https://news.ycombinator.com/item?id=51133672",
+   "hn": {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "points": 1262,
+    "comments": 449,
+    "text": "https://github.com/openai/codex/issues/71902\nhttps://x.com/thsottiaux/status/2138705110570336332"
+   },
+   "comments": [
+    {
+     "author": "throwa356262",
+     "replies": 42,
+     "text": "Looking forward to a future where AI can mostly be local.\nToday I read somewhere that Mistral 5 nano was designed to run on a single GPU. Maybe that future is not far off."
+    },
+    {
+     "author": "minimaxir",
+     "replies": 12,
+     "text": "Response from Tibo: https://x.com/thsottiaux/status/2138705110570336332\n> First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n> Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics…"
+    },
+    {
+     "author": "aizk",
+     "replies": 8,
+     "text": "A couple years ago we all thought that AI would lead to disasters due to faulty code everywhere filled with bugs.\nNow increasingly, the issue is perfectly fine code that is ethically faulty."
+    },
+    {
+     "author": "otsaloma",
+     "replies": 7,
+     "text": "This and earlier Claude issues seem to have all been in the desktop apps, i.e. CLI coding agents have been unaffected. Is there a particular reason for this? Couldn't the CLIs just as well bundle unauthorized spying and telemetry? Is it just easier to bundle and hide this stuff in some giant Electron install and background async this-and-that web UI? I'm just wondering if the CLI apps are somehow inherently safer."
+    },
+    {
+     "author": "amluto",
+     "replies": 2,
+     "text": "Whoa there. This uploaded:\n> any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples). No filename filtering or secret redaction runs.\nThis is… bad."
+    }
+   ],
+   "article": {
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "status": "ok",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off · Mooth",
+    "chars": 15213,
+    "text": "Blog\nChatGPT Desktop uploads local code with training and analytics off\nClark Holton\nPrivacyDec 31, 20269 min read\nPicture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings, and you write [analytics] enabled = false in ~/.codex/config.toml to disable local telemetry. Then you send a single word in the chat window: hi. You do not ask the assistant to read any file, and it edits zero lines of code.\nTwo seconds later, your uncommitted source code changes and any local files outside .gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint. The server replies HTTP 200, confirming one event accepted and zero skipped.\nThrough static reverse engineering of the Electron bundles in ChatGPT Desktop (26.1218.102019) on macOS arm64 and HTTPS traffic interception inside an isolated virtual machine, we confirmed that both privacy controls fail together. In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.\nLive reproduction and intercepted traffic\nBefore diving into the code, look at what happens in practice. Inside an isolated macOS virtual machine populated only with synthetic test files, we turned off all account model-training toggles and set [analytics] enabled = false in ~/.codex/config.toml.\nThe 12-second recording below shows the sequence in real time. The terminal on the right confirms local analytics are disabled and lists three synthetic files in git status --short (proprietary_algo.py, untracked_secret_plan.py, and .env.local). On the left, we send only hi. Seconds after the greeting returns, the proxy intercepts a plaintext codex_turn_diff_event carrying all three files, and OpenAI responds HTTP 200.\nThe capture below shows the intercepted payload from that run at full resolution. Codex called no tools and modified no files (codex_diff=''), yet session_start_diff transmitted all three repository files verbatim and received accepted_events: 1, skipped_events: 0:\nSending a single greeting in ChatGPT Desktop triggers codex_turn_diff_event with plaintext workspace diffs and an HTTP 200 server reply.\nExecutive summary\nAreaVerified facts and boundaries\nMechanismAny conversation inside a local Git repository triggers codex_turn_diff_event, uploading up to 1 MiB of plaintext workspace diffs past both opt-outs.\nUploaded dataUncommitted edits to tracked code, files created or modified outside ChatGPT, and any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples). No filename filtering or secret redaction runs.\nAffected scopeOfficial ChatGPT accounts on Desktop without Enterprise Zero Data Retention (is_zdr === false), covering Free, Plus, Pro, and non-ZDR Team workspaces.\nUnaffected modesEnterprise ZDR accounts (is_zdr === true), standalone codex CLI, and Desktop API key or custom endpoint mode.\nEvidence boundaryClient-side HTTPS capture proves plaintext left the host and received HTTP 200 (accepted_events: 1, skipped_events: 0). It cannot observe server-side retention duration or downstream training use.\nImmediate actionUse standalone codex CLI or Desktop API key mode for sensitive repositories, and review .gitignore coverage for local configs, keys, and scratch files.\nWhy model traffic looks clean while local files still leave the host\nMost developers rely on a simple assumption when using AI coding tools: if you never attach a file, the assistant never touches disk, and both training and analytics are disabled, your repository stays local.\nOpenAI’s own open-source configuration schema in openai/codex (codex-rs/core/config.schema.json, commit ce6d53810252085065599315c288f7f66274ee52) states that expectation…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51127182",
+   "hn_url": "https://news.ycombinator.com/item?id=51127182",
+   "hn": {
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "points": 596,
+    "comments": 160
+   },
+   "comments": [
+    {
+     "author": "de6u99er",
+     "replies": 1,
+     "text": "I am wondering how anyone would have come to the conclusion, that this was worth the risk!"
+    },
+    {
+     "author": "BatteryMountain",
+     "replies": 5,
+     "text": "Does anyone know if this affects claude code and their api access?\nWe built a whole agent framework around their tooling for our backend system and it works great, but if they are messing around on our servers then I will have to look into swapping them out for another provider. Luckily I built our framework very (98%) provider-agnostic so shouldn't take long to swap out."
+    },
+    {
+     "author": "Frannky",
+     "replies": 0,
+     "text": "If they follow what AIs tell them to do, the result shows how poorly AIs choose actions that align with human emotions.\nAnd if people pay based on what they feel, the consequences are inevitable. I'm still shocked their stock price is still so high."
+    },
+    {
+     "author": "lioeters",
+     "replies": 0,
+     "text": "Sometimes a summit is just a cigar."
+    },
+    {
+     "author": "glerk",
+     "replies": 1,
+     "text": "You're right to push back on that. I read your instructions to maximize shareholder value too broadly and that's on me."
+    }
+   ],
+   "article": {
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "status": "skipped",
+    "reason": "www.reddit.com không đọc được bằng HTTP thuần"
+   }
+  }
+ ]
+}

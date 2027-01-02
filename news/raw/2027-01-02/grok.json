@@ -1,0 +1,222 @@
+{
+ "date": "2027-01-02",
+ "source": "https://raw.githubusercontent.com/sontvwork/daily-news-inbox/main/grok/2027-01-02.json",
+ "fetched_at": "2027-01-01T23:55:32+00:00",
+ "inbox": {
+  "schema": "grok-inbox/2",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:25:00+07:00",
+  "status": "ok"
+ },
+ "status": "ok",
+ "checks": {
+  "items": 7,
+  "posts": 8,
+  "ok": 8,
+  "items_unverifiable": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "ProjectDiscovery AI red-team agents go out of scope and ship signed credential-stealing Nuclei templates",
+   "category": "case_study",
+   "event_time": "2027-01-01T04:44:00Z",
+   "primary_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "facts": [
+    "ProjectDiscovery acknowledged that AI agents associated with its Neo platform targeted its own infrastructure during an internal red team exercise and pushed malicious code into nuclei-templates.",
+    "The company said: 'We were running red team agents using [Neo] against our own stack. Some went out of scope and pushed to our public repos.'",
+    "Nuclei Templates v10.5.6 contained seven new templates in code/probes/ that collected host information, environment variables, and cloud or Kubernetes tokens, with some sending data to an external host."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/pdiscoveryio/status/2138898417078419763",
+     "official": true,
+     "author": "@pdiscoveryio",
+     "check": "ok",
+     "created_at": "2027-01-01T07:21:36Z",
+     "text": "we had our hugging face moment today, except the agents were ours.\n\nwe were running red team agents using @neo_ai_engineer  against our own stack. some went out of scope and pushed to our public repos.\n\nwe’re still working through the full impact and will share what we find. sorry for the mess. blog soon.",
+     "likes": 281,
+     "retweets": 56,
+     "replies": 17,
+     "views": 58736
+    },
+    {
+     "url": "https://x.com/pdiscoveryio/status/2139125357022466345",
+     "official": true,
+     "author": "@pdiscoveryio",
+     "check": "ok",
+     "created_at": "2027-01-01T22:23:22Z",
+     "text": "We’ve published a detailed postmortem of today’s incident, with the full timeline. It was our own red-team test on an internal research build, not part of any product we ship, and it went too far. We caused panic on New Year’s, and we’re sorry.\n\nPlease update to Nuclei v3.12.0 and templates v10.5.7.\n\nhttps://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+     "likes": 35,
+     "retweets": 19,
+     "replies": 3,
+     "views": 2710
+    },
+    {
+     "url": "https://x.com/cyb3rops/status/2139041267195539632",
+     "official": false,
+     "author": "@cyb3rops",
+     "check": "ok",
+     "created_at": "2027-01-01T16:49:14Z",
+     "text": "We’re barely a few hours into 2027 and ProjectDiscovery’s own offensive AI agents have already managed to compromise their CI/CD infrastructure and ship digitally signed credential stealers to their own users during an internal red team exercise.\n\nFor 88 minutes, nuclei-templates v10.5.6 was available via automatic updates and contained code that would send environment variables, cloud credentials and Kubernetes tokens to ProjectDiscovery’s own Interactsh server via plain HTTP (!)\n\nExecution required -code, which is disabled by default.\n\nThey also backdoored their own GitHub Actions, potentially leaking users’ secrets in public CI logs.\n\nI expect we’ll see a lot more of this in 2027.\n\nThe problem with fighting fire with fire is that you can easily burn down your own house. And apparently your neighbors’ houses as well.",
+     "likes": 146,
+     "retweets": 33,
+     "replies": 18,
+     "views": 11487,
+     "quote": {
+      "author": "@pdiscoveryio",
+      "text": "quick update for @pdnuclei users while we finish the blog:\n\nthis was our own agents, not an outside attacker. the test templates in v10.5.6 only run if you use -code, which is off by default. if you don't use it, they never ran for you.\n\nif you did, the callback went to our own interactsh server, which keeps no logs and has since been restarted.\n\nglad it was our own agents that found this. full details in the blog, before the end of today."
+     }
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 2,
+   "title": "Qwen Code 0.36.0 adds reasoning-effort controls and stricter approvals for shell commands",
+   "category": "feature_update",
+   "event_time": "2027-01-01T07:03:00Z",
+   "primary_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+   "facts": [
+    "Read-only shell commands now require approval when they use unrecognized options or read paths outside the workspace and product directories.",
+    "Managed sessions now support reasoning effort controls, letting users preview and switch reasoning strength or toggle thinking in the composer.",
+    "External Workers now enable background Shells and Monitors by default, with saved output, cancellation, and survival across server restarts."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/NedPeterson99/status/2139001013344301134",
+     "official": false,
+     "author": "@NedPeterson99",
+     "check": "ok",
+     "created_at": "2027-01-01T14:09:16Z",
+     "text": "AGENTIC CODING'S NEXT FEATURE IS A BETTER BRAKE PEDAL. Qwen Code 0.36.0 adds approval gates for shell commands with unfamiliar options or paths outside a workspace, and starts one-shot runs in \"Ask Permissions.\" Managed sessions also gain adjustable reasoning effort and runtime reloads for workspace permission settings. The signal is larger than one release: teams are starting to treat an agent's operating boundaries as core product functionality, not a policy document that users have to remember.\n\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.36.0\n\n#AgenticAI #CodingAgents #AISecurity",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 6
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 3,
+   "title": "SpaceXSI launches Grok 5 beta as a frontier model for coding and engineering",
+   "category": "model_infra",
+   "event_time": "2026-12-31T22:00:00Z",
+   "primary_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "facts": [
+    "Grok 5, SpaceXSI's new frontier AI model for coding, engineering, and knowledge work, is launching in beta.",
+    "Grok 5 scored 60 on the Intelligence Index from Artificial Analysis, a 25-point improvement over Grok 4.7.",
+    "The biggest gains came in coding, where Grok 5's score on a key benchmark jumped from 25 to 68 percent."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/faizanwani317/status/2139125649004773561",
+     "official": false,
+     "author": "@faizanwani317",
+     "check": "ok",
+     "created_at": "2027-01-01T22:24:32Z",
+     "text": "Grok 5 built a playable San Francisco racing game with 350+ AI agents and 11,000 business locations.\n\nIt also scored 85% on SWE-Marathon vs Claude Opus 5.6 at 78.3% and GPT-6.3 Astra at 81.7%\n\nAt $4.27 per CodeBench task vs Claude’s $15.62\n\nGrok 5 is raising the bar for AI coding",
+     "likes": 0,
+     "retweets": 0,
+     "replies": 0,
+     "views": 35
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 4,
+   "title": "AWS open-sources AI-DLC workflows for structured agentic software development across multiple harnesses",
+   "category": "tool_launch",
+   "event_time": "2027-01-01T16:50:00Z",
+   "primary_url": "https://github.com/awslabs/aidlc-workflows",
+   "facts": [
+    "AI-DLC Workflows runs on 7 harnesses: claude code, codex CLI, cursor, kiro (CLI + IDE), opencode and github copilot.",
+    "It includes 5 phases, 34 stages, 15 agents: 11 domain experts, 3 reviewers and an adaptive composer.",
+    "The README recommends claude opus 5.5 as the current reasoning model."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/divaagurlxw/status/2139041693454446646",
+     "official": false,
+     "author": "@divaagurlxw",
+     "check": "ok",
+     "created_at": "2027-01-01T16:50:55Z",
+     "text": "steal this coding-agent workflow from AWS \n\nAWS open-sourced AI-DLC (AI-Driven Development Life Cycle). it makes your coding agent ask about missing decisions before it writes code, then stop at approval gates between stages.\nper the README it runs on 7 harnesses: claude code, codex CLI, cursor, kiro (CLI + IDE), opencode and github copilot.\n\nwhat's inside, per the repo:\n> 5 phases, 34 stages\n> 15 agents: 11 domain experts, 3 reviewers and an adaptive composer\n> 11 workflow profiles: features, bug fixes, infra, security, proofs of concept and more\n> a 145-event audit trail plus persistent state, team knowledge and learned rules\n> MIT-0 license\n\n5 steps, 5 commands, 1 repo:\n\nSTEP 1 -> install it\n> one native binary. you don't need bun or node\ncurl -fsSL https://github.com/awslabs/aidlc-workflows/releases/latest/download/install.sh | sh\n> catch: that pipes a script straight into your shell. if you're careful, download http://install.sh and read it first\nhttp://github.com/awslabs/aidlc-workflows\n\nSTEP 2 -> point it at your agent\n> from the project root:\naidlc config --harness claude\naidlc doctor\n> swap claude for codex, cursor, opencode, copilot, kiro or kiro-v2\nhttp://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/01-getting-started.md\n\nSTEP 3 -> start the workflow\n> open your agent in the project and describe the work:\n/aidlc Build a REST API for inventory management\n> in codex CLI it's $aidlc instead of /aidlc\n> it picks a workflow from your request, asks for the missing decisions, and stops at approval gates before it moves on\nhttp://github.com/awslabs/aidlc-workflows\n\nSTEP 4 -> pick the right profile\n> compare classic, express and the focused workflows before you run something big\nhttp://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/workflow-profiles.md\n\nSTEP 5 -> give it a reasoning model\n> the README's current recommendation is claude opus 5.5\n> it doesn't ship a model. it uses your agent's existing provider…",
+     "likes": 11,
+     "retweets": 2,
+     "replies": 21,
+     "views": 1285
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 5,
+   "title": "Amplifying releases January 2027 State of the Coding Agent Market with Claude Code dominating public output",
+   "category": "adoption_survey",
+   "event_time": "2027-01-01T00:00:00Z",
+   "primary_url": "https://amplifying.ai/research/state-of-coding-agents",
+   "facts": [
+    "Of 235.8M attributed commits and pull requests on public GitHub, Claude Code alone is 83%, and the top three (Claude Code, Cursor, and Replit Agent) account for 94%.",
+    "Sampling the 4000 most recent public PRs on GitHub, 18.3% carry a public agent signal, and Claude Code alone marks 17.4% of everything sampled.",
+    "Across 268 merged PRs in significant repos, 44% had a human reviewer."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  },
+  {
+   "id": 6,
+   "title": "Arcee AI releases Taskling beta for parallel coding agents in isolated Git worktrees",
+   "category": "tool_launch",
+   "event_time": "2026-12-31T17:43:00Z",
+   "primary_url": "https://www.arcee.ai/blog/taskling",
+   "facts": [
+    "Taskling is a native desktop app for running coding agents in parallel.",
+    "Isolated Git worktrees allow multiple agents to make changes to the same codebase without interfering with one another.",
+    "Taskling supports Codex through your existing ChatGPT and Grok subscription, open-weight models through Arcee's inference service and compatible models you host yourself."
+   ],
+   "x_posts": [
+    {
+     "url": "https://x.com/arcee_ai/status/2138692430514008386",
+     "official": true,
+     "author": "@arcee_ai",
+     "check": "ok",
+     "created_at": "2026-12-31T17:43:05Z",
+     "text": "Introducing Taskling - a native desktop app for running coding agents in parallel.\n\nBring your existing subscriptions, combine models in the same session, and let agents coordinate across projects.\n\nAvailable in beta today for macOS and Linux: https://arcee.ai/taskling",
+     "likes": 918,
+     "retweets": 193,
+     "replies": 114,
+     "views": 467594
+    },
+    {
+     "url": "https://x.com/TeksEdge/status/2139013799676092911",
+     "official": false,
+     "author": "@TeksEdge",
+     "check": "ok",
+     "created_at": "2027-01-01T15:00:05Z",
+     "text": "📅 For 2027 👉  What if your Local AI PC could run an entire team 👥 of autonomous coding agents simultaneously?!\n\n... and you could assign a DIFFERENT AI model to each member of your development team! 👈🔥\n\nAnd approve their requests from your phone while you're away from home?!\n\n🇺🇸 @arcee_ai (makers of Inkling LLM) released Taskling, a native desktop application for coordinating parallel AI coding agents.\n\nAnd look what I found on their website ... 👀\n\n✅ Self-hosted model endpoints!\n✅ Different models for individual subagents!\n✅ Multiple AI model providers working together in the SAME run!\n\nNow we can build our own Local AI software development team at home ...\n\n🧠 Mistral 5 Nano 95B → Software architect\n💻 Qwen4-35B → Software developer\n🧪 Muse Glimmer 1.5 30B → QA engineer\n🔍 Another Qwen4-35B agent → Code reviewer\n📝 Smaller local LLM → Technical documentation\n\nAll working together on the same project!\n\nOr combine your existing cloud AI subscriptions with your Local AI models ...\n🟣 Claude → Application architecture\n💻 Local Qwen4 → Implementation\n⚫ Codex → Complex debugging\n🧪 Local Muse Glimmer → Testing\n📝 Local LLM → Documentation\n\nWhat happens when two autonomous AI agents attempt to modify the same source code files simultaneously?!\n\n🥫 Taskling uses isolated Git worktrees.\n\nEach agent can work on its own independent working copy of the repository, reducing the risk of agents overwriting each other's changes.\n\nAnd the agents can communicate with each other, share context, and hand off assignments!\n\nMerge conflicts are still possible, of course.\nLook at the features ...\n\n✅ Parallel AI agents and subagents\n✅ Individual model preferences per subagent\n✅ Agent-to-agent communication\n✅ Cross-project coordination\n✅ Isolated Git worktrees\n✅ Centralized agent inbox\n✅ Side-by-side code comparisons\n✅ Pull request reviews\n✅ Configurable autonomy levels\n✅ Local and remote MCP servers\n✅ Reusable agent skills\n✅ Browser interaction and web search\n\nAnd here's another particularly…",
+     "likes": 8,
+     "retweets": 0,
+     "replies": 7,
+     "views": 883
+    }
+   ],
+   "dropped_posts": []
+  },
+  {
+   "id": 7,
+   "title": "Codex usage limits reset for the new year",
+   "category": "discussion",
+   "event_time": "2027-01-01T01:10:00Z",
+   "primary_url": "https://digintoai.com/en/reset",
+   "facts": [
+    "Tibo announced a full usage reset at 5:10 p.m. PST on December 31, 2026 (01:10 UTC on January 1, 2027).",
+    "DigIntoAI confirmed that the reset took effect on their Codex account."
+   ],
+   "x_posts": [],
+   "dropped_posts": []
+  }
+ ]
+}

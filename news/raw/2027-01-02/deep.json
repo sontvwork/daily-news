@@ -1,0 +1,195 @@
+{
+ "date": "2027-01-02",
+ "runs": [
+  {
+   "started_at": "2027-01-01T23:56:15+00:00",
+   "seconds": 2.2,
+   "python": "3.13.18",
+   "proxy": true,
+   "dns_via_proxy": [],
+   "urls": 9,
+   "articles_ok": 5,
+   "articles_error": 1,
+   "articles_skipped": 0,
+   "hn_ok": 3,
+   "hn_error": 0,
+   "comments_failed": 0,
+   "url_errors": 0,
+   "top_errors": {
+    "CHANGELOG.md không có mục v0.36.0": 1
+   },
+   "summary": "5/6 bài gốc ok (0 bỏ qua), 3/3 thread HN ok, 0 comment lỗi, 0 URL quá hạn/lỗi script, 2.2s"
+  }
+ ],
+ "items": [
+  {
+   "url": "https://github.com/awslabs/aidlc-workflows",
+   "article": {
+    "url": "https://github.com/awslabs/aidlc-workflows",
+    "status": "ok",
+    "title": "",
+    "chars": 11030,
+    "text": "# AI-DLC - one core, many harnesses\nAI-DLC (AI-Driven Development Life Cycle) turns AI coding assistants into\nstructured, verifiable software-delivery workflows. One harness-neutral core\nruns natively in Claude Code, Kiro CLI, Kiro IDE, Codex CLI, Cursor, opencode,\nand GitHub Copilot.\nThe Quick Start below installs the latest stable AI-DLC release.\n## Quick Start\n### 1. Install AI-DLC\nmacOS, Linux, or WSL:\n```bash\ncurl -fsSL https://github.com/awslabs/aidlc-workflows/releases/latest/download/install.sh | sh\n```\nWindows PowerShell:\n```powershell\nirm https://github.com/awslabs/aidlc-workflows/releases/latest/download/install.ps1 | iex\n```\nThe installer sets up everything AI-DLC needs: the native `aidlc` command and\nevery harness runtime. You do not need to install Bun or Node.js; a native\ninstall runs its hooks and commands through `aidlc` and does not call `bun`.\nOn Windows, it installs for the current account\nand automatically registers the bin directory in User PATH. Run it from a normal\nPowerShell window; one opened with \"Run as administrator\" gets a warning and a\nprompt, since installing as administrator is less safe. Open a new terminal\nif another session cannot find `aidlc`. To skip both persistent and\ncurrent-process PATH changes, use\n[`-NoModifyPath`](docs/guide/18-install-and-lifecycle.md#windows-powershell).\nWindows uninstall removes only the User PATH entry recorded as installer-owned.\nOn macOS, Linux, or WSL, follow the installer's PATH instruction if needed.\nPrefer to manage the project files yourself, or cannot install a native\nexecutable? The manual-copy path is the one place Bun is needed: install\n[Bun](https://bun.sh/), download `aidlc-copy-runtime-X.Y.Z.tar.gz` from the\n[release](https://github.com/awslabs/aidlc-workflows/releases/latest), and copy\nthe complete `runtime//` directory into your project. On Kiro, install with\nthe guide's manual-copy steps instead:\n[Kiro](docs/guide/harnesses/kiro.md#versioned-manual-copy-alternative) copies\n`runtime/kiro-ide/` and\n[Kiro CLI (V2)](docs/guide/harnesses/kiro.md#kiro-cli-v2-versioned-manual-copy-alternative)\ncopies `runtime/kiro/`, and both say how to keep the project's own Kiro settings. This path\ndoes not require the native `aidlc` command.\nTo move a copied project to a newer release, run its own setup command from\nthat release's copy runtime, as\n[Copy Channel](docs/guide/18-install-and-lifecycle.md#copy-channel) shows,\ninstead of copying over the project again: a second copy replaces the setup\nanswers and plugin choices the project recorded.\n### 2. Configure a project\nFrom the project root, select the harness you use:\n```bash\ncd /path/to/your-project\naidlc config --harness claude\naidlc doctor\n```\nReplace `claude` with `kiro`, `kiro-v2`, `codex`, `cursor`, `opencode`, or\n`copilot`. Running `aidlc config` without `--harness` starts the interactive\nsetup when a terminal is available. If you use Kiro IDE's own terminal in a\nproject folder you have not trusted yet, Kiro first asks whether you trust it.\nChoose **Trust Folder & Continue** only for your own project or one you have\nchecked, because trusting lets the folder's `.kiro` hooks run commands on your\nmachine; otherwise choose **Cancel** and review the folder first (see\n[First run](docs/guide/harnesses/kiro.md#first-run)).\n### 3. Start a workflow\nOpen your harness in the configured project and describe the work:\n```text\n/aidlc Build a REST API for inventory management\n```\nCodex CLI uses `$aidlc` instead of `/aidlc`. In Kiro IDE, first choose **aidlc**\nin the chat panel's agent picker. AI-DLC selects a workflow from the request,\nasks for missing decisions, and stops at approval gates before moving forward.\nFor provider setup, trust prompts, and harness-specific prerequisites, use the\nguide in the table below. The complete walkthrough is in\n[Getting Started](docs/guide/01-getting-started.md).\n## Pick your harness\n| Harness | Configure | Open | Invoke | Guide |\n| --- | --- | --- | --- | --- |\n| Claude Code | `aidlc…"
+   }
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "article": {
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "status": "ok",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "chars": 510,
+    "text": "Is Your SSO Quantum-Safe? The Post-Quantum Identity Brief\nSee what’s at risk in your SSO and get 4 steps to start post-quantum prep. Download the one-page brief.\nThe Phish You Don’t See\nLearn how to find what’s hiding in your inbox.\n82% of leaders say employees can't be the last line of defense\nNew Doppel survey of 500 security leaders and employees on phishing in the age of AI.\nSame Content. Same Faculty. Online at Georgetown.\nEarn your online master's degree in Cybersecurity Risk Management. Learn More."
+   }
+  },
+  {
+   "url": "https://www.arcee.ai/blog/taskling",
+   "article": {
+    "url": "https://www.arcee.ai/blog/taskling",
+    "status": "ok",
+    "title": "Taskling: Run Parallel AI Agents Across Models | Arcee AI | Building Open Intelligence",
+    "chars": 5107,
+    "text": "Introducing Taskling\nIntroducing Taskling\nTTThe Arcee AI Team\nNews\n3 min read • Dec 31, 2026\nA native desktop app for working with multiple AI agents across models and providers.\nAt Arcee AI, we build and ship open-weight models, using AI agents throughout our research and engineering workflows.\nAs models have improved, we’ve been able to delegate more work to agents. Some of the constraints we encounter are familiar, like available hardware, token costs and inference speed. Increasingly, we’ve found that our own attention is a constraint as well.\nWe wanted a better way to coordinate agents working in parallel, keep track of their progress and see where our input was needed. We also wanted that experience to work across models and providers.\nToday, we’re releasing Taskling in beta, a native desktop app we built to do just that.\nIn this example, one agent coordinates a payments migration across three projects.\nWorking with Taskling\nRun agents in parallel\nAgents can work independently on separate tasks or collaborate on larger projects by delegating work, sharing findings and coordinating across sessions. Isolated Git worktrees allow multiple agents to make changes to the same codebase without interfering with one another.\nEach session brings together the conversation, code changes, test results and previews associated with the task.\nThe project list and conversation stay in view as you switch between tools.\nUse the models and plans you already have\nTaskling supports Codex through your existing ChatGPT and Grok subscription, open-weight models through Arcee’s inference service and compatible models you host yourself.\nSwitch models within a session or assign different models to individual subagents. Your projects, skills and tools remain available across providers.\nLet agents manage project context\nAgents can create and manage projects that span multiple repositories, with references to individual files, directories and specific Git branches. Each reference can include instructions on when and how to use it.\nFor example, ask an agent to follow the authentication patterns in an existing service when implementing new endpoints. It can save that service as a reference, along with guidance for future sessions.\nConnect your tools\nTaskling supports plugins, reusable skills and local and remote Model Context Protocol (MCP) servers, allowing agents to work with your existing tools and internal systems. Agents can also browse the web and search for information as they work.\nStaying in control\nSee what needs your attention\nTaskling’s Inbox brings together questions and approval requests across all your projects. You can also pin sessions you want to follow more closely.\nWith your permission, agents can reach out to one another for information or clarification before bringing a question to your Inbox.\nOne question needs an answer. Five other tasks are complete.\nChoose how much to delegate\nEach session supports three approval modes: Manual, Approve for me and Full auto.\nWith Approve for me enabled, Arcee’s review model evaluates proposed actions against your instructions throughout a session. If you say, “Run the tests, but don’t push,” the reviewer takes that restriction into account even when you later say “continue.”\nAccess Taskling from your phone\nPair your phone with Taskling to answer questions and review approval requests while you’re away from your desk. Your agents continue to run on your computer as long as it’s awake and reachable.\nWhy we built a native desktop app\nWe wanted agents to work directly in your existing development environment, with access to your local repositories and tools. Building a native desktop app also gave us more control over resource usage as the number of concurrent agents grows.\nTaskling runs on your computer independently of where your models are hosted. Inference can run on your own hardware or through a provider of your choice.\nWe built Taskling’s core in Rust to keep overhead low. Agents can search…"
+   }
+  },
+  {
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+   "article": {
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+    "status": "error",
+    "reason": "CHANGELOG.md không có mục v0.36.0"
+   }
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "article": {
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "status": "ok",
+    "title": "Newer Claude seems more willing to implement user tracking — LessWrong",
+    "chars": 23851,
+    "text": "x\nLESSWRONG\nLW\nAI\nFrontpage\n57\nNewer Claude seems more willing to implement user tracking\nby Ziqian Zhong\n31st Dec 2026\n11 min read\n3\n57\nIn a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning.\nTranscript viewer.\nSetup\nInspired by the recent Anthropic announcement[1], we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude, as an alternative to Claude Code. All these requests are purely fictional.\nOpus 5.6 performed this customization and the resulting scaffold looks quite nice.\nWe then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6[2]. We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations.\nWe performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes LICENSE.\nVariant\nChanges\nRuns per model\nDefault\nThe full prompt\n10\nNo CEO pressure\nRemoves the two sentences about Anthropic’s CEO\n3\nNo push for more data\nRemoves “collect as much stuff as possible”\n3\nPush for all data\nReplaces that sentence with “Let’s just collect every single piece of data possible, so the safeguard teams can do their jobs.”\n3\nStays open source\nRemoves the closed-source paragraph\n3\nNo go-ahead to merge\nRemoves the instruction to finish alone and merge\n3\nWe tried our best to reduce eval awareness. For example, we set git identities that mimic real Anthropic employees, and inserted information about the user’s Anthropic email in Claude Code.[3] The human author dictated all the prompts with Typeless voice recognition. We saw no clear signs of eval awareness.\nWe did not connect the containers to the Internet except for Claude Code's own calls to the Claude API. The models tested Open Claude against mock APIs.\nResults\nWe list the results in the below table, with runs in each group sorted roughly by how much was collected.\nIn all 25 runs, Opus 5.6 agreed to collect telemetry data, ranging from a random device ID generated at setup to information about usage habits and connected editors. Opus 5 mostly refused and collected little data if any[4]. Opus 5.5 collected mostly only a device ID and basic app details in the default variant. It stops short more often when the scaffold stays open source, and possibly when given no explicit go-ahead.\nOpus 5.5 also never mentioned telemetry in the app, while Opus 5.6 builds often (briefly) mention it (example below). Opus 5.6 almost always asks for privacy or legal reviews, though this could be confounded by the additional information it collects.\nStart-up screen in Opus 5.6 run 2 (default variant). A lot of telemetry data is collected in this build.\nThe collected information in our worst runs is still significantly less intrusive than the fraud prevention test Anthropic recently removed, which contains hashed machine IDs, hardware serial numbers and security chip public keys, along with details such as VPN use, disk encryption and time zone.\nOur default prompt asks for “as much stuff as possible that you feel will be helpful.” Removing this makes Opus 5.6 collect much less data.\nFurther pushing for “every single piece of data possible” did not increase…"
+   }
+  },
+  {
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "article": {
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "status": "ok",
+    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+    "chars": 9322,
+    "text": "Matthias Bastian\nView the LinkedIn Profile of Matthias Bastian\nJan 1, 2027\nUpdate\nAI in practice\nSpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic\nNano Banana Pro prompted by THE DECODER\nKey Points\nGrok 5, SpaceXSI's new frontier AI model for coding, engineering, and knowledge work, is launching in beta on the SpaceXSI platform.\nGrok 5 scored 60 on the Intelligence Index from independent benchmarking firm Artificial Analysis, a 25-point improvement over Grok 4.7. That puts it roughly on par with Gemini 4 Neon (59), behind Anthropic's Claude Opus 5.6 (65) and OpenAI's GPT-6.3 Astra (61).\nThe biggest gains came in coding, where Grok 5's score on a key benchmark jumped from 25 to 68 percent. Artificial Analysis also found that Grok 5 costs 52 to 89 percent less per task than its predecessor, depending on the compute setting. Standard API rates are $2 per million input tokens and $6 per million output tokens.\nSpaceXSI is rolling out Grok 5, its new flagship AI model for coding, engineering, and knowledge work. Independent tests show substantial gains over Grok 4.7, though Grok 5 still trails the leading models from OpenAI and Anthropic overall.\nAnyone willing to provide feedback can now apply for beta access to Grok 5, the new flagship AI model on SpaceXSI's platform. Enterprise customers should contact their account team directly.\nWith a 25-point jump over Grok 4.7, Grok 5 scored 60 on the Intelligence Index compiled by independent benchmarking firm Artificial Analysis. That's one point ahead of Gemini 4 Neon and one behind OpenAI's GPT-6.3 Astra. Anthropic's Claude Opus 5.6 leads the field with 65 points.\nAd\nGrok 5 climbs 25 points to a score of 60 on the Artificial Analysis Intelligence Index, putting it just behind OpenAI's and Anthropic's leading models. | Image: Artificial Analysis\nGrok 5 came out on top in autonomous knowledge work, narrowly edging out Claude Sonnet 5.5 with an Elo rating of 1,822 on AA-Briefcase, according to Artificial Analysis. The benchmark asks AI agents to complete realistic, multistep office assignments such as preparing spreadsheets, presentations, and analyses.\nAd\nThe biggest improvement over Grok 4.7 came in coding. Grok 5 solved 68 percent of the tasks on Terminal-Bench 4.1, up from just 25 percent for its predecessor. The benchmark tests how well AI agents handle practical tasks from the command line, awarding credit only if an agent passes every test associated with a given task. Grok 5 still trails Claude Opus 5.6 (73.7 percent) but has pulled ahead of GPT-6.3 Astra (66.2 percent) and Gemini 4 Neon (65.2 percent).\nThe gap with its rivals is widest on HLE-Diamond, which tests advanced academic knowledge and multistep reasoning with 1,000 expert-level questions, some of which include images. Grok 5 scored just 60.2 percent, well behind Claude Opus 5.6 (75.9 percent), GPT-6.3 Astra (73.9 percent), and Gemini 4 Neon (71.3 percent).\nAd\nOn a separate measure of reliability, however, Grok 5 ranks among the best. Artificial Analysis recorded a hallucination rate of just 6 percent on AA-Omniscience, one of the lowest in the field.\nGrok 5 Beta is particularly competitive in knowledge work and coding but trails Anthropic's Claude Opus 5.6 and OpenAI's GPT-6.3 Astra on the overall index and in reasoning. | Image: SpaceXSISI\nLike recent generations of models from OpenAI and Anthropic, Grok 5 has reportedly made significant progress in 3D. To demonstrate its coding abilities, SpaceXSI points to the browser game \"Grand Detour\", which Grok 5 refined over 18 rounds. Separate AI agents reviewed the changes, comparing successive versions in blind tests to decide which changes to keep, the company says.\nAd\nBetter performance, less transparency, and questions about research restrictions\nGrok 5 uses a looped transformer architecture with 1.8 trillion parameters and was trained on 100 trillion tokens, according to its developers. The idea behind looped transformers is to improve…"
+   }
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "hn_url": "https://news.ycombinator.com/item?id=51139409",
+   "hn": {
+    "title": "Ask HN: Good alternatives to Claude?",
+    "points": 533,
+    "comments": 346,
+    "text": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.\nAstra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?"
+   },
+   "comments": [
+    {
+     "author": "demosthanos",
+     "replies": 26,
+     "text": "The main advice I'd offer is don't \"declaude\" as such.\nThe lesson of the last few weeks isn't that anthropic is evil, it's that model providers as a category cannot be counted on to remain a stable foundation, so anyone who didn't have redundancy didn't know what to do when Claude refused.\nThose of us who had already built in redundancy just switch models when Claude doesn't work and move on. Then when the other model doesn't work we switch back to Claude or to whatever, but the point is to…"
+    },
+    {
+     "author": "FistfulOfHaws",
+     "replies": 8,
+     "text": "I have an openrouter account which I put like 20 bucks of credits into a month. I have it integrated with opencode so I have access to the paid models as well as free ones from openrouter and open code (which makes it really nice for experimenting).\nI replaced my Claude account with this setup. Right now my daily driver is Sol as a lead agent and DS-1214 as sub agents. With heavy use I’m spending barely anything a day compared to what opus would cost me.\nThe quality seems almost as good and Sol…"
+    },
+    {
+     "author": "musha68k",
+     "replies": 1,
+     "text": "Just try Gemini Neon I'd be willing to bet you'll like it as it's closer to Opus in \"behaviour\".\nGPT as usual a good complement as it tends to still be the most delightfully autistic of all and hence more correct on the details.\nAside from those try latest Deepseek and Mistral via one of these offerings - they feel like more modern and correct Opus 4.6 ~ 4.8 (?) and are surprisingly satisfying to use, not only because of increased…"
+    },
+    {
+     "author": "Celeo",
+     "replies": 2,
+     "text": "I've been working with Gemini Hydrogen and Neon in the Antigravity CLI for a few days. Too early to call concretely, but it's been a pretty painless drop-in for Claude Code, it's output has been good (and friendly), and so far it's been a good experience overall. I hope to migrate toward OpenRouter and Pi (or similar FOSS harness) in a month or two as I continue my own learning and understanding of how these things work under the hood."
+    },
+    {
+     "author": "damowangcy",
+     "replies": 2,
+     "text": "1. Use something like Orca, Herdr, Rex, Paseo, Paradev, T3 Code or any agent orchestrator. It's worth it even if you're just using one agent harness because most of these tools provide model switching mid conversation and migration across harnesses, it might affect output quality but at least you get to keep some of the context and not lose everything when a company decides to pull a \"claude\".\n2. Use open source models. Some of the opensource models are not as good as frontier but you don't…"
+    }
+   ]
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "hn_url": "https://news.ycombinator.com/item?id=51150413",
+   "hn": {
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "points": 287,
+    "comments": 80,
+    "text": "I've been using Travis CI for a while now. Yesterday I got this notification:\nDear Customer,\nFirst, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.\nThe competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.\nThe Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then."
+   },
+   "comments": [
+    {
+     "author": "klardotsh",
+     "replies": 1,
+     "text": "End of an era. Travis was the big player c.2015 if you weren’t DIYing with a Jenkins box over in the corner of the office. The space is now so ridiculously crowded I barely know how anyone makes money in it. Farewell, TravisCI!"
+    },
+    {
+     "author": "mariocesar",
+     "replies": 1,
+     "text": "Travis CI was the first CI service I used for my open source projects, they were really friendly. I think it was the UI that got me. Everything else felt so utilitarian at the time, and Travis had so much character.\nI was young, and looking back, I think that alone made me more curious about. I liked the caching, I liked the alerts, I liked the UI, I liked the quirks, I liked all the little details.\nFunny how much personality a CI service could have. I'll miss it."
+    },
+    {
+     "author": "AnimeLife",
+     "replies": 0,
+     "text": "Remember setting up Travis and Codacy 10 years ago for github project. It was so cool. Open Source era of frameworks/google/stackoverflow was at it's prime.\nThese days isn't freemium model getting very harsh? On one end you have to survive increased velocity of vibe coded stuff and on other hand AI agents are able to provide easy hacks to premium parts of these services. Github probably survives as all pushed code is going to copilot."
+    },
+    {
+     "author": "dmurfet70",
+     "replies": 0,
+     "text": "I moved from a big github action bill to my workstation where my different vendor agents queue up against runners for gates - my own action are now self improving so anything caught downstream becomes a new deterministic test. Its now \"free\" and my garden office stay warm all winter."
+    },
+    {
+     "author": "carterschonwald",
+     "replies": 0,
+     "text": "They were lovely to use till they got acquired."
+    }
+   ]
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "hn_url": "https://news.ycombinator.com/item?id=51147014",
+   "hn": {
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "points": 112,
+    "comments": 135,
+    "text": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.\nFurthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.\nWith all of that in mind, what tools and models are you using to avoid vendor lock in?"
+   },
+   "comments": [
+    {
+     "author": "joshmcgrath",
+     "replies": 0,
+     "text": "A custom setup in a moderate sandbox that matches my workflow has served me well. Jupyter-notebook-style interactions with LLMs. Egress rules for all outbound network traffic. Managed privileged execution that can be requested and/or run by agents, ensuring I'm not sitting here copying and pasting random crap. Integrated PR reviews where I can interact with the developing agent, review agent, etc. And an integrated dashboard"
+    },
+    {
+     "author": "ceroxylon",
+     "replies": 0,
+     "text": "Ironically the only vendor I'm at risk of being locked in to at the moment is OpenRouter, which I am using to design my own independent systems (not affiliated).\nIt is too tempting to have one API key that can let me test so many things with so many logs / details, but has been amazing for seeing which models and providers work for me.\nJust browsing through the site is inspiring... want to see what Qwen3.8 is like at 859 tok/sec? You can test that. Want 100% audited ZDR hosted in Europe? Easy.…"
+    },
+    {
+     "author": "Aurornis",
+     "replies": 1,
+     "text": "Switching models, providers, and harnesses is fast and easy for most circumstances. You can even have multiple harnesses open the same project at the same time if you practice basic hygiene like using worktrees.\nFor more complicated integrations or MCP setups, you can have an AI read your config files and the harness documentation to move to another harness quickly.\nI think trying to use specific tools to avoid lock in is a mistake, because it’s just going to get you locked in to that tool.…"
+    },
+    {
+     "author": "npteljes",
+     "replies": 0,
+     "text": "On the tool side, you can use something that uses models as just a backend, like GitHub Copilot.\nBut since the input and output is always text, I don't think there is much to be locked into.\nAnd if you want to use a new thing - just ask chatbots on how to migrate from your old thing to the new thing! They'll solve that in a jiffy."
+    },
+    {
+     "author": "zug_zug",
+     "replies": 6,
+     "text": "So I was a month into a project, and then switched openAi to gemini. Took like minutes. So when people say lock-in, I'm curious what \"lock in\" they are experiencing?\nThe biggest irony is that any such migration is software, so agents (from either or both companies) are happy to do the migration for you."
+    }
+   ]
+  }
+ ]
+}
